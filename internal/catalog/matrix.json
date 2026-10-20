@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "features": [
+    {"id":"tensor-fp32", "description":"Tensor throughput with FP32 accumulation"},
+    {"id":"cuda-dmabuf", "description":"CUDA DMA-BUF export capability"},
+    {"id":"gdrcopy", "description":"CPU mapping and GDRCopy integrity"},
+    {"id":"l2-retention", "description":"L2 retention policy capacity"},
+    {"id":"workstation-graphics", "description":"Selected professional graphics capabilities"},
+    {"id":"power-budget", "description":"Board power policy observations"}
+  ],
+  "observations": [
+    {"device_id":"2204","model":"RTX 3090","feature":"tensor-fp32","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Private research reports approximately 1.93x; exact driver and artifact audit pending"},
+    {"device_id":"2684","model":"RTX 4090","feature":"tensor-fp32","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Private research reports approximately 1.89x per clock; release qualification pending"},
+    {"device_id":"2b85","model":"RTX 5090","feature":"tensor-fp32","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Private research reports approximately 2x per clock on affected paths"},
+    {"device_id":"2b85","model":"RTX 5090","feature":"cuda-dmabuf","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Export observed; actual GPU-to-NIC RDMA not demonstrated"},
+    {"device_id":"2b85","model":"RTX 5090","feature":"gdrcopy","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Integrity observed; does not imply GPU peer or NIC RDMA support"},
+    {"device_id":"2b85","model":"RTX 5090","feature":"l2-retention","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Retention above advertised policy limit observed; physical cache capacity unchanged"},
+    {"device_id":"2b85","model":"RTX 5090","feature":"workstation-graphics","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Selected graphics paths measured; not a blanket workstation feature claim"},
+    {"device_id":"26b5","model":"L40","feature":"tensor-fp32","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"Private research reports approximately 1.9x on affected paths"},
+    {"device_id":"26b5","model":"L40","feature":"power-budget","status":"observed","qualified_drivers":[],"evidence":"[private Codex reference]","note":"350 W observed in a specific experimental configuration; no general qualification"},
+    {"device_id":"2704","model":"RTX 4080","feature":"tensor-fp32","status":"candidate","qualified_drivers":[],"evidence":"","note":"Architectural candidate only; not tested"}
+  ]
+}
