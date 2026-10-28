@@ -1,0 +1,296 @@
+2026-10-18T15:58:09Z
+{"mode": "stock", "identity": {"vendor": "0x10de", "device": "0x2684", "subsystem_vendor": "0x196e", "subsystem_device": "0x13b3"}, "before": ["0x41102053", "0x8"], "after": ["0x41102053", "0x4"], "changed_addresses": ["0x823820"], "access_mask": "0xffffffff", "feature_readout_1": "0x410080"}
+reset_rc=0; attempting installed driver reload
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, NVIDIA GeForce RTX 4090, 575.51.03, 95.02.3C.00.4E
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000004"
+    }
+  },
+  "time_unix": 1792339094.3102138
+}
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovered-state.json
+RECOVERY_PASS: original volatile selector words and installed driver
+2026-10-18T15:58:15Z
+modprobe: FATAL: Module nvidia is in use.
+Unload failed for nvidia; checking remaining modules
+2026-10-18T15:59:23Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovery-entry.json
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)
+RECOVERY_PASS: already at original words and installed driver
+2026-10-18T15:59:46Z
+stock: SS0 snapshot mismatch: {'offset': '0x0082381c', 'value': '0x88888888'}
+{"mode": "stock", "identity": {"vendor": "0x10de", "device": "0x2684", "subsystem_vendor": "0x196e", "subsystem_device": "0x13b3"}, "before": ["0x88888888", "0x4"], "after": ["0x41102053", "0x4"], "changed_addresses": ["0x82381c"], "access_mask": "0xffffffff", "feature_readout_1": "0x410080"}
+reset_rc=0; attempting installed driver reload
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, NVIDIA GeForce RTX 4090, 575.51.03, 95.02.3C.00.4E
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000004"
+    }
+  },
+  "time_unix": 1792339190.7815304
+}
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovered-state.json
+RECOVERY_PASS: original volatile selector words and installed driver
+2026-10-18T15:59:52Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovery-entry.json
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)
+RECOVERY_PASS: already at original words and installed driver
+2026-10-18T16:00:29Z
+stock: SS0 snapshot mismatch: {'offset': '0x0082381c', 'value': '0x88888888'}
+{"mode": "stock", "identity": {"vendor": "0x10de", "device": "0x2684", "subsystem_vendor": "0x196e", "subsystem_device": "0x13b3"}, "before": ["0x88888888", "0x8"], "after": ["0x41102053", "0x4"], "changed_addresses": ["0x823820", "0x82381c"], "access_mask": "0xffffffff", "feature_readout_1": "0x410080"}
+reset_rc=0; attempting installed driver reload
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, NVIDIA GeForce RTX 4090, 575.51.03, 95.02.3C.00.4E
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000004"
+    }
+  },
+  "time_unix": 1792339234.2837138
+}
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovered-state.json
+RECOVERY_PASS: original volatile selector words and installed driver
+2026-10-18T16:00:35Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovery-entry.json
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)
+RECOVERY_PASS: already at original words and installed driver
+2026-10-18T16:01:18Z
+stock: SS0 snapshot mismatch: {'offset': '0x0082381c', 'value': '0x88888888'}
+{"mode": "stock", "identity": {"vendor": "0x10de", "device": "0x2684", "subsystem_vendor": "0x196e", "subsystem_device": "0x13b3"}, "before": ["0x88888888", "0x8"], "after": ["0x41102053", "0x4"], "changed_addresses": ["0x823820", "0x82381c"], "access_mask": "0xffffffff", "feature_readout_1": "0x410080"}
+reset_rc=0; attempting installed driver reload
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, NVIDIA GeForce RTX 4090, 575.51.03, 95.02.3C.00.4E
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000004"
+    }
+  },
+  "time_unix": 1792339283.3552485
+}
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovered-state.json
+RECOVERY_PASS: original volatile selector words and installed driver
+2026-10-18T16:01:24Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovery-entry.json
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)
+RECOVERY_PASS: already at original words and installed driver
+2026-10-18T16:03:22Z
+stock: SS0 snapshot mismatch: {'offset': '0x0082381c', 'value': '0x88888888'}
+{"mode": "stock", "identity": {"vendor": "0x10de", "device": "0x2684", "subsystem_vendor": "0x196e", "subsystem_device": "0x13b3"}, "before": ["0x88888888", "0x8"], "after": ["0x41102053", "0x4"], "changed_addresses": ["0x823820", "0x82381c"], "access_mask": "0xffffffff", "feature_readout_1": "0x410080"}
+reset_rc=0; attempting installed driver reload
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, NVIDIA GeForce RTX 4090, 575.51.03, 95.02.3C.00.4E
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000004"
+    }
+  },
+  "time_unix": 1792339406.8535726
+}
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovered-state.json
+RECOVERY_PASS: original volatile selector words and installed driver
+2026-10-18T16:03:28Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovery-entry.json
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)
+RECOVERY_PASS: already at original words and installed driver
+2026-10-18T16:09:01Z
+stock: SS0 snapshot mismatch: {'offset': '0x0082381c', 'value': '0x88888888'}
+{"mode": "stock", "identity": {"vendor": "0x10de", "device": "0x2684", "subsystem_vendor": "0x196e", "subsystem_device": "0x13b3"}, "before": ["0x88888888", "0x8"], "after": ["0x41102053", "0x4"], "changed_addresses": ["0x823820", "0x82381c"], "access_mask": "0xffffffff", "feature_readout_1": "0x410080"}
+reset_rc=0; attempting installed driver reload
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, NVIDIA GeForce RTX 4090, 575.51.03, 95.02.3C.00.4E
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000004"
+    }
+  },
+  "time_unix": 1792339746.3025036
+}
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovered-state.json
+RECOVERY_PASS: original volatile selector words and installed driver
+2026-10-18T16:11:15Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/recovery-entry.json
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)
+RECOVERY_PASS: already at original words and installed driver

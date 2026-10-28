@@ -1,0 +1,197 @@
+[  663.251297] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before FBPA_PLM=0xffffff8f
+[  663.302044] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  663.302052] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: booter_status=0xffff after FBPA_PLM=0xffffffff
+[  663.308041] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x5
+[  663.308877] NVRM: GPU 0000:01:00.0: RmInitAdapter failed! (0x62:0xffff:2015)
+[  758.445092] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before FBPA_PLM=0xffffff8f WPR2=00000000:1ffffe00
+[  758.495211] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  758.495221] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: booter_status=0xffff after FBPA_PLM=0xffffffff WPR2=13febe00:13f5d000
+[  758.495225] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=13febe00:13f5d000
+[  758.495247] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd0e6d000 size=1000 WPR2=13febe00:13f5d000
+[  758.500044] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x5
+[  758.500924] NVRM: GPU 0000:01:00.0: RmInitAdapter failed! (0x62:0xffff:2015)
+[  838.147824] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[  838.199038] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  838.199047] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: PLM[0] WPR_CFG status=0xffff value=fffff0ff WPR2=13febe00:13f5d000
+[  838.244681] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  838.244709] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: PLM[1] FBPA status=0xffff value=ffffffff WPR2=13febe00:13f5d000
+[  838.290433] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  838.290447] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: PLM[2] WPR status=0xffff value=ffffffff WPR2=13febe00:13f5d000
+[  838.335690] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  838.335699] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: PLM[3] FEAT status=0xffff value=ffffffff WPR2=13febe00:13f5d000
+[  838.335703] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[  838.335724] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd1da9000 size=1000
+[  905.458178] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[  905.510411] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  905.510419] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff WPR2=13febe00:13f5d000
+[  905.555385] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  905.555414] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff WPR2=13febe00:13f5d000
+[  905.602546] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  905.602554] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff WPR2=13febe00:13f5d000
+[  905.647528] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  905.647537] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff WPR2=13febe00:13f5d000
+[  905.693937] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  905.693944] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] SW_OVR_DISABLE status=0xffff value=00000001 WPR2=13febe00:13f5d000
+[  905.693949] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[  905.693969] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fc570b000 size=1000
+[  966.029928] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[  966.079587] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  966.079596] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[  966.126227] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  966.126255] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[  966.171639] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  966.171650] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[  966.216816] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  966.216827] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[  966.266949] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  966.266958] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] FBP_CLEAR status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[  966.312093] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[  966.312102] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_RESTORE status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[  966.312107] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[  966.312138] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fc3bac000 size=1000
+[ 1076.007578] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1076.059280] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1076.059290] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1076.105916] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1076.105946] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1076.151343] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1076.151356] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1076.198813] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1076.198831] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1076.245191] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1076.245203] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] FBP_CP_MATCH status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1076.291807] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1076.291817] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_CP_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1076.291821] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1076.291850] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=f8e37b000 size=1000
+[ 1145.668820] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1145.720777] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.720793] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.766866] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.766899] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.814514] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.814525] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.861256] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.861266] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.907458] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.907469] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] RECONFIG_PLM status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.952882] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.952891] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_CP_MATCH status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.998734] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1145.998743] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[6] FBP_CP_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1145.998747] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1145.998971] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fc389d000 size=1000
+[ 1264.224845] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1264.277411] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1264.277421] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1264.327245] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1264.327273] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1264.376186] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1264.376197] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1264.423455] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1264.423466] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1264.473125] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1264.473136] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] RIR_READ_GATE status=0xffff value=00000002 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1264.522113] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1264.522122] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] RIR_GATE_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1264.522126] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1264.522150] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd41ef000 size=1000
+[ 1329.949828] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1330.002871] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1330.002882] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1330.049298] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1330.049328] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1330.095089] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1330.095100] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1330.142790] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1330.142800] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1330.190581] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1330.190590] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] RIR_READ_GATE status=0xffff value=00000002 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1330.190601] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[0] state=e0040000 data=ffffffff spins=2
+[ 1330.190610] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[1] state=e0040000 data=ffffffff spins=2
+[ 1330.190620] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[2] state=e0040000 data=ffffffff spins=2
+[ 1330.190629] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[3] state=e0040000 data=ffffffff spins=2
+[ 1330.190638] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[4] state=e0040000 data=ffffffff spins=2
+[ 1330.190647] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[5] state=e0040000 data=ffffffff spins=2
+[ 1330.190656] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[6] state=e0040000 data=ffffffff spins=2
+[ 1330.190665] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR[7] state=e0040000 data=ffffffff spins=2
+[ 1330.236461] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1330.236470] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] RIR_GATE_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1330.236475] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1330.236494] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd680f000 size=1000
+[ 1524.008561] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1524.058586] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.058597] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.105468] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.105502] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.152316] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.152330] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.199299] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.199311] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.244656] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.244667] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] SW_OVERRIDE_ON status=0xffff value=00000001 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.292990] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.293000] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_CP_MATCH status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.340598] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.340608] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[6] FBP_CP_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.387610] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1524.387619] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[7] SW_OVERRIDE_OFF status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1524.387624] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1524.387676] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd3dbf000 size=1000
+[ 1582.053797] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1582.103587] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.103603] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.148840] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.148888] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.194760] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.194776] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.238963] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.238973] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.285434] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.285444] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] SW_OVERRIDE_ON status=0xffff value=00000001 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.330690] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.330699] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_CTRL_MATCH status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.375237] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.375246] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[6] FBP_CTRL_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.420230] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1582.420241] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[7] SW_OVERRIDE_OFF status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1582.420246] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1582.420301] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=f8e4e2000 size=1000
+[ 1641.992276] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1642.044855] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.044866] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.089478] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.089508] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.134792] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.134803] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.181023] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.181034] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.228621] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.228630] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] SW_OVERRIDE_ON status=0xffff value=00000001 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.272925] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.272934] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_CTRL_MATCH status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.318633] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.318642] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[6] FBP_CTRL_CLEAR_ONE status=0xffff value=00000800 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.363656] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.363671] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[7] FBP_CTRL_MATCH_RESTORE status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.411379] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.411388] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[8] FBP_CTRL_RESTORE status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.455323] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1642.455333] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[9] SW_OVERRIDE_OFF status=0xffff value=00000000 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1642.455338] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1642.455361] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fc5d15000 size=1000
+[ 1772.928006] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 1772.978614] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1772.978624] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1773.025017] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1773.025044] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1773.071443] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1773.071453] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1773.117899] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1773.117909] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1773.163111] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1773.163120] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] FBP_STATUS_CLEAR_ONE status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1773.211235] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 1773.211248] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FBP_STATUS_RESTORE status=0xffff value=00000840 fbp_status=00000840 WPR2=13febe00:13f5d000
+[ 1773.211253] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 1773.211319] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd6cfd000 size=1000

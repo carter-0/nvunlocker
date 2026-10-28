@@ -1,0 +1,16 @@
+[17266.647088] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: MAIN_FUSERDATA mailbox0=a0802007 host=a0802007 gate=00000000 addr=000001fb
+[17266.647094] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[17266.647184] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=f8dd1e000 size=1000
+[17354.648673] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[17354.699272] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[17354.746807] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[17354.794339] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[17354.841854] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[17354.889529] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] RIR_READ_GATE status=0xffff value=00000002 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[17354.889543] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_HOST row0=ffffffff ctrl=e0040000 spins=1 addr=00000000
+[17414.646966] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] SEC2_READ_RIR_GATE_OPEN status=0x65 value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[17414.646976] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: SEC2_RIR_OPEN mailbox0=ffffffff host_data=ffffffff gate=00000002
+[17414.654512] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[6] RIR_GATE_RESTORE status=0x65 value=00000002 fbp_status=00000840 ring_fbp=0000000a WPR2=00000000:1ffffe00
+[17414.654521] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_RESTORED gate=00000002 addr=000001fb data=ffffffff
+[17414.654526] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[17414.654578] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=fd407c000 size=1000

@@ -1,0 +1,17 @@
+phase=compare-restored
+utc_start=2026-10-18T15:38:16Z
+hostname=ubuntu
+kernel=Linux 6.8.0-59-generic x86_64 GNU/Linux
+cuda_visible_devices=<unset>
+cublas_workspace_config=<unset>
+sustain_seconds=120
+batch_gemms=100
+matrix_n=4096
+blocks_per_sm=8
+mma_iters=8191
+mma_repeats=5
+precision_command=/root/crossgen-validation/build/sm_89/precision_cycles_probe 8 8191 5
+correctness_command=/root/crossgen-validation/build/sm_89/correctness_sustained --expect-baseline /root/crossgen-validation/evidence/rtx4090-baseline.tsv --seconds 120 --batch-gemms 100 --matrix-n 4096
+utc_end=2026-10-18T15:40:23Z
+aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3  /root/crossgen-validation/evidence/rtx4090-baseline.tsv
+4bab1584b33b7ed4497b37371b78311b7bd3d11d1ba96c3cff1b3d6dd2f4f40c  /root/crossgen-validation/evidence/rtx4090-baseline.tsv.runtime-fingerprint

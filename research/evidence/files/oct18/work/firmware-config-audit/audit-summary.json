@@ -1,0 +1,73 @@
+{
+  "580.95.05": {
+    "input": "work/root-analysis/gb202/gsp_rm_inner_1a0040.elf",
+    "sha256": "7311911a812cd2998cb15ecf5521afab0d222a65b53598fe451da184cb3faff8",
+    "gb202": {
+      "chip_hal_index": 69,
+      "binder": "0x1afdf80",
+      "completion": "return",
+      "return_pc": "0x1afe502",
+      "step_count": 564,
+      "slot_918_stores": [
+        {
+          "pc": "0x1afe710",
+          "value": "0x14a9350"
+        }
+      ],
+      "nested_0x130": {
+        "store_pc": "0x19a0c10",
+        "value": "0x1400500"
+      },
+      "nested_0x160": {
+        "store_pc": "0x19a08ca",
+        "value": "0x13faddc"
+      }
+    },
+    "ad102": {
+      "chip_hal_index": 52,
+      "binder": "0x1afdf80",
+      "completion": "return",
+      "return_pc": "0x1afe502",
+      "step_count": 777,
+      "slot_918_stores": [
+        {
+          "pc": "0x1aff63e",
+          "value": "0x14a9350"
+        }
+      ],
+      "nested_0x130": {
+        "store_pc": "0x19a0f86",
+        "value": "0x1400500"
+      },
+      "nested_0x160": {
+        "store_pc": "0x19a1014",
+        "value": "0x13faddc"
+      }
+    }
+  },
+  "580.159.03": {
+    "input": "work/rtx4090-unlock/remote/ad102-candidate/gsp_rm_inner_ad102_580.159.03.elf",
+    "sha256": "2050ba483483798af2404ba5c16b0a87f923efdb6c05941595dfed45016f6068",
+    "ad102": {
+      "chip_hal_index": 52,
+      "binder": "0x1b11ee0",
+      "completion": "return",
+      "return_pc": "0x1b12462",
+      "step_count": 777,
+      "slot_918_stores": [
+        {
+          "pc": "0x1b1359e",
+          "value": "0x14af2e4"
+        }
+      ],
+      "nested_0x130": {
+        "store_pc": "0x19adb32",
+        "value": "0x14049fc"
+      },
+      "nested_0x160": {
+        "store_pc": "0x19adbc0",
+        "value": "0x13ff2d8"
+      }
+    }
+  }
+}

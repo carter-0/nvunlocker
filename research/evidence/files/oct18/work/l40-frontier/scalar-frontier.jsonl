@@ -1,0 +1,15 @@
+{"test":"arithmetic","phase":"stock","mode":"fp32_fma","teraops":73.9011999,"ms":0.629632,"errors":0,"checked":1163264,"hash":"fnv1a64:15b426f31f7ae325:9306112"}
+{"test":"arithmetic","phase":"stock","mode":"fp64_fma","teraops":1.19077568,"ms":39.075840,"errors":0,"checked":1163264,"hash":"fnv1a64:15b426f31f7ae325:9306112"}
+{"test":"arithmetic","phase":"stock","mode":"int32_mad","teraops":42.9895925,"ms":1.082368,"errors":0,"checked":1163264,"hash":"fnv1a64:9c2fbaf5455a9325:9306112"}
+{"test":"arithmetic","phase":"stock","mode":"umulhi_xor","teraops":11.186607,"ms":2.079744,"errors":0,"checked":1163264,"hash":"fnv1a64:e6edadf4743b2325:9306112"}
+{"test":"arithmetic","phase":"stock","mode":"dp4a","teraops":170.827075,"ms":1.089536,"errors":0,"checked":1163264,"hash":"fnv1a64:8c3b51feb9d32325:9306112"}
+{"test":"arithmetic","phase":"stock","mode":"fp16x2_fma","teraops":84.7563568,"ms":1.097984,"errors":0,"checked":0,"hash":"fnv1a64:112b2ca6d48a2325:9306112"}
+{"test":"selectors","enabled":true,"ss0":2290649224,"ss1":8}
+{"test":"selectors","enabled":true,"ss0":2290649224,"ss1":8}
+{"test":"arithmetic","phase":"enabled","mode":"fp32_fma","teraops":74.0065124,"ms":0.628736,"errors":0,"checked":1163264,"hash":"fnv1a64:15b426f31f7ae325:9306112"}
+{"test":"arithmetic","phase":"enabled","mode":"fp64_fma","teraops":1.19083811,"ms":39.073792,"errors":0,"checked":1163264,"hash":"fnv1a64:15b426f31f7ae325:9306112"}
+{"test":"arithmetic","phase":"enabled","mode":"int32_mad","teraops":42.9832394,"ms":1.082528,"errors":0,"checked":1163264,"hash":"fnv1a64:9c2fbaf5455a9325:9306112"}
+{"test":"arithmetic","phase":"enabled","mode":"umulhi_xor","teraops":11.1921177,"ms":2.078720,"errors":0,"checked":1163264,"hash":"fnv1a64:e6edadf4743b2325:9306112"}
+{"test":"arithmetic","phase":"enabled","mode":"dp4a","teraops":170.827075,"ms":1.089536,"errors":0,"checked":1163264,"hash":"fnv1a64:8c3b51feb9d32325:9306112"}
+{"test":"arithmetic","phase":"enabled","mode":"fp16x2_fma","teraops":84.7761183,"ms":1.097728,"errors":0,"checked":0,"hash":"fnv1a64:112b2ca6d48a2325:9306112"}
+{"test":"management","phase":"enabled","clock_status":0,"max_sm_mhz":2490,"power_status":0,"power_w":108.759,"temperature_status":0,"temperature_c":28}

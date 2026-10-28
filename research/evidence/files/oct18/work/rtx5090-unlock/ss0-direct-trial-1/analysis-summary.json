@@ -1,0 +1,57 @@
+{
+  "canonical_probe_sha256": "e5b86a669ee52cd011042c6aaf4af15e3a5ce172efa70d62a05699d18dab2ca0",
+  "operations": 8,
+  "test_write": "0x88888888",
+  "original_restore_write": "0x73776045",
+  "all_status_success": true,
+  "stock_params_unchanged": true,
+  "precision": {
+    "before": {
+      "test": "precision_sentinel",
+      "elements": 512,
+      "f32_expected": 1025.00390625,
+      "f32_observed": 1025.00390625,
+      "f16_observed": 1024.0,
+      "f32_max_abs_error": 0,
+      "min_f16_separation": 1.00390625
+    },
+    "after-request": {
+      "test": "precision_sentinel",
+      "elements": 512,
+      "f32_expected": 1025.00390625,
+      "f32_observed": 1025.00390625,
+      "f16_observed": 1024.0,
+      "f32_max_abs_error": 0,
+      "min_f16_separation": 1.00390625
+    },
+    "restored": {
+      "test": "precision_sentinel",
+      "elements": 512,
+      "f32_expected": 1025.00390625,
+      "f32_observed": 1025.00390625,
+      "f16_observed": 1024.0,
+      "f32_max_abs_error": 0,
+      "min_f16_separation": 1.00390625
+    }
+  },
+  "rates_before": {
+    "f16_f16": 841.08183,
+    "f16_f32": 478.590682,
+    "bf16_f32": 481.90569,
+    "tf32_f32": 239.948676
+  },
+  "rates_after_request": {
+    "f16_f16": 839.721605,
+    "f16_f32": 478.61987,
+    "bf16_f32": 481.525554,
+    "tf32_f32": 239.920205
+  },
+  "rates_restored": {
+    "f16_f16": 839.620972,
+    "f16_f32": 478.620515,
+    "bf16_f32": 481.525391,
+    "tf32_f32": 239.920388
+  },
+  "new_xids": [],
+  "complete_archive_sha256": "690fcaa12944eda24ad4fb67fb32adb1f1a5ea1b0c3022a4d013bb37b5d7f59b"
+}

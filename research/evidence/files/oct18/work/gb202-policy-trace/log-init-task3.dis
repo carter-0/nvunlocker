@@ -1,0 +1,15 @@
+01aa7a16 97a46b02   auipc      s1, 0x26ba
+01aa7a1a 938424b0   addi       s1, s1, -0x4fe # 0x4161518
+01aa7a1e 03b70421   ld         a4, 0x210(s1)
+01aa7a22 03b68420   ld         a2, 0x208(s1)
+01aa7a26 8219       c.slli     s3, 0x20
+01aa7a28 0d83       c.srli     a4, 3
+01aa7a2a 97476f02   auipc      a5, 0x26f4
+01aa7a2e 23bbe7b4   sd         a4, -0x4aa(a5)
+01aa7a32 0d47       c.li       a4, 3
+01aa7a34 97476f02   auipc      a5, 0x26f4
+01aa7a38 238ee7b2   sb         a4, -0x4c4(a5)
+01aa7a3c 13970a02   slli       a4, s5, 0x20
+01aa7a40 0193       c.srli     a4, 0x20
+01aa7a42 97476f02   auipc      a5, 0x26f4
+01aa7a46 23bbc7b2   sd         a2, -0x4ca(a5)

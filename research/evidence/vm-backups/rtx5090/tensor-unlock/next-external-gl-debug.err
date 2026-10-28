@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/root/tensor-unlock/external_gl_debugger.py", line 50, in <module>
+    with redirect_stdout(sys.stderr):debug=ExternalDebugger(target)
+  File "/root/tensor-unlock/external_gl_debugger.py", line 24, in __init__
+    self.debugger=q.rm_alloc(self.fd,self.root,self.device,0x83de,
+  File "/root/tensor-unlock/pmu-unlock/query_rates_v2_throttle.py", line 141, in rm_alloc
+    raise RuntimeError(
+RuntimeError: RM_ALLOC class=0x000083de failed: 0x0000001b
+Traceback (most recent call last):
+  File "/root/tensor-unlock/external_gl_fixture.py", line 26, in <module>
+    ready=json.loads(helper.stdout.readline());assert ready['reply']=='ready',ready
+  File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tensor-unlock/external_gl_fixture.py", line 48, in <module>
+    assert code==0,code
+AssertionError: 1

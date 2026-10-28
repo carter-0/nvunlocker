@@ -1,0 +1,9 @@
+NVIDIA GPU Tools version v2026.09.29o
+Command line arguments: ['nvidia_gpu_tools.py', '--devices', '0000:00:07.0', '--read-bar0', '0x823804', '--log', 'debug']
+2026-10-18,15:35:54.727 WARNING  GPU 0000:00:07.0 ? 0x2b85 BAR0 0x0 was in D0/control:auto, forced power control to on. New state D0
+2026-10-18,15:35:54.728 DEBUG    GPU 0000:00:07.0 ? 0x2b85 BAR0 0xc0000000 detected as blackwell gb202
+Topo:
+  GPU 0000:00:07.0 Generic-GB202 0x2b85 BAR0 0xc0000000
+2026-10-18,15:35:54.731 INFO     Selected GPU 0000:00:07.0 Generic-GB202 0x2b85 BAR0 0xc0000000
+2026-10-18,15:35:54.731 INFO     BAR0 read 0x823804 = 0x80842bcf
+2026-10-18,15:35:54.732 WARNING  GPU 0000:00:07.0 Generic-GB202 0x2b85 BAR0 0xc0000000 restoring power control to auto

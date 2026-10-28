@@ -1,0 +1,54 @@
+{
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x26b5",
+    "subsystem_vendor": "0x10de",
+    "subsystem_device": "0x169d"
+  },
+  "registers": {
+    "0x0": "0x192000a1",
+    "0x820040": "0x1",
+    "0x8203f0": "0x0",
+    "0x823804": "0xffffff8f",
+    "0x823818": "0x410080",
+    "0x82381c": "0x40803088",
+    "0x823820": "0x7"
+  }
+}
+	linux-vdso.so.1 (0x00007ffedf907000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x000075ac53200000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000075ac535cb000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000075ac52e00000)
+	/lib64/ld-linux-x86-64.so.2 (0x000075ac536c5000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x000075ac534e4000)
+{"test":"device","name":"NVIDIA L40","cc":"8.9","sms":142,"driver":13000,"runtime":12080}
+{"test":"precision_sentinel","elements":512,"f32_expected":1025.00390625,"f32_observed":1025.003906250,"f16_observed":1024.000000000,"f32_max_abs_error":0,"min_f16_separation":1.00390625}
+{"test":"kernel_resources","mode":"f16_f16","registers_per_thread":40,"static_shared_bytes":512,"max_active_blocks_per_sm":12}
+{"test":"kernel_resources","mode":"f16_f32","registers_per_thread":46,"static_shared_bytes":512,"max_active_blocks_per_sm":10}
+{"test":"kernel_resources","mode":"bf16_f32","registers_per_thread":46,"static_shared_bytes":512,"max_active_blocks_per_sm":10}
+{"test":"kernel_resources","mode":"tf32_f32","registers_per_thread":46,"static_shared_bytes":512,"max_active_blocks_per_sm":10}
+{"test":"direct_sample","mode":"f16_f16","blocks":1136,"iters":8191,"milliseconds":1.778112,"tflops_dense":342.954149,"median_block_cycles":3081425,"observed_sm_span_flops_per_cycle":979.038011,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f32","blocks":1136,"iters":8191,"milliseconds":3.468448,"tflops_dense":175.816654,"median_block_cycles":5570399,"observed_sm_span_flops_per_cycle":500.100514,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f16","blocks":1136,"iters":8191,"milliseconds":1.777312,"tflops_dense":343.108522,"median_block_cycles":3081776,"observed_sm_span_flops_per_cycle":979.043701,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f32","blocks":1136,"iters":8191,"milliseconds":3.468000,"tflops_dense":175.839365,"median_block_cycles":5570762,"observed_sm_span_flops_per_cycle":500.080499,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f32","blocks":1136,"iters":8191,"milliseconds":3.468096,"tflops_dense":175.834494,"median_block_cycles":5570550,"observed_sm_span_flops_per_cycle":500.054483,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f16","blocks":1136,"iters":8191,"milliseconds":1.777184,"tflops_dense":343.133240,"median_block_cycles":3081998,"observed_sm_span_flops_per_cycle":979.043556,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f16","blocks":1136,"iters":8191,"milliseconds":1.777120,"tflops_dense":343.145600,"median_block_cycles":3081305,"observed_sm_span_flops_per_cycle":979.044961,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f32","blocks":1136,"iters":8191,"milliseconds":3.468288,"tflops_dense":175.824763,"median_block_cycles":5569322,"observed_sm_span_flops_per_cycle":500.072616,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f32","blocks":1136,"iters":8191,"milliseconds":3.471264,"tflops_dense":175.674027,"median_block_cycles":5570802,"observed_sm_span_flops_per_cycle":500.099911,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"f16_f16","blocks":1136,"iters":8191,"milliseconds":1.777184,"tflops_dense":343.133240,"median_block_cycles":3081142,"observed_sm_span_flops_per_cycle":979.045038,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"bf16_f32","blocks":1136,"iters":8191,"milliseconds":3.469888,"tflops_dense":175.743687,"median_block_cycles":5569574,"observed_sm_span_flops_per_cycle":500.025196,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"tf32_f32","blocks":1136,"iters":8191,"milliseconds":3.468864,"tflops_dense":87.897783,"median_block_cycles":5574686,"observed_sm_span_flops_per_cycle":249.985119,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"bf16_f32","blocks":1136,"iters":8191,"milliseconds":3.469536,"tflops_dense":175.761513,"median_block_cycles":5570458,"observed_sm_span_flops_per_cycle":499.920335,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"tf32_f32","blocks":1136,"iters":8191,"milliseconds":3.468896,"tflops_dense":87.896974,"median_block_cycles":5570890,"observed_sm_span_flops_per_cycle":249.966998,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"bf16_f32","blocks":1136,"iters":8191,"milliseconds":3.469312,"tflops_dense":175.772867,"median_block_cycles":5570778,"observed_sm_span_flops_per_cycle":499.910124,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"direct_sample","mode":"tf32_f32","blocks":1136,"iters":8191,"milliseconds":3.468800,"tflops_dense":87.899403,"median_block_cycles":5571859,"observed_sm_span_flops_per_cycle":249.959005,"used_sms":142,"min_blocks_per_used_sm":8,"max_blocks_per_used_sm":8,"checked_elements":2326528}
+{"test":"device","name":"NVIDIA L40","cc":"8.9"}
+{"test":"format_sentinel","case":"fp16_small_increments","elements":512,"expected":1025.00390625,"observed":1025.00390625,"errors":0}
+{"test":"format_sentinel","case":"fp16_mantissa","elements":512,"expected":192.312744141,"observed":192.312744141,"errors":0}
+{"test":"format_sentinel","case":"bf16_small_increments","elements":512,"expected":1025.00390625,"observed":1025.00390625,"errors":0}
+{"test":"format_sentinel","case":"bf16_mantissa","elements":512,"expected":1088.75195312,"observed":1088.75195312,"errors":0}
+{"test":"format_sentinel","case":"bf16_range","elements":512,"expected":112,"observed":112,"errors":0}
+{"test":"format_sentinel","case":"tf32_small_increments","elements":512,"expected":1024.50195312,"observed":1024.50195312,"errors":0}
+{"test":"format_sentinel","case":"tf32_mantissa","elements":512,"expected":160.15637207,"observed":160.15637207,"errors":0}
+{"test":"format_sentinel","case":"tf32_range","elements":512,"expected":56,"observed":56,"errors":0}

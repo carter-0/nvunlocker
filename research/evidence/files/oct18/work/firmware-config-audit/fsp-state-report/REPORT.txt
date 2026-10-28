@@ -1,0 +1,46 @@
+Offline FSP MNOC state audit
+
+The archived controls do not show pending replies waiting for consumption. The
+register names are from the FSP's perspective: RECEIVEMBOX is host-to-FSP input;
+SENDMBOX is FSP-to-host output. Bit31 is latched interrupt status, not busy.
+
+Port0:
+  0x8f1f84 = 0x8600000c: host-to-FSP RECEIVE_READY=0, ERR=1,
+  CREDIT_AVAILABLE=1, INTR_STATUS=1, programmed message size 12 bytes.
+  0x8f1f04 = 0x80000000: FSP-to-host MESSAGE_READY=0, ERR=0,
+  message size 0, INTR_STATUS=1.
+
+Port1:
+  0x8f1f90 = 0x85000014: host-to-FSP RECEIVE_READY=1, ERR=0,
+  CREDIT_AVAILABLE=1, INTR_STATUS=1, programmed message size 20 bytes.
+  0x8f1f10 = 0: FSP-to-host MESSAGE_READY=0, ERR=0, message size 0.
+
+The saved port1 transaction wrote exactly five DWORDs (20 bytes), then reported
+GpuRpcTimeout. Its RECEIVE size changed from 0 to 20 and remained 20. This field
+records the programmed message size; it is not a queued response length. The
+source's ROM-read response wait is 10 seconds. The final state does not establish
+why no response became ready, but it does show that the input port was ready
+again and had no transport-error flag. It is too strong to describe both ports
+as stalled, and these observations do not establish a need for a power cycle.
+
+Normal MNOC receive checks SENDMBOX MESSAGE_READY, obtains its low20-bit byte
+length, reads each successive DWORD from the same RDATA_SENDMBOX address, and
+then checks its ERR flag. GpuMnoc.receive_data does not explicitly write an ACK.
+The native driver separately provides an interrupt-clear operation using W1C
+bit 31. That interrupt acknowledgment is distinct from message availability and
+from the RPC completion word. The EMEM transport's queue-tail acknowledgment
+belongs to a different transport and is not applicable here.
+
+Payload addresses for this interface:
+  Port 0 FSP-to-host data: 0x8f1f08; host-to-FSP write-data: 0x8f1f88.
+  Port 1 FSP-to-host data: 0x8f1f14; host-to-FSP write-data: 0x8f1f94.
+These are streaming data ports, not a memory payload base plus an offset. A
+typed32 read of RDATA must be treated as consuming one DWORD: the normal reader
+gets the whole message by reading the same address repeatedly. No non-consuming
+packet-head peek is established by the inspected definitions. The existing
+INFO-register snapshots already provide the supported observational surface.
+The unused offset_rx_fifo_data property is not proof of an alternate safe peek.
+
+No device access, new request, acknowledgment, draining, or reset was performed.
+See analysis.json for machine-readable decoding, source hashes, archive-binding
+checks and limitations; source-receipts.txt preserves the exact source ranges.

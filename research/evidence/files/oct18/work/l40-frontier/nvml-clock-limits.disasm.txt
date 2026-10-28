@@ -1,0 +1,232 @@
+
+=== 0x51970 size=0x1cf ===
+00051970  push     rbp                                     
+00051971  mov      rbp, rsp                                
+00051974  push     r15                                     
+00051976  mov      r15d, edx                               
+00051979  push     r14                                     
+0005197b  mov      r14d, esi                               
+0005197e  push     r13                                     
+00051980  mov      r13, rdi                                
+00051983  push     r12                                     
+00051985  push     rbx                                     
+00051986  sub      rsp, 0x18                               
+0005198a  lea      rbx, [rip + 0xf31347]                   
+00051991  cmp      dword ptr [rbx], 4                      
+00051994  jg       0x51a58                                 
+0005199a  call     0x1be80                                 
+0005199f  mov      r12d, eax                               
+000519a2  test     eax, eax                                
+000519a4  je       0x519c8                                 
+000519a6  cmp      dword ptr [rbx], 4                      
+000519a9  jg       0x51ad0                                 
+000519af  lea      rsp, [rbp - 0x28]                       
+000519b3  mov      eax, r12d                               
+000519b6  pop      rbx                                     
+000519b7  pop      r12                                     
+000519b9  pop      r13                                     
+000519bb  pop      r14                                     
+000519bd  pop      r15                                     
+000519bf  pop      rbp                                     
+000519c0  ret                                              
+000519c1  nop      dword ptr [rax]                         
+000519c8  mov      edx, r15d                               
+000519cb  mov      esi, r14d                               
+000519ce  mov      rdi, r13                                
+000519d1  call     0x51880                                 
+000519d6  mov      r12d, eax                               
+000519d9  call     0x1bf00                                 
+000519de  cmp      dword ptr [rbx], 4                      
+000519e1  jle      0x519af                                 
+000519e3  mov      edi, r12d                               
+000519e6  call     0x1ba80                                 
+000519eb  lea      rdi, [rip + 0xf312ce]                   
+000519f2  mov      rbx, rax                                
+000519f5  call     0x190110                                
+000519fa  mov      edi, 0xba                               
+000519ff  xor      eax, eax                                
+00051a01  movss    dword ptr [rbp - 0x34], xmm0            
+00051a06  call     0x1b690                                 
+00051a0b  movss    xmm0, dword ptr [rbp - 0x34]            
+00051a10  sub      rsp, 8                                  
+00051a14  mov      r9d, r12d                               
+00051a17  mulss    xmm0, dword ptr [rip + 0x145b29]        
+00051a1f  push     rbx                                     
+00051a20  mov      rdx, rax                                
+00051a23  mov      r8d, 0x218                              
+00051a29  lea      rcx, [rip + 0x149286]                    ; 'entry_points.h'
+00051a30  lea      rsi, [rip + 0x14595a]                    ; 'DEBUG'
+00051a37  mov      eax, 1                                  
+00051a3c  lea      rdi, [rip + 0x145a6d]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\tReturning %d (%s)\n'
+00051a43  cvtss2sd xmm0, xmm0                              
+00051a47  call     0x132b70                                
+00051a4c  pop      rax                                     
+00051a4d  pop      rdx                                     
+00051a4e  jmp      0x519af                                 
+00051a53  nop      dword ptr [rax + rax]                   
+00051a58  lea      rdi, [rip + 0xf31261]                   
+00051a5f  call     0x190110                                
+00051a64  mov      edi, 0xba                               
+00051a69  xor      eax, eax                                
+00051a6b  movss    dword ptr [rbp - 0x34], xmm0            
+00051a70  call     0x1b690                                 
+00051a75  movss    xmm0, dword ptr [rbp - 0x34]            
+00051a7a  push     r15                                     
+00051a7c  lea      r9, [rip + 0x14b40f]                     ; 'nvmlDeviceSetGpuLockedClocks'
+00051a83  mulss    xmm0, dword ptr [rip + 0x145abd]        
+00051a8b  mov      rdx, rax                                
+00051a8e  push     r14                                     
+00051a90  lea      rax, [rip + 0x14b419]                    ; '(nvmlDevice_t device, unsigned int minGpuClockMHz, unsigned int maxGpuClockMHz)'
+00051a97  push     r13                                     
+00051a99  mov      r8d, 0x218                              
+00051a9f  lea      rcx, [rip + 0x149210]                    ; 'entry_points.h'
+00051aa6  lea      rsi, [rip + 0x1458e4]                    ; 'DEBUG'
+00051aad  push     rax                                     
+00051aae  lea      rdi, [rip + 0x14a4e3]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\tEntering %s%s (%p, %u, %u)\n'
+00051ab5  mov      eax, 1                                  
+00051aba  cvtss2sd xmm0, xmm0                              
+00051abe  call     0x132b70                                
+00051ac3  add      rsp, 0x20                               
+00051ac7  jmp      0x5199a                                 
+00051acc  nop      dword ptr [rax]                         
+00051ad0  mov      edi, eax                                
+00051ad2  call     0x1ba80                                 
+00051ad7  lea      rdi, [rip + 0xf311e2]                   
+00051ade  mov      rbx, rax                                
+00051ae1  call     0x190110                                
+00051ae6  mov      edi, 0xba                               
+00051aeb  xor      eax, eax                                
+00051aed  movss    dword ptr [rbp - 0x34], xmm0            
+00051af2  call     0x1b690                                 
+00051af7  movss    xmm0, dword ptr [rbp - 0x34]            
+00051afc  sub      rsp, 8                                  
+00051b00  lea      rcx, [rip + 0x1491af]                    ; 'entry_points.h'
+00051b07  mulss    xmm0, dword ptr [rip + 0x145a39]        
+00051b0f  push     rbx                                     
+00051b10  mov      rdx, rax                                
+00051b13  mov      r9d, r12d                               
+00051b16  lea      rsi, [rip + 0x145874]                    ; 'DEBUG'
+00051b1d  mov      r8d, 0x218                              
+00051b23  mov      eax, 1                                  
+00051b28  lea      rdi, [rip + 0x149201]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%d %s\n'
+00051b2f  cvtss2sd xmm0, xmm0                              
+00051b33  call     0x132b70                                
+00051b38  pop      rcx                                     
+00051b39  pop      rsi                                     
+00051b3a  jmp      0x519af                                 
+
+=== 0x794d0 size=0x1cf ===
+000794d0  push     rbp                                     
+000794d1  mov      rbp, rsp                                
+000794d4  push     r15                                     
+000794d6  mov      r15, rdx                                
+000794d9  push     r14                                     
+000794db  mov      r14d, esi                               
+000794de  push     r13                                     
+000794e0  mov      r13, rdi                                
+000794e3  push     r12                                     
+000794e5  push     rbx                                     
+000794e6  sub      rsp, 0x18                               
+000794ea  lea      rbx, [rip + 0xf097e7]                   
+000794f1  cmp      dword ptr [rbx], 4                      
+000794f4  jg       0x795b8                                 
+000794fa  call     0x1be80                                 
+000794ff  mov      r12d, eax                               
+00079502  test     eax, eax                                
+00079504  je       0x79528                                 
+00079506  cmp      dword ptr [rbx], 4                      
+00079509  jg       0x79630                                 
+0007950f  lea      rsp, [rbp - 0x28]                       
+00079513  mov      eax, r12d                               
+00079516  pop      rbx                                     
+00079517  pop      r12                                     
+00079519  pop      r13                                     
+0007951b  pop      r14                                     
+0007951d  pop      r15                                     
+0007951f  pop      rbp                                     
+00079520  ret                                              
+00079521  nop      dword ptr [rax]                         
+00079528  mov      rdx, r15                                
+0007952b  mov      esi, r14d                               
+0007952e  mov      rdi, r13                                
+00079531  call     0x79380                                 
+00079536  mov      r12d, eax                               
+00079539  call     0x1bf00                                 
+0007953e  cmp      dword ptr [rbx], 4                      
+00079541  jle      0x7950f                                 
+00079543  mov      edi, r12d                               
+00079546  call     0x1ba80                                 
+0007954b  lea      rdi, [rip + 0xf0976e]                   
+00079552  mov      rbx, rax                                
+00079555  call     0x190110                                
+0007955a  mov      edi, 0xba                               
+0007955f  xor      eax, eax                                
+00079561  movss    dword ptr [rbp - 0x34], xmm0            
+00079566  call     0x1b690                                 
+0007956b  movss    xmm0, dword ptr [rbp - 0x34]            
+00079570  sub      rsp, 8                                  
+00079574  mov      r9d, r12d                               
+00079577  mulss    xmm0, dword ptr [rip + 0x11dfc9]        
+0007957f  push     rbx                                     
+00079580  mov      rdx, rax                                
+00079583  mov      r8d, 0xd                                
+00079589  lea      rcx, [rip + 0x121726]                    ; 'entry_points.h'
+00079590  lea      rsi, [rip + 0x11ddfa]                    ; 'DEBUG'
+00079597  mov      eax, 1                                  
+0007959c  lea      rdi, [rip + 0x11df0d]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\tReturning %d (%s)\n'
+000795a3  cvtss2sd xmm0, xmm0                              
+000795a7  call     0x132b70                                
+000795ac  pop      rax                                     
+000795ad  pop      rdx                                     
+000795ae  jmp      0x7950f                                 
+000795b3  nop      dword ptr [rax + rax]                   
+000795b8  lea      rdi, [rip + 0xf09701]                   
+000795bf  call     0x190110                                
+000795c4  mov      edi, 0xba                               
+000795c9  xor      eax, eax                                
+000795cb  movss    dword ptr [rbp - 0x34], xmm0            
+000795d0  call     0x1b690                                 
+000795d5  movss    xmm0, dword ptr [rbp - 0x34]            
+000795da  push     r15                                     
+000795dc  lea      r9, [rip + 0x128c46]                     ; 'nvmlDeviceGetMaxClockInfo'
+000795e3  mulss    xmm0, dword ptr [rip + 0x11df5d]        
+000795eb  mov      rdx, rax                                
+000795ee  push     r14                                     
+000795f0  lea      rax, [rip + 0x128bf1]                    ; '(nvmlDevice_t device, nvmlClockType_t type, unsigned int* clock)'
+000795f7  push     r13                                     
+000795f9  mov      r8d, 0xd                                
+000795ff  lea      rcx, [rip + 0x1216b0]                    ; 'entry_points.h'
+00079606  lea      rsi, [rip + 0x11dd84]                    ; 'DEBUG'
+0007960d  push     rax                                     
+0007960e  lea      rdi, [rip + 0x121fa3]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\tEntering %s%s (%p, %d, %p)\n'
+00079615  mov      eax, 1                                  
+0007961a  cvtss2sd xmm0, xmm0                              
+0007961e  call     0x132b70                                
+00079623  add      rsp, 0x20                               
+00079627  jmp      0x794fa                                 
+0007962c  nop      dword ptr [rax]                         
+00079630  mov      edi, eax                                
+00079632  call     0x1ba80                                 
+00079637  lea      rdi, [rip + 0xf09682]                   
+0007963e  mov      rbx, rax                                
+00079641  call     0x190110                                
+00079646  mov      edi, 0xba                               
+0007964b  xor      eax, eax                                
+0007964d  movss    dword ptr [rbp - 0x34], xmm0            
+00079652  call     0x1b690                                 
+00079657  movss    xmm0, dword ptr [rbp - 0x34]            
+0007965c  sub      rsp, 8                                  
+00079660  lea      rcx, [rip + 0x12164f]                    ; 'entry_points.h'
+00079667  mulss    xmm0, dword ptr [rip + 0x11ded9]        
+0007966f  push     rbx                                     
+00079670  mov      rdx, rax                                
+00079673  mov      r9d, r12d                               
+00079676  lea      rsi, [rip + 0x11dd14]                    ; 'DEBUG'
+0007967d  mov      r8d, 0xd                                
+00079683  mov      eax, 1                                  
+00079688  lea      rdi, [rip + 0x1216a1]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%d %s\n'
+0007968f  cvtss2sd xmm0, xmm0                              
+00079693  call     0x132b70                                
+00079698  pop      rcx                                     
+00079699  pop      rsi                                     
+0007969a  jmp      0x7950f                                 

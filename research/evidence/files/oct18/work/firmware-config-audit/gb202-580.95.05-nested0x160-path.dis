@@ -1,0 +1,83 @@
+019a0816 lhu        a5, 0x10(s2)
+019a081a c.li       a3, 1
+019a081c srli       a4, a5, 5
+019a0820 beq        a4, a3, 0x434
+019a0824 c.li       a3, 2
+019a0826 beq        a4, a3, 0x330
+019a0b56 andi       a6, a5, 0x1f
+019a0b5a addi       a3, zero, 0x3e6
+019a0b5e srl        a3, a3, a6
+019a0b62 c.andi     a3, 1
+019a0b64 beqz       a3, 0x726
+019a0b68 auipc      a1, 0xffa5c
+019a0b6c addi       a1, a1, 0x13c
+019a0b70 addi       a3, zero, 0x3e0
+019a0b74 srl        a3, a3, a6
+019a0b78 c.li       a2, 6
+019a0b7a srl        a2, a2, a6
+019a0b7e sd         a1, 0x100(s1)
+019a0b82 c.andi     a3, 1
+019a0b84 c.andi     a2, 1
+019a0b86 beqz       a3, 0x70e
+019a0b8a auipc      a1, 0xffa66
+019a0b8e addi       a1, a1, -0x65e
+019a0b92 sd         a1, 0x108(s1)
+019a0b96 bnez       a2, 0x70e
+019a0b9a auipc      t1, 0xffa5a
+019a0b9e addi       t1, t1, -0x7f6
+019a0ba2 c.lui      a1, 1
+019a0ba4 addi       a7, a1, -0x400
+019a0ba8 srl        a7, a7, a6
+019a0bac c.addi     a1, -0x20
+019a0bae srl        a1, a1, a6
+019a0bb2 sd         t1, 0x110(s1)
+019a0bb6 andi       a7, a7, 1
+019a0bba c.andi     a1, 1
+019a0bbc beqz       a7, 0xbf2
+019a17ae c.beqz     a3, 0x2c
+019a17b0 auipc      a3, 0xffa5c
+019a17b4 addi       a3, a3, 0x3a0
+019a17b8 sd         a3, 0x118(s1)
+019a17bc c.bnez     a1, 0x2c
+019a17e8 auipc      a3, 0xffa5c
+019a17ec addi       a3, a3, 0x770
+019a17f0 c.j        -0x26
+019a17ca sd         a3, 0x120(s1)
+019a17ce auipc      a2, 0xffa59
+019a17d2 addi       a2, a2, 0x636
+019a17d6 j          -0xbf2
+019a0be4 c.lui      a3, 1
+019a0be6 addi       a3, a3, -0x3fa
+019a0bea srl        a3, a3, a6
+019a0bee sd         a2, 0x128(s1)
+019a0bf2 c.andi     a3, 1
+019a0bf4 bnez       a3, 0xa6c
+019a0bf8 auipc      a2, 0xffa63
+019a0bfc addi       a2, a2, 0xc
+019a0c00 c.lui      a3, 1
+019a0c02 auipc      a1, 0xffa60
+019a0c06 addi       a1, a1, -0x702
+019a0c0a c.addi     a3, -0x1a
+019a0c0c srl        a3, a3, a6
+019a0c10 sd         a1, 0x130(s1)
+019a0c14 auipc      a1, 0xffff9
+019a0c18 addi       a1, a1, -0x60c
+019a0c1c sd         a1, 0x138(s1)
+019a0c20 sd         a2, 0x140(s1)
+019a0c24 c.andi     a3, 1
+019a0c26 beqz       a3, -0x390
+019a0c2a auipc      a2, 0xffa5a
+019a0c2e addi       a2, a2, 0x406
+019a0c32 c.j        -0x394
+019a089e auipc      a3, 0xffff9
+019a08a2 addi       a3, a3, -0x276
+019a08a6 sd         a3, 0x148(s1)
+019a08aa auipc      a3, 0xffa5f
+019a08ae addi       a3, a3, -0x1ae
+019a08b2 sd         a3, 0x150(s1)
+019a08b6 auipc      a3, 0xffff9
+019a08ba addi       a3, a3, -0x27e
+019a08be sd         a3, 0x158(s1)
+019a08c2 auipc      a3, 0xffa5a
+019a08c6 addi       a3, a3, 0x51a
+019a08ca sd         a3, 0x160(s1)

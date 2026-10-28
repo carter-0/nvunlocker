@@ -1,0 +1,133 @@
+openjdk version "25.0.1" 2025-10-21
+OpenJDK Runtime Environment (build 25.0.1+8-27)
+OpenJDK 64-Bit Server VM (build 25.0.1+8-27, mixed mode)
+Module manifest file error on line 2 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_NAME=GhidraMCP
+Module manifest file error on line 3 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_DESC=An HTTP server plugin for Ghidra
+Module manifest file error on line 2 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_NAME=GhidraMCP
+Module manifest file error on line 3 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_DESC=An HTTP server plugin for Ghidra
+INFO  Using log config file: jar:file:/home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (813 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (1537 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /SOURCE/oct18/work/positive-gains-research/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /SOURCE/oct18/work/ad103-topology/ghidra-project/ad103_gsp_58095 (HeadlessAnalyzer)  
+INFO  Opening project: /SOURCE/oct18/work/ad103-topology/ghidra-project/ad103_gsp_58095 (HeadlessProject)  
+INFO  REPORT: Processing project file: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  
+ERROR Analysis Task: Non-Returning Functions - Discovered - java.io.IOException: No space left on device (AnalysisTaskWrapper) java.io.IOException: No space left on device
+	at java.base/java.io.RandomAccessFile.writeBytes0(Native Method)
+	at java.base/java.io.RandomAccessFile.implWriteBytes(RandomAccessFile.java:602)
+	at java.base/java.io.RandomAccessFile.writeBytes(RandomAccessFile.java:596)
+	at java.base/java.io.RandomAccessFile.write(RandomAccessFile.java:643)
+	at db.buffers.LocalBufferFile.put(LocalBufferFile.java:705)
+	at db.buffers.BufferMgr.unloadCachedNode(BufferMgr.java:944)
+	at db.buffers.BufferMgr.getBuffer(BufferMgr.java:976)
+	at db.NodeMgr.getLongKeyNode(NodeMgr.java:257)
+	at db.LongKeyInteriorNode.getLeafNode(LongKeyInteriorNode.java:414)
+	at db.Table.hasRecord(Table.java:652)
+	at ghidra.program.database.references.ToAdapterV1.hasRefTo(ToAdapterV1.java:89)
+	at ghidra.program.database.references.ReferenceDBManager.hasReferencesTo(ReferenceDBManager.java:1118)
+	at ghidra.app.plugin.core.analysis.FindNoReturnFunctionsAnalyzer.hasInconsistentRefsTo(FindNoReturnFunctionsAnalyzer.java:637)
+	at ghidra.app.plugin.core.analysis.FindNoReturnFunctionsAnalyzer.checkNonReturningIndicators(FindNoReturnFunctionsAnalyzer.java:560)
+	at ghidra.app.plugin.core.analysis.FindNoReturnFunctionsAnalyzer.detectNoReturn(FindNoReturnFunctionsAnalyzer.java:365)
+	at ghidra.app.plugin.core.analysis.FindNoReturnFunctionsAnalyzer.added(FindNoReturnFunctionsAnalyzer.java:117)
+	at ghidra.app.plugin.core.analysis.AnalysisScheduler.runAnalyzer(AnalysisScheduler.java:186)
+	at ghidra.app.plugin.core.analysis.AnalysisTask.applyTo(AnalysisTask.java:37)
+	at ghidra.app.plugin.core.analysis.AnalysisTask.applyTo(AnalysisTask.java:24)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager$AnalysisTaskWrapper.run(AutoAnalysisManager.java:660)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:760)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:639)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:604)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1045)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileNoImport(HeadlessAnalyzer.java:1184)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFolderNoImport(HeadlessAnalyzer.java:1356)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processNoImport(HeadlessAnalyzer.java:1385)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:459)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:199)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+ 
+ERROR Analysis Task: Call-Fixup Installer - java.io.IOException: No space left on device (AnalysisTaskWrapper) java.io.IOException: No space left on device
+	at java.base/java.io.RandomAccessFile.write0(Native Method)
+	at java.base/java.io.RandomAccessFile.implWrite(RandomAccessFile.java:564)
+	at java.base/java.io.RandomAccessFile.write(RandomAccessFile.java:558)
+	at java.base/java.io.RandomAccessFile.writeByte(RandomAccessFile.java:1123)
+	at db.buffers.LocalBufferFile.put(LocalBufferFile.java:701)
+	at db.buffers.BufferMgr.unloadCachedNode(BufferMgr.java:944)
+	at db.buffers.BufferMgr.getBuffer(BufferMgr.java:976)
+	at db.NodeMgr.getFixedKeyNode(NodeMgr.java:292)
+	at db.Table.getFieldKeyNode(Table.java:166)
+	at db.Table$ShortDurationFieldKeyIterator.initialize(Table.java:3852)
+	at db.Table$ShortDurationFieldKeyIterator.<init>(Table.java:3826)
+	at db.Table$FieldKeyIterator.<init>(Table.java:3370)
+	at db.Table.fieldKeyIterator(Table.java:2005)
+	at db.FieldIndexTable$PrimaryKeyIterator.<init>(FieldIndexTable.java:493)
+	at db.FieldIndexTable.keyIterator(FieldIndexTable.java:410)
+	at db.Table.indexIterator(Table.java:1569)
+	at ghidra.program.database.function.ThunkFunctionAdapterV0.iterateThunkRecords(ThunkFunctionAdapterV0.java:72)
+	at ghidra.program.database.function.FunctionManagerDB.getThunkFunctionIds(FunctionManagerDB.java:1285)
+	at ghidra.program.database.function.FunctionDB.getFunctionThunkAddresses(FunctionDB.java:165)
+	at ghidra.program.database.function.FunctionDB.getFunctionThunkAddresses(FunctionDB.java:189)
+	at ghidra.program.model.listing.Function.getFunctionThunkAddresses(Function.java:687)
+	at ghidra.app.plugin.core.disassembler.CallFixupAnalyzer.addInThunkedFunctionsToList(CallFixupAnalyzer.java:179)
+	at ghidra.app.plugin.core.disassembler.CallFixupAnalyzer.added(CallFixupAnalyzer.java:118)
+	at ghidra.app.plugin.core.analysis.AnalysisScheduler.runAnalyzer(AnalysisScheduler.java:186)
+	at ghidra.app.plugin.core.analysis.AnalysisTask.applyTo(AnalysisTask.java:37)
+	at ghidra.app.plugin.core.analysis.AnalysisTask.applyTo(AnalysisTask.java:24)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager$AnalysisTaskWrapper.run(AutoAnalysisManager.java:660)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:760)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:639)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:604)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1045)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileNoImport(HeadlessAnalyzer.java:1184)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFolderNoImport(HeadlessAnalyzer.java:1356)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processNoImport(HeadlessAnalyzer.java:1385)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:459)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:199)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+ 
+INFO  Packed database cache: /var/tmp/carter-ghidra/packed-db-cache (PackedDatabaseCache)  
+WARN  PackedDatabase cache failure for: /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib_64.gdt, Packed database cache timeout (PackedDatabase)  
+INFO  REPORT: Analysis succeeded for file: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  

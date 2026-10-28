@@ -1,0 +1,24 @@
+suite=crossgen-validation-v1
+kernel_release=6.8.0-59-generic
+cuda_visible_devices=<unset>
+cublas_workspace_config=<unset>
+sustain_seconds=120
+batch_gemms=100
+matrix_n=4096
+blocks_per_sm=8
+mma_iters=8191
+mma_repeats=5
+GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 98.02.2E.40.E1
+e5b86a669ee52cd011042c6aaf4af15e3a5ce172efa70d62a05699d18dab2ca0  /root/tensor-unlock/crossgen-validation/build/sm_120/precision_cycles_probe
+3754d4deb8c387a69da916e55433fe21abd6514bc105d4cc1d92f49bfa68c14b  /root/tensor-unlock/crossgen-validation/build/sm_120/correctness_sustained
+c662f0eb3e4b8da67692edd53934263e9e4807105d4228b0c12c3d93dca49fd3  /lib/x86_64-linux-gnu/libc.so.6
+6d6060611eecdc455d9e2eac5138270c5db42f4735d1188038801dc7c4efbf3e  /lib/x86_64-linux-gnu/libdl.so.2
+39c9bb846d8491ec41e89b7d34b824e7b6e7ff37d7b9de549305a15c2f7a6cf7  /lib/x86_64-linux-gnu/libgcc_s.so.1
+2877e828e386ca225c14ec01cb2d7f07e61dbc025ffb15e524c100a1e9ab3070  /lib/x86_64-linux-gnu/libm.so.6
+fdfd7d83a335ba12bd73e857f95a798dae0355f37935231966fd088647978e23  /lib/x86_64-linux-gnu/libpthread.so.0
+e600702474e3fb05eb3eca98396096af1b36d6c187665cabd39cf77a4b32d6a4  /lib/x86_64-linux-gnu/librt.so.1
+41c4cd10be11160dec736958a59eb0553357ad77008e9ba56250d4fd8698b8ec  /lib/x86_64-linux-gnu/libstdc++.so.6
+8c7e2990d2847ca210d6f716d4b9aa62997c2fd2acfcda587c1ec398ed364618  /lib64/ld-linux-x86-64.so.2
+031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21  /usr/local/cuda-12.8/lib64/libcublas.so.12
+10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c  /usr/local/cuda-12.8/lib64/libcublasLt.so.12
+c4ffb9c45b6565b0cd5405b3621747253e9fbca404f3cdbf16cd53488c066826  /lib/modules/6.8.0-59-generic/updates/dkms/nvidia.ko

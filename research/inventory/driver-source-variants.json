@@ -1,0 +1,52 @@
+[
+  {
+    "source": "oct18:work/rtx4090-unlock/source-580.159.03",
+    "baseline": "oct18:work/rtx4090-unlock/official-580.159.03",
+    "patch": "evidence/upstream-patches/oct18-rtx4090-unlock__source-580.159.03-against-official.patch",
+    "changed_sources": [
+      {
+        "path": "src/nvidia/generated/g_kernel_gsp_nvoc.h",
+        "original_sha256": "fbb2bfe97f2f93239c2306994322a5469023206acaa711637c7d966dc302d231",
+        "baseline_sha256": "c63d5f56d9e828369a6cb9ccadb089ec60c0cd20cc4ed0c9be5ac20a6544626f",
+        "published": "evidence/driver-source-variants/rtx4090-unlock/source-580.159.03/src/nvidia/generated/g_kernel_gsp_nvoc.h"
+      },
+      {
+        "path": "src/nvidia/src/kernel/gpu/gsp/arch/turing/kernel_gsp_tu102.c",
+        "original_sha256": "0e15d61b8f7b4922acd2d03f4aa6d3881bc5572d3c094481cd08e5847b3dd6dd",
+        "baseline_sha256": "0b8f12513a9d095153fb953f9ca963f5498451a7e4e09b08ade55c07b05afe7d",
+        "published": "evidence/driver-source-variants/rtx4090-unlock/source-580.159.03/src/nvidia/src/kernel/gpu/gsp/arch/turing/kernel_gsp_tu102.c"
+      },
+      {
+        "path": "src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c",
+        "original_sha256": "fd515a988ffdf1a59dae102915d7ae29c271f0f115bd89e3e98db5fbc46649a5",
+        "baseline_sha256": "dc516618969ab2cf11db4547bd614adb540f6bdde518ab29e1ac8c9135c6f9e6",
+        "published": "evidence/driver-source-variants/rtx4090-unlock/source-580.159.03/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c"
+      }
+    ]
+  },
+  {
+    "source": "oct18:work/ad102-topology/source-580.159.03-bypass",
+    "baseline": "oct18:work/rtx4090-unlock/official-580.159.03",
+    "patch": "evidence/upstream-patches/oct18-ad102-topology__source-580.159.03-bypass-against-official.patch",
+    "changed_sources": [
+      {
+        "path": "src/nvidia/generated/g_kernel_gsp_nvoc.h",
+        "original_sha256": "fbb2bfe97f2f93239c2306994322a5469023206acaa711637c7d966dc302d231",
+        "baseline_sha256": "c63d5f56d9e828369a6cb9ccadb089ec60c0cd20cc4ed0c9be5ac20a6544626f",
+        "published": "evidence/driver-source-variants/ad102-topology/source-580.159.03-bypass/src/nvidia/generated/g_kernel_gsp_nvoc.h"
+      },
+      {
+        "path": "src/nvidia/src/kernel/gpu/gsp/arch/turing/kernel_gsp_tu102.c",
+        "original_sha256": "0e15d61b8f7b4922acd2d03f4aa6d3881bc5572d3c094481cd08e5847b3dd6dd",
+        "baseline_sha256": "0b8f12513a9d095153fb953f9ca963f5498451a7e4e09b08ade55c07b05afe7d",
+        "published": "evidence/driver-source-variants/ad102-topology/source-580.159.03-bypass/src/nvidia/src/kernel/gpu/gsp/arch/turing/kernel_gsp_tu102.c"
+      },
+      {
+        "path": "src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c",
+        "original_sha256": "ae91aa5260f4f8e0491dda048b96e0383a62e0f4d50cec89bd97d37d7cf318bd",
+        "baseline_sha256": "dc516618969ab2cf11db4547bd614adb540f6bdde518ab29e1ac8c9135c6f9e6",
+        "published": "evidence/driver-source-variants/ad102-topology/source-580.159.03-bypass/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c"
+      }
+    ]
+  }
+]

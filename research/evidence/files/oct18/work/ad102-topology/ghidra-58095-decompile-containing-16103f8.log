@@ -1,0 +1,130 @@
+openjdk version "25.0.1" 2025-10-21
+OpenJDK Runtime Environment (build 25.0.1+8-27)
+OpenJDK 64-Bit Server VM (build 25.0.1+8-27, mixed mode)
+Module manifest file error on line 2 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_NAME=GhidraMCP
+Module manifest file error on line 3 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_DESC=An HTTP server plugin for Ghidra
+Module manifest file error on line 2 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_NAME=GhidraMCP
+Module manifest file error on line 3 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_DESC=An HTTP server plugin for Ghidra
+INFO  Using log config file: jar:file:/home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (809 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (1512 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /SOURCE/oct18/work/positive-gains-research/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /SOURCE/oct18/work/ad103-topology/ghidra-project/ad103_gsp_58095 (HeadlessAnalyzer)  
+INFO  Opening project: /SOURCE/oct18/work/ad103-topology/ghidra-project/ad103_gsp_58095 (HeadlessProject)  
+INFO  REPORT: Processing project file: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileContaining.java '0x016103f8'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /SOURCE/oct18/work/positive-gains-research/ghidra_scripts/DecompileContaining.java (HeadlessAnalyzer)  
+INFO  DecompileContaining.java> NEAREST-BEFORE FUN_ram_0160d6e4 (GhidraScript)  
+INFO  DecompileContaining.java> TARGET ram:016103f8 FUNCTION FUN_ram_0160d6e4 (GhidraScript)  
+INFO  DecompileContaining.java> 
+long FUN_ram_0160d6e4(long param_1,long param_2)
+
+{
+  long lVar1;
+  long lVar2;
+  int iVar3;
+  uint uVar4;
+  ulong uStack_58;
+  undefined8 uStack_50;
+  long lStack_48;
+  
+  lStack_48 = DAT_ram_04160fe0;
+  if ((*(uint *)(*(long *)(param_1 + 0x1b30) + 0xcb4) & 4) == 0) {
+    lVar2 = 0x40;
+  }
+  else {
+    iVar3 = (**(code **)(param_2 + 0x218))();
+    lVar2 = (long)iVar3;
+    if (lVar2 == 0) {
+      uVar4 = (**(code **)(param_2 + 0x1c0))(param_1,param_2);
+      lVar2 = (long)(int)uVar4;
+      if (lVar2 == 0) {
+        iVar3 = (**(code **)(param_2 + 0x210))(param_1,param_2);
+        lVar2 = (long)iVar3;
+        if (lVar2 != 0) goto LAB_ram_0160d790;
+        uVar4 = (**(code **)(param_2 + 0x248))(param_1,param_2,1);
+        lVar2 = (long)(int)uVar4;
+        if (lVar2 == 0) {
+          iVar3 = (**(code **)(param_2 + 0x188))(param_1,param_2,0xff);
+          lVar2 = (long)iVar3;
+          if (lVar2 == 0) {
+            iVar3 = (**(code **)(param_2 + 0x1d0))(param_1,param_2);
+            lVar2 = (long)iVar3;
+            if (lVar2 == 0) {
+              *(undefined1 *)(*(long *)(param_1 + 0x1b78) + 0x23c) = 1;
+            }
+          }
+          goto LAB_ram_0160d790;
+        }
+        uStack_50 = 0x202c0608;
+      }
+      else {
+        uStack_50 = 0x202c05f0;
+      }
+      uStack_58 = (ulong)uVar4;
+      FUN_ram_01a86372(2,&uStack_58);
+      FUN_ram_01b39e60(lVar2);
+      lVar1 = DAT_ram_04161530;
+      if (DAT_ram_0419b388 == '\0') {
+        ebreak();
+      }
+      else {
+        *(uint *)(DAT_ram_04161530 + 0x11152c) = *(uint *)(DAT_ram_04161530 + 0x11152c) | 0x400000;
+        *(undefined4 *)(lVar1 + 0x111520) = 0x400000;
+        *(undefined4 *)(lVar1 + 0x1113d0) = 0;
+        ebreak();
+      }
+    }
+  }
+LAB_ram_0160d790:
+  if (DAT_ram_04160fe0 == lStack_48) {
+    return lVar2;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_ram_01a89862();
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  

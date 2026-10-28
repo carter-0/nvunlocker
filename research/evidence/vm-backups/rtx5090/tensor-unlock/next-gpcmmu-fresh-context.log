@@ -1,0 +1,79 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.327121s polls=35442 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.327 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "baseline_loaded", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x0", "0x500320": "0x20029000", "0x500324": "0x0"}}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 5 phys 0x7f4c21a00 message slot 9
+head-readback 6 tail 5
+after-heads [6, 6, 12, 12]
+reply-header 0413003f10001400ea00c81de032eb0119000000040000007011010064000500
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 8 phys 0x7f4c23200 message slot 14
+head-readback 9 tail 8
+after-heads [9, 9, 15, 15]
+reply-header 0413003f10001400ee004d1040420200190100000004002000800020008c0020
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "enabled_before_work", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x0", "0x500320": "0x20029000", "0x500324": "0x0"}}
+{"run_status": [], "still_running": true, "elapsed": 2.0003462919999038}
+{"state": "after_work_or_timeout", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500310": "0x0", "0x500314": "0x2", "0x500318": "0x0", "0x50031c": "0xb000b", "0x500320": "0x1003b338", "0x500324": "0x2"}}
+Exception in thread Thread-1 (work):
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/tensor-unlock/pmu-unlock/pmu_gpcmmu_memory_probe_next.py", line 59, in work
+    result.append(subprocess.run([sys.executable, '-c', code], timeout=4).returncode)
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2047, in _communicate
+    self.wait(timeout=self._remaining_time(endtime))
+  File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1951, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/usr/bin/python3', '-c', 'import ctypes as C; p=C.CDLL("/root/tensor-unlock/libgpcmmu_memory_probe_next.so"); assert p.setup()==0; assert p.run(103)==0; assert p.cleanup()==0']' timed out after 3.999986028999956 seconds
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/pmu_raw_rpc.py", line 137, in <module>
+    main()
+  File "/root/tensor-unlock/pmu-unlock/pmu_raw_rpc.py", line 22, in main
+    p = PmuAccess()
+  File "/root/tensor-unlock/pmu-unlock/pmu_transport.py", line 13, in __init__
+    self.s = Session()
+  File "/root/tensor-unlock/pmu-unlock/ss1_api.py", line 18, in __init__
+    self.identity = q.verify_identity(SimpleNamespace(bdf='0000:00:07.0',
+  File "/root/tensor-unlock/pmu-unlock/query_rates_v2_throttle.py", line 209, in verify_identity
+    smi = command_output(
+  File "/root/tensor-unlock/pmu-unlock/query_rates_v2_throttle.py", line 182, in command_output
+    return subprocess.run(
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2022, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.10/subprocess.py", line 1198, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['nvidia-smi', '--query-gpu=uuid,memory.total,driver_version', '--format=csv,noheader,nounits']' timed out after 15 seconds
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/pmu_gpcmmu_memory_probe_next.py", line 71, in <module>
+    write(original)
+  File "/root/tensor-unlock/pmu-unlock/pmu_gpcmmu_memory_probe_next.py", line 30, in write
+    assert rpc('--vfe-set') == 0
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_probe.py", line 52, in rpc
+    r.check_returncode()
+  File "/usr/lib/python3.10/subprocess.py", line 457, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/root/tensor-unlock/pmu-unlock/pmu_raw_rpc.py', '--vfe-set', '--output', '/root/tensor-unlock/pmu-unlock/pmu-vfe-last-reply.bin']' returned non-zero exit status 1.

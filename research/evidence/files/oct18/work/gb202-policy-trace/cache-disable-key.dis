@@ -1,0 +1,41 @@
+01a95b7a 9967       c.lui      a5, 6
+01a95b7c ce97       c.add      a5, s3
+01a95b7e 7d7b       c.lui      s6, 0xfffff
+01a95b80 a3880754   sb         zero, 0x551(a5)
+01a95b84 9307cbc7   addi       a5, s6, -0x384
+01a95b88 33868700   add        a2, a5, s0
+01a95b8c 97053c00   auipc      a1, 0x3c0
+01a95b90 9385c578   addi       a1, a1, 0x78c # 0x1e56318 'RmDisableRegistryCaching'
+01a95b94 4e85       c.mv       a0, s3
+01a95b96 97d05aff   auipc      ra, 0xff5ad
+01a95b9a e780a056   jalr       ra, ra, 0x56a # 0x1043100
+01a95b9e 9b070500   sext.w     a5, a0
+01a95ba2 b1e7       c.bnez     a5, 0x4c
+01a95ba4 93070bf9   addi       a5, s6, -0x70
+01a95ba8 338b8700   add        s6, a5, s0
+01a95bac 8327cbce   lw         a5, -0x314(s6)
+01a95bb0 13f71700   andi       a4, a5, 1
+01a95bb4 11c7       c.beqz     a4, 0xc
+01a95bb6 1d67       c.lui      a4, 7
+01a95bb8 4e97       c.add      a4, s3
+01a95bba 8546       c.li       a3, 1
+01a95bbc 2308d782   sb         a3, -0x7d0(a4)
+01a95bc0 13f72700   andi       a4, a5, 2
+01a95bc4 11c7       c.beqz     a4, 0xc
+01a95bc6 1d67       c.lui      a4, 7
+01a95bc8 4e97       c.add      a4, s3
+01a95bca 8546       c.li       a3, 1
+01a95bcc a308d782   sb         a3, -0x7cf(a4)
+01a95bd0 13f74700   andi       a4, a5, 4
+01a95bd4 11c7       c.beqz     a4, 0xc
+01a95bd6 1d67       c.lui      a4, 7
+01a95bd8 4e97       c.add      a4, s3
+01a95bda 8546       c.li       a3, 1
+01a95bdc 2309d782   sb         a3, -0x7ce(a4)
+01a95be0 a18b       c.andi     a5, 8
+01a95be2 91c7       c.beqz     a5, 0xc
+01a95be4 9d67       c.lui      a5, 7
+01a95be6 ce97       c.add      a5, s3
+01a95be8 0547       c.li       a4, 1
+01a95bea a389e782   sb         a4, -0x7cd(a5)
+01a95bee 7d76       c.lui      a2, 0xfffff

@@ -1,0 +1,26 @@
+2026-10-18T15:21:28+00:00
+Running timer as unit: tensor-5090-reset-guard.timer
+Will run service as unit: tensor-5090-reset-guard.service
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+Sun Oct 18 15:21:35 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5090        Off |   00000000:00:07.0 Off |                  N/A |
+| 30%   39C    P0             34W /  600W |       0MiB /  32607MiB |      2%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Removed /run/systemd/system/nvidia-persistenced.service.
+PASS: original driver restored following FLR

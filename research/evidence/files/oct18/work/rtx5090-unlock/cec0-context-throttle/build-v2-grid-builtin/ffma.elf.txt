@@ -1,0 +1,2294 @@
+
+64-bit ELF: type=ET_EXEC, ABI=8, sm=120, toolkit=12.8, flags=0xa007802
+Sections:
+Index Offset   Size ES Align                      Type    Flags Link     Info Name
+    1     40    2fa  0  1                       STRTAB        0    0        0 .shstrtab
+    2    35e    203  0  1                       STRTAB        0    0        0 .strtab
+    3    568    150 18  8                       SYMTAB        0    2        c .symtab
+    4    6b8     68  0  1                     PROGBITS        0    0        0 .debug_frame
+    5    720    244  0  1                     PROGBITS        0    0        0 .debug_line
+    6    964     38  0  1                     PROGBITS        0    0        0 .debug_str
+    7    99c    3b5  0  1                     PROGBITS        0    0        0 .nv_debug_line_sass
+    8    d51   2d22  0  1                     PROGBITS        0    0        0 .nv_debug_ptx_txt
+    9   3a74     b4  0  4                         NOTE  2000000    0        0 .note.nv.tkinfo
+    a   3b28     24  0  4                         NOTE  1000040    9        d .note.nv.cuver
+    b   3b4c     24  0  4                    CUDA_INFO        0    3        0 .nv.info
+    c   3b70     60  0  4                    CUDA_INFO       40    3       13 .nv.info.bench
+    d   3bd0     10  0  4             CUDA_COMPAT_INFO        0    0        0 .nv.compat
+    e   3be0     20  8  4               CUDA_CALLGRAPH        0    3        0 .nv.callgraph
+    f   3c00      0 18  8                         RELA       40    3       13 .rela.text.bench
+   10   3c00     18 18  8                         RELA       40    3        5 .rela.debug_line
+   11   3c18     18 18  8                         RELA       40    3        7 .rela.nv_debug_line_sass
+   12   3c30     18 18  8                         RELA       40    3        4 .rela.debug_frame
+   13   3c80   1900  0 80                     PROGBITS        6    3        c .text.bench
+   14   5580    600  0  4                       NOBITS       43    0       13 .nv.shared.bench
+   15   5580     40  0  1                       NOBITS        3    0        0 .nv.shared.reserved.0
+   16   5580    38c  0  4                     PROGBITS       42    0       13 .nv.constant0.bench
+   17   5910    692  0 10                 CUDA_CAPMERC 10000000   24        c .nv.capmerc.text.bench
+   18   5fa2     70  0  1                     PROGBITS 10000000    0        0 .nv.merc.debug_frame
+   19   6012    278  0  1                     PROGBITS 10000000    0        0 .nv.merc.debug_line
+   1a    964     38  0  1                     PROGBITS 10000000    0        0 .nv.merc.debug_str
+   1b   628a    57d  0  1                     PROGBITS 10000000    0        0 .nv.merc.nv_debug_line_sass
+   1c    d51   2d22  0  1                     PROGBITS 10000000    0        0 .nv.merc.nv_debug_ptx_txt
+   1d   6808     24  0  4                    CUDA_INFO 10000000   24        0 .nv.merc.nv.info
+   1e   682c     7c  0  4                    CUDA_INFO 10000040   24       17 .nv.merc.nv.info.bench
+   1f   68a8     18 18  8                         RELA 10000040   24       17 .nv.merc.rela.text.bench
+   20   68c0     18 18  8                         RELA 10000040   24       19 .nv.merc.rela.debug_line
+   21   68d8     18 18  8                         RELA 10000040   24       1b .nv.merc.rela.nv_debug_line_sass
+   22   68f0     18 18  8                         RELA 10000040   24       18 .nv.merc.rela.debug_frame
+   23   6908      0  0  1         CUDA_RESERVED_SHARED 10000003    0        0 .nv.merc.nv.shared.reserved.0
+   24   6908    138 18  8                       SYMTAB 10000000    2        c .nv.merc.symtab
+
+.section .strtab
+
+.section .shstrtab
+
+.section .symtab
+ index           value           size      info    other  shndx    name  
+   0               0               0        0        0      0     (null)
+ 0x1               0               0      0x3        0   0x13     .text.bench
+ 0x2               0               0      0x3        0   0x14     .nv.shared.bench
+ 0x3            0x40             0x4     0x21        0      0     .nv.reservedSmem.offset0
+ 0x4            0x40               0     0x20     0xa0   0x15     __nv_reservedSMEM_offset_0_alias
+ 0x5           0x400             0x4     0x21        0      0     .nv.reservedSmem.cap
+ 0x6               0               0      0x3        0    0x4     .debug_frame
+ 0x7               0               0      0x3        0    0x5     .debug_line
+ 0x8               0               0      0x3        0    0x6     .debug_str
+ 0x9               0               0      0x3        0    0x7     .nv_debug_line_sass
+ 0xa               0               0      0x3        0    0x8     .nv_debug_ptx_txt
+ 0xb               0               0      0x3        0    0xe     .nv.callgraph
+ 0xc               0          0x1900     0x12     0x10   0x13     bench
+ 0xd               0               0      0x3        0   0x16     .nv.constant0.bench
+
+
+.nv.shared.bench
+   No data to be dumped. 
+
+
+.nv.shared.reserved.0
+   No data to be dumped. 
+
+
+.nv.constant0.bench
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 
+
+
+.section .note.nv.tkinfo
+  Owner                  Data size        Description
+  NVIDIA Corp            156              NVIDIA Cuda Toolkit Information
+  Entry - 1
+	Toolkit Version 128
+	Tool Name: ptxas
+	Tool Version: Cuda compilation tools, release 12.8, V12.8.93
+	Tool Branch: Build cuda_12.8.r12.8/compiler.35583870_0
+	Tool Command Line Arguments: -v  -lineinfo  -arch sm_120 -m 64 
+
+
+.section .note.nv.cuver
+  Owner                  Data size        Description
+  NVIDIA Corp            12               NVIDIA Cuda Version
+	Note Version: 1
+	Cuda Virtual SM: sm_120
+
+
+.nv.info
+	<0x1>
+	Attribute:	EIATTR_REGCOUNT
+	Format:	EIFMT_SVAL
+	Value:	function: bench(0xc)	register count: 40
+	<0x2>
+	Attribute:	EIATTR_FRAME_SIZE
+	Format:	EIFMT_SVAL
+	Value:	function: bench(0xc)	frame size: 0x0
+	<0x3>
+	Attribute:	EIATTR_MIN_STACK_SIZE
+	Format:	EIFMT_SVAL
+	Value:	function: bench(0xc)	min stack size: 0x0
+
+
+.nv.info.bench
+	<0x1>
+	Attribute:	EIATTR_CUDA_API_VERSION
+	Format:	EIFMT_SVAL
+	Value:	0x80 
+	<0x2>
+	Attribute:	EIATTR_KPARAM_INFO
+	Format:	EIFMT_SVAL
+	Value:	Index : 0x0	Ordinal : 0x1	Offset  : 0x8	Size    : 0x4
+		Pointee's logAlignment : 0x0	Space : 0x0	cbank : 0x1f	Parameter Space : CBANK	
+	<0x3>
+	Attribute:	EIATTR_KPARAM_INFO
+	Format:	EIFMT_SVAL
+	Value:	Index : 0x0	Ordinal : 0x0	Offset  : 0x0	Size    : 0x8
+		Pointee's logAlignment : 0x0	Space : 0x0	cbank : 0x1f	Parameter Space : CBANK	
+	<0x4>
+	Attribute:	EIATTR_SPARSE_MMA_MASK
+	Format:	EIFMT_HVAL
+	Value:	0x0
+	<0x5>
+	Attribute:	EIATTR_MAXREG_COUNT
+	Format:	EIFMT_HVAL
+	Value:	0xff
+	<0x6>
+	Attribute:	EIATTR_NUM_BARRIERS
+	Format:	EIFMT_BVAL
+	Value:	0x1
+	<0x7>
+	Attribute:	EIATTR_VRC_CTA_INIT_COUNT
+	Format:	EIFMT_BVAL
+	Value:	0x0
+	<0x8>
+	Attribute:	EIATTR_EXIT_INSTR_OFFSETS
+	Format:	EIFMT_SVAL
+	Value:	0x1810 
+	<0x9>
+	Attribute:	EIATTR_CRS_STACK_SIZE
+	Format:	EIFMT_SVAL
+	Value:	0x0 
+	<0x10>
+	Attribute:	EIATTR_CBANK_PARAM_SIZE
+	Format:	EIFMT_HVAL
+	Value:	0xc
+	<0x11>
+	Attribute:	EIATTR_PARAM_CBANK
+	Format:	EIFMT_SVAL
+	Value:	0xd 0xc0380 
+	<0x12>
+	Attribute:	EIATTR_SW_WAR
+	Format:	EIFMT_SVAL
+	Value:	0x0 
+
+
+.nv.compat
+	<0x1>
+	Attribute:	EICOMPAT_ATTR_ISA_CLASS
+	Format:	EIFMT_BVAL
+	Value:	0x1
+	<0x2>
+	Attribute:	EICOMPAT_ATTR_INST_TCGEN05_MMA
+	Format:	EIFMT_BVAL
+	Value:	0x5
+	<0x3>
+	Attribute:	EICOMPAT_ATTR_INST_TENSORMAP_V1
+	Format:	EIFMT_BVAL
+	Value:	0x0
+	<0x4>
+	Attribute:	EICOMPAT_ATTR_ENABLE_OPPORTUNISTIC_FINALIZATION
+	Format:	EIFMT_BVAL
+	Value:	0x1
+
+
+.nv.callgraph
+ <0,-1>
+ <0,-2>
+ <0,-3>
+ <0,-4>
+
+
+.text.bench
+lmem=0	smem=1536
+0xff017b82 0x0000df00 0x00000800 0x000e2200
+0x00027919 0x00000000 0x00002100 0x000e6e00
+0xff037b82 0x0000dc00 0x00000800 0x000ea200
+0xff0877ac 0x00006b00 0x08000a00 0x000eee00
+0xff047b82 0x0000e000 0x00000a00 0x000ea200
+0x0200720c 0x000000ff 0x03f05270 0x002fe200
+0x03047825 0x00002000 0x078e0004 0x004fd800
+0x00138919 0x00000000 0x00002500 0x000e6200
+0x00078919 0x00000000 0x00004300 0x000ee200
+0x13128825 0x00000018 0x078e0004 0x002fca00
+0x12008986 0x00001007 0x0c101908 0x0083e200
+0x00148805 0x00000000 0x00015000 0x000fe200
+0xff0577ac 0x00007100 0x08000800 0x000ea800
+0x12008986 0x00000014 0x0c101b08 0x0007e200
+0xff037431 0x00000000 0x000001ff 0x000fe200
+0x00047805 0x00000000 0x0001ff00 0x000fe200
+0x00067805 0x00000000 0x0001ff00 0x002fe200
+0x00087805 0x00000000 0x0001ff00 0x000fe200
+0x000a7805 0x00000000 0x0001ff00 0x000fe200
+0x000c7805 0x00000000 0x0001ff00 0x000fe200
+0x000e7805 0x00000000 0x0001ff00 0x000fe200
+0x00107805 0x00000000 0x0001ff00 0x000fe200
+0x00247805 0x00000000 0x0001ff00 0x000fe200
+0x00227805 0x00000000 0x0001ff00 0x000fe200
+0x001c7805 0x00000000 0x0001ff00 0x000fe200
+0x00167805 0x00000000 0x0001ff00 0x000fe200
+0x00187805 0x00000000 0x0001ff00 0x000fe200
+0x00147805 0x00000000 0x0001ff00 0x008fe200
+0x00127202 0x000000ff 0x00000f00 0x000fe200
+0x001a7805 0x00000000 0x0001ff00 0x000fe200
+0x0500788c 0x00000001 0x0bf06270 0x004fe200
+0x00207805 0x00000000 0x0001ff00 0x000fe200
+0x00007b1d 0x00000000 0x00010000 0x000fe800
+0x0008781c 0x00000000 0x03f0f008 0x000fda00
+0x00508947 0x00000010 0x03800000 0x001fea00
+0x0500788c 0x00000004 0x0bf06070 0x000fe200
+0x00047c82 0x000000ff 0x08000000 0x000fe200
+0x00037202 0x000000ff 0x00000f00 0x000fc800
+0x0008781c 0x00000000 0x03f0f008 0x000fda00
+0x007c8947 0x00000008 0x03800000 0x000fea00
+0x02007819 0x00000017 0x000006ff 0x000fe200
+0x05047892 0x7ffffffc 0x0f8ec0ff 0x000fe200
+0xff047431 0x00000000 0x000001ff 0x000fe200
+0x00067202 0x000000ff 0x00000f00 0x000fe200
+0x00007812 0x00800000 0x078ec0ff 0x000fe200
+0x04057890 0x00000004 0x0fffe1ff 0x000fe200
+0xff087431 0x00000000 0x000001ff 0x000fe200
+0x000a7202 0x000000ff 0x00000f00 0x000fe200
+0x00047882 0x00000004 0x00000000 0x000fe200
+0x00007810 0x3c800000 0x07ffe0ff 0x000fe200
+0xff0c7431 0x00000000 0x000001ff 0x000fe200
+0xff007c0c 0x00000005 0x0bf05270 0x000fe200
+0xff107431 0x00000000 0x000001ff 0x000fe200
+0x000e7202 0x000000ff 0x00000f00 0x000fe200
+0x00037823 0x3c800000 0x000000ff 0x040fe200
+0x00057823 0x3d000000 0x000000ff 0x040fe200
+0x00077823 0x3d800000 0x000000ff 0x040fe200
+0x00097823 0x3e000000 0x000000ff 0x040fe200
+0x00037823 0x3c800000 0x00000003 0x040fe200
+0x00057823 0x3d000000 0x00000005 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00097823 0x3e000000 0x00000009 0x040fe200
+0x00037823 0x3c800000 0x00000003 0x040fe200
+0x00057823 0x3d000000 0x00000005 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00237823 0x3e000000 0x00000009 0x040fe200
+0x001d7823 0x3c800000 0x00000003 0x040fe200
+0x00117823 0x3d000000 0x00000005 0x040fe200
+0x00097823 0x3d800000 0x00000007 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x000fe200
+0xff147431 0x00000000 0x000001ff 0x000fe200
+0x00127202 0x000000ff 0x00000f00 0x000fe200
+0x00167805 0x00000000 0x0001ff00 0x000fe200
+0x00187805 0x00000000 0x0001ff00 0x000fe200
+0x001a7805 0x00000000 0x0001ff00 0x000fe200
+0x001c7202 0x000000ff 0x00000f00 0x000fe200
+0x00227202 0x0000001d 0x00000f00 0x080fe200
+0x00157202 0x0000001d 0x00000f00 0x080fe200
+0x00247202 0x0000001d 0x00000f00 0x000fe200
+0x000f7202 0x00000011 0x00000f00 0x080fe200
+0x000d7202 0x00000011 0x00000f00 0x080fe200
+0x000b7202 0x00000011 0x00000f00 0x000fe200
+0x00077202 0x00000009 0x00000f00 0x080fe200
+0x00057202 0x00000009 0x00000f00 0x080fe200
+0x00037202 0x00000009 0x00000f00 0x000fe200
+0x00257202 0x00000023 0x00000f00 0x080fe200
+0x00207202 0x00000023 0x00000f00 0x080fe200
+0x00217202 0x00000023 0x00000f00 0x000fe200
+0x00b88947 0x00000004 0x03800000 0x000fec00
+0x02137819 0x00000017 0x000006ff 0x000fe200
+0x00077882 0xfffffffc 0x00000000 0x000fe200
+0x00067c82 0x00000005 0x08000000 0x000fe400
+0x13137812 0x00800000 0x078ec0ff 0x000fc800
+0x131e7810 0x3c800000 0x07ffe0ff 0x000fce00
+0x07057890 0x000000fc 0x0fffe0ff 0x000fe200
+0x001d7823 0x3c800000 0x0000001d 0x040fe200
+0x001f7823 0x3c800000 0x00000022 0x040fe200
+0x00157823 0x3c800000 0x00000015 0x040fe200
+0x00137823 0x3c800000 0x00000024 0x040fe200
+0x06067890 0x00000004 0x0fffe0ff 0x000fe200
+0x05057892 0x000000fc 0x0f80c0ff 0x000fe200
+0x00117823 0x3d000000 0x00000011 0x040fe200
+0x000f7823 0x3d000000 0x0000000f 0x040fe200
+0x000d7823 0x3d000000 0x0000000d 0x040fe200
+0x000b7823 0x3d000000 0x0000000b 0x040fe200
+0x00097823 0x3d800000 0x00000009 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00057823 0x3d800000 0x00000005 0x040fe200
+0x00037823 0x3d800000 0x00000003 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x040fe200
+0x00257823 0x3e000000 0x00000025 0x040fe200
+0x00207823 0x3e000000 0x00000020 0x040fe200
+0x00217823 0x3e000000 0x00000021 0x040fe200
+0x001d7823 0x3c800000 0x0000001d 0x040fe200
+0x001f7823 0x3c800000 0x0000001f 0x040fe200
+0x00157823 0x3c800000 0x00000015 0x040fe200
+0x00137823 0x3c800000 0x00000013 0x040fe200
+0x00117823 0x3d000000 0x00000011 0x040fe200
+0x000f7823 0x3d000000 0x0000000f 0x040fe200
+0x000d7823 0x3d000000 0x0000000d 0x040fe200
+0x000b7823 0x3d000000 0x0000000b 0x040fe200
+0x00097823 0x3d800000 0x00000009 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00057823 0x3d800000 0x00000005 0x040fe200
+0x00037823 0x3d800000 0x00000003 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x040fe200
+0x00257823 0x3e000000 0x00000025 0x040fe200
+0x00207823 0x3e000000 0x00000020 0x040fe200
+0x00217823 0x3e000000 0x00000021 0x040fe200
+0x001d7823 0x3c800000 0x0000001d 0x040fe200
+0x001f7823 0x3c800000 0x0000001f 0x040fe200
+0x00157823 0x3c800000 0x00000015 0x040fe200
+0x00137823 0x3c800000 0x00000013 0x040fe200
+0xff007c0c 0x00000006 0x0bf05270 0x000fe200
+0x0008781c 0x00000000 0x03f4f008 0x000fe200
+0x00117823 0x3d000000 0x00000011 0x040fe200
+0xff007c0c 0x00000005 0x0bf25270 0x000fe200
+0x000f7823 0x3d000000 0x0000000f 0x040fe200
+0x000d7823 0x3d000000 0x0000000d 0x040fe200
+0x000b7823 0x3d000000 0x0000000b 0x040fe200
+0x00097823 0x3d800000 0x00000009 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00057823 0x3d800000 0x00000005 0x040fe200
+0x00037823 0x3d800000 0x00000003 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x040fe200
+0x00257823 0x3e000000 0x00000025 0x040fe200
+0x00207823 0x3e000000 0x00000020 0x040fe200
+0x00217823 0x3e000000 0x00000021 0x040fe200
+0x001d7823 0x3c800000 0x0000001d 0x040fe200
+0x00227823 0x3c800000 0x0000001f 0x040fe200
+0x00157823 0x3c800000 0x00000015 0x040fe200
+0x00247823 0x3c800000 0x00000013 0x000fe200
+0x00007202 0x0000001e 0x00000f00 0x000fe200
+0x04047890 0x00000004 0x0fffe0ff 0x000fe200
+0x07077890 0xfffffffc 0x0fffe0ff 0x000fe200
+0x1d1ca221 0x0000001c 0x00000000 0x000fe200
+0x221ba221 0x0000001b 0x00000000 0x000fe200
+0x00117823 0x3d000000 0x00000011 0x040fe200
+0x000f7823 0x3d000000 0x0000000f 0x040fe200
+0x000d7823 0x3d000000 0x0000000d 0x040fe200
+0x000b7823 0x3d000000 0x0000000b 0x040fe200
+0x00097823 0x3d800000 0x00000009 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00057823 0x3d800000 0x00000005 0x040fe200
+0x00037823 0x3d800000 0x00000003 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x040fe200
+0x00257823 0x3e000000 0x00000025 0x040fe200
+0x00207823 0x3e000000 0x00000020 0x040fe200
+0x00217823 0x3e000000 0x00000021 0x000fe200
+0x151aa221 0x0000001a 0x00000000 0x000fe200
+0x2419a221 0x00000019 0x00000000 0x000fe200
+0x11189221 0x00000018 0x00000000 0x000fe200
+0x0f179221 0x00000017 0x00000000 0x000fe200
+0x0d169221 0x00000016 0x00000000 0x000fe200
+0x0b149221 0x00000014 0x00000000 0x000fe200
+0x09129221 0x00000012 0x00000000 0x000fe200
+0x07109221 0x00000010 0x00000000 0x000fe200
+0x050e9221 0x0000000e 0x00000000 0x000fe200
+0x030c9221 0x0000000c 0x00000000 0x000fe200
+0x0a0a9221 0x00000023 0x00000000 0x000fe200
+0x08089221 0x00000025 0x00000000 0x000fe200
+0x06069221 0x00000020 0x00000000 0x000fe200
+0x04049221 0x00000021 0x00000000 0x000fe200
+0x0024a202 0x000000ff 0x00000f00 0x000fe200
+0x0015a202 0x000000ff 0x00000f00 0x000fe200
+0x0022a202 0x000000ff 0x00000f00 0x000fe200
+0x001da202 0x000000ff 0x00000f00 0x000fe200
+0x000b9202 0x000000ff 0x00000f00 0x000fe200
+0x000d9202 0x000000ff 0x00000f00 0x000fe200
+0x000f9202 0x000000ff 0x00000f00 0x000fe200
+0x00119202 0x000000ff 0x00000f00 0x000fe200
+0x00039202 0x000000ff 0x00000f00 0x000fe200
+0x00059202 0x000000ff 0x00000f00 0x000fe200
+0x00079202 0x000000ff 0x00000f00 0x000fe200
+0x00099202 0x000000ff 0x00000f00 0x000fe200
+0x00239202 0x000000ff 0x00000f00 0x000fe200
+0x00259202 0x000000ff 0x00000f00 0x000fe200
+0x00209805 0x00000000 0x0001ff00 0x000fe200
+0x005c0947 0xfffffff8 0x0383ffff 0x000fec00
+0xff0577ac 0x00007100 0x08000800 0x000e2400
+0x05ff7892 0x00000003 0x0f80c0ff 0x001fcc00
+0x0008781c 0x00000000 0x03f0f008 0x000fda00
+0x00b08947 0x00000004 0x03800000 0x000fea00
+0x05057892 0x00000003 0x0f8ec0ff 0x000fe200
+0x04067892 0x000000ff 0x0f8ec0ff 0x000fe200
+0x02007819 0x00000017 0x000006ff 0x000fe400
+0x05057890 0x00000001 0x0fffe1ff 0x000fe200
+0x0600788c 0x000000ff 0x0bf05270 0x000fe200
+0x00007812 0x00800000 0x078ec0ff 0x000fc800
+0xff007c0c 0x00000005 0x0bf05270 0x000fe200
+0x0008781c 0x00000000 0x03f2f008 0x000fe400
+0x00007810 0x3c800000 0x07ffe0ff 0x000fca00
+0x001d7823 0x3c800000 0x0000001d 0x040fe200
+0x00227823 0x3c800000 0x00000022 0x040fe200
+0x00157823 0x3c800000 0x00000015 0x040fe200
+0x00247823 0x3c800000 0x00000024 0x040fe200
+0x00117823 0x3d000000 0x00000011 0x040fe200
+0x000f7823 0x3d000000 0x0000000f 0x040fe200
+0x000d7823 0x3d000000 0x0000000d 0x040fe200
+0x000b7823 0x3d000000 0x0000000b 0x040fe200
+0x00097823 0x3d800000 0x00000009 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00057823 0x3d800000 0x00000005 0x040fe200
+0x00037823 0x3d800000 0x00000003 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x040fe200
+0x00257823 0x3e000000 0x00000025 0x040fe200
+0x00207823 0x3e000000 0x00000020 0x040fe200
+0x00217823 0x3e000000 0x00000021 0x000fe200
+0x1d1c9221 0x0000001c 0x00000000 0x000fe200
+0x221b9221 0x0000001b 0x00000000 0x000fe200
+0x151a9221 0x0000001a 0x00000000 0x000fe200
+0x24199221 0x00000019 0x00000000 0x000fe200
+0x11189221 0x00000018 0x00000000 0x000fe200
+0x0f179221 0x00000017 0x00000000 0x000fe200
+0x0d169221 0x00000016 0x00000000 0x000fe200
+0x0b149221 0x00000014 0x00000000 0x000fe200
+0x09129221 0x00000012 0x00000000 0x000fe200
+0x07109221 0x00000010 0x00000000 0x000fe200
+0x050e9221 0x0000000e 0x00000000 0x000fe200
+0x030c9221 0x0000000c 0x00000000 0x000fe200
+0x0a0a9221 0x00000023 0x00000000 0x000fe200
+0x08089221 0x00000025 0x00000000 0x000fe200
+0x06069221 0x00000020 0x00000000 0x000fe200
+0x04049221 0x00000021 0x00000000 0x000fe200
+0x00249805 0x00000000 0x0001ff00 0x000fe200
+0x00159202 0x000000ff 0x00000f00 0x000fe200
+0x00229805 0x00000000 0x0001ff00 0x000fe200
+0x001d9202 0x000000ff 0x00000f00 0x000fe200
+0x000b9202 0x000000ff 0x00000f00 0x000fe200
+0x000d9202 0x000000ff 0x00000f00 0x000fe200
+0x000f9202 0x000000ff 0x00000f00 0x000fe200
+0x00119202 0x000000ff 0x00000f00 0x000fe200
+0x00039202 0x000000ff 0x00000f00 0x000fe200
+0x00059202 0x000000ff 0x00000f00 0x000fe200
+0x00079202 0x000000ff 0x00000f00 0x000fe200
+0x00099202 0x000000ff 0x00000f00 0x000fe200
+0x00209805 0x00000000 0x0001ff00 0x000fe200
+0x00d48947 0x00000000 0x03800000 0x000fec00
+0x04047890 0x00000001 0x0fffe0ff 0x000fd800
+0x04067892 0x000000ff 0x0f8ec0ff 0x000fe200
+0x05057890 0x00000001 0x0fffe0ff 0x000fe200
+0x001d7823 0x3c800000 0x0000001d 0x040fe200
+0x00227823 0x3c800000 0x00000022 0x040fe200
+0x0600788c 0x000000ff 0x0bf05270 0x000fe200
+0x00157823 0x3c800000 0x00000015 0x040fe200
+0x00247823 0x3c800000 0x00000024 0x040fe200
+0xff007c0c 0x00000005 0x0bf05270 0x000fe200
+0x00117823 0x3d000000 0x00000011 0x040fe200
+0x000f7823 0x3d000000 0x0000000f 0x040fe200
+0x0008781c 0x00000000 0x03f2f008 0x000fe200
+0x000d7823 0x3d000000 0x0000000d 0x040fe200
+0x000b7823 0x3d000000 0x0000000b 0x040fe200
+0x00097823 0x3d800000 0x00000009 0x040fe200
+0x00077823 0x3d800000 0x00000007 0x040fe200
+0x00057823 0x3d800000 0x00000005 0x040fe200
+0x00037823 0x3d800000 0x00000003 0x040fe200
+0x00237823 0x3e000000 0x00000023 0x040fe200
+0x00257823 0x3e000000 0x00000025 0x040fe200
+0x00207823 0x3e000000 0x00000020 0x040fe200
+0x00217823 0x3e000000 0x00000021 0x000fe200
+0x04047890 0x00000001 0x0fffe0ff 0x000fc400
+0x1d1c9221 0x0000001c 0x00000000 0x000fe200
+0x221b9221 0x0000001b 0x00000000 0x000fe200
+0x151a9221 0x0000001a 0x00000000 0x000fe200
+0x24199221 0x00000019 0x00000000 0x000fe200
+0x11189221 0x00000018 0x00000000 0x000fe200
+0x0f179221 0x00000017 0x00000000 0x000fe200
+0x0d169221 0x00000016 0x00000000 0x000fe200
+0x0b149221 0x00000014 0x00000000 0x000fe200
+0x09129221 0x00000012 0x00000000 0x000fe200
+0x07109221 0x00000010 0x00000000 0x000fe200
+0x050e9221 0x0000000e 0x00000000 0x000fe200
+0x030c9221 0x0000000c 0x00000000 0x000fe200
+0x0a0a9221 0x00000023 0x00000000 0x000fe200
+0x08089221 0x00000025 0x00000000 0x000fe200
+0x06069221 0x00000020 0x00000000 0x000fe200
+0x04049221 0x00000021 0x00000000 0x000fe200
+0x00249805 0x00000000 0x0001ff00 0x000fe200
+0x00159202 0x000000ff 0x00000f00 0x000fe200
+0x00229805 0x00000000 0x0001ff00 0x000fe200
+0x001d9202 0x000000ff 0x00000f00 0x000fe200
+0x000b9202 0x000000ff 0x00000f00 0x000fe200
+0x000d9202 0x000000ff 0x00000f00 0x000fe200
+0x000f9202 0x000000ff 0x00000f00 0x000fe200
+0x00119202 0x000000ff 0x00000f00 0x000fe200
+0x00039202 0x000000ff 0x00000f00 0x000fe200
+0x00059202 0x000000ff 0x00000f00 0x000fe200
+0x00079202 0x000000ff 0x00000f00 0x000fe200
+0x00099202 0x000000ff 0x00000f00 0x000fe200
+0x00209805 0x00000000 0x0001ff00 0x000fe200
+0x00300947 0xfffffffc 0x0383ffff 0x000fec00
+0x1c1c7221 0x0000001d 0x00000000 0x000fe200
+0x1b1b7221 0x00000022 0x00000000 0x000fe200
+0x1a157221 0x00000015 0x00000000 0x000fe200
+0x19197221 0x00000024 0x00000000 0x000fe200
+0xff007221 0x0000001c 0x00000000 0x000fe200
+0x18187221 0x00000011 0x00000000 0x000fe200
+0x170f7221 0x0000000f 0x00000000 0x000fe200
+0x160d7221 0x0000000d 0x00000000 0x000fe200
+0x00007221 0x0000001b 0x00000000 0x000fe200
+0x140b7221 0x0000000b 0x00000000 0x000fe200
+0x12127221 0x00000009 0x00000000 0x000fe200
+0x000579c3 0x00000000 0x00008800 0x000e2200
+0x00007221 0x00000015 0x00000000 0x000fe200
+0x10107221 0x00000007 0x00000000 0x000fe200
+0x0e0e7221 0x00000005 0x00000000 0x000fe200
+0x0c037221 0x00000003 0x00000000 0x000fe200
+0x00117221 0x00000019 0x00000000 0x000fe200
+0x230a7221 0x0000000a 0x00000000 0x000fe200
+0x25087221 0x00000008 0x00000000 0x000fe200
+0x20207221 0x00000006 0x00000000 0x000fe200
+0x11007221 0x00000018 0x00000000 0x000fe200
+0x00047882 0x00000400 0x00000000 0x000fe200
+0x0200720c 0x000000ff 0x03f05270 0x000fe200
+0x21217221 0x00000004 0x00000000 0x000fe200
+0x00007221 0x0000000f 0x00000000 0x000fe200
+0x00007945 0x00000190 0x03800200 0x000fe600
+0x00007221 0x0000000d 0x00000000 0x000fc800
+0x00097221 0x0000000b 0x00000000 0x000fe200
+0x05047291 0x00000004 0x0f8ec0ff 0x001fc600
+0x09097221 0x00000012 0x00000000 0x000fc800
+0x09097221 0x00000010 0x00000000 0x000fc800
+0x09007221 0x0000000e 0x00000000 0x000fc800
+0x00057221 0x00000003 0x00000000 0x000fc800
+0x05057221 0x0000000a 0x00000000 0x000fc800
+0x05057221 0x00000008 0x00000000 0x000fc800
+0x05007221 0x00000020 0x00000000 0x000fe200
+0x02057c11 0x00000004 0x0f8e10ff 0x000fc600
+0x00007221 0x00000021 0x00000000 0x000fca00
+0x05007388 0x00000000 0x00000800 0x0001e200
+0x00007b1d 0x00000000 0x00010000 0x000fec00
+0x00240947 0x00000000 0x03800000 0x000fea00
+0x00047805 0x00000000 0x00015000 0x001fe200
+0x00117919 0x00000000 0x00002500 0x000e2200
+0xff097b82 0x0000dc00 0x00000800 0x000e7000
+0xff067b82 0x0000e000 0x00000a00 0x000e6400
+0x09067825 0x00002000 0x078e0006 0x002fc800
+0xff097431 0x51a7e00d 0x000001ff 0x000fe400
+0x11067825 0x00000018 0x078e0006 0x001fca00
+0x06007986 0x00000804 0x0c101b08 0x0003e800
+0x06007986 0x00001409 0x0c101908 0x0003e400
+0x00007941 0x00000000 0x03800200 0x000fea00
+0x00077919 0x00000000 0x00002500 0x002e6200
+0xff0477ac 0x00007000 0x08000a00 0x000ea200
+0x02047819 0x00000004 0x000006ff 0x000fe200
+0x00057202 0x000000ff 0x00000f00 0x001fc800
+0x07047825 0x00000800 0x078e0004 0x002fc600
+0x04067c11 0x00000004 0x0f8010ff 0x004fc800
+0x04077c11 0x00000005 0x080f1405 0x000fca00
+0x06007986 0x0000001c 0x0c101908 0x000fe800
+0x06007986 0x0000041b 0x0c101908 0x000fe800
+0x06007986 0x00000815 0x0c101908 0x000fe800
+0x06007986 0x00000c19 0x0c101908 0x000fe800
+0x06007986 0x00001018 0x0c101908 0x000fe800
+0x06007986 0x0000140f 0x0c101908 0x000fe800
+0x06007986 0x0000180d 0x0c101908 0x000fe800
+0x06007986 0x00001c0b 0x0c101908 0x000fe800
+0x06007986 0x00002012 0x0c101908 0x000fe800
+0x06007986 0x00002410 0x0c101908 0x000fe800
+0x06007986 0x0000280e 0x0c101908 0x000fe800
+0x06007986 0x00002c03 0x0c101908 0x000fe800
+0x06007986 0x0000300a 0x0c101908 0x000fe800
+0x06007986 0x00003408 0x0c101908 0x000fe800
+0x06007986 0x00003820 0x0c101908 0x000fe800
+0x06007986 0x00003c21 0x0c101908 0x000fe200
+0x0000794d 0x00000000 0x03800000 0x000fea00
+0x00fc7947 0xfffffffc 0x0383ffff 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+
+
+.section .rela.text.bench	RELA
+
+.section .debug_str
+_Z8sm_valuev
+_Z11clock_valuev
+_Z4stepIL4Mode4EEvRA4_jjj
+
+.section .debug_line
+  Offset:                         0
+  Length:                         576
+  DWARF Version:                   2
+  Prologue Length:                86
+  Minimum instruction length:      1
+  Initial value of is_stmt:        1
+  Line base:                       -5
+  Line range:                      14
+  Opcode base:                     10
+
+Opcodes:
+  Opcode 1 has 0 args
+  Opcode 2 has 1 args
+  Opcode 3 has 1 args
+  Opcode 4 has 1 args
+  Opcode 5 has 1 args
+  Opcode 6 has 0 args
+  Opcode 7 has 0 args
+  Opcode 8 has 0 args
+  Opcode 9 has 1 args
+
+The Directory Table:
+ /root/tensor-unlock/cec0-context-throttle
+
+The File Name Table:
+ Entry   Dir         Time    Size     Name
+     1     1   1792342057    4366     native_probe.cu
+
+Offset in .debug_str:            0
+
+Line Number Statements:
+  Extended opcode 2: set Address to 0x0
+  Set File Name to entry 1 in the File Name Table
+  Advance Line by 63 to 64
+  Copy
+  Advance Line by 12 to 76
+  Advance PC by 16 to 0x10
+  Copy
+  Advance Line by -10 to 66
+  Advance PC by 16 to 0x20
+  Copy
+  Advance Line by 13 to 79
+  Advance PC by 48 to 0x50
+  Copy
+  Advance Line by -13 to 66
+  Advance PC by 16 to 0x60
+  Copy
+  Advance Line by 13 to 79
+  Advance PC by 16 to 0x70
+  Copy
+  Advance PC by 16 to 0x80
+  Copy
+  Extended opcode 144: Set context to 7 and function offset to 0x0
+  Advance Line by -31 to 48
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 31 to 79
+  Advance PC by 16 to 0x90
+  Copy
+  Advance PC by 32 to 0xb0
+  Copy
+  Extended opcode 144: Set context to 10 and function offset to 0xd
+  Advance Line by -34 to 45
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 36 to 81
+  Advance PC by 16 to 0xc0
+  Copy
+  Special opcode 227: advance Address by 16 to 0xd0 and Line by -2 to 79
+  Special opcode 231: advance Address by 16 to 0xe0 and Line by 2 to 81
+  Advance Line by -1 to 80
+  Advance PC by 288 to 0x200
+  Copy
+  Special opcode 230: advance Address by 16 to 0x210 and Line by 1 to 81
+  Advance Line by 2 to 83
+  Advance PC by 32 to 0x230
+  Copy
+  Advance Line by -2 to 81
+  Advance PC by 160 to 0x2d0
+  Copy
+  Special opcode 231: advance Address by 16 to 0x2e0 and Line by 2 to 83
+  Advance Line by -2 to 81
+  Advance PC by 32 to 0x300
+  Copy
+  Special opcode 231: advance Address by 16 to 0x310 and Line by 2 to 83
+  Advance Line by -2 to 81
+  Advance PC by 32 to 0x330
+  Copy
+  Special opcode 231: advance Address by 16 to 0x340 and Line by 2 to 83
+  Advance Line by 1 to 84
+  Advance PC by 32 to 0x360
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -49 to 35
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 48 to 83
+  Advance PC by 256 to 0x460
+  Copy
+  Advance Line by 2 to 85
+  Advance PC by 96 to 0x4c0
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -50 to 35
+  Advance PC by 48 to 0x4f0
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 46 to 81
+  Advance PC by 144 to 0x580
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -46 to 35
+  Advance PC by 96 to 0x5e0
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 46 to 81
+  Advance PC by 80 to 0x630
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -46 to 35
+  Advance PC by 16 to 0x640
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 46 to 81
+  Advance PC by 528 to 0x850
+  Copy
+  Special opcode 235: advance Address by 16 to 0x860 and Line by 6 to 87
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -52 to 35
+  Advance PC by 16 to 0x870
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 46 to 81
+  Advance PC by 288 to 0x990
+  Copy
+  Advance Line by 6 to 87
+  Advance PC by 32 to 0x9b0
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -52 to 35
+  Advance PC by 32 to 0x9d0
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 52 to 87
+  Advance PC by 192 to 0xa90
+  Copy
+  Advance Line by -4 to 83
+  Advance PC by 480 to 0xc70
+  Copy
+  Advance Line by 2 to 85
+  Advance PC by 96 to 0xcd0
+  Copy
+  Special opcode 225: advance Address by 16 to 0xce0 and Line by -4 to 81
+  Advance Line by 4 to 85
+  Advance PC by 32 to 0xd00
+  Copy
+  Special opcode 225: advance Address by 16 to 0xd10 and Line by -4 to 81
+  Special opcode 235: advance Address by 16 to 0xd20 and Line by 6 to 87
+  Special opcode 227: advance Address by 16 to 0xd30 and Line by -2 to 85
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -50 to 35
+  Advance PC by 16 to 0xd40
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 52 to 87
+  Advance PC by 256 to 0xe40
+  Copy
+  Advance Line by -6 to 81
+  Advance PC by 464 to 0x1010
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -46 to 35
+  Advance PC by 64 to 0x1050
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 46 to 81
+  Advance PC by 80 to 0x10a0
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -46 to 35
+  Advance PC by 16 to 0x10b0
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 52 to 87
+  Advance PC by 32 to 0x10d0
+  Copy
+  Extended opcode 144: Set context to 24 and function offset to 0x1e
+  Advance Line by -52 to 35
+  Advance PC by 16 to 0x10e0
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 46 to 81
+  Advance PC by 160 to 0x1180
+  Copy
+  Special opcode 235: advance Address by 16 to 0x1190 and Line by 6 to 87
+  Advance Line by 10 to 97
+  Advance PC by 480 to 0x1370
+  Copy
+  Advance Line by 2 to 99
+  Advance PC by 176 to 0x1420
+  Copy
+  Special opcode 227: advance Address by 16 to 0x1430 and Line by -2 to 97
+  Advance Line by 2 to 99
+  Advance PC by 144 to 0x14c0
+  Copy
+  Advance Line by -20 to 79
+  Advance PC by 16 to 0x14d0
+  Copy
+  Advance Line by 18 to 97
+  Advance PC by 16 to 0x14e0
+  Copy
+  Advance Line by -18 to 79
+  Advance PC by 32 to 0x1500
+  Copy
+  Advance Line by 18 to 97
+  Advance PC by 16 to 0x1510
+  Copy
+  Advance Line by 2 to 99
+  Advance PC by 32 to 0x1530
+  Copy
+  Special opcode 227: advance Address by 16 to 0x1540 and Line by -2 to 97
+  Advance Line by 2 to 99
+  Advance PC by 112 to 0x15b0
+  Copy
+  Special opcode 227: advance Address by 16 to 0x15c0 and Line by -2 to 97
+  Special opcode 231: advance Address by 16 to 0x15d0 and Line by 2 to 99
+  Advance Line by 1 to 100
+  Advance PC by 32 to 0x15f0
+  Copy
+  Advance PC by 16 to 0x1600
+  Copy
+  Extended opcode 144: Set context to 71 and function offset to 0xd
+  Advance Line by -55 to 45
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 55 to 100
+  Advance PC by 16 to 0x1610
+  Copy
+  Advance Line by -34 to 66
+  Advance PC by 16 to 0x1620
+  Copy
+  Advance Line by 34 to 100
+  Advance PC by 48 to 0x1650
+  Copy
+  Advance Line by 1 to 101
+  Advance PC by 80 to 0x16a0
+  Copy
+  Special opcode 233: advance Address by 16 to 0x16b0 and Line by 4 to 105
+  Special opcode 225: advance Address by 16 to 0x16c0 and Line by -4 to 101
+  Advance Line by 4 to 105
+  Advance PC by 48 to 0x16f0
+  Copy
+  Advance Line by 2 to 107
+  Advance PC by 288 to 0x1810
+  Copy
+  Advance PC by 240 to 0x1900
+  Extended opcode 1: End of Sequence
+
+
+
+.section .rela.debug_line	RELA
+0x63    bench    R_CUDA_64    0x0
+
+.section .nv_debug_line_sass
+  Offset:                         0
+  Length:                         945
+  DWARF Version:                   2
+  Prologue Length:                16
+  Minimum instruction length:      1
+  Initial value of is_stmt:        1
+  Line base:                       -5
+  Line range:                      14
+  Opcode base:                     10
+
+Opcodes:
+  Opcode 1 has 0 args
+  Opcode 2 has 1 args
+  Opcode 3 has 1 args
+  Opcode 4 has 1 args
+  Opcode 5 has 1 args
+  Opcode 6 has 0 args
+  Opcode 7 has 0 args
+  Opcode 8 has 0 args
+  Opcode 9 has 1 args
+
+The Directory Table:
+
+The File Name Table:
+ Entry   Dir         Time    Size     Name
+
+Line Number Statements:
+  Extended opcode 2: set Address to 0x0
+  Set File Name to entry 0 in the File Name Table
+  Advance Line by 19 to 20
+  Copy
+  Advance Line by 15 to 35
+  Advance PC by 16 to 0x10
+  Copy
+  Special opcode 225: advance Address by 16 to 0x20 and Line by -4 to 31
+  Advance Line by -11 to 20
+  Advance PC by 16 to 0x30
+  Copy
+  Advance Line by 13 to 33
+  Advance PC by 16 to 0x40
+  Copy
+  Special opcode 233: advance Address by 16 to 0x50 and Line by 4 to 37
+  Special opcode 225: advance Address by 16 to 0x60 and Line by -4 to 33
+  Advance Line by 12 to 45
+  Advance PC by 16 to 0x70
+  Copy
+  Special opcode 226: advance Address by 16 to 0x80 and Line by -3 to 42
+  Special opcode 234: advance Address by 16 to 0x90 and Line by 5 to 47
+  Special opcode 230: advance Address by 16 to 0xa0 and Line by 1 to 48
+  Special opcode 233: advance Address by 16 to 0xb0 and Line by 4 to 52
+  Advance Line by 10 to 62
+  Advance PC by 16 to 0xc0
+  Copy
+  Advance Line by -7 to 55
+  Advance PC by 16 to 0xd0
+  Copy
+  Advance Line by 40 to 95
+  Advance PC by 16 to 0xe0
+  Copy
+  Advance Line by -33 to 62
+  Advance PC by 256 to 0x1e0
+  Copy
+  Advance Line by 33 to 95
+  Advance PC by 16 to 0x1f0
+  Copy
+  Advance Line by -35 to 60
+  Advance PC by 16 to 0x200
+  Copy
+  Advance Line by 35 to 95
+  Advance PC by 16 to 0x210
+  Copy
+  Advance Line by 4 to 99
+  Advance PC by 32 to 0x230
+  Copy
+  Special opcode 232: advance Address by 16 to 0x240 and Line by 3 to 102
+  Advance Line by 8 to 110
+  Advance PC by 64 to 0x280
+  Copy
+  Special opcode 225: advance Address by 16 to 0x290 and Line by -4 to 106
+  Advance Line by 39 to 145
+  Advance PC by 16 to 0x2a0
+  Copy
+  Advance Line by -34 to 111
+  Advance PC by 32 to 0x2c0
+  Copy
+  Advance Line by 310 to 421
+  Advance PC by 16 to 0x2d0
+  Copy
+  Advance Line by -276 to 145
+  Advance PC by 16 to 0x2e0
+  Copy
+  Advance Line by 278 to 423
+  Advance PC by 32 to 0x300
+  Copy
+  Advance Line by -311 to 112
+  Advance PC by 16 to 0x310
+  Copy
+  Advance Line by 33 to 145
+  Advance PC by 16 to 0x320
+  Copy
+  Advance Line by 277 to 422
+  Advance PC by 16 to 0x330
+  Copy
+  Advance Line by -277 to 145
+  Advance PC by 16 to 0x340
+  Copy
+  Advance Line by 6 to 151
+  Advance PC by 32 to 0x360
+  Copy
+  Advance Line by 13 to 164
+  Advance PC by 16 to 0x370
+  Copy
+  Advance Line by 13 to 177
+  Advance PC by 16 to 0x380
+  Copy
+  Advance Line by 13 to 190
+  Advance PC by 16 to 0x390
+  Copy
+  Advance Line by 12 to 202
+  Advance PC by 16 to 0x3a0
+  Copy
+  Advance Line by 12 to 214
+  Advance PC by 16 to 0x3b0
+  Copy
+  Advance Line by 12 to 226
+  Advance PC by 16 to 0x3c0
+  Copy
+  Advance Line by 12 to 238
+  Advance PC by 16 to 0x3d0
+  Copy
+  Advance Line by 12 to 250
+  Advance PC by 16 to 0x3e0
+  Copy
+  Advance Line by 12 to 262
+  Advance PC by 16 to 0x3f0
+  Copy
+  Advance Line by 12 to 274
+  Advance PC by 16 to 0x400
+  Copy
+  Advance Line by 12 to 286
+  Advance PC by 16 to 0x410
+  Copy
+  Advance Line by 15 to 301
+  Advance PC by 16 to 0x420
+  Copy
+  Advance Line by 34 to 335
+  Advance PC by 16 to 0x430
+  Copy
+  Advance Line by 30 to 365
+  Advance PC by 16 to 0x440
+  Copy
+  Advance Line by 30 to 395
+  Advance PC by 16 to 0x450
+  Copy
+  Advance Line by -250 to 145
+  Advance PC by 16 to 0x460
+  Copy
+  Advance Line by 168 to 313
+  Advance PC by 96 to 0x4c0
+  Copy
+  Advance Line by 33 to 346
+  Advance PC by 48 to 0x4f0
+  Copy
+  Advance Line by 30 to 376
+  Advance PC by 48 to 0x520
+  Copy
+  Advance Line by 30 to 406
+  Advance PC by 48 to 0x550
+  Copy
+  Advance Line by 17 to 423
+  Advance PC by 48 to 0x580
+  Copy
+  Advance Line by -95 to 328
+  Advance PC by 16 to 0x590
+  Copy
+  Advance Line by 95 to 423
+  Advance PC by 16 to 0x5a0
+  Copy
+  Advance Line by -94 to 329
+  Advance PC by 32 to 0x5c0
+  Copy
+  Special opcode 230: advance Address by 16 to 0x5d0 and Line by 1 to 330
+  Advance Line by -33 to 297
+  Advance PC by 16 to 0x5e0
+  Copy
+  Advance Line by -146 to 151
+  Advance PC by 16 to 0x5f0
+  Copy
+  Special opcode 232: advance Address by 16 to 0x600 and Line by 3 to 154
+  Special opcode 232: advance Address by 16 to 0x610 and Line by 3 to 157
+  Special opcode 232: advance Address by 16 to 0x620 and Line by 3 to 160
+  Advance Line by 261 to 421
+  Advance PC by 16 to 0x630
+  Copy
+  Advance Line by -123 to 298
+  Advance PC by 16 to 0x640
+  Copy
+  Advance Line by -134 to 164
+  Advance PC by 16 to 0x650
+  Copy
+  Special opcode 232: advance Address by 16 to 0x660 and Line by 3 to 167
+  Special opcode 232: advance Address by 16 to 0x670 and Line by 3 to 170
+  Special opcode 232: advance Address by 16 to 0x680 and Line by 3 to 173
+  Special opcode 233: advance Address by 16 to 0x690 and Line by 4 to 177
+  Special opcode 232: advance Address by 16 to 0x6a0 and Line by 3 to 180
+  Special opcode 232: advance Address by 16 to 0x6b0 and Line by 3 to 183
+  Special opcode 232: advance Address by 16 to 0x6c0 and Line by 3 to 186
+  Special opcode 233: advance Address by 16 to 0x6d0 and Line by 4 to 190
+  Special opcode 232: advance Address by 16 to 0x6e0 and Line by 3 to 193
+  Special opcode 232: advance Address by 16 to 0x6f0 and Line by 3 to 196
+  Special opcode 232: advance Address by 16 to 0x700 and Line by 3 to 199
+  Special opcode 232: advance Address by 16 to 0x710 and Line by 3 to 202
+  Special opcode 232: advance Address by 16 to 0x720 and Line by 3 to 205
+  Special opcode 232: advance Address by 16 to 0x730 and Line by 3 to 208
+  Special opcode 232: advance Address by 16 to 0x740 and Line by 3 to 211
+  Special opcode 232: advance Address by 16 to 0x750 and Line by 3 to 214
+  Special opcode 232: advance Address by 16 to 0x760 and Line by 3 to 217
+  Special opcode 232: advance Address by 16 to 0x770 and Line by 3 to 220
+  Special opcode 232: advance Address by 16 to 0x780 and Line by 3 to 223
+  Special opcode 232: advance Address by 16 to 0x790 and Line by 3 to 226
+  Special opcode 232: advance Address by 16 to 0x7a0 and Line by 3 to 229
+  Special opcode 232: advance Address by 16 to 0x7b0 and Line by 3 to 232
+  Special opcode 232: advance Address by 16 to 0x7c0 and Line by 3 to 235
+  Special opcode 232: advance Address by 16 to 0x7d0 and Line by 3 to 238
+  Special opcode 232: advance Address by 16 to 0x7e0 and Line by 3 to 241
+  Special opcode 232: advance Address by 16 to 0x7f0 and Line by 3 to 244
+  Special opcode 232: advance Address by 16 to 0x800 and Line by 3 to 247
+  Special opcode 232: advance Address by 16 to 0x810 and Line by 3 to 250
+  Special opcode 232: advance Address by 16 to 0x820 and Line by 3 to 253
+  Special opcode 232: advance Address by 16 to 0x830 and Line by 3 to 256
+  Special opcode 232: advance Address by 16 to 0x840 and Line by 3 to 259
+  Advance Line by 163 to 422
+  Advance PC by 16 to 0x850
+  Copy
+  Advance Line by -105 to 317
+  Advance PC by 16 to 0x860
+  Copy
+  Advance Line by -55 to 262
+  Advance PC by 16 to 0x870
+  Copy
+  Advance Line by 65 to 327
+  Advance PC by 16 to 0x880
+  Copy
+  Advance Line by -62 to 265
+  Advance PC by 16 to 0x890
+  Copy
+  Special opcode 232: advance Address by 16 to 0x8a0 and Line by 3 to 268
+  Special opcode 232: advance Address by 16 to 0x8b0 and Line by 3 to 271
+  Special opcode 232: advance Address by 16 to 0x8c0 and Line by 3 to 274
+  Special opcode 232: advance Address by 16 to 0x8d0 and Line by 3 to 277
+  Special opcode 232: advance Address by 16 to 0x8e0 and Line by 3 to 280
+  Special opcode 232: advance Address by 16 to 0x8f0 and Line by 3 to 283
+  Special opcode 232: advance Address by 16 to 0x900 and Line by 3 to 286
+  Special opcode 232: advance Address by 16 to 0x910 and Line by 3 to 289
+  Special opcode 232: advance Address by 16 to 0x920 and Line by 3 to 292
+  Special opcode 232: advance Address by 16 to 0x930 and Line by 3 to 295
+  Special opcode 235: advance Address by 16 to 0x940 and Line by 6 to 301
+  Special opcode 232: advance Address by 16 to 0x950 and Line by 3 to 304
+  Special opcode 232: advance Address by 16 to 0x960 and Line by 3 to 307
+  Special opcode 232: advance Address by 16 to 0x970 and Line by 3 to 310
+  Advance Line by 20 to 330
+  Advance PC by 16 to 0x980
+  Copy
+  Advance Line by 88 to 418
+  Advance PC by 16 to 0x990
+  Copy
+  Special opcode 231: advance Address by 16 to 0x9a0 and Line by 2 to 420
+  Advance Line by -103 to 317
+  Advance PC by 16 to 0x9b0
+  Copy
+  Special opcode 230: advance Address by 16 to 0x9c0 and Line by 1 to 318
+  Advance Line by 17 to 335
+  Advance PC by 16 to 0x9d0
+  Copy
+  Special opcode 232: advance Address by 16 to 0x9e0 and Line by 3 to 338
+  Special opcode 232: advance Address by 16 to 0x9f0 and Line by 3 to 341
+  Special opcode 232: advance Address by 16 to 0xa00 and Line by 3 to 344
+  Advance Line by 21 to 365
+  Advance PC by 16 to 0xa10
+  Copy
+  Special opcode 232: advance Address by 16 to 0xa20 and Line by 3 to 368
+  Special opcode 232: advance Address by 16 to 0xa30 and Line by 3 to 371
+  Special opcode 232: advance Address by 16 to 0xa40 and Line by 3 to 374
+  Advance Line by 21 to 395
+  Advance PC by 16 to 0xa50
+  Copy
+  Special opcode 232: advance Address by 16 to 0xa60 and Line by 3 to 398
+  Special opcode 232: advance Address by 16 to 0xa70 and Line by 3 to 401
+  Special opcode 232: advance Address by 16 to 0xa80 and Line by 3 to 404
+  Advance Line by -85 to 319
+  Advance PC by 16 to 0xa90
+  Copy
+  Special opcode 230: advance Address by 16 to 0xaa0 and Line by 1 to 320
+  Advance Line by 28 to 348
+  Advance PC by 16 to 0xab0
+  Copy
+  Special opcode 230: advance Address by 16 to 0xac0 and Line by 1 to 349
+  Special opcode 230: advance Address by 16 to 0xad0 and Line by 1 to 350
+  Special opcode 230: advance Address by 16 to 0xae0 and Line by 1 to 351
+  Advance Line by 27 to 378
+  Advance PC by 16 to 0xaf0
+  Copy
+  Special opcode 230: advance Address by 16 to 0xb00 and Line by 1 to 379
+  Special opcode 230: advance Address by 16 to 0xb10 and Line by 1 to 380
+  Special opcode 230: advance Address by 16 to 0xb20 and Line by 1 to 381
+  Advance Line by 27 to 408
+  Advance PC by 16 to 0xb30
+  Copy
+  Special opcode 230: advance Address by 16 to 0xb40 and Line by 1 to 409
+  Special opcode 230: advance Address by 16 to 0xb50 and Line by 1 to 410
+  Special opcode 230: advance Address by 16 to 0xb60 and Line by 1 to 411
+  Advance Line by -87 to 324
+  Advance PC by 16 to 0xb70
+  Copy
+  Advance Line by 31 to 355
+  Advance PC by 64 to 0xbb0
+  Copy
+  Advance Line by 30 to 385
+  Advance PC by 64 to 0xbf0
+  Copy
+  Advance Line by 30 to 415
+  Advance PC by 64 to 0xc30
+  Copy
+  Advance Line by 15 to 430
+  Advance PC by 64 to 0xc70
+  Copy
+  Advance Line by 1 to 431
+  Advance PC by 32 to 0xc90
+  Copy
+  Advance Line by 4 to 435
+  Advance PC by 32 to 0xcb0
+  Copy
+  Advance Line by 9 to 444
+  Advance PC by 16 to 0xcc0
+  Copy
+  Advance Line by -6 to 438
+  Advance PC by 16 to 0xcd0
+  Copy
+  Advance Line by 116 to 554
+  Advance PC by 16 to 0xce0
+  Copy
+  Advance Line by -109 to 445
+  Advance PC by 16 to 0xcf0
+  Copy
+  Advance Line by -6 to 439
+  Advance PC by 16 to 0xd00
+  Copy
+  Advance Line by 116 to 555
+  Advance PC by 16 to 0xd10
+  Copy
+  Advance Line by -91 to 464
+  Advance PC by 16 to 0xd20
+  Copy
+  Advance Line by -24 to 440
+  Advance PC by 16 to 0xd30
+  Copy
+  Advance Line by 10 to 450
+  Advance PC by 16 to 0xd40
+  Copy
+  Special opcode 232: advance Address by 16 to 0xd50 and Line by 3 to 453
+  Special opcode 232: advance Address by 16 to 0xd60 and Line by 3 to 456
+  Special opcode 232: advance Address by 16 to 0xd70 and Line by 3 to 459
+  Advance Line by 17 to 476
+  Advance PC by 16 to 0xd80
+  Copy
+  Special opcode 232: advance Address by 16 to 0xd90 and Line by 3 to 479
+  Special opcode 232: advance Address by 16 to 0xda0 and Line by 3 to 482
+  Special opcode 232: advance Address by 16 to 0xdb0 and Line by 3 to 485
+  Advance Line by 17 to 502
+  Advance PC by 16 to 0xdc0
+  Copy
+  Special opcode 232: advance Address by 16 to 0xdd0 and Line by 3 to 505
+  Special opcode 232: advance Address by 16 to 0xde0 and Line by 3 to 508
+  Special opcode 232: advance Address by 16 to 0xdf0 and Line by 3 to 511
+  Advance Line by 17 to 528
+  Advance PC by 16 to 0xe00
+  Copy
+  Special opcode 232: advance Address by 16 to 0xe10 and Line by 3 to 531
+  Special opcode 232: advance Address by 16 to 0xe20 and Line by 3 to 534
+  Special opcode 232: advance Address by 16 to 0xe30 and Line by 3 to 537
+  Advance Line by -73 to 464
+  Advance PC by 16 to 0xe40
+  Copy
+  Special opcode 230: advance Address by 16 to 0xe50 and Line by 1 to 465
+  Special opcode 230: advance Address by 16 to 0xe60 and Line by 1 to 466
+  Special opcode 230: advance Address by 16 to 0xe70 and Line by 1 to 467
+  Advance Line by 23 to 490
+  Advance PC by 16 to 0xe80
+  Copy
+  Special opcode 230: advance Address by 16 to 0xe90 and Line by 1 to 491
+  Special opcode 230: advance Address by 16 to 0xea0 and Line by 1 to 492
+  Special opcode 230: advance Address by 16 to 0xeb0 and Line by 1 to 493
+  Advance Line by 23 to 516
+  Advance PC by 16 to 0xec0
+  Copy
+  Special opcode 230: advance Address by 16 to 0xed0 and Line by 1 to 517
+  Special opcode 230: advance Address by 16 to 0xee0 and Line by 1 to 518
+  Special opcode 230: advance Address by 16 to 0xef0 and Line by 1 to 519
+  Advance Line by 23 to 542
+  Advance PC by 16 to 0xf00
+  Copy
+  Special opcode 230: advance Address by 16 to 0xf10 and Line by 1 to 543
+  Special opcode 230: advance Address by 16 to 0xf20 and Line by 1 to 544
+  Special opcode 230: advance Address by 16 to 0xf30 and Line by 1 to 545
+  Advance Line by -74 to 471
+  Advance PC by 16 to 0xf40
+  Copy
+  Advance Line by 26 to 497
+  Advance PC by 64 to 0xf80
+  Copy
+  Advance Line by 26 to 523
+  Advance PC by 64 to 0xfc0
+  Copy
+  Advance Line by 26 to 549
+  Advance PC by 64 to 0x1000
+  Copy
+  Special opcode 236: advance Address by 16 to 0x1010 and Line by 7 to 556
+  Special opcode 225: advance Address by 16 to 0x1020 and Line by -4 to 552
+  Advance Line by -108 to 444
+  Advance PC by 16 to 0x1030
+  Copy
+  Advance Line by 110 to 554
+  Advance PC by 16 to 0x1040
+  Copy
+  Advance Line by -104 to 450
+  Advance PC by 16 to 0x1050
+  Copy
+  Special opcode 232: advance Address by 16 to 0x1060 and Line by 3 to 453
+  Advance Line by -8 to 445
+  Advance PC by 16 to 0x1070
+  Copy
+  Advance Line by 11 to 456
+  Advance PC by 16 to 0x1080
+  Copy
+  Special opcode 232: advance Address by 16 to 0x1090 and Line by 3 to 459
+  Advance Line by 96 to 555
+  Advance PC by 16 to 0x10a0
+  Copy
+  Advance Line by -79 to 476
+  Advance PC by 16 to 0x10b0
+  Copy
+  Special opcode 232: advance Address by 16 to 0x10c0 and Line by 3 to 479
+  Advance Line by -15 to 464
+  Advance PC by 16 to 0x10d0
+  Copy
+  Advance Line by 18 to 482
+  Advance PC by 16 to 0x10e0
+  Copy
+  Special opcode 232: advance Address by 16 to 0x10f0 and Line by 3 to 485
+  Advance Line by 17 to 502
+  Advance PC by 16 to 0x1100
+  Copy
+  Special opcode 232: advance Address by 16 to 0x1110 and Line by 3 to 505
+  Special opcode 232: advance Address by 16 to 0x1120 and Line by 3 to 508
+  Special opcode 232: advance Address by 16 to 0x1130 and Line by 3 to 511
+  Advance Line by 17 to 528
+  Advance PC by 16 to 0x1140
+  Copy
+  Special opcode 232: advance Address by 16 to 0x1150 and Line by 3 to 531
+  Special opcode 232: advance Address by 16 to 0x1160 and Line by 3 to 534
+  Special opcode 232: advance Address by 16 to 0x1170 and Line by 3 to 537
+  Advance Line by 15 to 552
+  Advance PC by 16 to 0x1180
+  Copy
+  Advance Line by -88 to 464
+  Advance PC by 16 to 0x1190
+  Copy
+  Special opcode 230: advance Address by 16 to 0x11a0 and Line by 1 to 465
+  Special opcode 230: advance Address by 16 to 0x11b0 and Line by 1 to 466
+  Special opcode 230: advance Address by 16 to 0x11c0 and Line by 1 to 467
+  Advance Line by 23 to 490
+  Advance PC by 16 to 0x11d0
+  Copy
+  Special opcode 230: advance Address by 16 to 0x11e0 and Line by 1 to 491
+  Special opcode 230: advance Address by 16 to 0x11f0 and Line by 1 to 492
+  Special opcode 230: advance Address by 16 to 0x1200 and Line by 1 to 493
+  Advance Line by 23 to 516
+  Advance PC by 16 to 0x1210
+  Copy
+  Special opcode 230: advance Address by 16 to 0x1220 and Line by 1 to 517
+  Special opcode 230: advance Address by 16 to 0x1230 and Line by 1 to 518
+  Special opcode 230: advance Address by 16 to 0x1240 and Line by 1 to 519
+  Advance Line by 23 to 542
+  Advance PC by 16 to 0x1250
+  Copy
+  Special opcode 230: advance Address by 16 to 0x1260 and Line by 1 to 543
+  Special opcode 230: advance Address by 16 to 0x1270 and Line by 1 to 544
+  Special opcode 230: advance Address by 16 to 0x1280 and Line by 1 to 545
+  Advance Line by -74 to 471
+  Advance PC by 16 to 0x1290
+  Copy
+  Advance Line by 26 to 497
+  Advance PC by 64 to 0x12d0
+  Copy
+  Advance Line by 26 to 523
+  Advance PC by 64 to 0x1310
+  Copy
+  Advance Line by 26 to 549
+  Advance PC by 64 to 0x1350
+  Copy
+  Advance Line by 13 to 562
+  Advance PC by 32 to 0x1370
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1380 and Line by 2 to 564
+  Special opcode 231: advance Address by 16 to 0x1390 and Line by 2 to 566
+  Special opcode 231: advance Address by 16 to 0x13a0 and Line by 2 to 568
+  Special opcode 224: advance Address by 16 to 0x13b0 and Line by -5 to 563
+  Special opcode 236: advance Address by 16 to 0x13c0 and Line by 7 to 570
+  Special opcode 231: advance Address by 16 to 0x13d0 and Line by 2 to 572
+  Special opcode 231: advance Address by 16 to 0x13e0 and Line by 2 to 574
+  Advance Line by -9 to 565
+  Advance PC by 16 to 0x13f0
+  Copy
+  Advance Line by 11 to 576
+  Advance PC by 16 to 0x1400
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1410 and Line by 2 to 578
+  Advance Line by 18 to 596
+  Advance PC by 16 to 0x1420
+  Copy
+  Advance Line by -29 to 567
+  Advance PC by 16 to 0x1430
+  Copy
+  Advance Line by 13 to 580
+  Advance PC by 16 to 0x1440
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1450 and Line by 2 to 582
+  Special opcode 231: advance Address by 16 to 0x1460 and Line by 2 to 584
+  Advance Line by -15 to 569
+  Advance PC by 16 to 0x1470
+  Copy
+  Advance Line by 17 to 586
+  Advance PC by 16 to 0x1480
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1490 and Line by 2 to 588
+  Special opcode 231: advance Address by 16 to 0x14a0 and Line by 2 to 590
+  Advance Line by -19 to 571
+  Advance PC by 16 to 0x14b0
+  Copy
+  Advance Line by 25 to 596
+  Advance PC by 16 to 0x14c0
+  Copy
+  Advance Line by -36 to 560
+  Advance PC by 16 to 0x14d0
+  Copy
+  Advance Line by 32 to 592
+  Advance PC by 16 to 0x14e0
+  Copy
+  Advance Line by -19 to 573
+  Advance PC by 16 to 0x14f0
+  Copy
+  Advance Line by -13 to 560
+  Advance PC by 16 to 0x1500
+  Copy
+  Advance Line by 15 to 575
+  Advance PC by 16 to 0x1510
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1520 and Line by 2 to 577
+  Advance Line by 19 to 596
+  Advance PC by 16 to 0x1530
+  Copy
+  Advance Line by -17 to 579
+  Advance PC by 16 to 0x1540
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1550 and Line by 2 to 581
+  Special opcode 231: advance Address by 16 to 0x1560 and Line by 2 to 583
+  Special opcode 231: advance Address by 16 to 0x1570 and Line by 2 to 585
+  Special opcode 231: advance Address by 16 to 0x1580 and Line by 2 to 587
+  Special opcode 231: advance Address by 16 to 0x1590 and Line by 2 to 589
+  Special opcode 231: advance Address by 16 to 0x15a0 and Line by 2 to 591
+  Special opcode 235: advance Address by 16 to 0x15b0 and Line by 6 to 597
+  Special opcode 225: advance Address by 16 to 0x15c0 and Line by -4 to 593
+  Special opcode 234: advance Address by 16 to 0x15d0 and Line by 5 to 598
+  Special opcode 230: advance Address by 16 to 0x15e0 and Line by 1 to 599
+  Special opcode 231: advance Address by 16 to 0x15f0 and Line by 2 to 601
+  Special opcode 233: advance Address by 16 to 0x1600 and Line by 4 to 605
+  Special opcode 232: advance Address by 16 to 0x1610 and Line by 3 to 608
+  Special opcode 231: advance Address by 16 to 0x1620 and Line by 2 to 610
+  Special opcode 231: advance Address by 16 to 0x1630 and Line by 2 to 612
+  Advance Line by 6 to 618
+  Advance PC by 32 to 0x1650
+  Copy
+  Special opcode 226: advance Address by 16 to 0x1660 and Line by -3 to 615
+  Special opcode 230: advance Address by 16 to 0x1670 and Line by 1 to 616
+  Special opcode 231: advance Address by 16 to 0x1680 and Line by 2 to 618
+  Advance Line by 3 to 621
+  Advance PC by 32 to 0x16a0
+  Copy
+  Special opcode 236: advance Address by 16 to 0x16b0 and Line by 7 to 628
+  Advance Line by -6 to 622
+  Advance PC by 16 to 0x16c0
+  Copy
+  Special opcode 231: advance Address by 16 to 0x16d0 and Line by 2 to 624
+  Special opcode 230: advance Address by 16 to 0x16e0 and Line by 1 to 625
+  Special opcode 232: advance Address by 16 to 0x16f0 and Line by 3 to 628
+  Advance Line by 1 to 629
+  Advance PC by 32 to 0x1710
+  Copy
+  Special opcode 230: advance Address by 16 to 0x1720 and Line by 1 to 630
+  Special opcode 230: advance Address by 16 to 0x1730 and Line by 1 to 631
+  Special opcode 230: advance Address by 16 to 0x1740 and Line by 1 to 632
+  Special opcode 230: advance Address by 16 to 0x1750 and Line by 1 to 633
+  Special opcode 230: advance Address by 16 to 0x1760 and Line by 1 to 634
+  Special opcode 230: advance Address by 16 to 0x1770 and Line by 1 to 635
+  Special opcode 230: advance Address by 16 to 0x1780 and Line by 1 to 636
+  Special opcode 230: advance Address by 16 to 0x1790 and Line by 1 to 637
+  Special opcode 230: advance Address by 16 to 0x17a0 and Line by 1 to 638
+  Special opcode 230: advance Address by 16 to 0x17b0 and Line by 1 to 639
+  Special opcode 230: advance Address by 16 to 0x17c0 and Line by 1 to 640
+  Special opcode 230: advance Address by 16 to 0x17d0 and Line by 1 to 641
+  Special opcode 230: advance Address by 16 to 0x17e0 and Line by 1 to 642
+  Special opcode 230: advance Address by 16 to 0x17f0 and Line by 1 to 643
+  Special opcode 230: advance Address by 16 to 0x1800 and Line by 1 to 644
+  Special opcode 231: advance Address by 16 to 0x1810 and Line by 2 to 646
+  Advance PC by 240 to 0x1900
+  Extended opcode 1: End of Sequence
+
+
+
+.section .rela.nv_debug_line_sass	RELA
+0x1d    bench    R_CUDA_64    0x0
+
+.section .nv_debug_ptx_txt
+
+
+
+
+
+
+
+
+.version 8.7
+.target sm_120
+.address_size 64
+
+
+
+
+.visible .entry bench(
+.param .u64 bench_param_0,
+.param .u32 bench_param_1
+)
+{
+.reg .pred 	%p<16>;
+.reg .b32 	%r<70>;
+.reg .f32 	%f<824>;
+.reg .b64 	%rd<18>;
+
+
+.shared .align 4 .b8 _ZZ5benchE10completion[512];
+ld.param.u64 	%rd3, [bench_param_0];
+cvta.to.global.u64 	%rd1, %rd3;
+
+mov.u32 	%r18, %nctaid.x;
+mul.wide.u32 	%rd4, %r18, 8192;
+add.s64 	%rd2, %rd1, %rd4;
+
+mov.u32 	%r1, %tid.x;
+
+setp.ne.s32 	%p1, %r1, 0;
+@%p1 bra 	$L__BB0_2;
+
+
+
+mov.u32 %r19, %smid;
+
+
+mov.u32 	%r20, %ctaid.x;
+mul.wide.u32 	%rd6, %r20, 24;
+add.s64 	%rd7, %rd2, %rd6;
+st.global.u32 	[%rd7+16], %r19;
+
+
+
+mov.u64 %rd5, %clock64;
+
+
+st.global.u64 	[%rd7], %rd5;
+$L__BB0_2:
+
+ld.param.u32 	%r59, [bench_param_1];
+
+bar.sync 	0;
+
+setp.lt.s32 	%p2, %r59, 1;
+mov.f32 	%f632, 0f00000000;
+mov.f32 	%f633, %f632;
+mov.f32 	%f634, %f632;
+mov.f32 	%f635, %f632;
+mov.f32 	%f636, %f632;
+mov.f32 	%f637, %f632;
+mov.f32 	%f638, %f632;
+mov.f32 	%f639, %f632;
+mov.f32 	%f640, %f632;
+mov.f32 	%f641, %f632;
+mov.f32 	%f642, %f632;
+mov.f32 	%f643, %f632;
+mov.f32 	%f804, %f632;
+mov.f32 	%f805, %f632;
+mov.f32 	%f806, %f632;
+mov.f32 	%f807, %f632;
+mov.f32 	%f808, %f632;
+mov.f32 	%f809, %f632;
+mov.f32 	%f810, %f632;
+mov.f32 	%f811, %f632;
+mov.f32 	%f812, %f632;
+mov.f32 	%f813, %f632;
+mov.f32 	%f814, %f632;
+mov.f32 	%f815, %f632;
+mov.f32 	%f816, %f632;
+mov.f32 	%f817, %f632;
+mov.f32 	%f818, %f632;
+mov.f32 	%f819, %f632;
+mov.f32 	%f660, %f632;
+mov.f32 	%f661, %f632;
+mov.f32 	%f662, %f632;
+mov.f32 	%f663, %f632;
+@%p2 bra 	$L__BB0_25;
+
+ld.param.u32 	%r60, [bench_param_1];
+
+setp.lt.u32 	%p3, %r60, 4;
+mov.b32 	%r66, 0;
+mov.f32 	%f632, 0f00000000;
+@%p3 bra 	$L__BB0_14;
+
+ld.param.u32 	%r61, [bench_param_1];
+
+and.b32  	%r23, %r61, 2147483644;
+neg.s32 	%r64, %r23;
+mov.f32 	%f632, 0f00000000;
+mov.b32 	%r65, 0;
+shl.b32 	%r24, %r1, 23;
+and.b32  	%r25, %r24, 8388608;
+add.s32 	%r26, %r25, 1015021568;
+mov.b32 	%f494, %r26;
+mov.f32 	%f633, %f632;
+mov.f32 	%f634, %f632;
+mov.f32 	%f635, %f632;
+mov.f32 	%f636, %f632;
+mov.f32 	%f637, %f632;
+mov.f32 	%f638, %f632;
+mov.f32 	%f639, %f632;
+mov.f32 	%f640, %f632;
+mov.f32 	%f641, %f632;
+mov.f32 	%f642, %f632;
+mov.f32 	%f643, %f632;
+mov.f32 	%f804, %f632;
+mov.f32 	%f805, %f632;
+mov.f32 	%f806, %f632;
+mov.f32 	%f807, %f632;
+mov.f32 	%f808, %f632;
+mov.f32 	%f809, %f632;
+mov.f32 	%f810, %f632;
+mov.f32 	%f811, %f632;
+mov.f32 	%f812, %f632;
+mov.f32 	%f813, %f632;
+mov.f32 	%f814, %f632;
+mov.f32 	%f815, %f632;
+mov.f32 	%f816, %f632;
+mov.f32 	%f817, %f632;
+mov.f32 	%f818, %f632;
+mov.f32 	%f819, %f632;
+mov.f32 	%f660, %f632;
+mov.f32 	%f661, %f632;
+mov.f32 	%f662, %f632;
+mov.f32 	%f663, %f632;
+mov.u32 	%r66, %r65;
+$L__BB0_5:
+
+
+mov.f32 	%f493, 0f3C800000;
+
+fma.rn.f32 %f643,%f493,%f494,%f643;
+
+
+fma.rn.f32 %f642,%f493,%f494,%f642;
+
+
+fma.rn.f32 %f641,%f493,%f494,%f641;
+
+
+fma.rn.f32 %f640,%f493,%f494,%f640;
+
+mov.f32 	%f445, 0f3D000000;
+
+fma.rn.f32 %f639,%f445,%f494,%f639;
+
+
+fma.rn.f32 %f638,%f445,%f494,%f638;
+
+
+fma.rn.f32 %f637,%f445,%f494,%f637;
+
+
+fma.rn.f32 %f636,%f445,%f494,%f636;
+
+mov.f32 	%f461, 0f3D800000;
+
+fma.rn.f32 %f635,%f461,%f494,%f635;
+
+
+fma.rn.f32 %f634,%f461,%f494,%f634;
+
+
+fma.rn.f32 %f633,%f461,%f494,%f633;
+
+
+fma.rn.f32 %f632,%f461,%f494,%f632;
+
+mov.f32 	%f477, 0f3E000000;
+
+fma.rn.f32 %f660,%f477,%f494,%f660;
+
+
+fma.rn.f32 %f661,%f477,%f494,%f661;
+
+
+fma.rn.f32 %f662,%f477,%f494,%f662;
+
+
+fma.rn.f32 %f663,%f477,%f494,%f663;
+
+
+fma.rn.f32 %f643,%f493,%f494,%f643;
+
+
+fma.rn.f32 %f642,%f493,%f494,%f642;
+
+
+fma.rn.f32 %f641,%f493,%f494,%f641;
+
+
+fma.rn.f32 %f640,%f493,%f494,%f640;
+
+
+fma.rn.f32 %f639,%f445,%f494,%f639;
+
+
+fma.rn.f32 %f638,%f445,%f494,%f638;
+
+
+fma.rn.f32 %f637,%f445,%f494,%f637;
+
+
+fma.rn.f32 %f636,%f445,%f494,%f636;
+
+
+fma.rn.f32 %f635,%f461,%f494,%f635;
+
+
+fma.rn.f32 %f634,%f461,%f494,%f634;
+
+
+fma.rn.f32 %f633,%f461,%f494,%f633;
+
+
+fma.rn.f32 %f632,%f461,%f494,%f632;
+
+
+fma.rn.f32 %f660,%f477,%f494,%f660;
+
+
+fma.rn.f32 %f661,%f477,%f494,%f661;
+
+
+fma.rn.f32 %f662,%f477,%f494,%f662;
+
+
+fma.rn.f32 %f663,%f477,%f494,%f663;
+
+
+fma.rn.f32 %f643,%f493,%f494,%f643;
+
+
+fma.rn.f32 %f642,%f493,%f494,%f642;
+
+
+fma.rn.f32 %f641,%f493,%f494,%f641;
+
+
+fma.rn.f32 %f640,%f493,%f494,%f640;
+
+
+fma.rn.f32 %f639,%f445,%f494,%f639;
+
+
+fma.rn.f32 %f638,%f445,%f494,%f638;
+
+
+fma.rn.f32 %f637,%f445,%f494,%f637;
+
+
+fma.rn.f32 %f636,%f445,%f494,%f636;
+
+
+fma.rn.f32 %f635,%f461,%f494,%f635;
+
+
+fma.rn.f32 %f634,%f461,%f494,%f634;
+
+
+fma.rn.f32 %f633,%f461,%f494,%f633;
+
+
+fma.rn.f32 %f632,%f461,%f494,%f632;
+
+
+fma.rn.f32 %f660,%f477,%f494,%f660;
+
+
+fma.rn.f32 %f661,%f477,%f494,%f661;
+
+
+fma.rn.f32 %f662,%f477,%f494,%f662;
+
+
+fma.rn.f32 %f663,%f477,%f494,%f663;
+
+add.s32 	%r27, %r65, 252;
+and.b32  	%r6, %r27, 252;
+setp.eq.s32 	%p4, %r6, 0;
+
+fma.rn.f32 %f643,%f493,%f494,%f643;
+
+
+fma.rn.f32 %f642,%f493,%f494,%f642;
+
+
+fma.rn.f32 %f641,%f493,%f494,%f641;
+
+
+fma.rn.f32 %f640,%f493,%f494,%f640;
+
+
+@%p4 bra 	$L__BB0_6;
+bra.uni 	$L__BB0_7;
+$L__BB0_6:
+
+add.f32 	%f819, %f643, %f819;
+add.f32 	%f818, %f642, %f818;
+add.f32 	%f817, %f641, %f817;
+add.f32 	%f816, %f640, %f816;
+mov.f32 	%f640, 0f00000000;
+mov.f32 	%f641, %f640;
+mov.f32 	%f642, %f640;
+mov.f32 	%f643, %f640;
+$L__BB0_7:
+
+setp.ne.s32 	%p5, %r6, 0;
+shl.b32 	%r28, %r1, 23;
+and.b32  	%r29, %r28, 8388608;
+add.s32 	%r30, %r29, 1015021568;
+mov.b32 	%f511, %r30;
+
+mov.f32 	%f510, 0f3D000000;
+
+fma.rn.f32 %f639,%f510,%f511,%f639;
+
+
+fma.rn.f32 %f638,%f510,%f511,%f638;
+
+
+fma.rn.f32 %f637,%f510,%f511,%f637;
+
+
+fma.rn.f32 %f636,%f510,%f511,%f636;
+
+@%p5 bra 	$L__BB0_9;
+
+add.f32 	%f815, %f639, %f815;
+add.f32 	%f814, %f638, %f814;
+add.f32 	%f813, %f637, %f813;
+add.f32 	%f812, %f636, %f812;
+mov.f32 	%f636, 0f00000000;
+mov.f32 	%f637, %f636;
+mov.f32 	%f638, %f636;
+mov.f32 	%f639, %f636;
+$L__BB0_9:
+
+shl.b32 	%r31, %r1, 23;
+and.b32  	%r32, %r31, 8388608;
+add.s32 	%r33, %r32, 1015021568;
+mov.b32 	%f528, %r33;
+
+mov.f32 	%f527, 0f3D800000;
+
+fma.rn.f32 %f635,%f527,%f528,%f635;
+
+
+fma.rn.f32 %f634,%f527,%f528,%f634;
+
+
+fma.rn.f32 %f633,%f527,%f528,%f633;
+
+
+fma.rn.f32 %f632,%f527,%f528,%f632;
+
+@%p5 bra 	$L__BB0_11;
+
+add.f32 	%f811, %f635, %f811;
+add.f32 	%f810, %f634, %f810;
+add.f32 	%f809, %f633, %f809;
+add.f32 	%f808, %f632, %f808;
+mov.f32 	%f632, 0f00000000;
+mov.f32 	%f633, %f632;
+mov.f32 	%f634, %f632;
+mov.f32 	%f635, %f632;
+$L__BB0_11:
+
+shl.b32 	%r34, %r1, 23;
+and.b32  	%r35, %r34, 8388608;
+add.s32 	%r36, %r35, 1015021568;
+mov.b32 	%f545, %r36;
+
+mov.f32 	%f544, 0f3E000000;
+
+fma.rn.f32 %f660,%f544,%f545,%f660;
+
+
+fma.rn.f32 %f661,%f544,%f545,%f661;
+
+
+fma.rn.f32 %f662,%f544,%f545,%f662;
+
+
+fma.rn.f32 %f663,%f544,%f545,%f663;
+
+@%p5 bra 	$L__BB0_13;
+
+add.f32 	%f807, %f660, %f807;
+add.f32 	%f806, %f661, %f806;
+add.f32 	%f805, %f662, %f805;
+add.f32 	%f804, %f663, %f804;
+mov.f32 	%f660, 0f00000000;
+mov.f32 	%f661, %f660;
+mov.f32 	%f662, %f660;
+mov.f32 	%f663, %f660;
+$L__BB0_13:
+
+add.s32 	%r66, %r66, 4;
+
+add.s32 	%r65, %r65, -4;
+add.s32 	%r64, %r64, 4;
+setp.eq.s32 	%p8, %r64, 0;
+@%p8 bra 	$L__BB0_14;
+bra.uni 	$L__BB0_5;
+$L__BB0_14:
+
+ld.param.u32 	%r62, [bench_param_1];
+
+and.b32  	%r37, %r62, 3;
+setp.eq.s32 	%p9, %r37, 0;
+@%p9 bra 	$L__BB0_25;
+
+ld.param.u32 	%r63, [bench_param_1];
+
+and.b32  	%r38, %r63, 3;
+
+neg.s32 	%r68, %r38;
+shl.b32 	%r39, %r1, 23;
+and.b32  	%r40, %r39, 8388608;
+add.s32 	%r41, %r40, 1015021568;
+$L__BB0_16:
+.pragma "nounroll";
+
+and.b32  	%r11, %r66, 255;
+setp.ne.s32 	%p10, %r11, 255;
+mov.b32 	%f562, %r41;
+
+mov.f32 	%f561, 0f3C800000;
+
+fma.rn.f32 %f643,%f561,%f562,%f643;
+
+
+fma.rn.f32 %f642,%f561,%f562,%f642;
+
+
+fma.rn.f32 %f641,%f561,%f562,%f641;
+
+
+fma.rn.f32 %f640,%f561,%f562,%f640;
+
+
+@%p10 bra 	$L__BB0_18;
+
+add.f32 	%f819, %f643, %f819;
+add.f32 	%f818, %f642, %f818;
+add.f32 	%f817, %f641, %f817;
+add.f32 	%f816, %f640, %f816;
+mov.f32 	%f640, 0f00000000;
+mov.f32 	%f641, %f640;
+mov.f32 	%f642, %f640;
+mov.f32 	%f643, %f640;
+$L__BB0_18:
+
+mov.f32 	%f578, 0f3D000000;
+
+fma.rn.f32 %f639,%f578,%f562,%f639;
+
+
+fma.rn.f32 %f638,%f578,%f562,%f638;
+
+
+fma.rn.f32 %f637,%f578,%f562,%f637;
+
+
+fma.rn.f32 %f636,%f578,%f562,%f636;
+
+
+@%p10 bra 	$L__BB0_20;
+
+add.f32 	%f815, %f639, %f815;
+add.f32 	%f814, %f638, %f814;
+add.f32 	%f813, %f637, %f813;
+add.f32 	%f812, %f636, %f812;
+mov.f32 	%f636, 0f00000000;
+mov.f32 	%f637, %f636;
+mov.f32 	%f638, %f636;
+mov.f32 	%f639, %f636;
+$L__BB0_20:
+
+mov.f32 	%f595, 0f3D800000;
+
+fma.rn.f32 %f635,%f595,%f562,%f635;
+
+
+fma.rn.f32 %f634,%f595,%f562,%f634;
+
+
+fma.rn.f32 %f633,%f595,%f562,%f633;
+
+
+fma.rn.f32 %f632,%f595,%f562,%f632;
+
+
+@%p10 bra 	$L__BB0_22;
+
+add.f32 	%f811, %f635, %f811;
+add.f32 	%f810, %f634, %f810;
+add.f32 	%f809, %f633, %f809;
+add.f32 	%f808, %f632, %f808;
+mov.f32 	%f632, 0f00000000;
+mov.f32 	%f633, %f632;
+mov.f32 	%f634, %f632;
+mov.f32 	%f635, %f632;
+$L__BB0_22:
+
+mov.f32 	%f612, 0f3E000000;
+
+fma.rn.f32 %f660,%f612,%f562,%f660;
+
+
+fma.rn.f32 %f661,%f612,%f562,%f661;
+
+
+fma.rn.f32 %f662,%f612,%f562,%f662;
+
+
+fma.rn.f32 %f663,%f612,%f562,%f663;
+
+
+@%p10 bra 	$L__BB0_24;
+
+add.f32 	%f807, %f660, %f807;
+add.f32 	%f806, %f661, %f806;
+add.f32 	%f805, %f662, %f805;
+add.f32 	%f804, %f663, %f804;
+mov.f32 	%f660, 0f00000000;
+mov.f32 	%f661, %f660;
+mov.f32 	%f662, %f660;
+mov.f32 	%f663, %f660;
+$L__BB0_24:
+
+add.s32 	%r66, %r66, 1;
+
+add.s32 	%r68, %r68, 1;
+setp.eq.s32 	%p14, %r68, 0;
+@%p14 bra 	$L__BB0_25;
+bra.uni 	$L__BB0_16;
+$L__BB0_25:
+
+setp.ne.s32 	%p15, %r1, 0;
+
+add.f32 	%f269, %f819, %f643;
+add.f32 	%f616, %f269, 0f00000000;
+add.f32 	%f270, %f818, %f642;
+add.f32 	%f617, %f616, %f270;
+add.f32 	%f271, %f817, %f641;
+add.f32 	%f618, %f617, %f271;
+add.f32 	%f272, %f816, %f640;
+add.f32 	%f619, %f618, %f272;
+add.f32 	%f273, %f815, %f639;
+add.f32 	%f620, %f619, %f273;
+add.f32 	%f274, %f814, %f638;
+add.f32 	%f621, %f620, %f274;
+add.f32 	%f275, %f813, %f637;
+add.f32 	%f622, %f621, %f275;
+add.f32 	%f276, %f812, %f636;
+add.f32 	%f623, %f622, %f276;
+add.f32 	%f277, %f811, %f635;
+add.f32 	%f624, %f623, %f277;
+add.f32 	%f278, %f810, %f634;
+add.f32 	%f625, %f624, %f278;
+add.f32 	%f279, %f809, %f633;
+add.f32 	%f626, %f625, %f279;
+add.f32 	%f280, %f808, %f632;
+add.f32 	%f627, %f626, %f280;
+add.f32 	%f281, %f807, %f660;
+add.f32 	%f628, %f627, %f281;
+add.f32 	%f282, %f806, %f661;
+add.f32 	%f629, %f628, %f282;
+add.f32 	%f283, %f805, %f662;
+add.f32 	%f630, %f629, %f283;
+add.f32 	%f284, %f804, %f663;
+add.f32 	%f631, %f630, %f284;
+
+shl.b32 	%r51, %r1, 2;
+mov.u32 	%r52, _ZZ5benchE10completion;
+add.s32 	%r53, %r52, %r51;
+st.volatile.shared.f32 	[%r53], %f631;
+bar.sync 	0;
+
+@%p15 bra 	$L__BB0_27;
+
+
+
+mov.u64 %rd8, %clock64;
+
+
+mov.u32 	%r54, %ctaid.x;
+
+mov.u32 	%r55, %nctaid.x;
+mul.wide.u32 	%rd9, %r55, 8192;
+add.s64 	%rd10, %rd1, %rd9;
+
+mul.wide.u32 	%rd11, %r54, 24;
+add.s64 	%rd12, %rd10, %rd11;
+st.global.u64 	[%rd12+8], %rd8;
+mov.b32 	%r56, 1369956365;
+st.global.u32 	[%rd12+20], %r56;
+$L__BB0_27:
+
+mov.u32 	%r57, %ctaid.x;
+shl.b32 	%r58, %r1, 4;
+mul.wide.u32 	%rd13, %r57, 2048;
+cvt.u64.u32 	%rd14, %r58;
+add.s64 	%rd15, %rd13, %rd14;
+
+shl.b64 	%rd16, %rd15, 2;
+add.s64 	%rd17, %rd1, %rd16;
+st.global.f32 	[%rd17], %f269;
+st.global.f32 	[%rd17+4], %f270;
+st.global.f32 	[%rd17+8], %f271;
+st.global.f32 	[%rd17+12], %f272;
+st.global.f32 	[%rd17+16], %f273;
+st.global.f32 	[%rd17+20], %f274;
+st.global.f32 	[%rd17+24], %f275;
+st.global.f32 	[%rd17+28], %f276;
+st.global.f32 	[%rd17+32], %f277;
+st.global.f32 	[%rd17+36], %f278;
+st.global.f32 	[%rd17+40], %f279;
+st.global.f32 	[%rd17+44], %f280;
+st.global.f32 	[%rd17+48], %f281;
+st.global.f32 	[%rd17+52], %f282;
+st.global.f32 	[%rd17+56], %f283;
+st.global.f32 	[%rd17+60], %f284;
+
+ret;
+
+}
+
+.section	.debug_str
+{
+$L__info_string0:
+
+
+
+
+
+
+
+
+
+
+
+
+
+$L__info_string1:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+$L__info_string2:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+.section .debug_frame
+decodeDebugFrame, frameBuf 0xffffffff, total_length 104
+CIE length 36, cie_id -1
+version 3
+augmentation slen 1
+augmentation 
+code_align_factor slen 1
+data_align_factor slen 1
+ Debug Frame Common Information Entry
+  length:                 36
+  CIE_id :                -1
+  version:                3
+  augmentation:           
+  code align factor:      4
+  data align factor:      -4
+  return address register 0xffffffff
+  initial instructions: 19 bytes, ptr = 0x8080810c, frameBuf = 0xffffffff
+  DW_CFA_def_cfa register R1, offset 0
+  DW_CFA_same_value R255
+  DW_CFA_same_value R1
+  DW_CFA_nop
+  DW_CFA_nop
+  DW_CFA_nop
+ Debug Frame Description Entry
+  length:                 44
+  CIE_pointer:            0
+  initial_location:       0x0
+  address_range:          0x1900
+  function:               bench
+  instructions: 20 bytes
+  DW_CFA_advance_loc4 delta 44
+  DW_CFA_def_cfa register R1, offset 0
+  DW_CFA_advance_loc4 delta 1496
+  DW_CFA_nop
+  DW_CFA_nop
+  DW_CFA_nop
+  DW_CFA_nop
+
+.section .rela.debug_frame	RELA
+0x44    bench    R_CUDA_64    0x0

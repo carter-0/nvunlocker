@@ -1,0 +1,78 @@
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.322110s polls=35407 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.322 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+target 0x82381c before 0x88888088 requested 0x73776045
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 1 phys 0x7f4c1fa00 message slot 2
+head-readback 2 tail 1
+after-heads [2, 2, 5, 5]
+reply-header 0413003f10001400e300b95900f7e10119000000000000000000000000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+SET-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 4 phys 0x7f4c21200 message slot 7
+head-readback 5 tail 4
+after-heads [5, 5, 8, 8]
+reply-header 0413003f10001400e700f56aa0e70100190100000800000000f36f0600000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+GET-status 0x0
+target-after 0x73776045
+variable0-status 0700000060593a2b83bedf18006f5e2023510000006f5e20235190502300000000000000000000000000000000000000
+selectors 0x73776045 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 7 phys 0x7f4c22a00 message slot 10
+head-readback 8 tail 7
+after-heads [8, 8, 13, 13]
+reply-header 0413003f10001400eb005dba4096f50119000000040000007011010064000500
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+restore-descriptor-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+target 0x823820 before 0x8 requested 0x5007
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 12 phys 0x7f4c25200 message slot 1
+head-readback 13 tail 12
+after-heads [13, 13, 4, 4]
+reply-header 0413003f10001400f200047ba0d5e70119000000000000000000000000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+SET-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 15 phys 0x7f4c26a00 message slot 6
+head-readback 0 tail 15
+after-heads [0, 0, 7, 7]
+reply-header 0413003f10001400f600c669c0e80100190100000004002000800020008c0020
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+GET-status 0x0
+target-after 0x5007
+variable0-status 070000008035d94183bedf18006f5e2023510000006f5e20235190502300000000000000000000000000000000000000
+selectors 0x73776045 0x5007
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 2 phys 0x7f4c20200 message slot 9
+head-readback 3 tail 2
+after-heads [3, 3, 12, 12]
+reply-header 0413003f10001400fa0019b88098ea0119000000030000007011010064000500
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+restore-descriptor-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{'ss0': '0x73776045', 'ss1': '0x5007', 'mask': '0x80842bcf'}
+VFE variable0 type: 7
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.

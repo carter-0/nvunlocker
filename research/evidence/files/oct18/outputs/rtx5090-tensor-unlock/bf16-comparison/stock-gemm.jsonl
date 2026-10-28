@@ -1,0 +1,23 @@
+{"test":"device","gpu":"NVIDIA GeForce RTX 5090","sms":170,"cublas":120804}
+{"test":"bf16_sentinel","range_test":false,"observed":1025.003906250,"elements":512,"pass":true}
+{"test":"bf16_sentinel","range_test":true,"observed":4112.000000000,"elements":512,"pass":true}
+{"test":"bf16_gemm","method":"cublas_default","n":256,"accum":"fp32","output":"fp32","ms":0.004266,"tflops":7.86629,"algo":-1,"candidates":1,"reference_elements":65536,"max_error":0,"sample_hash":"c7e86ac3f3248383"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":256,"accum":"fp32","output":"fp32","ms":0.004224,"tflops":7.94376,"algo":21,"candidates":6,"reference_elements":65536,"max_error":0,"sample_hash":"c7e86ac3f3248383"}
+{"test":"bf16_gemm","method":"cublas_default","n":256,"accum":"fp32","output":"bf16","ms":0.004326,"tflops":7.75574,"algo":-1,"candidates":1,"reference_elements":65536,"max_error":0,"sample_hash":"e78934b954a5cb9c"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":256,"accum":"fp32","output":"bf16","ms":0.004301,"tflops":7.80190,"algo":21,"candidates":4,"reference_elements":65536,"max_error":0,"sample_hash":"e78934b954a5cb9c"}
+{"test":"bf16_gemm","method":"cublas_default","n":2048,"accum":"fp32","output":"fp32","ms":0.123162,"tflops":139.49047,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"2030e41637145983"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":2048,"accum":"fp32","output":"fp32","ms":0.123306,"tflops":139.32757,"algo":21,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"2030e41637145983"}
+{"test":"bf16_gemm","method":"cublas_default","n":2048,"accum":"fp32","output":"bf16","ms":0.121136,"tflops":141.82299,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"d64105dcea06f830"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":2048,"accum":"fp32","output":"bf16","ms":0.121117,"tflops":141.84547,"algo":21,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"d64105dcea06f830"}
+{"test":"bf16_gemm","method":"cublas_default","n":4096,"accum":"fp32","output":"fp32","ms":0.912339,"tflops":150.64458,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"7aa60b53fc5f4183"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":4096,"accum":"fp32","output":"fp32","ms":0.803398,"tflops":171.07197,"algo":21,"candidates":3,"reference_elements":128,"max_error":0,"sample_hash":"7aa60b53fc5f4183"}
+{"test":"bf16_gemm","method":"cublas_default","n":4096,"accum":"fp32","output":"bf16","ms":0.906646,"tflops":151.59046,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"808ca69ecf47d2c9"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":4096,"accum":"fp32","output":"bf16","ms":0.794602,"tflops":172.96587,"algo":21,"candidates":3,"reference_elements":128,"max_error":0,"sample_hash":"808ca69ecf47d2c9"}
+{"test":"bf16_gemm","method":"cublas_default","n":8192,"accum":"fp32","output":"fp32","ms":5.578859,"tflops":197.08540,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"9eca2058ef5aa983"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":8192,"accum":"fp32","output":"fp32","ms":5.577952,"tflops":197.11744,"algo":21,"candidates":3,"reference_elements":128,"max_error":0,"sample_hash":"9eca2058ef5aa983"}
+{"test":"bf16_gemm","method":"cublas_default","n":8192,"accum":"fp32","output":"bf16","ms":5.557856,"tflops":197.83017,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"9ea76b8d639821fc"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":8192,"accum":"fp32","output":"bf16","ms":5.557386,"tflops":197.84689,"algo":21,"candidates":2,"reference_elements":128,"max_error":0,"sample_hash":"9ea76b8d639821fc"}
+{"test":"bf16_gemm","method":"cublas_default","n":16384,"accum":"fp32","output":"fp32","ms":43.103134,"tflops":204.07085,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"f9c04cf90df16983"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":16384,"accum":"fp32","output":"fp32","ms":43.021427,"tflops":204.45842,"algo":21,"candidates":3,"reference_elements":128,"max_error":0,"sample_hash":"f9c04cf90df16983"}
+{"test":"bf16_gemm","method":"cublas_default","n":16384,"accum":"fp32","output":"bf16","ms":42.842316,"tflops":205.31320,"algo":-1,"candidates":1,"reference_elements":128,"max_error":0,"sample_hash":"b41e3a4c1ce5bd3b"}
+{"test":"bf16_gemm","method":"cublasLt_tuned","n":16384,"accum":"fp32","output":"bf16","ms":42.923389,"tflops":204.92541,"algo":21,"candidates":2,"reference_elements":128,"max_error":0,"sample_hash":"b41e3a4c1ce5bd3b"}

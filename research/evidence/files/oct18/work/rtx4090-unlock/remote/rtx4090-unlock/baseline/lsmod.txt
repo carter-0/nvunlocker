@@ -1,0 +1,75 @@
+Module                  Size  Used by
+tls                   155648  0
+nvidia_uvm           2093056  0
+xt_conntrack           12288  1
+xt_MASQUERADE          16384  1
+bridge                421888  0
+stp                    12288  1 bridge
+llc                    16384  2 bridge,stp
+xt_set                 20480  0
+ip_set                 61440  1 xt_set
+nft_chain_nat          12288  5
+nf_nat                 61440  2 nft_chain_nat,xt_MASQUERADE
+nf_conntrack          196608  3 xt_conntrack,nf_nat,xt_MASQUERADE
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+xt_addrtype            12288  4
+nft_compat             20480  6
+xfrm_user              61440  1
+xfrm_algo              16384  1 xfrm_user
+nf_tables             372736  75 nft_compat,nft_chain_nat
+libcrc32c              12288  3 nf_conntrack,nf_nat,nf_tables
+nfnetlink              20480  4 nft_compat,nf_tables,ip_set
+overlay               212992  0
+isofs                  61440  0
+nvidia_drm            139264  0
+nvidia_modeset       1560576  1 nvidia_drm
+binfmt_misc            24576  1
+intel_rapl_msr         20480  0
+nls_iso8859_1          12288  1
+intel_rapl_common      40960  1 intel_rapl_msr
+nvidia              104640512  2 nvidia_uvm,nvidia_modeset
+snd_hda_codec_hdmi     94208  1
+kvm_amd               208896  0
+ccp                   143360  1 kvm_amd
+snd_hda_intel          61440  0
+kvm                  1413120  1 kvm_amd
+snd_intel_dspcfg       36864  1 snd_hda_intel
+irqbypass              12288  1 kvm
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+crct10dif_pclmul       12288  1
+crc32_pclmul           12288  0
+snd_hda_codec         204800  2 snd_hda_codec_hdmi,snd_hda_intel
+polyval_clmulni        12288  0
+polyval_generic        12288  1 polyval_clmulni
+ghash_clmulni_intel    16384  0
+snd_hda_core          139264  3 snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec
+sha256_ssse3           32768  0
+snd_hwdep              20480  1 snd_hda_codec
+sha1_ssse3             32768  0
+aesni_intel           356352  0
+crypto_simd            16384  1 aesni_intel
+input_leds             12288  0
+snd_pcm               192512  4 snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_core
+psmouse               217088  0
+cryptd                 24576  2 crypto_simd,ghash_clmulni_intel
+snd_timer              49152  1 snd_pcm
+serio_raw              20480  0
+snd                   143360  6 snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_hda_codec,snd_timer,snd_pcm
+video                  77824  1 nvidia_modeset
+floppy                131072  0
+soundcore              16384  1 snd
+wmi                    28672  1 video
+pata_acpi              12288  0
+mac_hid                12288  0
+i2c_piix4              32768  0
+qemu_fw_cfg            24576  0
+dm_multipath           45056  0
+scsi_dh_rdac           16384  0
+scsi_dh_emc            12288  0
+scsi_dh_alua           24576  0
+sch_fq_codel           24576  3
+efi_pstore             12288  0
+ip_tables              32768  0
+x_tables               65536  6 xt_conntrack,nft_compat,xt_addrtype,xt_set,ip_tables,xt_MASQUERADE
+autofs4                57344  2

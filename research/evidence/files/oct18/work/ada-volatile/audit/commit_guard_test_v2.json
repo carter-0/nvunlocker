@@ -1,0 +1,1227 @@
+{
+  "source": "/SOURCE/oct18/work/ada-volatile/restore_unless_committed.sh",
+  "source_sha256": "bb936c4f7ade71fb563b8b2b9a8d3662eb6b4f721da987f6064a81ac3d778158",
+  "pass_count": 17,
+  "limitations": [
+    "flock is an inert fd-inheritance check; this does not test real Linux lock contention",
+    "restore.sh is an inert stub; actual GPU recovery remains covered by separate recorded hardware evidence"
+  ],
+  "results": [
+    {
+      "name": "clean_success",
+      "expected": "commit",
+      "observed": "commit",
+      "returncode": 0,
+      "stdout": "GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-147ee936-c7a6-9291-e31b-a100c9b275e5)\nCOMMIT_PASS: validated session left enabled",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/clean_success/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/clean_success/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/clean_success/committed/mock-invocation.post.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "unmask",
+            "--runtime",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "15",
+            "systemctl",
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/clean_success/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/clean_success/committed/mock-invocation.final.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "-L"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "-L"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "timeout",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/timeout/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "failed_exit",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/failed_exit/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "missing_service_result",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/missing_service_result/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "no_marker",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/no_marker/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stale_owner",
+      "expected": "skip",
+      "observed": "skip",
+      "returncode": 0,
+      "stdout": "COMMIT_SKIP: this invocation never owned the GPU operation",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/stale_owner/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stale_owner_failed_service",
+      "expected": "skip",
+      "observed": "skip",
+      "returncode": 0,
+      "stdout": "COMMIT_SKIP: this invocation never owned the GPU operation",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/stale_owner_failed_service/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "missing_owner",
+      "expected": "skip",
+      "observed": "skip",
+      "returncode": 0,
+      "stdout": "COMMIT_SKIP: this invocation never owned the GPU operation",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/missing_owner/active-invocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "module_startup_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/module_startup_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/module_startup_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/module_startup_failure/committed/mock-invocation.post.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_uvm"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "persistence_startup_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/persistence_startup_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/persistence_startup_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/persistence_startup_failure/committed/mock-invocation.post.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "unmask",
+            "--runtime",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "15",
+            "systemctl",
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "initial_read_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/initial_read_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "initial_verification_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/initial_verification_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/initial_verification_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/initial_verification_failure/committed/mock-invocation.post.json",
+            "both"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "final_read_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_read_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_read_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_read_failure/committed/mock-invocation.post.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "unmask",
+            "--runtime",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "15",
+            "systemctl",
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "final_verification_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_verification_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_verification_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_verification_failure/committed/mock-invocation.post.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "unmask",
+            "--runtime",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "15",
+            "systemctl",
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_verification_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_verification_failure/committed/mock-invocation.final.json",
+            "both"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "final_health_failure",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_health_failure/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_health_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_health_failure/committed/mock-invocation.post.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_modeset"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_uvm"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "modprobe",
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "modprobe",
+          "args": [
+            "nvidia_drm"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "unmask",
+            "--runtime",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "15",
+            "systemctl",
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "systemctl",
+          "args": [
+            "start",
+            "nvidia-persistenced.service"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/root/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py"
+          ]
+        },
+        {
+          "command": "python3",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_health_failure/verify_snapshot.py",
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/final_health_failure/committed/mock-invocation.final.json",
+            "both"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "-L"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "-L"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "driver_mismatch",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/driver_mismatch/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "uuid_mismatch",
+      "expected": "restore",
+      "observed": "restore",
+      "returncode": 0,
+      "stdout": "RESTORE_CALLED",
+      "stderr": "",
+      "calls": [
+        {
+          "command": "flock",
+          "args": [
+            "-w",
+            "180",
+            "8"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/SOURCE/oct18/work/ada-volatile/audit/commit-v2-ojeuuj1c/uuid_mismatch/active-invocation"
+          ]
+        },
+        {
+          "command": "cat",
+          "args": [
+            "/sys/module/nvidia/version"
+          ]
+        },
+        {
+          "command": "timeout",
+          "args": [
+            "-k",
+            "3",
+            "20",
+            "nvidia-smi",
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        },
+        {
+          "command": "nvidia-smi",
+          "args": [
+            "--query-gpu=uuid",
+            "--format=csv,noheader"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+diff --git a/src/nvidia/src/kernel/gpu/fsp/arch/blackwell/kern_fsp_gb100.c b/src/nvidia/src/kernel/gpu/fsp/arch/blackwell/kern_fsp_gb100.c
+index f10b9ea..0c34850 100644
+--- a/src/nvidia/src/kernel/gpu/fsp/arch/blackwell/kern_fsp_gb100.c
++++ b/src/nvidia/src/kernel/gpu/fsp/arch/blackwell/kern_fsp_gb100.c
+@@ -50,9 +50,52 @@
+ #define CMS2_LOG_DWORDS  (CMS2_LOG_END - CMS2_LOG_START + 1)
+ #define CMS2_LOG_BYTES   (CMS2_LOG_DWORDS * sizeof(NvU32))
+ 
++/*
++ * Read-only PRC survey for the explicitly scoped GB202 board.  PRC requests
++ * are synchronous, and an additional delay keeps the survey to at most 1,000
++ * requests/second.  No PRC write operation is defined or sent here.
++ */
++#define PRC_RO_READ_OBJECT                 0x0CU
++#define PRC_RO_VALUE_BYTES                 0x02U
++#define PRC_RO_KNOB_FIRST                  0x00U
++#define PRC_RO_KNOB_LAST                   0xFFU
++#define PRC_RO_KNOWN_PPCIE_KNOB            0x2DU
++#define PRC_RO_INTER_REQUEST_DELAY_US       1000U
++
++#define PRC_RO_TARGET_PCI_DEVICE_ID         0x2B85U
++#define PRC_RO_TARGET_SUBSYSTEM_VENDOR_ID   0x1043U
++#define PRC_RO_TARGET_SUBSYSTEM_DEVICE_ID   0x89E3U
++
++#define PRC_RO_FEAT_OVR_DUMP_FIRST           0x00823800U
++#define PRC_RO_FEAT_OVR_DUMP_LAST            0x00823840U
++#define PRC_RO_FEAT_OVR_DUMP_STRIDE          0x4U
++
++#pragma pack(1)
++typedef struct
++{
++    NvU8  prcObjType;
++    NvU8  numBytes;
++    NvU16 knobId;
++} PRC_RO_OBJECT_READ;
++
++typedef struct
++{
++    NvU8  messageType;
++    NvU32 taskId;
++    NvU32 commandNvdmType;
++    NvU32 errorCode;
++    NvU16 knobValue;
++    NvU16 misc;
++} PRC_RO_OBJECT_RESPONSE;
++#pragma pack()
++
+ static void _kfspPrintCms2Log_GB100(OBJGPU *pGpu, KernelFsp *pKernelFsp, NvU8 *cms2Log);
+ static NvBool _kfspWaitBootCond_GB100(OBJGPU *pGpu, void *pArg);
+ static void _kfspGatherCms2Log_GB100(OBJGPU *pGpu, NvU32  *cms2Log);
++static NV_STATUS _kfspPrcReadKnob_GB100(OBJGPU *pGpu, KernelFsp *pKernelFsp,
++                                       NvU16 knobId, NvU16 *pKnobValue);
++static void _kfspPrcReadOnlyDumpFeatOvr_GB100(OBJGPU *pGpu, NvU32 phase);
++static void _kfspPrcReadOnlySurvey_GB100(OBJGPU *pGpu, KernelFsp *pKernelFsp);
+ 
+ NV_STATUS
+ kfspWaitForSecureBoot_GB100
+@@ -140,6 +183,124 @@ kfspCheckForClockBoostCapability_GB100
+     {
+         NV_PRINTF(LEVEL_ERROR, "FSP doesn't have clock boost capability\n");
+     }
++
++    _kfspPrcReadOnlySurvey_GB100(pGpu, pKernelFsp);
++}
++
++static NV_STATUS
++_kfspPrcReadKnob_GB100
++(
++    OBJGPU    *pGpu,
++    KernelFsp *pKernelFsp,
++    NvU16      knobId,
++    NvU16     *pKnobValue
++)
++{
++    PRC_RO_OBJECT_READ request = {0};
++    PRC_RO_OBJECT_RESPONSE response = {0};
++    NV_STATUS status;
++
++    request.prcObjType = PRC_RO_READ_OBJECT;
++    request.numBytes   = PRC_RO_VALUE_BYTES;
++    request.knobId     = knobId;
++
++    status = kfspSendAndReadMessage(pGpu, pKernelFsp,
++                                    (NvU8 *)&request, sizeof(request),
++                                    NVDM_TYPE_PRC,
++                                    (NvU8 *)&response, sizeof(response));
++
++    *pKnobValue = response.knobValue;
++    return status;
++}
++
++static void
++_kfspPrcReadOnlyDumpFeatOvr_GB100
++(
++    OBJGPU *pGpu,
++    NvU32   phase
++)
++{
++    NvU32 address;
++
++    for (address = PRC_RO_FEAT_OVR_DUMP_FIRST;
++         address <= PRC_RO_FEAT_OVR_DUMP_LAST;
++         address += PRC_RO_FEAT_OVR_DUMP_STRIDE)
++    {
++        NV_PRINTF(LEVEL_NOTICE,
++                  "PRC-RO feat-ovr phase=%u addr=0x%08x value=0x%08x\n",
++                  phase, address, GPU_REG_RD32(pGpu, address));
++    }
++}
++
++static void
++_kfspPrcReadOnlySurvey_GB100
++(
++    OBJGPU    *pGpu,
++    KernelFsp *pKernelFsp
++)
++{
++    const NvU16 pciDeviceId = (NvU16)((pGpu->idInfo.PCIDeviceID >> 16) & 0xFFFFU);
++    const NvU16 subsystemVendorId = (NvU16)(pGpu->idInfo.PCISubDeviceID & 0xFFFFU);
++    const NvU16 subsystemDeviceId = (NvU16)((pGpu->idInfo.PCISubDeviceID >> 16) & 0xFFFFU);
++    NvU16 knobId;
++    NvU16 knobValue = 0;
++    NV_STATUS status;
++
++    if ((pciDeviceId != PRC_RO_TARGET_PCI_DEVICE_ID) ||
++        (subsystemVendorId != PRC_RO_TARGET_SUBSYSTEM_VENDOR_ID) ||
++        (subsystemDeviceId != PRC_RO_TARGET_SUBSYSTEM_DEVICE_ID))
++    {
++        return;
++    }
++
++    /* Read-only legacy FEAT_OVR aperture snapshot before any PRC request. */
++    _kfspPrcReadOnlyDumpFeatOvr_GB100(pGpu, 0U);
++
++    /* Verify the public RM PRC path with its existing protected-PCIe knob. */
++    status = _kfspPrcReadKnob_GB100(pGpu, pKernelFsp,
++                                    PRC_RO_KNOWN_PPCIE_KNOB,
++                                    &knobValue);
++    NV_PRINTF(LEVEL_NOTICE,
++              "PRC-RO known knob=0x%04x status=0x%08x value=0x%04x\n",
++              PRC_RO_KNOWN_PPCIE_KNOB, (NvU32)status, knobValue);
++
++    if ((status != NV_OK) && (status != NV_ERR_INVALID_ARGUMENT))
++    {
++        NV_PRINTF(LEVEL_NOTICE,
++                  "PRC-RO survey skipped after unexpected known-knob status\n");
++        goto done;
++    }
++
++    for (knobId = PRC_RO_KNOB_FIRST; knobId <= PRC_RO_KNOB_LAST; knobId++)
++    {
++        if (knobId == PRC_RO_KNOWN_PPCIE_KNOB)
++        {
++            continue;
++        }
++
++        knobValue = 0;
++        status = _kfspPrcReadKnob_GB100(pGpu, pKernelFsp, knobId, &knobValue);
++        NV_PRINTF(LEVEL_NOTICE,
++                  "PRC-RO knob=0x%04x status=0x%08x value=0x%04x\n",
++                  knobId, (NvU32)status, knobValue);
++
++        /*
++         * An invalid argument is the documented result for an absent knob.
++         * Stop on transport/protocol errors so probing cannot hold up boot.
++         */
++        if ((status != NV_OK) && (status != NV_ERR_INVALID_ARGUMENT))
++        {
++            NV_PRINTF(LEVEL_NOTICE,
++                      "PRC-RO survey stopped after unexpected status\n");
++            break;
++        }
++
++        osDelayUs(PRC_RO_INTER_REQUEST_DELAY_US);
++    }
++
++done:
++    /* Read the same aperture again to catch any PRC-correlated change. */
++    _kfspPrcReadOnlyDumpFeatOvr_GB100(pGpu, 1U);
+ }
+ 
+ /*!

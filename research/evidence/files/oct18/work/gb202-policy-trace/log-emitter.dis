@@ -1,0 +1,66 @@
+01a86372 4111       c.addi     sp, -0x10
+01a86374 22e4       c.sdsp     s0, 8(sp)
+01a86376 0008       c.addi4spn s0, sp, 0x10
+01a86378 175e7102   auipc      t3, 0x2715
+01a8637c 130e8e20   addi       t3, t3, 0x208 # 0x419b580
+01a86380 83370e00   ld         a5, 0(t3)
+01a86384 d1c3       c.beqz     a5, 0x84
+01a86386 17587102   auipc      a6, 0x2715
+01a8638a 1308281f   addi       a6, a6, 0x1f2 # 0x419b578
+01a8638e 83370800   ld         a5, 0(a6)
+01a86392 bdcb       c.beqz     a5, 0x76
+01a86394 13061500   addi       a2, a0, 1
+01a86398 fd58       c.li       a7, -1
+01a8639a 931e0603   slli       t4, a2, 0x30
+01a8639e 0143       c.li       t1, 0
+01a863a0 8147       c.li       a5, 0
+01a863a2 1307f5ff   addi       a4, a0, -1
+01a863a6 97b66d02   auipc      a3, 0x26db
+01a863aa 938626c4   addi       a3, a3, -0x3be # 0x4160fe8
+01a863ae 17af571e   auipc      t5, 0x1e57a
+01a863b2 130f2fc5   addi       t5, t5, -0x3ae # 0x20000000
+01a863b6 93d80801   srli       a7, a7, 0x10
+01a863ba 975f7102   auipc      t6, 0x2715
+01a863be 938f6f1b   addi       t6, t6, 0x1b6 # 0x419b570
+01a863c2 8542       c.li       t0, 1
+01a863c4 8862       c.ld       a0, 0(a3)
+01a863c6 83330800   ld         t2, 0(a6)
+01a863ca 0e05       c.slli     a0, 3
+01a863cc aa93       c.add      t2, a0
+01a863ce 63f0e704   bgeu       a5, a4, 0x40
+01a863d2 8e07       c.slli     a5, 3
+01a863d4 ae97       c.add      a5, a1
+01a863d6 8863       c.ld       a0, 0(a5)
+01a863d8 9c62       c.ld       a5, 0(a3)
+01a863da 23b0a300   sd         a0, 0(t2)
+01a863de 03350e00   ld         a0, 0(t3)
+01a863e2 8507       c.addi     a5, 1
+01a863e4 9ce2       c.sd       a5, 0(a3)
+01a863e6 63e4a700   bltu       a5, a0, 8
+01a863ea 23b05600   sd         t0, 0(a3)
+01a863ee 9b071300   addiw      a5, t1, 1
+01a863f2 1b830700   sext.w     t1, a5
+01a863f6 8217       c.slli     a5, 0x20
+01a863f8 8193       c.srli     a5, 0x20
+01a863fa e3e5c7fc   bltu       a5, a2, -0x36
+01a863fe 03370800   ld         a4, 0(a6)
+01a86402 1c63       c.ld       a5, 0(a4)
+01a86404 b297       c.add      a5, a2
+01a86406 1ce3       c.sd       a5, 0(a4)
+01a86408 2264       c.ldsp     s0, 8(sp)
+01a8640a 4101       c.addi     sp, 0x10
+01a8640c 8280       c.jr       ra
+01a8640e 6311f702   bne        a4, a5, 0x22
+01a86412 93173700   slli       a5, a4, 3
+01a86416 ae97       c.add      a5, a1
+01a86418 8863       c.ld       a0, 0(a5)
+01a8641a 83c70f00   lbu        a5, 0(t6)
+01a8641e 3305e541   sub        a0, a0, t5
+01a86422 e217       c.slli     a5, 0x38
+01a86424 33751501   and        a0, a0, a7
+01a86428 b3e7d701   or         a5, a5, t4
+01a8642c 5d8d       c.or       a0, a5
+01a8642e 6db7       c.j        -0x56
+01a86430 732510c0   rdtime     a0
+01a86434 55b7       c.j        -0x5c
+01a86436 0100       c.nop      

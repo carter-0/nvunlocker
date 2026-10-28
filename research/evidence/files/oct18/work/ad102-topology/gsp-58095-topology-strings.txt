@@ -1,0 +1,1052 @@
+ GPC%d
+(PMGR_PWR_POLICY_RELATIONSHIP_IS_VALID(pGpu, pPmgr, pInfo->floorPolicyRelIdx))
+(pSingle1x->softFloor.clkPropTopIdx != NV2080_CTRL_CLK_CLK_PROP_TOP_ID_INVALID)
+(pSingle1x->softFloor.perfCfControllerClkIdx != NV2080_CTRL_CLK_CLK_DOMAIN_INDEX_INVALID)
+(pSingle1x->softFloor.perfCfControllerIdx != NV2080_CTRL_PERF_PERF_CF_CONTROLLER_INDEX_INVALID)
+,gPc3
+An uncorrectable ECC error has been detected on GPU in GPC%d GCC
+An uncorrectable ECC error has been detected on GPU in GPC%d GPCCS
+An uncorrectable ECC error has been detected on GPU in the GPCMMU at gpc %d.
+An uncorrectable ECC error has been detected on GPU in the SM at gpc %d, tpc %d.
+CBU, Uncorrectable SRAM error in GPC %d TPC %d
+CLIENT_LOW_STRICT_GPC_MAX
+CLIENT_LOW_STRICT_GPC_MIN
+CLIENT_STRICT_GPC_MAX
+CLIENT_STRICT_GPC_MIN
+DISP_RESTRICT_GPC_MAX
+FECS & GPCCS FALCONS HAVE
+FSP fuse error check has failed. Status = 0x%x.
+GCC, Uncorrectable SRAM error in GPC %d
+GPCCLIENT_GCC
+GPCCLIENT_GPCCS
+GPCCLIENT_GPM
+GPCCLIENT_PE_0
+GPCCLIENT_PE_1
+GPCCLIENT_PE_2
+GPCCLIENT_PE_3
+GPCCLIENT_PE_4
+GPCCLIENT_PE_5
+GPCCLIENT_PE_6
+GPCCLIENT_PE_7
+GPCCLIENT_PE_8
+GPCCLIENT_PROP_0
+GPCCLIENT_PROP_1
+GPCCLIENT_RAST
+GPCCLIENT_ROP_0
+GPCCLIENT_ROP_1
+GPCCLIENT_T1_0
+GPCCLIENT_T1_1
+GPCCLIENT_T1_10
+GPCCLIENT_T1_11
+GPCCLIENT_T1_12
+GPCCLIENT_T1_13
+GPCCLIENT_T1_14
+GPCCLIENT_T1_15
+GPCCLIENT_T1_16
+GPCCLIENT_T1_17
+GPCCLIENT_T1_2
+GPCCLIENT_T1_3
+GPCCLIENT_T1_4
+GPCCLIENT_T1_5
+GPCCLIENT_T1_6
+GPCCLIENT_T1_7
+GPCCLIENT_T1_8
+GPCCLIENT_T1_9
+GPCCLIENT_TPCCS_0
+GPCCLIENT_TPCCS_1
+GPCCLIENT_TPCCS_2
+GPCCLIENT_TPCCS_3
+GPCCLIENT_TPCCS_4
+GPCCLIENT_TPCCS_5
+GPCCLIENT_TPCCS_6
+GPCCLIENT_TPCCS_7
+GPCCLIENT_TPCCS_8
+GPCCS FALCON HAS
+GPCCS, Uncorrectable SRAM error in GPC %d
+GPCMMU, Uncorrectable SRAM error in GPC %d
+GPcj
+GPcs
+GR_UNIT_TYPE_EGPC
+GR_UNIT_TYPE_ETPC
+GR_UNIT_TYPE_GPC
+GR_UNIT_TYPE_TPC
+GpcClk_0
+GpcClk_1
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_BD_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_BD_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_BD_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_TK_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_TK_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_TK_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_WK_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_WK_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_TGB_FILL_WK_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_BD_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_BD_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_BD_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_TK_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_TK_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_TK_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_WK_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_WK_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_ALPHA_WK_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_BD_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_BD_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_BD_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_TK_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_TK_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_TK_P12_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_WK_P01_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_WK_P02_ERR
+Graphics Exception on (GPC %d, PPC %d):  PEM_VSC_BETA_WK_P12_ERR
+Graphics Exception on (GPC %d, PPC %d): ESR 0x%x=0x%x
+Graphics Exception on (GPC %d, TPC %d): ACACHE_ERR
+Graphics Exception on (GPC %d, TPC %d): GPULL_ERR
+Graphics Exception on (GPC %d, TPC %d): GSPILL_ERR
+Graphics Exception on (GPC %d, TPC %d): PIF_ERR
+Graphics Exception on (GPC %d, TPC %d): PIN_ERR
+Graphics Exception on (GPC %d, TPC %d): STRI_ERR
+Graphics Exception on (GPC %d, TPC %d): TG_ERR
+Graphics Exception on (GPC %d, TPC %d): VAF_ERR
+Graphics Exception on (GPC %d, TPC %d): VSC_ERR
+Graphics Exception on BE %d: CACHE_HIT_FROM_OTHER_GPC
+Graphics Exception on BE %d: CRD_CACHE_HIT_FROM_OTHER_GPC
+Graphics Exception on GPC %d CROP %d: BLEND_FP32_NO_CHANNEL_EN
+Graphics Exception on GPC %d CROP %d: BLEND_SKID
+Graphics Exception on GPC %d CROP %d: CPROC_LONG_WAIT_ON_RDAT
+Graphics Exception on GPC %d CROP %d: CRD_CACHE_HIT_FROM_OTHER_GPC
+Graphics Exception on GPC %d CROP %d: CRD_DEAD_TAGS
+Graphics Exception on GPC %d CROP %d: CRD_L2ACK_BUT_WACKFIFO_EMPTY
+Graphics Exception on GPC %d CROP %d: CRD_LONG_WAIT_ON_WRITEACK
+Graphics Exception on GPC %d CROP %d: CRD_NO_FREE_CLEAN_CACHE_ENTRY
+Graphics Exception on GPC %d CROP %d: CWR_NO_EOCP_BW_TILES
+Graphics Exception on GPC %d CROP %d: Graphics is hung, FATAL!!
+Graphics Exception on GPC %d ZROP %d: CACHE_HIT_FROM_OTHER_GPC
+Graphics Exception on GPC %d ZROP %d: DEAD_TAGS
+Graphics Exception on GPC %d ZROP %d: EOZP_MISMATCH
+Graphics Exception on GPC %d ZROP %d: Graphics is hung, FATAL!!
+Graphics Exception on GPC %d ZROP %d: HUNG_ON_IL_THREAD_RDAT
+Graphics Exception on GPC %d ZROP %d: HUNG_ON_NIL_THREAD_RDAT
+Graphics Exception on GPC %d ZROP %d: RDAT_ORPHANS
+Graphics Exception on GPC %d ZROP %d: ZWRRAM_ORPHANS
+Graphics Exception on GPC %d: 2D KIND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 2D MEMLAYOUT Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 2D PITCH Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 2D SYSMEM KIND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 2D ZBLEND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D HEIGHT CT Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D HEIGHT ZT Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D PITCH Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D WIDTH ZT Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D ZBLEND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D-C MEMLAYOUT Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D-C SYSMEM KIND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D-CT KIND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D-Z KIND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: 3D-Z SYSMEM KIND Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: Const out of Bound
+Graphics Exception on GPC %d: ESR 0x%x=0x%x
+Graphics Exception on GPC %d: POOLPAGE_INVALID
+Graphics Exception on GPC %d: PSI Pixel Conflict Detection SSAA Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: SAVE_RESTORE_ADDR_OOB
+Graphics Exception on GPC %d: TIR SSAA Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: TIR ZBUF Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception on GPC %d: WIDTH CT Violation. Coordinates: (0x%x, 0x%x)
+Graphics Exception: INVALID_GPC_SELECTED
+Graphics Exception: _TPC_ID 0x%x _VIRTUAL_GPC_ID 0x%x
+Graphics SM Cga Exception on (GPC %d, TPC %d, SM %d): CTA Not Present
+Graphics SM Cga Exception on (GPC %d, TPC %d, SM %d): OOR Addr
+Graphics SM Global Exception on (GPC %d, TPC %d, SM %d): Multiple Warp Errors
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): API Stack Error
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): CTA Not Present
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Illegal Instruction Encoding
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Illegal Instruction Parameter
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Invalid Address Space
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Invalid Constant Address LDC
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): MMU Fault
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): MMU NACK Errors
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Misaligned Address
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Misaligned PC
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Misaligned Register
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Out Of Range Address
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): Out Of Range Register
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): PC Overflow
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): TEX FORMAT Errors
+Graphics SM Warp Exception on (GPC %d, TPC %d, SM %d): TEX LAYOUT Errors
+Graphics WDXPS Exception on GPC %d: INVALID_GPC_SELECTED
+HWPM_REGISTER_TYPE_GPC_COMPUTE_PERFMUX
+HWPM_REGISTER_TYPE_GPC_GRAPHICS_PERFMUX
+HWPM_REGISTER_TYPE_GPC_PERFMON
+HWPM_REGISTER_TYPE_TPC_CCUPROF
+HWPM_REGISTER_TYPE_TPC_CCUPROF_MUX
+JPAC_GPC_MAX
+JPPC_GPC_MAX
+L1 Data, Uncorrectable SRAM error in GPC %d TPC %d
+L1 Tag, Uncorrectable SRAM error in GPC %d TPC %d
+LRF, Uncorrectable SRAM error in GPC %d TPC %d
+LTC GPC
+MODS_RULES_STRICT_GPC_MAX
+MODS_RULES_STRICT_GPC_MIN
+NV_FWSECLIC_ERR_CODE_VERIFY_ENG_HULK_3AES_SIG_MISMATCH_WITH_GPU_FUSE
+PERF_CF_CONTROLLER_GPC_MAX
+PERF_CF_CONTROLLER_GPC_MIN
+PWR_POLICY_GPC
+PWR_POLICY_GPC_DUMMY
+RM1292711
+RM1441072
+RM1457588
+RM1774520
+RM200044301
+RM200297641
+RM200324805
+RM200753824
+RM2644249
+RM2779240
+RM3026741
+RM303107
+RM3991817
+RM442643
+RM545179
+RM554484
+RM572548
+RM580312
+RM625316
+RM628700
+RM64KBBAR1Mappings
+RM64kBug5123775War
+RM654663
+RM776993
+RM839040
+RM976975
+RMAERRForceDisable
+RMAcrExecuteOnSec2
+RMAcrUseCeForShadowCopy
+RMAdaptivePwrDebug
+RMAllowSysmemLargePages
+RMAltL2ArbCYA
+RMAspmL1War3729821
+RMAsrEnable
+RMAsrWakeup
+RMAssertOnEccErrors
+RMAttributeCbTimesliceMode
+RMBandwidthFeature
+RMBandwidthFeature2
+RMBar1ApertureSizeMB
+RMBar1RestoreSize
+RMBar2ApertureSizeMB
+RMBifAggressiveAspm
+RMBifAspmPublicControlOverride
+RMBifDetectSpeedSwitchFailure
+RMBifMnocOverride
+RMBlcg
+RMBrightnessControlFlags
+RMBug1698088War
+RMBug1771163War
+RMBug1772047War
+RMBug1779636WarSeqDelay
+RMBug1785342War
+RMBug1790718War
+RMBug1848110War
+RMBug1990048War
+RMBug200333878War
+RMBug2519005War
+RMBug3843910
+RMBug4076462War
+RMBug5170771War
+RMBug5172204War
+RMBug_3471257
+RMBypassCtxswSizeDiscovery
+RMChkSuppl200405980Driv
+RMClearReplayCEWAR
+RMClientListDeferredFree
+RMClientListDeferredFreeLimit
+RMClkSlowDown
+RMClkSwitchWithinMargin
+RMClkVfOverride
+RMCompbitBackingSize
+RMConvertSplitRailSingleStepToMultiStepWAR
+RMCoprocrefCount
+RMCreateAcrRegion1
+RMCreateAcrRegion2
+RMCsd
+RMCtxswLog
+RMCtxswLogMaxRecordsPerIntr
+RMDP2XSkipLinkConfigValidation
+RMDebugOverridePerRunlistChannelRam
+RMDebugOverrideSMCHwGpcReorder
+RMDebugOverrideSMCSwizzIdAllocator
+RMDebugRusdPolling
+RMDebugSMCDynamicTpcFs
+RMDebugSetSMCMode
+RMDeepL1EntryLatencyUsec
+RMDevidCheckIgnore
+RMDevinitBySecureBoot
+RMDiWakeupTimer
+RMDidleFeatureGC5
+RMDisable1to4ComptaglineAllocation
+RMDisableAcr
+RMDisableAsyncMemScrub
+RMDisableDispClkDisablement
+RMDisableDispNotifyCfgCmd
+RMDisableEDC
+RMDisableEDCReplay
+RMDisableFastScrubber
+RMDisableFbAddressRetraining
+RMDisableFeatureDisablement
+RMDisableGpuASPMFlags
+RMDisableGpuStateLoadBoost
+RMDisableImpForceBits
+RMDisableIntrIllegalCompstatAccess
+RMDisableLRCCoalescing
+RMDisableNoncontigAlloc
+RMDisableOptimalPowerForPadlinkPll
+RMDisablePStates
+RMDisablePerIntrDPCQueueing
+RMDisablePerfIntersect
+RMDisablePostL2Compression
+RMDisableRCOnDBE
+RMDisableRamchainScrub
+RMDisableScgFastDrain
+RMDisableScrubOnFree
+RMDisableSpi
+RMDisableSwdxDirectCtxswScrub
+RMDisableThermOnlyGpio
+RMDisableVESADisplayID20
+RMDisableWAR2061688
+RMDisableWarBug1761410
+RMDisableZBCDefaultLoad
+RMDispTypecBypassIpmux
+RMDispUpdateLinkBwSetAfterLinkRateSet
+RMDisplayGpcRgSysclkPauseLatencyUs
+RMDisplayRemapSupport
+RMDumpPriAddressBuffer
+RMEdpPowerOffToOnTimeMs
+RMEdpPowerOnToMLTimeMs
+RMElcg
+RMElpg
+RMElpgStateOnInit
+RMEnDynamicGranularityPageArrays
+RMEnableASPMAtLoad
+RMEnableASPMDT
+RMEnableAcpiRom
+RMEnableAcr
+RMEnableAcrRiscv
+RMEnableClearingCompBitBacking
+RMEnableClk
+RMEnableEventTracer
+RMEnableForceSharedLock
+RMEnableGfxpModeAsDefault
+RMEnableGraceCPUMode
+RMEnableHdmi2
+RMEnableHfrp
+RMEnableHshnvlmuxSwAlgorithm
+RMEnableHybridP
+RMEnableIMP
+RMEnableJadePhyFixedClkCARHack
+RMEnableJadePhySeq
+RMEnableJadePhySeqLog
+RMEnableL1ECC
+RMEnableLocalEgmPeerId
+RMEnableMSCGConfig
+RMEnableNonSiliconDpAux
+RMEnableNonSiliconGpio
+RMEnableNvPhyDpAux
+RMEnableOverclockingAllPstates
+RMEnablePMA
+RMEnablePbi
+RMEnablePeFiroBuffer
+RMEnablePhyRepeater
+RMEnablePmaManagedPtables
+RMEnablePowerSupplyCapacity
+RMEnableQoSRunlistIntr
+RMEnableReplayable
+RMEnableSHMECC
+RMEnableSMECC
+RMEnableSingleHeadMultiDisplay
+RMExecuteDevinitOnPmu
+RMExecuteFwsecOnSec2
+RMExtPerfControl
+RMExternalFabricMgmt
+RMFBTrainingCML
+RMFBTrainingCMOS
+RMFC3GrHangBug1325336
+RMFPGADisableSi570
+RMFailOnBadCtxOverride
+RMFailOnC2CAbsence
+RMFailOnNoCILP
+RMFailOnNoCTAP
+RMFailOnNoGfxP
+RMFbLinkTraining
+RMFermiAlphaCBSize
+RMFermiBigPageSize
+RMFermiBundleCBSize
+RMFermiBundleCBTokenLimit
+RMFermiCBSize
+RMFermiL2CacheBypass
+RMFermiMinGpmFifoDepth
+RMFermiPagepoolSize
+RMFermiScreenTileRowOffset
+RMForceDisableBrightnessOverAux
+RMForceEdpBacklightModeSet
+RMForceEnableBrightnessOverPwmPin
+RMForceGrUcodeLoad
+RMForceLockedClocksMode
+RMForceNetlistNumber
+RMForceNvdecUcodeEncryption
+RMForceP2PType
+RMForcePcieConfigSave
+RMForcePerfLevelOnD3Cold
+RMForcePstate
+RMForcePteKind
+RMForceRtd3D3Hot
+RMForceStaticBar1
+RMForceZCullRamFormat
+RMForceZCullRamSize
+RMFspg
+RMFubUseCaseMask
+RMFullGC5
+RMG5xL2VidmemPromote
+RMGC6Feature
+RMGC6Parameters
+RMGC6Stats
+RMGCOffFeature
+RMGfxpCBSize
+RMGfxpCbeReserveSlots
+RMGfxpSpillSize
+RMGlitchlessModeset
+RMGpcTileMap
+RMGpioPmuMutexTimeoutus
+RMGpuCacheEnable
+RMGpuCacheOnly
+RMGpuLockMidpath
+RMGpuSurpriseRemoval
+RMGuestECCState
+RMHdcpKeyglobZero
+RMHdcpOffload
+RMHdcpSetKeys
+RMHdmiFrlTeDebounceTime
+RMHdmiFrlWarBug5433185
+RMHostBug1748740War
+RMHotPlugI2cDisplays
+RMHotPlugSupportDisable
+RMHulkCert
+RMHulkCertSize
+RMHwSpeedo1Override
+RMHwSpeedo2Override
+RMHwSpeedoCheckIgnore
+RMHwSpeedoOverride
+RMI2cClockStretchTimeoutMs
+RMI2cPmgrMutexTimeoutus
+RMI2cPmuMutexTimeoutus
+RMI2cRevalidateDdcPortWAR
+RMI2cSpeed
+RMI2cValidatedPortMask
+RMIMPDynamicMempoolAllocation
+RMIgnoreUpperMemory
+RMIllumFeatureDisable
+RMIncreaseRsvdMemorySizeMB
+RMInforomBBXWriteMinDuration
+RMInforomBBXWritePeriodicity
+RMInitScrub
+RMInstVPR
+RMInternalPanelDisconnected
+RMIntrDetailedLogs
+RMIntrLockingMode
+RMIsoCommitUnallocate
+RMJTPowerControl
+RML1ExitLatencyOverride
+RML2MaxWaysSysmem
+RML2PreFill
+RMLSFMDisableMask
+RMLimitMempoolRelativeToMscgWM
+RMLogVeidToMods
+RMLogWarpEsrPcToMods
+RMLpwrArch
+RMLpwrBlcg
+RMLpwrBlcg1
+RMLpwrCsdSysclkIdleThresholdUs
+RMLpwrDfprIdleThresholdUs
+RMLpwrEiClient
+RMLpwrEiIdleThresholdUs
+RMLpwrGrGfnSupport
+RMLpwrGrIdleThresholdUs
+RMLpwrGrRgIdleThresholdUs
+RMLpwrMsDifrCgIdleThresholdUs
+RMLpwrMsDifrSwAsrIdleThresholdUs
+RMLpwrMsFbXbarPgIdleThresholdUs
+RMLpwrMsIdleThresholdUs
+RMLpwrMsLtcIdleThresholdUs
+RMLpwrSlcg
+RMLpwrSlcg1
+RMLpwrSlcg2
+RMLpwrTestCbkTimeMs
+RMLpwrVbiosSwTable
+RMLpwrVidNvdecPgIdleThresholdUs
+RMLpwrVidNvdecRpgIdleThresholdUs
+RMLpwrVidNvencPgIdleThresholdUs
+RMLpwrVidNvencRpgIdleThresholdUs
+RMLpwrVidNvjpgRpgIdleThresholdUs
+RMLpwrVidOfaPgIdleThresholdUs
+RMLpwrVidOfaRpgIdleThresholdUs
+RMMSG
+RMMaxMclkFbstopTime
+RMMinionSetUCode
+RMMinionSetUCodeHdr
+RMMmuMemoryMap
+RMNativePcieL1WarFlags
+RMNoECCFBScrub
+RMNoECCFuseCheck
+RMNoGen2
+RMNumAuxRetriesEdid
+RMNvLinkControl
+RMNvLinkControlLinkPM
+RMNvLinkCounterControl
+RMNvLinkDisableLinks
+RMNvLinkDisableP2PLoopback
+RMNvLinkDisableRestoreState
+RMNvLinkDisableRxdet
+RMNvLinkEnable
+RMNvLinkForceLaneshutdown
+RMNvLinkMinionControl
+RMNvLinkMinionDisableProtections
+RMNvLinkMinionSideLoad
+RMNvLinkMinionSimModeControl
+RMNvLinkMinionSmfSettings
+RMNvLinkMinionUphyTables
+RMNvLinkNisohub
+RMNvLinkRefclkRate
+RMNvLinkRxHeartBeatTO
+RMNvLinkSelectRefclk
+RMNvLinkSetLoopbackMode
+RMNvLinkSpeedControl
+RMNvLinkTxHeartBeatTO
+RMNvLinkTxTrainControl
+RMNvLinkUsePeer
+RMNvLinkverboseControlMask
+RMNvdecUcodeSelect
+RMNvlinkDisableDegradedMode
+RMNvlinkFirmwareAbortThresholdCount
+RMNvlinkFirmwareAbortThresholdTimeout
+RMNvlinkFirmwareMock
+RMNvlinkFirmwarePacketLogs
+RMNvlinkFirmwarePacketLogsEntryLgSize
+RMNvlinkFirmwarePacketLogsFilterCMD0
+RMNvlinkFirmwarePacketLogsFilterCMD1
+RMNvlinkFirmwarePacketLogsFilterCMD2
+RMNvlinkFirmwarePacketLogsFilterCMD3
+RMNvlinkFirmwarePacketLogsFilterCMD4
+RMNvlinkFirmwarePacketLogsFilterCMD5
+RMNvlinkFirmwarePacketLogsFilterCMD6
+RMNvlinkFirmwarePacketLogsFilterCMD7
+RMNvlinkFirmwarePacketLogsFilterFlags
+RMNvlinkFirmwarePreloaded
+RMNvlinkLazyRecoveryCYA
+RMNvlinkNonfatalRecovery
+RMNvlinkPRMMandatoryValidation
+RMNvlinkStrictReservedValidation
+RMNvlinkUPHYInitControl
+RMOPSB
+RMOnDemandVBlank
+RMOptimizeComputeOrSparseTex
+RMOverridePcieCplAtomicOps
+RMOverrideSmSpeedSelect
+RMOverrideSmSpeedSelect1
+RMOverrideToGMK
+RMOverrideVfsConfig
+RMPcieFLRPolicy
+RMPcieFlrDevinitTimeout
+RMPcieGenSwitchOnPmu
+RMPcieLinkSpeed
+RMPcieLtrL12ThresholdOverride
+RMPcieLtrOverride
+RMPcieP2PType
+RMPcieStickyGenSpeed
+RMPmaVas57b
+RMPowerFeature
+RMPowerFeature2
+RMPowerSupplyCapacity
+RMPriorityBoost
+RMPriorityThrottleDelay
+RMPrivSecurity
+RMProgrammableClkMask
+RMPsdlCert
+RMPsdlCertSize
+RMPsdlCertStatus
+RMROPL2FuseMaskForFModel
+RMRXThrottle0
+RMRXThrottle1
+RMReportMclkSwitchFbStopTime
+RMResetPerfMonD4
+RMRestrictVARange
+RMRtvCBDeepBinAddSize
+RMRtvCBGfxpAddSize
+RMRtvCBSize
+RMRunFub
+RMRusdPollingInterval
+RMSCIVidPWM
+RMSbProgressProfiling
+RMSbiosEnableASPMDT
+RMScaleBetaCBToLTS
+RMSchMicroSched
+RMSec2UseDebugFuseOnlyBinary
+RMSecBusResetEnable
+RMSetClientRMAllocatedCtxBuffer
+RMSetGfxpWfiTimeout
+RMSetLinkReadyTimeout
+RMSetMIGAutoOnlineMode
+RMSetMmuDummyPageSize
+RMSetSriovHeavyMode
+RMSetSriovMode
+RMSetVgpuGspPluginOffloadMode
+RMSetupBetaAsTpcPerPpcMax
+RMSkip2d3dBundleInit
+RMSkipACPIBattCap
+RMSkipGrResetForInstSys
+RMSkipHdcp22Init
+RMSkipP8Bug200433138War
+RMSkipRCOnExceptions
+RMSkipSnoozeFrames
+RMSkipTableCeMap
+RMSkipTegraClkInit
+RMSkipTegraRingInit
+RMSlcg
+RMSliMcuTestValidate
+RMSplitVasMgmtServerClientRm
+RMSupportS4SurpriseRemoval
+RMSupportUserdMapDma
+RMSwdxDirectCtxswSkip
+RMSysmemInterferenceGspThrottle
+RMSysmemOverridePcieReqAtomicOps
+RMSysmemPageSize
+RMSysmemSelectAtomicsConfig
+RMSysmemSelectAtomicsConfigNcoh
+RMTCipherWeakKey
+RMTegraClkConfig
+RMTegraI2cSrcClk
+RMThermalConversionRate
+RMUnderflowReporting
+RMUnifiedDpAuxEnable
+RMUsbcDebugMode
+RMUse1to1ComptaglineAllocation
+RMUseAdaPathForEdpBacklightModeSet
+RMUsePmuHwI2c
+RMUsePmuI2c
+RMUsePmuSwI2c
+RMUseSwI2c
+RMUseTc0NonCoherent
+RMVGPUGpInBAR0
+RMValidatePriAddressBuffer
+RMWarBug988798
+RMZBCFlushEnable
+RMZcullEqualScreenDistOnFS
+RM_4
+RMemNBSItable
+Retiring TPC %d from GPC %d with a TPC from a different GPC.
+Retiring TPC %d from GPC %d with a spare from the same GPC.
+Rm1536122
+Rm200692595
+Rm200753735
+Rm719476
+RmAcrSigningAlgo
+RmActivateHulk
+RmAllocIsoSysMemFromCarveout
+RmAllowChannelCreationOnPendingReset
+RmAllowComptagZero
+RmAllowPrivSecDisabled
+RmAllowUnknown4PartIds
+RmAssertOnPostedRegAccessErrors
+RmBootFromHs
+RmBootGspRmWithBoostClocks
+RmBreakonRC
+RmBug3079507War
+RmBug3477023WarMs
+RmBug3678954War
+RmBug3982228L2Rpg
+RmBug4195098MsRppg
+RmBug4667321MsRpg
+RmCCMultiGpuNvle
+RmCLFCDisable
+RmCacheConnectorDCS
+RmCe1PceMap
+RmCe1PceMap1
+RmCe1PceMap2
+RmCe1PceMap3
+RmCeElcgWar1895530
+RmCeEnableAutoConfig
+RmCeExposeAllLce
+RmCeGrceShared
+RmCeOneToOneMap
+RmCePceMap
+RmCePceMap1
+RmCePceMap2
+RmCePceMap3
+RmClk2Enable
+RmClkAdcCalRevCheckIgnore
+RmClkAdcTempErrRevCheckIgnore
+RmClkControllersOverride
+RmClkMclkProg
+RmClkPowerOffDramPllWhenUnused
+RmClockForceUprocVfeVfGen
+RmClockUprocSecurityCheck
+RmCmcBootCmcUmdOffloadImage
+RmCmcEnableNvwatch
+RmComputeModeRules
+RmConfComputeKeyRotation
+RmConfComputeSpdmPolicy
+RmConfidentialCompute
+RmCpuFirmwareHandlesIntr
+RmCtxBufferForceAcd
+RmCtxswTimeoutDebugDump
+RmDcAspmL1ThreshOverride
+RmDefaultPbTimeslice
+RmDefaultTimeout
+RmDefaultTimeoutFlags
+RmDevinitDmaUseSPA
+RmDisableBigPagePerAddressSpace
+RmDisableBsp
+RmDisableBspLoad
+RmDisableCe
+RmDisableCotCmd
+RmDisableCtxswUcodeFromChiplib
+RmDisableDHKeyExchange
+RmDisableDecompOnlyLce
+RmDisableDispMacro
+RmDisableDisplay
+RmDisableDisplayMux
+RmDisableFakeEntryCheck
+RmDisableFastFlush
+RmDisableFbflcnDevinitBoot
+RmDisableFsp
+RmDisableFspFuseErrorCheck
+RmDisableFwseclic
+RmDisableGen2LinkRetraining
+RmDisableGlobalCeUtils
+RmDisableGsp
+RmDisableGspLoad
+RmDisableHdcp22
+RmDisableHwFaultBuffer
+RmDisableInforomBBX
+RmDisableInforomGC
+RmDisableInforomNvlink
+RmDisableMmuInvalidate
+RmDisableMsenc
+RmDisablePreosapps
+RmDisableRegistryCaching
+RmDisableRiscvDebugInfoBreakpoint
+RmDisableSec2
+RmDisableSec2Load
+RmDisableVblankMscg
+RmDisableWar1758527
+RmDispLowPowerFeatures
+RmDispMuxAuxSettleDelayOverride
+RmDispSocPpsSupport
+RmDistRenderMax
+RmDmaAdjustPeerMmioBF3
+RmDockPolicy
+RmDpAuxloggerConfig
+RmDpuHdcpOffload
+RmDualMIOInit
+RmDwbMscg
+RmEccSbeLoggingPeriodMin
+RmEdpBacklightEnAfterValidData
+RmEdpBacklightEnGpioMode
+RmEdpBlenByAuxEnable
+RmEmulationQuadro
+RmEnableAddressSpaceRC
+RmEnableAggressiveVblank
+RmEnableAuxBasedBrightnessForDDS
+RmEnableCxlMode
+RmEnableDHKeyExchange
+RmEnableDStateHfrp
+RmEnableDip
+RmEnableEdidReadOnEmu
+RmEnableFbflcn
+RmEnableGspPluginWatchcat
+RmEnableI2CBUserModeAccess
+RmEnableIntermediateLinkRates
+RmEnableL2CohErrorIntr
+RmEnableLargePageSizeSysmemDefault
+RmEnableLocalizedMemory
+RmEnableMIGGfx
+RmEnableNvjpg
+RmEnableOfa
+RmEnablePluginFtrace
+RmEnablePreException
+RmEnableRiscvLs
+RmEnableRmTaskWatchcat
+RmEnableVgpuSriovSysmemDirtyPageTracking
+RmEnableWDDMInterleaving
+RmEnableWar2702359
+RmEnableWar4047391
+RmEngineContextSwitchTimeoutUs
+RmExtDeviceCache
+RmFan2XOverride
+RmFbhubRelaxedOrderingOverride
+RmFbsrFileMode
+RmFbsrPagedDMA
+RmFbsrWDDMMode
+RmFlcg
+RmForceBarAccessOnHcc
+RmForceEnableDIFR
+RmForceEnableDisplayMscg
+RmForceEnableFlaSysmem
+RmForceEnablePcieGenSwitching
+RmForceFullRcRecovery
+RmForceFullSizeNRFaultBuffer
+RmForceGrScrubberChannel
+RmForceGridDisplayless
+RmForceLtmOnExternalMonitor
+RmForceTMDSDetection
+RmGc6CompactionOverride
+RmGlobalPoisonOverride
+RmGpuDirectRdmaForceSPA
+RmGpuFabricProbe
+RmGrBalancingMode
+RmGrRegInitOverride
+RmGrRpgAtP3Pstate
+RmGspHaltOnBreak
+RmGspHaltOnInit
+RmGspHaltOnRC
+RmGspLibosWatchdogTimeOut
+RmGspOwnedFaultBuffersEnable
+RmGspPluginWatchcatTimeOut
+RmGspRtosOverrides
+RmGspliteEnableMask
+RmHDMIDisallowDisplayMask
+RmHdmiFrlI2cPollingMode
+RmHdmiNLookupWarIntervalMs
+RmHulkDisableFeatures
+RmHwpmExtendedBuffer
+RmIgnoreHulkErrors
+RmIgnoreNbciControl
+RmIllumLogoBrightness
+RmIllumSLIBrightness
+RmInitMemReuse
+RmInternalDTDOverride
+RmInternalDispMuxOverrides
+RmInternalVrrMclkOn2h1or
+RmIsoHubMCLKSwitch
+RmKeyRotationInternalThreshold
+RmL'N
+RmL2CleanFbPull
+RmLSFMFeature
+RmLidPolicy
+RmLockTimeCollect
+RmLogonRC
+RmLpwrC2CState
+RmLpwrC2cCl3IdleThresholdUs
+RmLpwrC2cCl4IdleThresholdUs
+RmLpwrCacheStatsOnD3
+RmLpwrCgElcgDriverUnloadSupport
+RmLpwrCtrlDfprParameters
+RmLpwrCtrlGpcRistParameters
+RmLpwrCtrlGrRgParameters
+RmLpwrCtrlGrRgParameters2
+RmLpwrCtrlMsDifrCgParameters
+RmLpwrCtrlMsDifrSwAsrParameters
+RmLpwrCtrlMsFbXbarPgParameters
+RmLpwrCtrlMsLtcParameters
+RmLpwrCtrlVidNvdecPgParameters
+RmLpwrCtrlVidNvdecRpgParameters
+RmLpwrCtrlVidNvencPgParameters
+RmLpwrCtrlVidNvencRpgParameters
+RmLpwrCtrlVidNvjpgRpgParameters
+RmLpwrCtrlVidOfaPgParameters
+RmLpwrCtrlVidOfaRpgParameters
+RmLpwrDtdPgInitCompleteMethod
+RmLpwrDtdPgSupport
+RmLpwrDtdPgTpcPerGpc
+RmLpwrFlcg
+RmLpwrFsmPerStepStatsCtrl
+RmLpwrFsmPerStepStatsInfra
+RmLpwrGrPgSwFilterFunction
+RmLpwrGrRgWar5070682
+RmLpwrGrRgWar5291421
+RmLpwrMscgWar4908479
+RmLpwrPsiWar5291421
+RmLpwrSeqFgpg
+RmLpwrSeqFgpgGrEntryThresholdUs
+RmLpwrSeqFgpgGrMinResidentTimeUs 
+RmLpwrSeqFgpgNvdecEntryThresholdUs
+RmLpwrSeqFgpgNvdecMinResidentTimeUs 
+RmLpwrSeqFgpgNvencEntryThresholdUs
+RmLpwrSeqFgpgNvencMinResidentTimeUs 
+RmLpwrSeqFgpgNvjpgEntryThresholdUs
+RmLpwrSeqFgpgNvjpgMinResidentTimeUs 
+RmLpwrSeqFgpgOfaEntryThresholdUs
+RmLpwrSeqFgpgOfaMinResidentTimeUs 
+RmLpwrSysClkSd
+RmMClkP5LinkTrainingWckStopClks
+RmMClkSwitchOnFbflcn
+RmMIGBootConfigurationFeatureFlags
+RmMIONoPowerOff
+RmMscgLowFpsWarConfig
+RmMsencFalcTrace
+RmNeverPoll
+RmNumFifos
+RmNvlinkEnablePrivErrorRc
+RmNvsrFlickerControl
+RmNvswitchGpioDetect
+RmOptp
+RmOptp2LowerMclk
+RmOrigFbReqSize
+RmOverrideC2CLinks
+RmOverrideCoherentCpuFbBase
+RmOverrideIdleSlowdownSettings
+RmOverrideInternalTimeoutsMs
+RmOverrideNonPasidAtsSupport
+RmOverridePmuCeAcceleration
+RmOverrideSelfHostedMode
+RmOverrideSupportChipsetAspm
+RmOverrideUprocEngineArch
+RmPGHandshakeEnabled
+RmPVMRL
+RmPadMIODeEmp
+RmPadMIOPreAmp
+RmPanelBlenDsByAuxToPwrOffMs
+RmPanelPwrOnToBlenEnByAuxMs
+RmPbdmaAcquireTimeout
+RmPbdmaTimeout
+RmPerPllProgramming
+RmPerfCfControllersOverrides
+RmPerfCfOverride
+RmPerfCfPmSensorOverrides
+RmPerfCfPolicyOverrides
+RmPerfChangeSeqOverride
+RmPerfLimitsOverride
+RmPerfRatedTdpLimit
+RmPexBringupUphyTest
+RmPgCtrlAbortTimeout
+RmPgCtrlGrParameters
+RmPgCtrlGrParameters2
+RmPgCtrlParameters
+RmPgCtrlParameters2
+RmPmgrIddq1Override
+RmPmgrIddqCheckIgnore
+RmPmgrIddqMsvddOverride
+RmPmgrIddqNvvddOverride
+RmPmgrIddqOverride
+RmPmgrIsenseCheckIgnore
+RmPmgrIsenseDiffCoarseGainOverride
+RmPmgrIsenseDiffGainOverride
+RmPmgrIsenseDiffOffsetOverride
+RmPmgrIsenseVcmCoarseOffsetOverride
+RmPmgrIsenseVcmOffsetOverride
+RmPmgrOverride
+RmPmgrPmuOverride
+RmPmgrSpeedoCoefficient
+RmPmgrSpeedoOffset
+RmPmu20DriverRegisterSync
+RmPmuBootstrapMode
+RmPmuFBTimeoutUs
+RmPmuForcePhysMappings
+RmPmuPerfmonSampling
+RmPmuPgLogParams
+RmPmuRpcProfiling
+RmPmuSuperSurfaceRPC
+RmPmuUcodeAddrMode
+RmPmuUcodeProfile
+RmPpbmaLbPbbufThrottle0
+RmPpbmaLbPbbufThrottle1
+RmProfilerControl
+RmProfilerFeature
+RmProfilingAdminOnly
+RmProtectedMemorySizeInMB
+RmPstate20
+RmPwrOffRxMainLinkDuringFlush
+RmRCDisableOverrideCount
+RmRcWatchdog
+RmReplayableFaultsDefault
+RmRiscvCoreSize
+RmRoApiLock
+RmRoApiLockModule
+RmRobustChannels
+RmRouteToPhyiscalLockBypass
+RmS%
+RmSbiosEdidOverrideDisable
+RmSec2Bug2540582War
+RmSec2EnableApm
+RmSec2EnableGfnPlatform
+RmSec2EnableRtos
+RmSec2FalcTrace
+RmSec2HdcpOffload
+RmSec2PrEnabled
+RmSec2RtosOverrides
+RmSec2UcodeProfile
+RmSetPCIERelaxedOrdering
+RmSkipNvsrInit
+RmSkipSkylineChecker
+RmSkylineInstCount
+RmSliGpuBoostSyncHysteresisUs
+RmSliGpuBoostSyncOverride
+RmSmbpbiEventPostingOverride
+RmSpdmEnableFuzz
+RmSramVminCheckIgnore
+RmStreamMemOps
+RmStressTest
+RmSwapAcrRegions
+RmTdisp
+RmThermProviderAutoDetectSkip
+RmThermalCacheDisable
+RmThermalProviderInfo
+RmThermalProviderNum
+RmThreadStateSetupFlags
+RmTpcPgAtAllPStates
+RmUseAutoAcr
+RmVFPointCheckIgnore
+RmValidateClientData
+RmVgpcSingletonMask
+RmVgpcSingletonMaskEighth
+RmVgpcSingletonMaskHalf
+RmVgpcSingletonMaskMiniHalf
+RmVgpcSingletonMaskMiniQuarter
+RmVgpcSingletonMaskQuarter
+RmVgpcSkyline
+RmVgpcSkyline1
+RmVgpcSkylineEighth
+RmVgpcSkylineEighth1
+RmVgpcSkylineHalf
+RmVgpcSkylineHalf1
+RmVgpcSkylineMiniHalf
+RmVgpcSkylineMiniHalf1
+RmVgpcSkylineMiniQuarter
+RmVgpcSkylineMiniQuarter1
+RmVgpcSkylineQuarter
+RmVgpcSkylineQuarter1
+RmVideoEngineTimeoutMs
+RmVirtualTpcEnumerationType
+RmVmmuSegmentSizeOverride
+RmVoltPowerDownDelayUsOverride
+RmVoltPowerUpDelayUsOverride
+RmVrdsSupported
+RmVrrMaxFrameDeltaOverride
+RmWar1760398
+RmWar1976365
+RmWar200124428
+RmWar2702359PickUgpu
+RmWatchDogInterval
+RmWatchDogTimeOut
+RmXalEpEgressForward
+RmXvTimeoutOverride
+Rmua
+SEC_FAULT: _CLOCK_GPC_FMON
+SEC_FAULT: _FAULT_FUSE_POD
+SEC_FAULT: _FAULT_FUSE_SCPM
+SEC_FAULT: _FUSE_POD
+SEC_FAULT: _FUSE_POD_2ND
+SEC_FAULT: _FUSE_SCPM
+SEC_FAULT: _FUSE_SCPM_2ND
+SEC_FAULT: _GPCVDD_VMON
+SLI_GPU_BOOST_GPC
+SM ICACHE, Uncorrectable SRAM error in GPC %d TPC %d
+SM RAMS, Uncorrectable SRAM error in GPC %d TPC %d
+THERM_POLICY_GPC
+THERM_POLICY_GPC_DUMMY
+Unable to retire TPC %d from GPC %d as there are no spare TPCs available.
+Unable to retire TPC %d from GPC %d in MIG mode as there are no spare TPCs in the same GPC.
+VGPC24-VGPC8
+VGPC7-VGPC0
+gPCA
+rM}UFc
+rm+o
+rm-p

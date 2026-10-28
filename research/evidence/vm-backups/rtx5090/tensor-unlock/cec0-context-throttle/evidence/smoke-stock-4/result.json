@@ -1,0 +1,430 @@
+{
+  "args": {
+    "out": "evidence/smoke-stock-4",
+    "throttle": null,
+    "blocks": 680,
+    "iters": 255,
+    "samples": 2,
+    "warmup": 0,
+    "smoke": true
+  },
+  "start_ns": 2055810460965,
+  "smi_before": {
+    "fields": [
+      "uuid",
+      "pci.bus_id",
+      "name",
+      "driver_version",
+      "clocks.current.sm",
+      "clocks.current.memory",
+      "temperature.gpu",
+      "power.draw",
+      "pstate"
+    ],
+    "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 817, 14001, 40, 36.39, P0",
+    "monotonic_ns": 2057037316193
+  },
+  "samples": [
+    {
+      "name": "load-h16-sentinel-0",
+      "stage": "load",
+      "mode": "h16",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.32e-06,
+      "host_start_ns": 2058234273961,
+      "host_end_ns": 2058352177779,
+      "raw_sha256": "a5f87c429ba38e927fcf383ee044d933b92279d9863067b696bd4f3d0381c207",
+      "values_verified": 512,
+      "numerical_sha256": "4ee4dea0f8794136f08b11473a063e9b7c71ae929352d0478a00aa1b194685ac",
+      "tail_verified": true
+    },
+    {
+      "name": "load-h32-sentinel-0",
+      "stage": "load",
+      "mode": "h32",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.511999999999999e-06,
+      "host_start_ns": 2058352445531,
+      "host_end_ns": 2058358779191,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "load-b32-sentinel-0",
+      "stage": "load",
+      "mode": "b32",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.511999999999999e-06,
+      "host_start_ns": 2058360362273,
+      "host_end_ns": 2058366714891,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "load-h32-0",
+      "stage": "load",
+      "mode": "h32",
+      "sentinel": false,
+      "index": 0,
+      "gpu_seconds": 1.6544e-05,
+      "host_start_ns": 2058366921485,
+      "host_end_ns": 2058373375220,
+      "raw_sha256": "44747a9e7b55579eb13ceffdb7bfb8f89434f29fb00ada3ca449aa07ca10f74d",
+      "values_verified": 2048,
+      "numerical_sha256": "c46b539b0b565295e35eedec14ff05e4180259cf4158eb9fce73a26c37bea306",
+      "tail_verified": true,
+      "cta_timings": [
+        [
+          287749293,
+          287786854,
+          0,
+          1369956365
+        ]
+      ],
+      "sm_spans_cycles": {
+        "0": 37561
+      },
+      "sm_blocks": {
+        "0": 1
+      },
+      "participating_sms": 1,
+      "flops_per_iteration_per_cta": 65536,
+      "measured_flops_per_summed_sm_cycle": 444.9210617395703,
+      "whole_grid_tflops": 1.0101353965183753
+    },
+    {
+      "name": "load-ffma-0",
+      "stage": "load",
+      "mode": "ffma",
+      "sentinel": false,
+      "index": 0,
+      "gpu_seconds": 5.024e-06,
+      "host_start_ns": 2058373847716,
+      "host_end_ns": 2058380258893,
+      "raw_sha256": "f892fe94cdcde4c62d5f02af5e439e2aba5f61aea15de343c10fe81ffaf16f5e",
+      "values_verified": 2048,
+      "numerical_sha256": "bc6904e0ce344ca0adbc92a0133403a14805a8471664474eac239c2becf88ea0",
+      "tail_verified": true,
+      "cta_timings": [
+        [
+          288214308,
+          288222237,
+          0,
+          1369956365
+        ]
+      ],
+      "sm_spans_cycles": {
+        "0": 7929
+      },
+      "sm_blocks": {
+        "0": 1
+      },
+      "participating_sms": 1,
+      "flops_per_iteration_per_cta": 4096,
+      "measured_flops_per_summed_sm_cycle": 131.72909572455544,
+      "whole_grid_tflops": 0.20789808917197455
+    },
+    {
+      "name": "measure-h16-sentinel-0",
+      "stage": "measure",
+      "mode": "h16",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.128e-06,
+      "host_start_ns": 2058410995218,
+      "host_end_ns": 2058411171613,
+      "raw_sha256": "a5f87c429ba38e927fcf383ee044d933b92279d9863067b696bd4f3d0381c207",
+      "values_verified": 512,
+      "numerical_sha256": "4ee4dea0f8794136f08b11473a063e9b7c71ae929352d0478a00aa1b194685ac",
+      "tail_verified": true
+    },
+    {
+      "name": "measure-h32-sentinel-0",
+      "stage": "measure",
+      "mode": "h32",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.064e-06,
+      "host_start_ns": 2058411426675,
+      "host_end_ns": 2058411534261,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "measure-b32-sentinel-0",
+      "stage": "measure",
+      "mode": "b32",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.064e-06,
+      "host_start_ns": 2058411746955,
+      "host_end_ns": 2058411842782,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "measure-h32-0",
+      "stage": "measure",
+      "mode": "h32",
+      "sentinel": false,
+      "index": 0,
+      "gpu_seconds": 1.5008e-05,
+      "host_start_ns": 2058412068705,
+      "host_end_ns": 2058412165893,
+      "raw_sha256": "6c5d492f8b608a0a04631f23d88cdd5e9b6ef4b7c9244a79962405974ccd1d0d",
+      "values_verified": 2048,
+      "numerical_sha256": "c46b539b0b565295e35eedec14ff05e4180259cf4158eb9fce73a26c37bea306",
+      "tail_verified": true,
+      "cta_timings": [
+        [
+          313060949,
+          313098910,
+          0,
+          1369956365
+        ]
+      ],
+      "sm_spans_cycles": {
+        "0": 37961
+      },
+      "sm_blocks": {
+        "0": 1
+      },
+      "participating_sms": 1,
+      "flops_per_iteration_per_cta": 65536,
+      "measured_flops_per_summed_sm_cycle": 440.2328705776982,
+      "whole_grid_tflops": 1.1135181236673775
+    },
+    {
+      "name": "measure-ffma-0",
+      "stage": "measure",
+      "mode": "ffma",
+      "sentinel": false,
+      "index": 0,
+      "gpu_seconds": 4.4480000000000004e-06,
+      "host_start_ns": 2058412617889,
+      "host_end_ns": 2058412708776,
+      "raw_sha256": "d2d8e077834267b84d1a3b73c14a64c15f84ae5452cdc25373a0283772796ec8",
+      "values_verified": 2048,
+      "numerical_sha256": "bc6904e0ce344ca0adbc92a0133403a14805a8471664474eac239c2becf88ea0",
+      "tail_verified": true,
+      "cta_timings": [
+        [
+          313118807,
+          313126745,
+          0,
+          1369956365
+        ]
+      ],
+      "sm_spans_cycles": {
+        "0": 7938
+      },
+      "sm_blocks": {
+        "0": 1
+      },
+      "participating_sms": 1,
+      "flops_per_iteration_per_cta": 4096,
+      "measured_flops_per_summed_sm_cycle": 131.57974300831444,
+      "whole_grid_tflops": 0.23482014388489206
+    },
+    {
+      "name": "measure-h16-sentinel-1",
+      "stage": "measure",
+      "mode": "h16",
+      "sentinel": true,
+      "index": 1,
+      "gpu_seconds": 4.128e-06,
+      "host_start_ns": 2058428499601,
+      "host_end_ns": 2058428625077,
+      "raw_sha256": "a5f87c429ba38e927fcf383ee044d933b92279d9863067b696bd4f3d0381c207",
+      "values_verified": 512,
+      "numerical_sha256": "4ee4dea0f8794136f08b11473a063e9b7c71ae929352d0478a00aa1b194685ac",
+      "tail_verified": true
+    },
+    {
+      "name": "measure-h32-sentinel-1",
+      "stage": "measure",
+      "mode": "h32",
+      "sentinel": true,
+      "index": 1,
+      "gpu_seconds": 4.096e-06,
+      "host_start_ns": 2058428904208,
+      "host_end_ns": 2058429035745,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "measure-b32-sentinel-1",
+      "stage": "measure",
+      "mode": "b32",
+      "sentinel": true,
+      "index": 1,
+      "gpu_seconds": 4.096e-06,
+      "host_start_ns": 2058429298797,
+      "host_end_ns": 2058429409953,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "measure-h32-1",
+      "stage": "measure",
+      "mode": "h32",
+      "sentinel": false,
+      "index": 1,
+      "gpu_seconds": 1.5039999999999998e-05,
+      "host_start_ns": 2058429665255,
+      "host_end_ns": 2058429780042,
+      "raw_sha256": "a3a610cd229bc79b3dbaacd47db5f44a584ff4b9cd712f3ca2641fd39912c715",
+      "values_verified": 2048,
+      "numerical_sha256": "c46b539b0b565295e35eedec14ff05e4180259cf4158eb9fce73a26c37bea306",
+      "tail_verified": true,
+      "cta_timings": [
+        [
+          324985596,
+          325023638,
+          0,
+          1369956365
+        ]
+      ],
+      "sm_spans_cycles": {
+        "0": 38042
+      },
+      "sm_blocks": {
+        "0": 1
+      },
+      "participating_sms": 1,
+      "flops_per_iteration_per_cta": 65536,
+      "measured_flops_per_summed_sm_cycle": 439.2955154828873,
+      "whole_grid_tflops": 1.111148936170213
+    },
+    {
+      "name": "measure-ffma-1",
+      "stage": "measure",
+      "mode": "ffma",
+      "sentinel": false,
+      "index": 1,
+      "gpu_seconds": 4.4480000000000004e-06,
+      "host_start_ns": 2058430291216,
+      "host_end_ns": 2058430391113,
+      "raw_sha256": "44b4b212d0d4df2e0df370ba536cd17fd44be758b3bd681a44ff8f8a08552328",
+      "values_verified": 2048,
+      "numerical_sha256": "bc6904e0ce344ca0adbc92a0133403a14805a8471664474eac239c2becf88ea0",
+      "tail_verified": true,
+      "cta_timings": [
+        [
+          325044114,
+          325052043,
+          0,
+          1369956365
+        ]
+      ],
+      "sm_spans_cycles": {
+        "0": 7929
+      },
+      "sm_blocks": {
+        "0": 1
+      },
+      "participating_sms": 1,
+      "flops_per_iteration_per_cta": 4096,
+      "measured_flops_per_summed_sm_cycle": 131.72909572455544,
+      "whole_grid_tflops": 0.23482014388489206
+    }
+  ],
+  "device": {
+    "arch": "sm_120",
+    "iface": "NVKIface",
+    "compute_class": "0xcec0"
+  },
+  "pre_method_smi": {
+    "fields": [
+      "uuid",
+      "pci.bus_id",
+      "name",
+      "driver_version",
+      "clocks.current.sm",
+      "clocks.current.memory",
+      "temperature.gpu",
+      "power.draw",
+      "pstate"
+    ],
+    "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 1710, 14001, 41, 59.45, P0",
+    "monotonic_ns": 2058396147195
+  },
+  "method_packet": null,
+  "telemetry": [
+    {
+      "fields": [
+        "uuid",
+        "pci.bus_id",
+        "name",
+        "driver_version",
+        "clocks.current.sm",
+        "clocks.current.memory",
+        "temperature.gpu",
+        "power.draw",
+        "pstate"
+      ],
+      "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 1710, 14001, 41, 59.45, P0",
+      "monotonic_ns": 2058410988118
+    },
+    {
+      "fields": [
+        "uuid",
+        "pci.bus_id",
+        "name",
+        "driver_version",
+        "clocks.current.sm",
+        "clocks.current.memory",
+        "temperature.gpu",
+        "power.draw",
+        "pstate"
+      ],
+      "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 1710, 14001, 41, 59.45, P0",
+      "monotonic_ns": 2058428496281
+    }
+  ],
+  "smi_after": {
+    "fields": [
+      "uuid",
+      "pci.bus_id",
+      "name",
+      "driver_version",
+      "clocks.current.sm",
+      "clocks.current.memory",
+      "temperature.gpu",
+      "power.draw",
+      "pstate"
+    ],
+    "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 1710, 14001, 41, 59.45, P0",
+    "monotonic_ns": 2058445016662
+  },
+  "completed": true,
+  "summary": {
+    "h32": {
+      "samples": 2,
+      "median_grid_tflops": 1.112333529918795,
+      "median_flops_per_summed_sm_cycle": 439.76419303029274,
+      "median_gpu_seconds": 1.5023999999999999e-05
+    },
+    "ffma": {
+      "samples": 2,
+      "median_grid_tflops": 0.23482014388489206,
+      "median_flops_per_summed_sm_cycle": 131.65441936643492,
+      "median_gpu_seconds": 4.4480000000000004e-06
+    }
+  }
+}

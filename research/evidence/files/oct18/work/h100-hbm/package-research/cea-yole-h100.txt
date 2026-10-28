@@ -1,0 +1,275 @@
+                                  NRTW 2026
+                 National Reliability Technology Workshop
+                                  Mercredi 1er & jeudi 2 avril 2026| Grenoble
+
+                                           Introduction
+
+     • Thomas ERNST, Président du NRTW 2026
+                 Directeur scientifique, CEA-LETI
+
+Organisé par :                                                                  Financé par :
+
+
+
+
+                                                                                                1   1
+La fiabilité à l’ère des
+systèmes hyper-intégrés
+
+
+T. Ernst, P. Batude, P. Vivet,
+J. Charbonnier, P. Coudrain, A. Lepecq
+thomas.ernst@cea.fr
+CEA-Leti, France
+                                         2
+1/04/2026 NRTW, Grenoble
+   Aujourd’hui : la performance
+           Super Computers
+                  Personal Computers
+                               Gamming                                Cell Phones                                     AI               Nvidia
+            time
+                                                                       SMARTPhones                                 VR/AR/IMAGERS
+
+CRAY 1                      20
+                                                                                                            Quintillon
+1975                        18
+
+                            16
+                                   Operations per kWh
+                            14
+                                   (Koomey's law)                                                                         Trillion
+                            12
+
+
+                   LOG 10
+                            10
+                                                                            Billion
+                            8
+
+                            6
+                                                                                             Transitors per die
+                            4                                                                (Moore's law)
+                                         Thousand
+                            2
+
+                            0
+                                 1970   1975   1980   1985   1990   1995   2000       2005    2010   2015     2020       2025   2030
+                                                                      Production Year
+                                                                                                            3D intégration area
+         La question n’est plus seulement de faire plus.
+         Elle est de faire juste, durablement, dans le monde réel.                                                                              3
+Demain: La Résilience ?
+
+
+
+                     S
+                     T
+                     O
+                     P
+
+
+
+
+                          4
+Avec la 3D, la fiabilité change d’échelle
+
+
+
+TRANSISTORS    Puces 3D       Puces 3D     Systèmes intégrés
+    3D        Monolitiques   Hétérogènes    (SiP / 2.5D–3D)
+
+
+
+
+                                                               5
+STCO : Intégrer la fiabilité dès la co-optimisation
+système-technologie
+La fiabilité n’est plus une vérification aval ;                            Digital
+elle devient un paramètre de conception. Space            Energy           industry
+
+                                            & defense
+                                                                                            Health
+                                                                                            & wellbeing
+
+
+
+                                                                                                          Mobility
+
+
+
+
+                                                              3D                                                     COMPUTE
+                                                                                                                       /IA
+                  DIVERSIFICATION                       HETEROGENOUS
+                                                         INTEGRATION                                                 TELECOM
+
+
+
+
+ Couplage possible avec l’analyse
+ de cycle de vie
+                                       >130 nm    40nm   28 nm     10 nm   5 nm       3nm         2nm     < 1 nm
+
+
+                                                         DENSITE                                                               6
+Chiplets sur interposeurs : nouvelles promesses,
+nouvelles contraintes
+• Active interposers                                                 • Photonic interposers [38]                                              • Quantum
+Interconnect performance, power                                            Reduced on-chip latencies & energy                                interposers [39]
+management, network on chip…                                               consumption, increased bandwidth                                  Superconducting routing
+
+
+
+
+            Chiplet on interposer topology
+
+                                                                                                                                                  GaAs
+                                                                                                                                                               Si
+
+                            • Chiplets 28nm                                                                                                               Si
+                                                                                                                                             Si
+                              FDSOI 6x22mm²
+                            • Interposer
+                              65nm 200mm²
+INTACT active interposer [37]                                             TSV mid (12x100µm) co-          Silicon Photonic Interposer with
+                                                                      integraton with µ-ring resonators   4 chiplets and 6 electro-optical
+                                                                                after Metal 1                  drivers in 28nm FD-SOI
+       [37] P. Coudrain et al., ECTC 2019
+       [38] D. Saint-Patrice, ECTC 2023
+                                                                                                                                             Superconducting interconnect assessment
+       [39] C. Thomas et al., Materials for Quantum Technology, 2, 3, 035001, (2022)
+                                                                                                                                                                                7
+ Nouvelles architectures, nouveaux mécanismes
+ dominants
+
+                                                                                               •   la densification aggrave les
+                                                                                                   contraintes thermiques,
+
+                                                                                                   la modélisation doit intervenir plus
+                     RF switch on SOI
+                                                                                               •
+                                                                                                   tôt,
+                             Chips
+Interposer
+
+                                                                                               •   de nouvelles solutions d’extraction
+                                                                                                   deviennent nécessaires.
+                               Fluidic
+                               circuit
+
+
+
+
+             Microfluidics cooling with self-adaptive network for efficient high performance
+                                cooling (CEA, Sherbrooke University, ST)
+                                                                                                                                          8
+    Le rôle de l’IA dans une logique STCO
+                           OBSERVER
+       Audit des capteurs existants,
+       collecte des données historiques
+
+                                                                                 AGIR
+
+                                                                 CONTROLE
+
+          COMPRENDRE
+Multi-physique : couplage des phénomènes
+physiques.
+                                                                 MAINTENANCE
+Modèle réduit : un modèle simplifié et efficace
+en temps de calcul
+
+
+                                                                 .DUREE DE VIE
+
+
+
+
+                      ESTIMER ET PREDIRE
+                    IA informée par la physique
+       État de santé
+       Durée de vie utile restante
+       Explicabilité : une transparence indispensable dans les
+       environnements réglementés
+
+
+
+
+                                                                                        9
+Densifier l’électronique ne suffit plus
+           L’enjeu devient la confiance dans le calcul
+
+                               De la densité à la confiance opérationnelle
+
+
+                                   INTÉGRATION AVANCÉE       3D, chiplets,
+                                                             hétérogénéité,
+                                                             AI compute
+
+
+
+
+                                   RISQUE ÉMERGENT           Erreurs silencieuses,
+                                                             résultats intermittents,
+                                                             défauts difficiles à voir
+
+
+
+
+                                   RÉPONSE                   STCO + monitoring +
+                                                             IA physiquement informée
+
+
+
+
+  • P. H. Hochschild et al., Cores That Don’t Count, HotOS 2021.
+  • Intel, Data Center Silent Data Errors Technical Paper, 2024, et Implications to Artificial Intelligence Workloads
+    & Mitigations, IRPS 2024.
+  • SemiEngineering, Why Silent Data Errors Are So Hard To Find, 2022.
+                                                                                                                        10
+        Évaluer, prédire, maîtriser
+
+La prochaine frontière n’est plus seulement la performance.   Electronic chiplets on photonic
+                                                                        interposer
+
+            C’est la confiance opérationnelle                                        Ga
+                                                                                                   Si
+
+      dans un monde plus incertain et plus contraint.
+                                                                                     As
+                                                                                              Si
+                                                                                Si
+
+
+                                                                    Top Nb                A             A
+                                                                    pad Botto             i             i
+                                                                        m Nb              r             r
+                                                                        pad
+
+
+
+
+                                                          Superconducting Nb/Nb bonding for
+                                                                quantum interposers
+
+
+
+
+                                                               Flexible heterogeneous SiP
+
+
+
+
+                      Sustainability
+                    (Reliability, Ecology)
+                                                                   Optical transceiver
+                   NRTW 2026 – Programme & Agenda
+
+
+
+
+                 Bonnes conférences !
+
+
+Organisé par :                                      NRTW 2026 - 12
+

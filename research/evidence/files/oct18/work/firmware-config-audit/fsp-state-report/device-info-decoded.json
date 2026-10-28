@@ -1,0 +1,867 @@
+{
+  "cfg": "0x098303c2",
+  "version": 2,
+  "num_rows": 152,
+  "max_rows_per_device": 3,
+  "max_devices": 60,
+  "entries": [
+    {
+      "first_row": 0,
+      "rows": [
+        "0x80000180",
+        "0xc04000ff",
+        "0x00d00000"
+      ],
+      "type_enum": 0,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 384,
+      "reset_id": 255,
+      "device_pri_base": "0x00400000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d00000"
+    },
+    {
+      "first_row": 12,
+      "rows": [
+        "0x8d000006",
+        "0xc08400ff",
+        "0x00d01000"
+      ],
+      "type_enum": 13,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 6,
+      "reset_id": 255,
+      "device_pri_base": "0x00840000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d01000"
+    },
+    {
+      "first_row": 18,
+      "rows": [
+        "0x8e01002d",
+        "0xc01cc0ff",
+        "0x00d01800"
+      ],
+      "type_enum": 14,
+      "instance_id": 1,
+      "group_id": 0,
+      "fault_id": 45,
+      "reset_id": 255,
+      "device_pri_base": "0x001cc000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d01800"
+    },
+    {
+      "first_row": 21,
+      "rows": [
+        "0x8e02002e",
+        "0xc01d00ff",
+        "0x00d01c00"
+      ],
+      "type_enum": 14,
+      "instance_id": 2,
+      "group_id": 0,
+      "fault_id": 46,
+      "reset_id": 255,
+      "device_pri_base": "0x001d0000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d01c00"
+    },
+    {
+      "first_row": 24,
+      "rows": [
+        "0x8e03002f",
+        "0xc01d40ff",
+        "0x00d02000"
+      ],
+      "type_enum": 14,
+      "instance_id": 3,
+      "group_id": 0,
+      "fault_id": 47,
+      "reset_id": 255,
+      "device_pri_base": "0x001d4000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d02000"
+    },
+    {
+      "first_row": 27,
+      "rows": [
+        "0x9000001c",
+        "0xc08480ff",
+        "0x00d02400"
+      ],
+      "type_enum": 16,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 28,
+      "reset_id": 255,
+      "device_pri_base": "0x00848000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d02400"
+    },
+    {
+      "first_row": 36,
+      "rows": [
+        "0x9003001f",
+        "0xc08540ff",
+        "0x00d03000"
+      ],
+      "type_enum": 16,
+      "instance_id": 3,
+      "group_id": 0,
+      "fault_id": 31,
+      "reset_id": 255,
+      "device_pri_base": "0x00854000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d03000"
+    },
+    {
+      "first_row": 39,
+      "rows": [
+        "0x93000041",
+        "0xc01040ff",
+        "0x00d00001"
+      ],
+      "type_enum": 19,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 65,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 1,
+      "runlist_pri_base": "0x00d00000"
+    },
+    {
+      "first_row": 42,
+      "rows": [
+        "0x93010042",
+        "0xc01040ff",
+        "0x00d00401"
+      ],
+      "type_enum": 19,
+      "instance_id": 1,
+      "group_id": 0,
+      "fault_id": 66,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 1,
+      "runlist_pri_base": "0x00d00400"
+    },
+    {
+      "first_row": 45,
+      "rows": [
+        "0x93020043",
+        "0xc01040ff",
+        "0x00d00801"
+      ],
+      "type_enum": 19,
+      "instance_id": 2,
+      "group_id": 0,
+      "fault_id": 67,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 1,
+      "runlist_pri_base": "0x00d00800"
+    },
+    {
+      "first_row": 48,
+      "rows": [
+        "0x93030044",
+        "0xc01040ff",
+        "0x00d00c01"
+      ],
+      "type_enum": 19,
+      "instance_id": 3,
+      "group_id": 0,
+      "fault_id": 68,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 1,
+      "runlist_pri_base": "0x00d00c00"
+    },
+    {
+      "first_row": 51,
+      "rows": [
+        "0x93040045",
+        "0xc01040ff",
+        "0x00d03400"
+      ],
+      "type_enum": 19,
+      "instance_id": 4,
+      "group_id": 0,
+      "fault_id": 69,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d03400"
+    },
+    {
+      "first_row": 54,
+      "rows": [
+        "0x93050046",
+        "0xc01040ff",
+        "0x00d03800"
+      ],
+      "type_enum": 19,
+      "instance_id": 5,
+      "group_id": 0,
+      "fault_id": 70,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d03800"
+    },
+    {
+      "first_row": 57,
+      "rows": [
+        "0x93060047",
+        "0xc01040ff",
+        "0x00d03c00"
+      ],
+      "type_enum": 19,
+      "instance_id": 6,
+      "group_id": 0,
+      "fault_id": 71,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d03c00"
+    },
+    {
+      "first_row": 60,
+      "rows": [
+        "0x93070048",
+        "0xc01040ff",
+        "0x00d04000"
+      ],
+      "type_enum": 19,
+      "instance_id": 7,
+      "group_id": 0,
+      "fault_id": 72,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d04000"
+    },
+    {
+      "first_row": 72,
+      "rows": [
+        "0x95030027",
+        "0xc09d80ff",
+        "0x00d05000"
+      ],
+      "type_enum": 21,
+      "instance_id": 3,
+      "group_id": 0,
+      "fault_id": 39,
+      "reset_id": 255,
+      "device_pri_base": "0x009d8000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d05000"
+    },
+    {
+      "first_row": 75,
+      "rows": [
+        "0x96000030",
+        "0xc08440ff",
+        "0x00d05400"
+      ],
+      "type_enum": 22,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 48,
+      "reset_id": 255,
+      "device_pri_base": "0x00844000",
+      "is_engine": 1,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00d05400"
+    },
+    {
+      "first_row": 78,
+      "rows": [
+        "0x94000002",
+        "0x00110000"
+      ],
+      "type_enum": 20,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 2,
+      "reset_id": 0,
+      "device_pri_base": "0x00110000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 80,
+      "rows": [
+        "0x94010014",
+        "0x00d40001"
+      ],
+      "type_enum": 20,
+      "instance_id": 1,
+      "group_id": 0,
+      "fault_id": 20,
+      "reset_id": 1,
+      "device_pri_base": "0x00d40000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 82,
+      "rows": [
+        "0x94020015",
+        "0x00d44002"
+      ],
+      "type_enum": 20,
+      "instance_id": 2,
+      "group_id": 0,
+      "fault_id": 21,
+      "reset_id": 2,
+      "device_pri_base": "0x00d44000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 84,
+      "rows": [
+        "0x94030016",
+        "0x00d48003"
+      ],
+      "type_enum": 20,
+      "instance_id": 3,
+      "group_id": 0,
+      "fault_id": 22,
+      "reset_id": 3,
+      "device_pri_base": "0x00d48000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 86,
+      "rows": [
+        "0x94040017",
+        "0x00d4c004"
+      ],
+      "type_enum": 20,
+      "instance_id": 4,
+      "group_id": 0,
+      "fault_id": 23,
+      "reset_id": 4,
+      "device_pri_base": "0x00d4c000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 88,
+      "rows": [
+        "0x98000000",
+        "0x008700ff"
+      ],
+      "type_enum": 24,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00870000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 92,
+      "rows": [
+        "0x9a000007",
+        "0x008f00ff"
+      ],
+      "type_enum": 26,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 7,
+      "reset_id": 255,
+      "device_pri_base": "0x008f0000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 94,
+      "rows": [
+        "0x9b000000",
+        "0x008a00ff"
+      ],
+      "type_enum": 27,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x008a0000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 96,
+      "rows": [
+        "0x9e000000",
+        "0x00b600ff"
+      ],
+      "type_enum": 30,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00b60000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 98,
+      "rows": [
+        "0x9f000000",
+        "0x000090ff"
+      ],
+      "type_enum": 31,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00009000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 100,
+      "rows": [
+        "0xa1000000",
+        "0x001040ff"
+      ],
+      "type_enum": 33,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00104000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 102,
+      "rows": [
+        "0xa2000000",
+        "0x008200ff"
+      ],
+      "type_enum": 34,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00820000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 104,
+      "rows": [
+        "0xa3000000",
+        "0x009b00ff"
+      ],
+      "type_enum": 35,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x009b0000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 106,
+      "rows": [
+        "0xa4000000",
+        "0x800381ff",
+        "0x00122100"
+      ],
+      "type_enum": 36,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00038100",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00122000"
+    },
+    {
+      "first_row": 109,
+      "rows": [
+        "0xa4010000",
+        "0x800391ff",
+        "0x00122900"
+      ],
+      "type_enum": 36,
+      "instance_id": 1,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00039100",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00122800"
+    },
+    {
+      "first_row": 112,
+      "rows": [
+        "0xa4020000",
+        "0x8003a1ff",
+        "0x00123100"
+      ],
+      "type_enum": 36,
+      "instance_id": 2,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x0003a100",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00123000"
+    },
+    {
+      "first_row": 115,
+      "rows": [
+        "0xa5000000",
+        "0x800380ff",
+        "0x00122000"
+      ],
+      "type_enum": 37,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00038000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00122000"
+    },
+    {
+      "first_row": 118,
+      "rows": [
+        "0xa5010000",
+        "0x800390ff",
+        "0x00122800"
+      ],
+      "type_enum": 37,
+      "instance_id": 1,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00039000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00122800"
+    },
+    {
+      "first_row": 121,
+      "rows": [
+        "0xa5020000",
+        "0x8003a0ff",
+        "0x00123000"
+      ],
+      "type_enum": 37,
+      "instance_id": 2,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x0003a000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00123000"
+    },
+    {
+      "first_row": 124,
+      "rows": [
+        "0xa6000000",
+        "0x001200ff"
+      ],
+      "type_enum": 38,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00120000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 126,
+      "rows": [
+        "0xa8000000",
+        "0x0000ccff"
+      ],
+      "type_enum": 40,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x0000cc00",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 128,
+      "rows": [
+        "0xa9000000",
+        "0x001180ff"
+      ],
+      "type_enum": 41,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00118000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 130,
+      "rows": [
+        "0xaa000000",
+        "0x000808ff"
+      ],
+      "type_enum": 42,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00080800",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 132,
+      "rows": [
+        "0xab000000",
+        "0x000060ff"
+      ],
+      "type_enum": 43,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00006000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 134,
+      "rows": [
+        "0xac000000",
+        "0x0000c8ff"
+      ],
+      "type_enum": 44,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x0000c800",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 136,
+      "rows": [
+        "0xad000000",
+        "0x008e60ff"
+      ],
+      "type_enum": 45,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x008e6000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 138,
+      "rows": [
+        "0xae000000",
+        "0x002b00ff"
+      ],
+      "type_enum": 46,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x002b0000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 140,
+      "rows": [
+        "0xb1000000",
+        "0x00b000ff"
+      ],
+      "type_enum": 49,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00b00000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 142,
+      "rows": [
+        "0xb2000000",
+        "0x000000ff"
+      ],
+      "type_enum": 50,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00000000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 144,
+      "rows": [
+        "0xb3000000",
+        "0x000010ff"
+      ],
+      "type_enum": 51,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00001000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 146,
+      "rows": [
+        "0xb4000000",
+        "0x000220ff"
+      ],
+      "type_enum": 52,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00022000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 148,
+      "rows": [
+        "0xb5000000",
+        "0x008800ff"
+      ],
+      "type_enum": 53,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00880000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 150,
+      "rows": [
+        "0xb6000000",
+        "0x009a80ff"
+      ],
+      "type_enum": 54,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x009a8000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    }
+  ],
+  "target_entries": [
+    {
+      "first_row": 102,
+      "rows": [
+        "0xa2000000",
+        "0x008200ff"
+      ],
+      "type_enum": 34,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00820000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 144,
+      "rows": [
+        "0xb3000000",
+        "0x000010ff"
+      ],
+      "type_enum": 51,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00001000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    }
+  ],
+  "note": "No aperture span is present in these rows. All instances are retained."
+}

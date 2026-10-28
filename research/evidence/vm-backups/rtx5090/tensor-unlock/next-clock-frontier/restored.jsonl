@@ -1,0 +1,7 @@
+{"test":"copy","mb_each":8,"gbps_read_write":4093.2711,"milliseconds":6.148,"correct":true}
+{"test":"copy","mb_each":32,"gbps_read_write":5458.6042,"milliseconds":18.441,"correct":true}
+{"test":"copy","mb_each":64,"gbps_read_write":1853.3587,"milliseconds":108.628,"correct":true}
+{"test":"copy","mb_each":256,"gbps_read_write":1500.1317,"milliseconds":536.824,"correct":true}
+{"test":"bf16_gemm","n":2048,"tflops":310.0433,"milliseconds":16.623,"correct":true}
+{"test":"bf16_gemm","n":4096,"tflops":357.1750,"milliseconds":115.438,"correct":true}
+{"test":"bf16_gemm","n":8192,"tflops":389.1102,"milliseconds":847.712,"correct":true}

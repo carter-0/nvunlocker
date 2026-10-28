@@ -1,0 +1,162 @@
+
+=== 0x51880 size=0xe9 ===
+00051880  push     rbp                                     
+00051881  mov      rbp, rsp                                
+00051884  push     r14                                     
+00051886  push     r13                                     
+00051888  push     r12                                     
+0005188a  sub      rsp, 0x18                               
+0005188e  mov      dword ptr [rbp - 0x24], 0               
+00051895  test     rdi, rdi                                
+00051898  je       0x51958                                 
+0005189e  cmp      byte ptr [rdi], 1                       
+000518a1  mov      r12, rdi                                
+000518a4  mov      r13d, esi                               
+000518a7  mov      r14d, edx                               
+000518aa  je       0x518cd                                 
+000518ac  mov      edx, dword ptr [rdi + 0x14]             
+000518af  mov      eax, 2                                  
+000518b4  test     edx, edx                                
+000518b6  je       0x5192b                                 
+000518b8  mov      ecx, dword ptr [rdi + 0x1c]             
+000518bb  test     ecx, ecx                                
+000518bd  jne      0x5192b                                 
+000518bf  mov      edx, dword ptr [rdi + 0x10]             
+000518c2  test     edx, edx                                
+000518c4  je       0x5192b                                 
+000518c6  cmp      qword ptr [rdi + 0x20], 0               
+000518cb  je       0x5192b                                 
+000518cd  lea      rsi, [rbp - 0x24]                       
+000518d1  mov      edx, 8                                  
+000518d6  mov      rdi, r12                                
+000518d9  call     0x3d9c0                                 
+000518de  test     eax, eax                                
+000518e0  jne      0x5192b                                 
+000518e2  mov      eax, dword ptr [rbp - 0x24]             
+000518e5  test     eax, eax                                
+000518e7  je       0x51940                                 
+000518e9  call     0x135850                                
+000518ee  mov      r8d, eax                                
+000518f1  mov      eax, 4                                  
+000518f6  test     r8d, r8d                                
+000518f9  je       0x5192b                                 
+000518fb  mov      rdi, qword ptr [r12 + 0x1a558]          
+00051903  test     rdi, rdi                                
+00051906  je       0x51940                                 
+00051908  mov      rax, qword ptr [rdi + 0x170]            
+0005190f  test     rax, rax                                
+00051912  je       0x51940                                 
+00051914  mov      rax, qword ptr [rax + 0xa8]             
+0005191b  test     rax, rax                                
+0005191e  je       0x51940                                 
+00051920  mov      ecx, r14d                               
+00051923  mov      edx, r13d                               
+00051926  mov      rsi, r12                                
+00051929  call     rax                                     
+0005192b  add      rsp, 0x18                               
+0005192f  pop      r12                                     
+00051931  pop      r13                                     
+00051933  pop      r14                                     
+00051935  pop      rbp                                     
+00051936  ret                                              
+00051937  nop      word ptr [rax + rax]                    
+00051940  add      rsp, 0x18                               
+00051944  mov      eax, 3                                  
+00051949  pop      r12                                     
+0005194b  pop      r13                                     
+0005194d  pop      r14                                     
+0005194f  pop      rbp                                     
+00051950  ret                                              
+00051951  nop      dword ptr [rax]                         
+00051958  add      rsp, 0x18                               
+0005195c  mov      eax, 2                                  
+00051961  pop      r12                                     
+00051963  pop      r13                                     
+00051965  pop      r14                                     
+00051967  pop      rbp                                     
+00051968  ret                                              
+
+=== 0x79380 size=0x143 ===
+00079380  push     rbp                                     
+00079381  mov      rbp, rsp                                
+00079384  push     r15                                     
+00079386  mov      r15d, esi                               
+00079389  push     r14                                     
+0007938b  lea      rsi, [rbp - 0x24]                       
+0007938f  mov      r14, rdx                                
+00079392  push     r13                                     
+00079394  mov      r13, rdi                                
+00079397  push     r12                                     
+00079399  sub      rsp, 0x20                               
+0007939d  call     0x78f80                                 
+000793a2  mov      r12d, eax                               
+000793a5  cmp      eax, 2                                  
+000793a8  je       0x793b9                                 
+000793aa  cmp      eax, 0xf                                
+000793ad  je       0x793b9                                 
+000793af  test     eax, eax                                
+000793b1  je       0x793d0                                 
+000793b3  mov      r12d, 0x3e7                             
+000793b9  add      rsp, 0x20                               
+000793bd  mov      eax, r12d                               
+000793c0  pop      r12                                     
+000793c2  pop      r13                                     
+000793c4  pop      r14                                     
+000793c6  pop      r15                                     
+000793c8  pop      rbp                                     
+000793c9  ret                                              
+000793ca  nop      word ptr [rax + rax]                    
+000793d0  mov      eax, dword ptr [rbp - 0x24]             
+000793d3  test     eax, eax                                
+000793d5  je       0x79430                                 
+000793d7  test     r14, r14                                
+000793da  je       0x794a8                                 
+000793e0  cmp      r15d, 3                                 
+000793e4  ja       0x794a8                                 
+000793ea  mov      rdi, qword ptr [r13 + 0x1a558]          
+000793f1  test     rdi, rdi                                
+000793f4  je       0x794b8                                 
+000793fa  mov      rax, qword ptr [rdi + 0x170]            
+00079401  test     rax, rax                                
+00079404  je       0x794b8                                 
+0007940a  mov      rax, qword ptr [rax + 0x40]             
+0007940e  test     rax, rax                                
+00079411  je       0x794b8                                 
+00079417  add      rsp, 0x20                               
+0007941b  mov      rcx, r14                                
+0007941e  mov      edx, r15d                               
+00079421  mov      rsi, r13                                
+00079424  pop      r12                                     
+00079426  pop      r13                                     
+00079428  pop      r14                                     
+0007942a  pop      r15                                     
+0007942c  pop      rbp                                     
+0007942d  jmp      rax                                     
+0007942f  nop                                              
+00079430  lea      rax, [rip + 0xf098a1]                   
+00079437  mov      r12d, 3                                 
+0007943d  cmp      dword ptr [rax], 3                      
+00079440  jle      0x793b9                                 
+00079446  lea      rdi, [rip + 0xf09873]                   
+0007944d  call     0x190110                                
+00079452  mov      edi, 0xba                               
+00079457  xor      eax, eax                                
+00079459  movss    dword ptr [rbp - 0x34], xmm0            
+0007945e  call     0x1b690                                 
+00079463  movss    xmm0, dword ptr [rbp - 0x34]            
+00079468  mulss    xmm0, dword ptr [rip + 0x11e0d8]        
+00079470  mov      r8d, 0x3f2                              
+00079476  mov      rdx, rax                                
+00079479  lea      rcx, [rip + 0x1217d0]                    ; 'api.c'
+00079480  lea      rsi, [rip + 0x11df3b]                    ; 'INFO'
+00079487  mov      eax, 1                                  
+0007948c  lea      rdi, [rip + 0x11df7d]                    ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t\n'
+00079493  cvtss2sd xmm0, xmm0                              
+00079497  call     0x132b70                                
+0007949c  jmp      0x793b9                                 
+000794a1  nop      dword ptr [rax]                         
+000794a8  mov      r12d, 2                                 
+000794ae  jmp      0x793b9                                 
+000794b3  nop      dword ptr [rax + rax]                   
+000794b8  mov      r12d, 3                                 
+000794be  jmp      0x793b9                                 

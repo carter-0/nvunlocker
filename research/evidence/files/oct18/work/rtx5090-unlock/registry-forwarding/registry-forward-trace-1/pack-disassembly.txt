@@ -1,0 +1,141 @@
+
+/lib/modules/6.8.0-59-generic/updates/dkms/nvidia.ko:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+000000000014dd50 <regCopyEntriesToPackedBuffer>:
+  14dd50:	55                   	push   rbp
+  14dd51:	48 89 e5             	mov    rbp,rsp
+  14dd54:	41 57                	push   r15
+  14dd56:	41 56                	push   r14
+  14dd58:	41 55                	push   r13
+  14dd5a:	41 54                	push   r12
+  14dd5c:	49 89 fc             	mov    r12,rdi
+  14dd5f:	53                   	push   rbx
+  14dd60:	48 89 f3             	mov    rbx,rsi
+  14dd63:	48 83 ec 28          	sub    rsp,0x28
+  14dd67:	44 8b 2a             	mov    r13d,DWORD PTR [rdx]
+  14dd6a:	44 8b 31             	mov    r14d,DWORD PTR [rcx]
+  14dd6d:	48 89 55 c0          	mov    QWORD PTR [rbp-0x40],rdx
+  14dd71:	48 89 4d b8          	mov    QWORD PTR [rbp-0x48],rcx
+  14dd75:	48 85 f6             	test   rsi,rsi
+  14dd78:	75 4b                	jne    14ddc5 <regCopyEntriesToPackedBuffer+0x75>
+  14dd7a:	e9 11 01 00 00       	jmp    14de90 <regCopyEntriesToPackedBuffer+0x140>
+  14dd7f:	90                   	nop
+  14dd80:	8b 73 18             	mov    esi,DWORD PTR [rbx+0x18]
+  14dd83:	85 f6                	test   esi,esi
+  14dd85:	0f 85 c9 00 00 00    	jne    14de54 <regCopyEntriesToPackedBuffer+0x104>
+  14dd8b:	b9 03 00 00 00       	mov    ecx,0x3
+  14dd90:	be 56 02 00 00       	mov    esi,0x256
+  14dd95:	31 c0                	xor    eax,eax
+  14dd97:	45 89 fe             	mov    r14d,r15d
+  14dd9a:	49 c7 c0 00 00 00 00 	mov    r8,0x0
+  14dda1:	48 c7 c2 00 00 00 00 	mov    rdx,0x0
+  14dda8:	48 c7 c7 00 00 00 00 	mov    rdi,0x0
+  14ddaf:	e8 00 00 00 00       	call   14ddb4 <regCopyEntriesToPackedBuffer+0x64>
+  14ddb4:	48 8b 5b 20          	mov    rbx,QWORD PTR [rbx+0x20]
+  14ddb8:	41 83 c5 01          	add    r13d,0x1
+  14ddbc:	48 85 db             	test   rbx,rbx
+  14ddbf:	0f 84 cb 00 00 00    	je     14de90 <regCopyEntriesToPackedBuffer+0x140>
+  14ddc5:	48 8b 3b             	mov    rdi,QWORD PTR [rbx]
+  14ddc8:	48 85 ff             	test   rdi,rdi
+  14ddcb:	0f 84 bf 00 00 00    	je     14de90 <regCopyEntriesToPackedBuffer+0x140>
+  14ddd1:	e8 00 00 00 00       	call   14ddd6 <regCopyEntriesToPackedBuffer+0x86>
+  14ddd6:	8b 53 18             	mov    edx,DWORD PTR [rbx+0x18]
+  14ddd9:	83 c0 01             	add    eax,0x1
+  14dddc:	46 8d 3c 30          	lea    r15d,[rax+r14*1]
+  14dde0:	44 01 fa             	add    edx,r15d
+  14dde3:	41 3b 14 24          	cmp    edx,DWORD PTR [r12]
+  14dde7:	0f 87 fb 00 00 00    	ja     14dee8 <regCopyEntriesToPackedBuffer+0x198>
+  14dded:	45 39 6c 24 04       	cmp    DWORD PTR [r12+0x4],r13d
+  14ddf2:	0f 86 f0 00 00 00    	jbe    14dee8 <regCopyEntriesToPackedBuffer+0x198>
+  14ddf8:	45 89 e8             	mov    r8d,r13d
+  14ddfb:	89 c6                	mov    esi,eax
+  14ddfd:	44 89 f7             	mov    edi,r14d
+  14de00:	49 c1 e0 04          	shl    r8,0x4
+  14de04:	4c 01 e7             	add    rdi,r12
+  14de07:	48 89 f1             	mov    rcx,rsi
+  14de0a:	4d 01 e0             	add    r8,r12
+  14de0d:	45 89 70 08          	mov    DWORD PTR [r8+0x8],r14d
+  14de11:	48 8b 13             	mov    rdx,QWORD PTR [rbx]
+  14de14:	4c 89 45 c8          	mov    QWORD PTR [rbp-0x38],r8
+  14de18:	e8 00 00 00 00       	call   14de1d <regCopyEntriesToPackedBuffer+0xcd>
+  14de1d:	8b 43 08             	mov    eax,DWORD PTR [rbx+0x8]
+  14de20:	4c 8b 45 c8          	mov    r8,QWORD PTR [rbp-0x38]
+  14de24:	83 f8 01             	cmp    eax,0x1
+  14de27:	0f 84 9b 00 00 00    	je     14dec8 <regCopyEntriesToPackedBuffer+0x178>
+  14de2d:	83 e8 02             	sub    eax,0x2
+  14de30:	83 f8 01             	cmp    eax,0x1
+  14de33:	77 7b                	ja     14deb0 <regCopyEntriesToPackedBuffer+0x160>
+  14de35:	41 c6 40 0c 03       	mov    BYTE PTR [r8+0xc],0x3
+  14de3a:	83 7b 08 02          	cmp    DWORD PTR [rbx+0x8],0x2
+  14de3e:	0f 85 3c ff ff ff    	jne    14dd80 <regCopyEntriesToPackedBuffer+0x30>
+  14de44:	41 c6 40 0c 02       	mov    BYTE PTR [r8+0xc],0x2
+  14de49:	8b 73 18             	mov    esi,DWORD PTR [rbx+0x18]
+  14de4c:	85 f6                	test   esi,esi
+  14de4e:	0f 84 37 ff ff ff    	je     14dd8b <regCopyEntriesToPackedBuffer+0x3b>
+  14de54:	45 89 78 10          	mov    DWORD PTR [r8+0x10],r15d
+  14de58:	44 89 ff             	mov    edi,r15d
+  14de5b:	41 83 c5 01          	add    r13d,0x1
+  14de5f:	41 89 70 14          	mov    DWORD PTR [r8+0x14],esi
+  14de63:	8b 4b 18             	mov    ecx,DWORD PTR [rbx+0x18]
+  14de66:	4c 01 e7             	add    rdi,r12
+  14de69:	48 8b 53 10          	mov    rdx,QWORD PTR [rbx+0x10]
+  14de6d:	e8 00 00 00 00       	call   14de72 <regCopyEntriesToPackedBuffer+0x122>
+  14de72:	44 03 7b 18          	add    r15d,DWORD PTR [rbx+0x18]
+  14de76:	48 8b 5b 20          	mov    rbx,QWORD PTR [rbx+0x20]
+  14de7a:	45 89 fe             	mov    r14d,r15d
+  14de7d:	48 85 db             	test   rbx,rbx
+  14de80:	0f 85 3f ff ff ff    	jne    14ddc5 <regCopyEntriesToPackedBuffer+0x75>
+  14de86:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+  14de8d:	00 00 00 
+  14de90:	31 c0                	xor    eax,eax
+  14de92:	48 8b 4d c0          	mov    rcx,QWORD PTR [rbp-0x40]
+  14de96:	44 89 29             	mov    DWORD PTR [rcx],r13d
+  14de99:	48 8b 4d b8          	mov    rcx,QWORD PTR [rbp-0x48]
+  14de9d:	44 89 31             	mov    DWORD PTR [rcx],r14d
+  14dea0:	48 83 c4 28          	add    rsp,0x28
+  14dea4:	5b                   	pop    rbx
+  14dea5:	41 5c                	pop    r12
+  14dea7:	41 5d                	pop    r13
+  14dea9:	41 5e                	pop    r14
+  14deab:	41 5f                	pop    r15
+  14dead:	5d                   	pop    rbp
+  14deae:	c3                   	ret    
+  14deaf:	90                   	nop
+  14deb0:	41 c6 40 0c 00       	mov    BYTE PTR [r8+0xc],0x0
+  14deb5:	45 89 fe             	mov    r14d,r15d
+  14deb8:	49 c7 40 10 00 00 00 	mov    QWORD PTR [r8+0x10],0x0
+  14debf:	00 
+  14dec0:	e9 ef fe ff ff       	jmp    14ddb4 <regCopyEntriesToPackedBuffer+0x64>
+  14dec5:	0f 1f 00             	nop    DWORD PTR [rax]
+  14dec8:	41 c6 40 0c 01       	mov    BYTE PTR [r8+0xc],0x1
+  14decd:	45 89 fe             	mov    r14d,r15d
+  14ded0:	41 c7 40 14 04 00 00 	mov    DWORD PTR [r8+0x14],0x4
+  14ded7:	00 
+  14ded8:	8b 43 0c             	mov    eax,DWORD PTR [rbx+0xc]
+  14dedb:	41 89 40 10          	mov    DWORD PTR [r8+0x10],eax
+  14dedf:	e9 d0 fe ff ff       	jmp    14ddb4 <regCopyEntriesToPackedBuffer+0x64>
+  14dee4:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  14dee8:	31 c0                	xor    eax,eax
+  14deea:	49 c7 c0 00 00 00 00 	mov    r8,0x0
+  14def1:	b9 04 00 00 00       	mov    ecx,0x4
+  14def6:	48 c7 c2 00 00 00 00 	mov    rdx,0x0
+  14defd:	be 3c 02 00 00       	mov    esi,0x23c
+  14df02:	48 c7 c7 00 00 00 00 	mov    rdi,0x0
+  14df09:	e8 00 00 00 00       	call   14df0e <regCopyEntriesToPackedBuffer+0x1be>
+  14df0e:	b8 40 00 00 00       	mov    eax,0x40
+  14df13:	e9 7a ff ff ff       	jmp    14de92 <regCopyEntriesToPackedBuffer+0x142>
+
+Disassembly of section .exit.text:
+
+Disassembly of section .text.unlikely:
+
+Disassembly of section .init.text:
+
+Disassembly of section .altinstr_replacement:
+
+Disassembly of section .altinstr_aux:
+
+Disassembly of section .static_call.text:

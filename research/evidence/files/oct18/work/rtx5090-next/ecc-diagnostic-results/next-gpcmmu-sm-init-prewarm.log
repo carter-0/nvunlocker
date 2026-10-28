@@ -1,0 +1,31 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.327817s polls=35493 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.328 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: {"seed":41,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_READY
+{"seed":59,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "before", "mode": "prewarm", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e019", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [5, 5, 15, 15]}
+{"live_vfe": 1, "status": 0, "heads": [6, 6, 1, 1]}
+child: {"seed":103,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "after_hold", "mode": "prewarm", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x1f0025", "0x500320": "0x10038089", "0x500324": "0x0"}}
+{"held_seconds": 3.0024724799999944, "fault": false, "runs": 1, "mode": "prewarm", "transient_observations": 0}
+{"seed":239,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "after_resumption", "mode": "prewarm", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x250031", "0x500320": "0x100364b0", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [11, 11, 10, 10]}
+{"live_vfe": 1, "status": 0, "heads": [12, 12, 13, 13]}
+{"live_vfe": 0, "status": 0, "heads": [13, 13, 0, 0]}
+{"state": "restored", "mode": "prewarm", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x250031", "0x500320": "0x100364b0", "0x500324": "0x0"}}
+{"restoration_seconds": 0.13162651199996844, "fault": false}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+timed comparison passed
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

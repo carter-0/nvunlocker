@@ -1,0 +1,17 @@
+phase=capture-stock
+utc_start=2026-10-18T15:25:15Z
+hostname=ubuntu
+kernel=Linux 6.8.0-59-generic x86_64 GNU/Linux
+cuda_visible_devices=<unset>
+cublas_workspace_config=<unset>
+sustain_seconds=120
+batch_gemms=100
+matrix_n=4096
+blocks_per_sm=8
+mma_iters=8191
+mma_repeats=5
+precision_command=/root/tensor-unlock/crossgen-validation/build/sm_120/precision_cycles_probe 8 8191 5
+correctness_command=/root/tensor-unlock/crossgen-validation/build/sm_120/correctness_sustained --write-baseline /root/tensor-unlock/crossgen-validation/evidence/baseline.tsv --seconds 120 --batch-gemms 100 --matrix-n 4096
+utc_end=2026-10-18T15:27:30Z
+a9dff686c5cbb40292f0798082f037038731b49e8dd68f8097a0bf19cc7e52fe  /root/tensor-unlock/crossgen-validation/evidence/baseline.tsv
+8d5a8f6f5f416d8f26bc7157b28610679010d1a1d037ddf5a6aca2b62c49646e  /root/tensor-unlock/crossgen-validation/evidence/baseline.tsv.runtime-fingerprint

@@ -1,0 +1,37 @@
+{"backend": "sysfs", "bdf": "0000:00:07.0", "event": "start", "ids": {"device": "0x2b85", "subsystem_device": "0x89e3", "subsystem_vendor": "0x1043", "vendor": "0x10de"}, "prc_operation": "read_only", "scan": "0x0000..0x00ff", "tool_version": "v2026.09.29o"}
+{"address": "0x00823800", "event": "mmio_read", "phase": "pre", "value": "0x80842bcf"}
+{"address": "0x00823804", "event": "mmio_read", "phase": "pre", "value": "0x80842bcf"}
+{"address": "0x00823808", "event": "mmio_read", "phase": "pre", "value": "0x00100080"}
+{"address": "0x0082380c", "event": "mmio_read", "phase": "pre", "value": "0x00888888"}
+{"address": "0x00823810", "event": "mmio_read", "phase": "pre", "value": "0x002a2aaa"}
+{"address": "0x00823814", "event": "mmio_read", "phase": "pre", "value": "0x00000233"}
+{"address": "0x00823818", "event": "mmio_read", "phase": "pre", "value": "0x00c36180"}
+{"address": "0x0082381c", "event": "mmio_read", "phase": "pre", "value": "0x73776045"}
+{"address": "0x00823820", "event": "mmio_read", "phase": "pre", "value": "0x00005007"}
+{"address": "0x00823824", "event": "mmio_read", "phase": "pre", "value": "0x00000003"}
+{"address": "0x00823828", "event": "mmio_read", "phase": "pre", "value": "0x00000001"}
+{"address": "0x0082382c", "event": "mmio_read", "phase": "pre", "value": "0x0000000a"}
+{"address": "0x00823830", "event": "mmio_read", "phase": "pre", "value": "0x00000003"}
+{"address": "0x00823834", "event": "mmio_read", "phase": "pre", "value": "0x00000000"}
+{"address": "0x00823838", "event": "mmio_read", "phase": "pre", "value": "0x00000001"}
+{"address": "0x0082383c", "event": "mmio_read", "phase": "pre", "value": "0x00000000"}
+{"address": "0x00823840", "event": "mmio_read", "phase": "pre", "value": "0x00000008"}
+{"address": "0x00823800", "event": "mmio_read", "phase": "post", "value": "0x80842bcf"}
+{"address": "0x00823804", "event": "mmio_read", "phase": "post", "value": "0x80842bcf"}
+{"address": "0x00823808", "event": "mmio_read", "phase": "post", "value": "0x00100080"}
+{"address": "0x0082380c", "event": "mmio_read", "phase": "post", "value": "0x00888888"}
+{"address": "0x00823810", "event": "mmio_read", "phase": "post", "value": "0x002a2aaa"}
+{"address": "0x00823814", "event": "mmio_read", "phase": "post", "value": "0x00000233"}
+{"address": "0x00823818", "event": "mmio_read", "phase": "post", "value": "0x00c36180"}
+{"address": "0x0082381c", "event": "mmio_read", "phase": "post", "value": "0x73776045"}
+{"address": "0x00823820", "event": "mmio_read", "phase": "post", "value": "0x00005007"}
+{"address": "0x00823824", "event": "mmio_read", "phase": "post", "value": "0x00000003"}
+{"address": "0x00823828", "event": "mmio_read", "phase": "post", "value": "0x00000001"}
+{"address": "0x0082382c", "event": "mmio_read", "phase": "post", "value": "0x0000000a"}
+{"address": "0x00823830", "event": "mmio_read", "phase": "post", "value": "0x00000003"}
+{"address": "0x00823834", "event": "mmio_read", "phase": "post", "value": "0x00000000"}
+{"address": "0x00823838", "event": "mmio_read", "phase": "post", "value": "0x00000001"}
+{"address": "0x0082383c", "event": "mmio_read", "phase": "post", "value": "0x00000000"}
+{"address": "0x00823840", "event": "mmio_read", "phase": "post", "value": "0x00000008"}
+{"event": "finish", "mmio_mailbox_writes": 0}
+{"detail": "GB202 0000:00:07.0: timeout in GB202 0000:00:07.0 FSP-MNOC port 0 receive ready: 0x008f1f84 was 0x8600000c, wanted 0x01000000/0x01000000", "error_type": "GpuPollTimeout", "event": "fatal"}

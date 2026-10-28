@@ -1,0 +1,43 @@
+{"expected_driver_parameter": "RegistryDwords: \"\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"registers": {"0x823808": "0x900088", "0x82380c": "0x888888", "0x823810": "0x2a2aaa", "0x823814": "0x330", "0x82381c": "0x88888088", "0x823820": "0x8", "0x409658": "0xbadf5108", "0x409660": "0xfffffbef", "0x9a0470": "0x20000062", "0x9a0474": "0x0", "0x9a050c": "0x1111"}}
+{"ecc_stored_configuration_status": 86, "current_default": [0, 0]}
+{"ecc_units_status": 86, "units": [], "fatal_poison": 0, "uncorrectable_gr": 0}
+{"fb_info_status": 0, "fbpa_ecc_enabled": 0, "ecc_status_size": 4}
+{"cuda_ecc_attribute_status": 0, "cuda_ecc_enabled": 0}
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.327851s polls=35487 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.328 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 7
+head-readback 1 tail 0
+after-heads [1, 1, 10, 10]
+reply-header 0413003f10001400e8004afa6056eb01190000002d3330302d41310000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 12
+head-readback 4 tail 3
+after-heads [4, 4, 13, 13]
+reply-header 0413003f10001400ec002d7960d9040019010000040000000000000000000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"mode": "enable", "feature_override": "0x3a2aaa", "feature_readout": "0x80000330"}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 15
+head-readback 7 tail 6
+after-heads [7, 7, 2, 2]
+reply-header 0413003f10001400f000c943e00ce401190000000004002000800020008c0020
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+next-step/finish_unlock.sh: line 20: 74786 Killed                  timeout -k 3 15 modprobe -r nvidia_uvm nvidia_drm nvidia_modeset
+No devices were found
+No devices were found

@@ -1,0 +1,19 @@
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00062 5c000002 5c000085 71 40001010 0 d3200000 7f15 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned PTE query syscall=0 status=0 va=5c000008
+active cache 17e290=20f9b8b6
+active cache 17e294=ffff
+active cache 17e298=0
+active cache 17e29c=80004000
+active cache 17e2a0=70000300
+active cache 17e2a4=70010300
+active cache 17e2a8=31
+active cache 17e2ac=b030a0c
+active cache 17e2b0=e3210eff
+active cache 17e2b4=30
+active cache 17e2b8=a553882
+active cache 17e2bc=90d0906
+owned host invalidate syscall=0 status=0
+owned host invalidate syscall=0 status=0

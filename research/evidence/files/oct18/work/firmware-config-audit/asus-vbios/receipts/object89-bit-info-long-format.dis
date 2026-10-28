@@ -1,0 +1,9 @@
+0118f29e 51f3       c.bnez     a4, -0x7c
+0118f2a0 0147       c.li       a4, 0
+0118f2a2 ca86       c.mv       a3, s2
+0118f2a4 9725c500   auipc      a1, 0xc52
+0118f2a8 9385c54c   addi       a1, a1, 0x4cc
+0118f2ac 9720ffff   auipc      ra, 0xffff2
+0118f2b0 e780c0d0   jalr       ra, ra, -0x2f4
+0118f2b4 1b0c0500   sext.w     s8, a0
+0118f2b8 6fe04ff7   j          -0x188c

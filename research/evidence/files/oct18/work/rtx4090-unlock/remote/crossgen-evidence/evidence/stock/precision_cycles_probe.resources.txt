@@ -1,0 +1,46 @@
+
+Fatbin elf code:
+================
+arch = sm_89
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = /root/crossgen-validation/precision_cycles_probe.cu 
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_89
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = /root/crossgen-validation/precision_cycles_probe.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _Z10throughputIL4Mode3EEvPfP6Timingi:
+  REG:46 STACK:0 SHARED:512 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10throughputIL4Mode2EEvPfP6Timingi:
+  REG:46 STACK:0 SHARED:512 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10throughputIL4Mode1EEvPfP6Timingi:
+  REG:46 STACK:0 SHARED:512 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10throughputIL4Mode0EEvPfP6Timingi:
+  REG:40 STACK:0 SHARED:512 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z18precision_sentinelIL4Mode0EEvPf:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z18precision_sentinelIL4Mode1EEvPf:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_89
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /root/crossgen-validation/precision_cycles_probe.cu
+ptxasOptions = -v  --generate-line-info 

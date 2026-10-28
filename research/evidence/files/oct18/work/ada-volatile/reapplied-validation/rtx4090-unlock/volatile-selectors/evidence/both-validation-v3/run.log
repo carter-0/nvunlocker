@@ -1,0 +1,11 @@
+format_sentinels: OK
+format_sentinels.cu: OK
+2026-10-18T16:06:30Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/before.json
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+SNAPSHOT_PASS both /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/after-flr.json
+SNAPSHOT_PASS both /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/candidate.json
+Validation phase 'compare-unlocked' passed; evidence: /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate
+STAGE_MEASURED; returning to original selectors
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/restored.json
+Validation phase 'compare-restored' passed; evidence: /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored

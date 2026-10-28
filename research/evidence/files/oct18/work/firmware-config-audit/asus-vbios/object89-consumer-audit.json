@@ -1,0 +1,3149 @@
+{
+  "conclusion": "Object 0x89 is referenced by a PMU-targeted Falcon application 0x19 with an encrypted version-6 descriptor. Its exact payload schema remains unproved.",
+  "non_conclusions": [
+    "Neither the object ID 0x89 nor the attachment words establish a legacy NVINIT opcode stream.",
+    "The microcode application ID 0x89 encountered in GSP code is a separate ID namespace from VBIOS data-object ID 0x89.",
+    "No Tensor-rate field, target-register write, or live execution of this object has been established.",
+    "Generic descriptor encryption flags identify the code container; they do not imply that the separate object 0x89 byte payload is encrypted."
+  ],
+  "roms": [
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.00.AS05.chain.rom",
+      "sha256": "9c865e6a98568cfe10ec886fcbfb3f9b985b9222ac3e89fb0c2b4ecae881bb35",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.00.AS06.chain.rom",
+      "sha256": "7fff71df8a25fb5a283ebe5ba97851e1b4be5b3f144b95331c537f732597f3fb",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.00.AS07.chain.rom",
+      "sha256": "6cdc736d17e9e24c46a1839fb3a9bf1aa8983fa298d0095dd67d735cd0ecb90e",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.00.AS08.chain.rom",
+      "sha256": "1a413029baad3dfcbf34d3b903f58697b7fb14aef7e2aeaf8d6d81e6f100d82c",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.00.AS21.chain.rom",
+      "sha256": "67c69aef96bf3b24a932faeeaca0b55be7c953423f14761e8234991edeca9202",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.00.AS25.chain.rom",
+      "sha256": "6ee7ae5b25ca9258e352f093f1573657124a6162b7b91a0178d79e7356415a15",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.40.AS01.chain.rom",
+      "sha256": "61bbe2f38a9f48a5d7c2d203b7919d5ccb205dc8f39630495e5c3f25e50dc329",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/firmware-config-audit/asus-vbios/chains/98.02.2E.40.AS02.chain.rom",
+      "sha256": "24f4e0b576bc1a9162a2cae1fb40bd8bbaaba7a0f1a391e80d8e889ab0b9dc6a",
+      "falcon_table": {
+        "offset": 413341,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 359840,
+            "file_offset": 458144
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 778500,
+            "file_offset": 876804
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 491504,
+            "file_offset": 589808
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 629808,
+            "file_offset": 728112
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 653244,
+            "file_offset": 751548
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 832260,
+            "file_offset": 930564
+          }
+        ]
+      },
+      "object87": {
+        "offset": 589808,
+        "size": 138304,
+        "prefix_128": "05065000001b02000092000000c80100003700000053000001000c001400000000000000000000000128010100000004000000121fa1c70d11d16bdafb4240afba83f627b5db970df4904e5d0e6c7f1801003500a7470000b07e0100bd040000001100000100890075cf0400008a000044a5000044a500000100120068e80300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 491504,
+          "file_offset": 589808
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 413557,
+        "size": 42308,
+        "prefix_16": "100889003ca500000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18343,
+        "0x58": 97968,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 315253,
+        "0x6c": 35328,
+        "0x70": 42308,
+        "0x74": 42308,
+        "0x78": 1179649,
+        "0x7c": 256104
+      }
+    },
+    {
+      "file": "work/root-analysis/gb202/dell-pro6000-98.02.8d/RTXPRO6000_98.02.8D.00.01_vbios.rom",
+      "sha256": "cfa147699adef11b45ab54d898b71aaa6ff6458a538b6e28340f137bf225a1fc",
+      "falcon_table": {
+        "offset": 415619,
+        "header": "010606230130",
+        "entries": [
+          {
+            "index": 0,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 1,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 2,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 3,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 4,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 5,
+            "application_id": 7,
+            "target_id": 6,
+            "pointer": 364592,
+            "file_offset": 462896
+          },
+          {
+            "index": 6,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 7,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 8,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 9,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 10,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 11,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 12,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 13,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 14,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 15,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 16,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 17,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 18,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 19,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 20,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 21,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 22,
+            "application_id": 24,
+            "target_id": 1,
+            "pointer": 819460,
+            "file_offset": 917764
+          },
+          {
+            "index": 23,
+            "application_id": 25,
+            "target_id": 1,
+            "pointer": 497536,
+            "file_offset": 595840
+          },
+          {
+            "index": 24,
+            "application_id": 21,
+            "target_id": 1,
+            "pointer": 637376,
+            "file_offset": 735680
+          },
+          {
+            "index": 25,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 26,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 27,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 28,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 29,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 30,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 31,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 32,
+            "application_id": 35,
+            "target_id": 14,
+            "pointer": 659532,
+            "file_offset": 757836
+          },
+          {
+            "index": 33,
+            "application_id": 0,
+            "target_id": 0,
+            "pointer": 0,
+            "file_offset": 0
+          },
+          {
+            "index": 34,
+            "application_id": 36,
+            "target_id": 15,
+            "pointer": 872708,
+            "file_offset": 971012
+          }
+        ]
+      },
+      "object87": {
+        "offset": 595840,
+        "size": 139840,
+        "prefix_128": "0506500000210200008e000000cc0100003900000055000001000c00140000000000000000000000012801010000000400000012cabce737e49abad18211bafbbcfc0f073b321c8dcd181ff71b95477301003500a3470000508c0100bd04000000110000010089005bd80400008e0000ecae0000ecae00000100120036f10300",
+        "mapped_entry": {
+          "index": 23,
+          "application_id": 25,
+          "target_id": 1,
+          "pointer": 497536,
+          "file_offset": 595840
+        },
+        "recognized_descriptor_header": {
+          "raw": 5244421,
+          "version_available": true,
+          "encrypted": true,
+          "version": 6,
+          "descriptor_size": 80
+        }
+      },
+      "object89": {
+        "offset": 415835,
+        "size": 44780,
+        "prefix_16": "10088900e4ae00000100010101010101",
+        "reference_from_bit_i_relative_offset": 110,
+        "reference_from_object87_relative_offset": 104
+      },
+      "attachment_words_without_field_names": {
+        "0x50": 3473409,
+        "0x54": 18339,
+        "0x58": 101456,
+        "0x5c": 1213,
+        "0x60": 4352,
+        "0x64": 8978433,
+        "0x68": 317531,
+        "0x6c": 36352,
+        "0x70": 44780,
+        "0x74": 44780,
+        "0x78": 1179649,
+        "0x7c": 258358
+      }
+    }
+  ],
+  "gsp": {
+    "file": "work/root-analysis/gb202/gsp_rm_inner_1a0040.elf",
+    "sha256": "7311911a812cd2998cb15ecf5521afab0d222a65b53598fe451da184cb3faff8",
+    "bit_signature_scanner": 18385352,
+    "bit_dispatch": 18403464,
+    "token_i_dispatch": {
+      "table_address": 29567032,
+      "index": 55,
+      "target": 18405656
+    },
+    "info_format": {
+      "address": 31332208,
+      "text": "1d1b1w1d2w8b1w2d1w3b1w2d22b1w16b1d1w2b2d2b5d13b",
+      "packed_size": 139,
+      "expanded_size": 356,
+      "field_map": [
+        {
+          "packed_offset": 0,
+          "kind": "d",
+          "expanded_offset": 0
+        },
+        {
+          "packed_offset": 4,
+          "kind": "b",
+          "expanded_offset": 4
+        },
+        {
+          "packed_offset": 5,
+          "kind": "w",
+          "expanded_offset": 8
+        },
+        {
+          "packed_offset": 7,
+          "kind": "d",
+          "expanded_offset": 12
+        },
+        {
+          "packed_offset": 11,
+          "kind": "w",
+          "expanded_offset": 16
+        },
+        {
+          "packed_offset": 13,
+          "kind": "w",
+          "expanded_offset": 20
+        },
+        {
+          "packed_offset": 15,
+          "kind": "b",
+          "expanded_offset": 24
+        },
+        {
+          "packed_offset": 16,
+          "kind": "b",
+          "expanded_offset": 28
+        },
+        {
+          "packed_offset": 17,
+          "kind": "b",
+          "expanded_offset": 32
+        },
+        {
+          "packed_offset": 18,
+          "kind": "b",
+          "expanded_offset": 36
+        },
+        {
+          "packed_offset": 19,
+          "kind": "b",
+          "expanded_offset": 40
+        },
+        {
+          "packed_offset": 20,
+          "kind": "b",
+          "expanded_offset": 44
+        },
+        {
+          "packed_offset": 21,
+          "kind": "b",
+          "expanded_offset": 48
+        },
+        {
+          "packed_offset": 22,
+          "kind": "b",
+          "expanded_offset": 52
+        },
+        {
+          "packed_offset": 23,
+          "kind": "w",
+          "expanded_offset": 56
+        },
+        {
+          "packed_offset": 25,
+          "kind": "d",
+          "expanded_offset": 60
+        },
+        {
+          "packed_offset": 29,
+          "kind": "d",
+          "expanded_offset": 64
+        },
+        {
+          "packed_offset": 33,
+          "kind": "w",
+          "expanded_offset": 68
+        },
+        {
+          "packed_offset": 35,
+          "kind": "b",
+          "expanded_offset": 72
+        },
+        {
+          "packed_offset": 36,
+          "kind": "b",
+          "expanded_offset": 76
+        },
+        {
+          "packed_offset": 37,
+          "kind": "b",
+          "expanded_offset": 80
+        },
+        {
+          "packed_offset": 38,
+          "kind": "w",
+          "expanded_offset": 84
+        },
+        {
+          "packed_offset": 40,
+          "kind": "d",
+          "expanded_offset": 88
+        },
+        {
+          "packed_offset": 44,
+          "kind": "d",
+          "expanded_offset": 92
+        },
+        {
+          "packed_offset": 48,
+          "kind": "b",
+          "expanded_offset": 96
+        },
+        {
+          "packed_offset": 49,
+          "kind": "b",
+          "expanded_offset": 100
+        },
+        {
+          "packed_offset": 50,
+          "kind": "b",
+          "expanded_offset": 104
+        },
+        {
+          "packed_offset": 51,
+          "kind": "b",
+          "expanded_offset": 108
+        },
+        {
+          "packed_offset": 52,
+          "kind": "b",
+          "expanded_offset": 112
+        },
+        {
+          "packed_offset": 53,
+          "kind": "b",
+          "expanded_offset": 116
+        },
+        {
+          "packed_offset": 54,
+          "kind": "b",
+          "expanded_offset": 120
+        },
+        {
+          "packed_offset": 55,
+          "kind": "b",
+          "expanded_offset": 124
+        },
+        {
+          "packed_offset": 56,
+          "kind": "b",
+          "expanded_offset": 128
+        },
+        {
+          "packed_offset": 57,
+          "kind": "b",
+          "expanded_offset": 132
+        },
+        {
+          "packed_offset": 58,
+          "kind": "b",
+          "expanded_offset": 136
+        },
+        {
+          "packed_offset": 59,
+          "kind": "b",
+          "expanded_offset": 140
+        },
+        {
+          "packed_offset": 60,
+          "kind": "b",
+          "expanded_offset": 144
+        },
+        {
+          "packed_offset": 61,
+          "kind": "b",
+          "expanded_offset": 148
+        },
+        {
+          "packed_offset": 62,
+          "kind": "b",
+          "expanded_offset": 152
+        },
+        {
+          "packed_offset": 63,
+          "kind": "b",
+          "expanded_offset": 156
+        },
+        {
+          "packed_offset": 64,
+          "kind": "b",
+          "expanded_offset": 160
+        },
+        {
+          "packed_offset": 65,
+          "kind": "b",
+          "expanded_offset": 164
+        },
+        {
+          "packed_offset": 66,
+          "kind": "b",
+          "expanded_offset": 168
+        },
+        {
+          "packed_offset": 67,
+          "kind": "b",
+          "expanded_offset": 172
+        },
+        {
+          "packed_offset": 68,
+          "kind": "b",
+          "expanded_offset": 176
+        },
+        {
+          "packed_offset": 69,
+          "kind": "b",
+          "expanded_offset": 180
+        },
+        {
+          "packed_offset": 70,
+          "kind": "w",
+          "expanded_offset": 184
+        },
+        {
+          "packed_offset": 72,
+          "kind": "b",
+          "expanded_offset": 188
+        },
+        {
+          "packed_offset": 73,
+          "kind": "b",
+          "expanded_offset": 192
+        },
+        {
+          "packed_offset": 74,
+          "kind": "b",
+          "expanded_offset": 196
+        },
+        {
+          "packed_offset": 75,
+          "kind": "b",
+          "expanded_offset": 200
+        },
+        {
+          "packed_offset": 76,
+          "kind": "b",
+          "expanded_offset": 204
+        },
+        {
+          "packed_offset": 77,
+          "kind": "b",
+          "expanded_offset": 208
+        },
+        {
+          "packed_offset": 78,
+          "kind": "b",
+          "expanded_offset": 212
+        },
+        {
+          "packed_offset": 79,
+          "kind": "b",
+          "expanded_offset": 216
+        },
+        {
+          "packed_offset": 80,
+          "kind": "b",
+          "expanded_offset": 220
+        },
+        {
+          "packed_offset": 81,
+          "kind": "b",
+          "expanded_offset": 224
+        },
+        {
+          "packed_offset": 82,
+          "kind": "b",
+          "expanded_offset": 228
+        },
+        {
+          "packed_offset": 83,
+          "kind": "b",
+          "expanded_offset": 232
+        },
+        {
+          "packed_offset": 84,
+          "kind": "b",
+          "expanded_offset": 236
+        },
+        {
+          "packed_offset": 85,
+          "kind": "b",
+          "expanded_offset": 240
+        },
+        {
+          "packed_offset": 86,
+          "kind": "b",
+          "expanded_offset": 244
+        },
+        {
+          "packed_offset": 87,
+          "kind": "b",
+          "expanded_offset": 248
+        },
+        {
+          "packed_offset": 88,
+          "kind": "d",
+          "expanded_offset": 252
+        },
+        {
+          "packed_offset": 92,
+          "kind": "w",
+          "expanded_offset": 256
+        },
+        {
+          "packed_offset": 94,
+          "kind": "b",
+          "expanded_offset": 260
+        },
+        {
+          "packed_offset": 95,
+          "kind": "b",
+          "expanded_offset": 264
+        },
+        {
+          "packed_offset": 96,
+          "kind": "d",
+          "expanded_offset": 268
+        },
+        {
+          "packed_offset": 100,
+          "kind": "d",
+          "expanded_offset": 272
+        },
+        {
+          "packed_offset": 104,
+          "kind": "b",
+          "expanded_offset": 276
+        },
+        {
+          "packed_offset": 105,
+          "kind": "b",
+          "expanded_offset": 280
+        },
+        {
+          "packed_offset": 106,
+          "kind": "d",
+          "expanded_offset": 284
+        },
+        {
+          "packed_offset": 110,
+          "kind": "d",
+          "expanded_offset": 288
+        },
+        {
+          "packed_offset": 114,
+          "kind": "d",
+          "expanded_offset": 292
+        },
+        {
+          "packed_offset": 118,
+          "kind": "d",
+          "expanded_offset": 296
+        },
+        {
+          "packed_offset": 122,
+          "kind": "d",
+          "expanded_offset": 300
+        },
+        {
+          "packed_offset": 126,
+          "kind": "b",
+          "expanded_offset": 304
+        },
+        {
+          "packed_offset": 127,
+          "kind": "b",
+          "expanded_offset": 308
+        },
+        {
+          "packed_offset": 128,
+          "kind": "b",
+          "expanded_offset": 312
+        },
+        {
+          "packed_offset": 129,
+          "kind": "b",
+          "expanded_offset": 316
+        },
+        {
+          "packed_offset": 130,
+          "kind": "b",
+          "expanded_offset": 320
+        },
+        {
+          "packed_offset": 131,
+          "kind": "b",
+          "expanded_offset": 324
+        },
+        {
+          "packed_offset": 132,
+          "kind": "b",
+          "expanded_offset": 328
+        },
+        {
+          "packed_offset": 133,
+          "kind": "b",
+          "expanded_offset": 332
+        },
+        {
+          "packed_offset": 134,
+          "kind": "b",
+          "expanded_offset": 336
+        },
+        {
+          "packed_offset": 135,
+          "kind": "b",
+          "expanded_offset": 340
+        },
+        {
+          "packed_offset": 136,
+          "kind": "b",
+          "expanded_offset": 344
+        },
+        {
+          "packed_offset": 137,
+          "kind": "b",
+          "expanded_offset": 348
+        },
+        {
+          "packed_offset": 138,
+          "kind": "b",
+          "expanded_offset": 352
+        }
+      ]
+    },
+    "info_pointer_limit": "The format parses packed offset 0x6e into expanded offset 0x120. This audit did not establish a subsequent field-specific consumer of that slot.",
+    "disassembly_receipts": [
+      "object89-bit-signature-scan.dis",
+      "object89-bit-token-dispatch.dis",
+      "object89-bit-info-entry.dis",
+      "object89-bit-info-long-format.dis",
+      "object89-bit-info-version-tail.dis",
+      "object89-falcon-descriptor-version-dispatch.dis",
+      "object89-falcon-version6-app-selection.dis",
+      "object89-falcon-app89-not-object89.dis",
+      "object89-falcon-load-descriptor-version6-limit.dis"
+    ]
+  },
+  "authoritative_source": {
+    "file": "work/arch-source-audit/open-gpu-main/src/nvidia/src/kernel/gpu/gsp/kernel_gsp_fwsec.c",
+    "structures": "FALCON_UCODE_TABLE_HDR_V1, FALCON_UCODE_TABLE_ENTRY_V1, FALCON_UCODE_DESC_HEADER (lines 100-146)",
+    "header_limit": "Published source enumerates descriptor versions 1-4 and decodes version-2/3 bodies. It does not define version 6 or application 0x19.",
+    "table_target_reference": "work/root-analysis/envytools/nvbios/bios.h: ENVY_BIOS_FALCON_UCODE_TARGET_ID_PMU = 0x01",
+    "public_BIT_spec": "https://download.nvidia.com/open-gpu-doc/BIOS-Information-Table/1/BIOS-Information-Table.html"
+  }
+}

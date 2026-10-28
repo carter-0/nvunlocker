@@ -1,0 +1,208 @@
+[  4490.891] 
+X.Org X Server gpu-host-060.invalid
+X Protocol Version 11, Revision 0
+[  4490.891] Current Operating System: Linux ubuntu 6.8.0-59-generic #61~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Apr 15 17:03:15 UTC 2 x86_64
+[  4490.891] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-6.8.0-59-generic root=PARTUUID=85c80741-2a2a-4df8-94fc-8525e0031367 ro console=tty1 console=ttyS0 panic=-1
+[  4490.891] xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+[  4490.891] Current version of pixman: 0.40.0
+[  4490.891] 	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+[  4490.891] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[  4490.891] (++) Log file: "/root/tensor-unlock/next-glx/Xorg.log", Time: Mon Oct 19 00:18:50 2026
+[  4490.891] (++) Using config file: "/root/tensor-unlock/next-glx/xorg.conf"
+[  4490.891] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[  4490.891] (==) No Layout section.  Using the first Screen section.
+[  4490.891] (**) |-->Screen "screen" (0)
+[  4490.891] (**) |   |-->Monitor "<default monitor>"
+[  4490.891] (**) |   |-->Device "gpu"
+[  4490.891] (==) No monitor specified for screen "screen".
+	Using a default monitor configuration.
+[  4490.891] (**) Option "DontVTSwitch" "True"
+[  4490.891] (**) Option "AutoAddDevices" "False"
+[  4490.891] (**) Option "AutoAddGPU" "False"
+[  4490.891] (**) Not automatically adding devices
+[  4490.891] (==) Automatically enabling devices
+[  4490.891] (**) Not automatically adding GPU devices
+[  4490.891] (==) Automatically binding GPU devices
+[  4490.891] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[  4490.891] (WW) The directory "/usr/share/fonts/X11/cyrillic" does not exist.
+[  4490.891] 	Entry deleted from font path.
+[  4490.891] (WW) The directory "/usr/share/fonts/X11/100dpi/" does not exist.
+[  4490.891] 	Entry deleted from font path.
+[  4490.891] (WW) The directory "/usr/share/fonts/X11/75dpi/" does not exist.
+[  4490.891] 	Entry deleted from font path.
+[  4490.891] (WW) The directory "/usr/share/fonts/X11/Type1" does not exist.
+[  4490.891] 	Entry deleted from font path.
+[  4490.891] (WW) The directory "/usr/share/fonts/X11/100dpi" does not exist.
+[  4490.891] 	Entry deleted from font path.
+[  4490.891] (WW) The directory "/usr/share/fonts/X11/75dpi" does not exist.
+[  4490.891] 	Entry deleted from font path.
+[  4490.891] (==) FontPath set to:
+	/usr/share/fonts/X11/misc,
+	built-ins
+[  4490.891] (++) ModulePath set to "/usr/lib/x86_64-linux-gnu/nvidia/xorg,/usr/lib/xorg/modules"
+[  4490.891] (==) |-->Input Device "<default pointer>"
+[  4490.891] (==) |-->Input Device "<default keyboard>"
+[  4490.891] (==) No Layout section. Using the default mouse configuration.
+[  4490.891] (==) No Layout section. Using the default keyboard configuration.
+[  4490.891] (II) Loader magic: 0x5c8da64eb020
+[  4490.891] (II) Module ABI versions:
+[  4490.891] 	X.Org ANSI C Emulation: 0.4
+[  4490.891] 	X.Org Video Driver: 25.2
+[  4490.891] 	X.Org XInput driver : 24.4
+[  4490.891] 	X.Org Server Extension : 10.0
+[  4490.892] (--) using VT number 1
+
+[  4490.892] (II) systemd-logind: logind integration requires -keeptty and -keeptty was not provided, disabling logind integration
+[  4490.892] (II) xfree86: Adding drm device (/dev/dri/card0)
+[  4490.892] (II) Platform probe for /sys/devices/pci0000:00/0000:00:07.0/drm/card0
+[  4490.893] (--) PCI:*(0@0:7:0) 10de:2b85:1043:89e3 rev 161, Mem @ 0xc0000000/67108864, 0x380000000000/34359738368, 0x380800000000/33554432, I/O @ 0x0000c000/128, BIOS @ 0x????????/131072
+[  4490.893] (II) LoadModule: "glx"
+[  4490.893] (II) Loading /usr/lib/xorg/modules/extensions/libglx.so
+[  4490.893] (II) Module glx: vendor="X.Org Foundation"
+[  4490.893] 	compiled for gpu-host-060.invalid, module version = 1.0.0
+[  4490.893] 	ABI class: X.Org Server Extension, version 10.0
+[  4490.893] (II) LoadModule: "nvidia"
+[  4490.893] (II) Loading /usr/lib/x86_64-linux-gnu/nvidia/xorg/nvidia_drv.so
+[  4490.893] (II) Module nvidia: vendor="NVIDIA Corporation"
+[  4490.893] 	compiled for 1.6.99.901, module version = 1.0.0
+[  4490.893] 	Module class: X.Org Video Driver
+[  4490.893] (II) LoadModule: "mouse"
+[  4490.893] (WW) Warning, couldn't open module mouse
+[  4490.893] (EE) Failed to load module "mouse" (module does not exist, 0)
+[  4490.893] (II) LoadModule: "kbd"
+[  4490.893] (WW) Warning, couldn't open module kbd
+[  4490.893] (EE) Failed to load module "kbd" (module does not exist, 0)
+[  4490.893] (II) NVIDIA dlloader X Driver  580.95.05  Tue Sep 23 09:43:47 UTC 2025
+[  4490.893] (II) NVIDIA Unified Driver for all Supported NVIDIA GPUs
+[  4490.893] (WW) xf86OpenConsole: setpgid failed: Operation not permitted
+[  4490.893] (WW) xf86OpenConsole: setsid failed: Operation not permitted
+[  4490.893] (II) Loading sub module "fb"
+[  4490.893] (II) LoadModule: "fb"
+[  4490.893] (II) Module "fb" already built-in
+[  4490.893] (II) Loading sub module "wfb"
+[  4490.893] (II) LoadModule: "wfb"
+[  4490.893] (II) Loading /usr/lib/xorg/modules/libwfb.so
+[  4490.893] (II) Module wfb: vendor="X.Org Foundation"
+[  4490.893] 	compiled for gpu-host-060.invalid, module version = 1.0.0
+[  4490.893] 	ABI class: X.Org ANSI C Emulation, version 0.4
+[  4490.894] (**) NVIDIA(0): Depth 24, (--) framebuffer bpp 32
+[  4490.894] (==) NVIDIA(0): RGB weight 888
+[  4490.894] (==) NVIDIA(0): Default visual is TrueColor
+[  4490.894] (==) NVIDIA(0): Using gamma correction (1.0, 1.0, 1.0)
+[  4490.894] (II) Applying OutputClass "nvidia" options to /dev/dri/card0
+[  4490.894] (**) NVIDIA(0): Option "AllowEmptyInitialConfiguration" "True"
+[  4490.894] (**) NVIDIA(0): Option "UseDisplayDevice" "None"
+[  4490.894] (**) NVIDIA(0): Enabling 2D acceleration
+[  4490.894] (**) NVIDIA(0): Option "UseDisplayDevice" set to "none"; enabling NoScanout
+[  4490.894] (**) NVIDIA(0):     mode
+[  4490.894] (II) Loading sub module "glxserver_nvidia"
+[  4490.894] (II) LoadModule: "glxserver_nvidia"
+[  4490.894] (II) Loading /usr/lib/x86_64-linux-gnu/nvidia/xorg/libglxserver_nvidia.so
+[  4490.899] (II) Module glxserver_nvidia: vendor="NVIDIA Corporation"
+[  4490.899] 	compiled for 1.6.99.901, module version = 1.0.0
+[  4490.899] 	Module class: X.Org Server Extension
+[  4490.899] (II) NVIDIA GLX Module  580.95.05  Tue Sep 23 09:49:15 UTC 2025
+[  4490.899] (II) NVIDIA: The X server supports PRIME Render Offload.
+[  4490.907] (II) NVIDIA(0): NVIDIA GPU NVIDIA GeForce RTX 5090 (GB202-A) at PCI:0:7:0
+[  4490.907] (II) NVIDIA(0):     (GPU-0)
+[  4490.907] (--) NVIDIA(0): Memory: 33389568 kBytes
+[  4490.907] (--) NVIDIA(0): VideoBIOS: 98.02.2e.40.e1
+[  4490.907] (II) NVIDIA(0): Detected PCI Express Link width: 16X
+[  4490.907] (II) NVIDIA(0): Validated MetaModes:
+[  4490.907] (II) NVIDIA(0):     "NULL"
+[  4490.907] (**) NVIDIA(0): Virtual screen size configured to be 128 x 128
+[  4490.907] (WW) NVIDIA(0): Unable to get display device for DPI computation.
+[  4490.907] (==) NVIDIA(0): DPI set to (75, 75); computed from built-in default
+[  4490.908] (II) NVIDIA: Reserving 24576.00 MB of virtual memory for indirect memory
+[  4490.908] (II) NVIDIA:     access.
+[  4490.913] (II) NVIDIA(0): ACPI: failed to connect to the ACPI event daemon; the daemon
+[  4490.913] (II) NVIDIA(0):     may not be running or the "AcpidSocketPath" X
+[  4490.913] (II) NVIDIA(0):     configuration option may not be set correctly.  When the
+[  4490.913] (II) NVIDIA(0):     ACPI event daemon is available, the NVIDIA X driver will
+[  4490.913] (II) NVIDIA(0):     try to use it to receive ACPI event notifications.  For
+[  4490.913] (II) NVIDIA(0):     details, please see the "ConnectToAcpid" and
+[  4490.913] (II) NVIDIA(0):     "AcpidSocketPath" X configuration options in Appendix B: X
+[  4490.913] (II) NVIDIA(0):     Config Options in the README.
+[  4490.920] (II) NVIDIA(0): Setting mode "NULL"
+[  4490.928] (==) NVIDIA(0): Disabling shared memory pixmaps
+[  4490.928] (==) NVIDIA(0): Backing store enabled
+[  4490.928] (==) NVIDIA(0): Silken mouse enabled
+[  4490.928] (==) NVIDIA(0): DPMS enabled
+[  4490.928] (II) Loading sub module "dri2"
+[  4490.928] (II) LoadModule: "dri2"
+[  4490.928] (II) Module "dri2" already built-in
+[  4490.928] (II) NVIDIA(0): [DRI2] Setup complete
+[  4490.928] (II) NVIDIA(0): [DRI2]   VDPAU driver: nvidia
+[  4490.928] (II) Initializing extension Generic Event Extension
+[  4490.928] (II) Initializing extension SHAPE
+[  4490.928] (II) Initializing extension MIT-SHM
+[  4490.928] (II) Initializing extension XInputExtension
+[  4490.929] (II) Initializing extension XTEST
+[  4490.929] (II) Initializing extension BIG-REQUESTS
+[  4490.929] (II) Initializing extension SYNC
+[  4490.929] (II) Initializing extension XKEYBOARD
+[  4490.929] (II) Initializing extension XC-MISC
+[  4490.929] (II) Initializing extension SECURITY
+[  4490.929] (II) Initializing extension XFIXES
+[  4490.929] (II) Initializing extension RENDER
+[  4490.929] (II) Initializing extension RANDR
+[  4490.929] (II) Initializing extension COMPOSITE
+[  4490.929] (II) Initializing extension DAMAGE
+[  4490.929] (II) Initializing extension MIT-SCREEN-SAVER
+[  4490.929] (II) Initializing extension DOUBLE-BUFFER
+[  4490.929] (II) Initializing extension RECORD
+[  4490.929] (II) Initializing extension DPMS
+[  4490.929] (II) Initializing extension Present
+[  4490.929] (II) Initializing extension DRI3
+[  4490.929] (II) Initializing extension X-Resource
+[  4490.929] (II) Initializing extension XVideo
+[  4490.929] (II) Initializing extension XVideo-MotionCompensation
+[  4490.929] (II) Initializing extension SELinux
+[  4490.929] (II) SELinux: Disabled on system
+[  4490.929] (II) Initializing extension GLX
+[  4490.929] (II) Initializing extension GLX
+[  4490.929] (II) Indirect GLX disabled.
+[  4490.929] (II) GLX: Another vendor is already registered for screen 0
+[  4490.929] (II) Initializing extension XFree86-VidModeExtension
+[  4490.929] (II) Initializing extension XFree86-DGA
+[  4490.929] (II) Initializing extension XFree86-DRI
+[  4490.929] (II) Initializing extension DRI2
+[  4490.929] (II) Initializing extension NV-GLX
+[  4490.929] (II) Initializing extension NV-CONTROL
+[  4490.944] (II) LoadModule: "mouse"
+[  4490.944] (WW) Warning, couldn't open module mouse
+[  4490.944] (EE) Failed to load module "mouse" (module does not exist, 0)
+[  4490.944] (EE) No input driver matching `mouse'
+[  4490.944] (II) Falling back to input driver `libinput'
+[  4490.944] (II) LoadModule: "libinput"
+[  4490.944] (WW) Warning, couldn't open module libinput
+[  4490.944] (EE) Failed to load module "libinput" (module does not exist, 0)
+[  4490.944] (II) LoadModule: "kbd"
+[  4490.944] (WW) Warning, couldn't open module kbd
+[  4490.944] (EE) Failed to load module "kbd" (module does not exist, 0)
+[  4490.944] (EE) No input driver matching `kbd'
+[  4490.944] (II) Falling back to input driver `libinput'
+[  4490.944] (II) LoadModule: "libinput"
+[  4490.944] (WW) Warning, couldn't open module libinput
+[  4490.944] (EE) Failed to load module "libinput" (module does not exist, 0)
+[  4490.946] (II) config/udev: Adding input device Power Button (/dev/input/event0)
+[  4490.946] (II) AutoAddDevices is off - not adding device.
+[  4490.946] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=3 (/dev/input/event2)
+[  4490.946] (II) AutoAddDevices is off - not adding device.
+[  4490.947] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=7 (/dev/input/event3)
+[  4490.947] (II) AutoAddDevices is off - not adding device.
+[  4490.947] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=8 (/dev/input/event4)
+[  4490.947] (II) AutoAddDevices is off - not adding device.
+[  4490.947] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=9 (/dev/input/event5)
+[  4490.947] (II) AutoAddDevices is off - not adding device.
+[  4490.947] (II) config/udev: Adding input device AT Translated Set 2 keyboard (/dev/input/event1)
+[  4490.947] (II) AutoAddDevices is off - not adding device.
+[  4490.947] (II) config/udev: Adding input device ImExPS/2 Generic Explorer Mouse (/dev/input/event6)
+[  4490.947] (II) AutoAddDevices is off - not adding device.
+[  4490.947] (II) config/udev: Adding input device ImExPS/2 Generic Explorer Mouse (/dev/input/mouse0)
+[  4490.947] (II) AutoAddDevices is off - not adding device.
+[  4491.349] (II) NVIDIA(GPU-0): Deleting GPU-0
+[  4491.349] (II) Server terminated successfully (0). Closing log file.

@@ -1,0 +1,28 @@
+// Observe allocation headers only, for the single process launched with -c.
+// No allocation payloads, memory contents, or other processes are inspected.
+tracepoint:syscalls:sys_enter_ioctl
+/pid == cpid && ((args->cmd >> 8) & 255) == 70/
+{
+    $nr=(uint32)(args->cmd & 255);
+    $size=(uint32)((args->cmd >> 16) & 16383);
+    $p=(uint64)args->arg;
+    if($nr==211 && $size==16) {
+        $nr=*(uint32*)uptr($p);
+        $size=*(uint32*)uptr($p+4);
+        $p=*(uint64*)uptr($p+8);
+    }
+    if($nr==43 && ($size==32 || $size==48)) {
+        @ptr[tid]=$p; @size[tid]=$size; @fd[tid]=args->fd;
+    }
+}
+tracepoint:syscalls:sys_exit_ioctl
+/@ptr[tid]/
+{
+    $p=@ptr[tid];
+    $status=*(uint32*)uptr($p+28);
+    if(@size[tid]==48) {$status=*(uint32*)uptr($p+40);}
+    printf("{\"alloc_pid\":%d,\"fd\":%u,\"header_size\":%u,\"root\":%u,\"parent\":%u,\"object\":%u,\"class\":%u,\"status\":%u,\"ioctl_return\":%d}\n",
+        pid,@fd[tid],@size[tid],*(uint32*)uptr($p),*(uint32*)uptr($p+4),
+        *(uint32*)uptr($p+8),*(uint32*)uptr($p+12),$status,args->ret);
+    delete(@ptr[tid]);delete(@size[tid]);delete(@fd[tid]);
+}

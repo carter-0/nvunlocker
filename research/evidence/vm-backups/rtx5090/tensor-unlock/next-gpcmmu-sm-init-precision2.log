@@ -1,0 +1,44 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.327776s polls=35506 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.328 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "before", "mode": "precision", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x4a0067", "0x500320": "0x1004e120", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [4, 4, 14, 14]}
+{"live_vfe": 1, "status": 0, "heads": [5, 5, 0, 0]}
+{"test":"device","name":"NVIDIA GeForce RTX 5090","cc":"12.0","sms":170,"driver":13000,"runtime":12080}
+{"test":"precision_sentinel","elements":512,"f32_expected":1025.00390625,"f32_observed":1025.003906250,"f16_observed":1024.000000000,"f32_max_abs_error":0,"min_f16_separation":1.00390625}
+{"test":"kernel_resources","mode":"f16_f16","registers_per_thread":40,"static_shared_bytes":512,"max_active_blocks_per_sm":12}
+{"test":"kernel_resources","mode":"f16_f32","registers_per_thread":45,"static_shared_bytes":512,"max_active_blocks_per_sm":10}
+{"test":"kernel_resources","mode":"bf16_f32","registers_per_thread":45,"static_shared_bytes":512,"max_active_blocks_per_sm":10}
+{"test":"kernel_resources","mode":"tf32_f32","registers_per_thread":45,"static_shared_bytes":512,"max_active_blocks_per_sm":10}
+{"test":"direct_sample","mode":"f16_f16","blocks":680,"iters":8191,"milliseconds":0.794368,"tflops_dense":459.519571,"median_block_cycles":1992742,"observed_sm_span_flops_per_cycle":961.553770,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"f16_f32","blocks":680,"iters":8191,"milliseconds":0.850848,"tflops_dense":429.016284,"median_block_cycles":2234347,"observed_sm_span_flops_per_cycle":905.814809,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"f16_f16","blocks":680,"iters":8191,"milliseconds":0.797984,"tflops_dense":457.437309,"median_block_cycles":1992713,"observed_sm_span_flops_per_cycle":961.550021,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"f16_f32","blocks":680,"iters":8191,"milliseconds":0.847616,"tflops_dense":430.652145,"median_block_cycles":2234023,"observed_sm_span_flops_per_cycle":905.787872,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"f16_f32","blocks":680,"iters":8191,"milliseconds":0.847712,"tflops_dense":430.603394,"median_block_cycles":2234781,"observed_sm_span_flops_per_cycle":905.854605,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"f16_f16","blocks":680,"iters":8191,"milliseconds":0.798560,"tflops_dense":457.107350,"median_block_cycles":1992744,"observed_sm_span_flops_per_cycle":961.550834,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"bf16_f32","blocks":680,"iters":8191,"milliseconds":0.857024,"tflops_dense":425.924653,"median_block_cycles":2234600,"observed_sm_span_flops_per_cycle":905.315992,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"tf32_f32","blocks":680,"iters":8191,"milliseconds":0.847360,"tflops_dense":215.391126,"median_block_cycles":2234434,"observed_sm_span_flops_per_cycle":452.698019,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"bf16_f32","blocks":680,"iters":8191,"milliseconds":0.849568,"tflops_dense":429.662666,"median_block_cycles":2234243,"observed_sm_span_flops_per_cycle":905.618411,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"tf32_f32","blocks":680,"iters":8191,"milliseconds":0.847072,"tflops_dense":215.464360,"median_block_cycles":2234113,"observed_sm_span_flops_per_cycle":452.703424,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"bf16_f32","blocks":680,"iters":8191,"milliseconds":0.847648,"tflops_dense":430.635883,"median_block_cycles":2233883,"observed_sm_span_flops_per_cycle":905.689483,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"test":"direct_sample","mode":"tf32_f32","blocks":680,"iters":8191,"milliseconds":0.845536,"tflops_dense":215.855776,"median_block_cycles":2234084,"observed_sm_span_flops_per_cycle":452.944833,"used_sms":170,"min_blocks_per_used_sm":4,"max_blocks_per_used_sm":4,"checked_elements":1392640}
+{"state": "after_hold", "mode": "precision", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x580075", "0x500320": "0x1003b430", "0x500324": "0x0"}}
+{"held_seconds": 3.0025942649999706, "fault": false, "runs": 1, "mode": "precision", "transient_observations": 0}
+{"seed":239,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "after_resumption", "mode": "precision", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [7, 7, 4, 4]}
+{"live_vfe": 1, "status": 0, "heads": [8, 8, 6, 6]}
+{"live_vfe": 0, "status": 0, "heads": [9, 9, 9, 9]}
+{"state": "restored", "mode": "precision", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"restoration_seconds": 0.13016389000006257, "fault": false}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+timed comparison passed
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

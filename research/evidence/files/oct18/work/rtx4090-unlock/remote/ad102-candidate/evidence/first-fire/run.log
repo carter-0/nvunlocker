@@ -1,0 +1,100 @@
+2026-10-18T15:37:39Z AD102 PLM-only first fire start
+assembly=/root/rtx4090-unlock/ad102-candidate/booter_load_dbg_fuc6.asm
+payload words=19 fill=0x0000019c
+DMA epilogue: RA=0x21b2, next SP=0xff54, r0=0xffffffff
+value elevator: RA=0x33fc, next SP=0xff6c, r0=0x00823804
+address elevator: RA=0x256f, next SP=0xff80, r0=0x00000000
+BAR0 return -> first eater: RA=0x7a02, next SP=0xff84
+first eater: RA=0x7a02, next SP=0xff90
+second eater: RA=0x33fc, next SP=0xff9c
+tail elevator: RA=0x302f, next SP=0xffb0
+canary-only eater: RA=0x21b2, next SP=0xffc0
+cleanup elevator 1: RA=0x33fc, next SP=0xffd8, r0=0x3
+cleanup elevator 2: RA=0x21c0, next SP=0xffec
+cleanup return: RA=0x771e (secure teardown)
+PASS: all AD102 targets and stack transitions validated
+NVIDIA GeForce RTX 4090, GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, 575.51.03, 00000000:00:07.0
+Running timer as unit: ad102-recovery.timer
+Will run service as unit: ad102-recovery.service
+● ad102-recovery.timer - /root/rtx4090-unlock/ad102-candidate/recover_stock_driver.sh
+     Loaded: loaded (/run/systemd/transient/ad102-recovery.timer; transient)
+  Transient: yes
+     Active: active (waiting) since Sun 2026-10-18 15:37:41 UTC; 10ms ago
+    Trigger: Sun 2026-10-18 15:39:11 UTC; 1min 29s left
+   Triggers: ● ad102-recovery.service
+
+Oct 18 15:37:41 ubuntu systemd[1]: Started /root/rtx4090-unlock/ad102-candidate/recover_stock_driver.sh.
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+candidate insmod rc=0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+OSError: [Errno 5] Input/output error: '/dev/nvidia0'
+candidate open trigger rc=1
+NVIDIA GeForce RTX 4090, GPU-147ee936-c7a6-9291-e31b-a100c9b275e5, 575.51.03, 00000000:00:07.0
+{
+  "effective_issue_rates": {
+    "dp": {
+      "rate": "full",
+      "value": 0
+    },
+    "ffma": {
+      "rate": "full",
+      "value": 0
+    },
+    "fmla16": {
+      "rate": "full",
+      "value": 0
+    },
+    "fmla32": {
+      "rate": "1/2",
+      "value": 1
+    },
+    "imla0": {
+      "rate": "full",
+      "value": 0
+    },
+    "imla1": {
+      "rate": "full",
+      "value": 0
+    },
+    "imla2": {
+      "rate": "1/2",
+      "value": 1
+    },
+    "imla3": {
+      "rate": "full",
+      "value": 0
+    },
+    "imla4": {
+      "rate": "1/2",
+      "value": 1
+    }
+  },
+  "expectation": "locked",
+  "hardware_writes": 0,
+  "identity": {
+    "bdf": "0000:00:07.0",
+    "device": "0x2684",
+    "driver": "nvidia",
+    "memory_mib": 24564,
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "uuid": "GPU-147ee936-c7a6-9291-e31b-a100c9b275e5",
+    "vendor": "0x10de"
+  },
+  "result": "PASS",
+  "rm_lifecycle": {
+    "free_status": {
+      "device": "0x00000000",
+      "root": "0x00000000",
+      "subdevice": "0x00000000"
+    },
+    "handles": {
+      "device": 3404726272,
+      "root": 3251634197,
+      "subdevice": 3404726273
+    }
+  },
+  "timestamp_utc": "2026-10-18T15:37:49.851576+00:00"
+}
+2026-10-18T15:37:50Z PASS: PLM opened; selector registers untouched; stock 575.51.03 recovered

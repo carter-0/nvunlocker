@@ -1,0 +1,67 @@
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+{"mode": "stock", "before": ["0x88888888", "0x8"], "after": ["0x10226053", "0x7"], "feature_readout_1": "0x400080"}
+Sun Oct 18 14:56:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3090        Off |   00000000:00:07.0 Off |                  N/A |
+| 31%   43C    P0             75W /  370W |       0MiB /  24576MiB |     19%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+{
+  "time": 1792335365.4119925,
+  "bdf": "0000:00:07.0",
+  "vendor": "0x10de",
+  "device": "0x2204",
+  "registers": {
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "FUSE_SS_FMLA16": {
+      "offset": "0x008207d4",
+      "value": "0x00000000"
+    },
+    "FUSE_SS_FMLA32": {
+      "offset": "0x008207d8",
+      "value": "0x00000001"
+    },
+    "FUSE_SS_IMLA4": {
+      "offset": "0x008207ec",
+      "value": "0x00000001"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00400080"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x10226053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000007"
+    }
+  }
+}
+Removed /run/systemd/system/nvidia-persistenced.service.

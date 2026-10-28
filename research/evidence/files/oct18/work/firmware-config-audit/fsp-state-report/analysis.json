@@ -1,0 +1,201 @@
+{
+  "conclusion": "No pending FSP-to-host response is shown. Port0 has a host-to-FSP transport error and is not receive-ready; port1 is receive-ready with credit and no transport error.",
+  "observed_ports": [
+    {
+      "port": 0,
+      "fsp_to_host": {
+        "info_address": "0x8f1f04",
+        "data_address": "0x8f1f08",
+        "raw": "0x80000000",
+        "fields": {
+          "ERR": 0,
+          "INTR_ENABLE": 0,
+          "INTR_STATUS": 1,
+          "MESSAGE_READY": 0,
+          "MESSAGE_SIZE": 0
+        }
+      },
+      "host_to_fsp": {
+        "info_address": "0x8f1f84",
+        "data_address": "0x8f1f88",
+        "raw": "0x8600000c",
+        "fields": {
+          "CREDIT_AVAILABLE": 1,
+          "ERR": 1,
+          "INTR_ENABLE": 0,
+          "INTR_STATUS": 1,
+          "MESSAGE_SIZE": 12,
+          "MESSAGE_TRIGGER": "write-only; snapshot is not meaningful",
+          "RECEIVE_READY": 0
+        }
+      }
+    },
+    {
+      "port": 1,
+      "fsp_to_host": {
+        "info_address": "0x8f1f10",
+        "data_address": "0x8f1f14",
+        "raw": "0x0",
+        "fields": {
+          "ERR": 0,
+          "INTR_ENABLE": 0,
+          "INTR_STATUS": 0,
+          "MESSAGE_READY": 0,
+          "MESSAGE_SIZE": 0
+        }
+      },
+      "host_to_fsp": {
+        "info_address": "0x8f1f90",
+        "data_address": "0x8f1f94",
+        "raw": "0x85000014",
+        "fields": {
+          "CREDIT_AVAILABLE": 1,
+          "ERR": 0,
+          "INTR_ENABLE": 0,
+          "INTR_STATUS": 1,
+          "MESSAGE_SIZE": 20,
+          "MESSAGE_TRIGGER": "write-only; snapshot is not meaningful",
+          "RECEIVE_READY": 1
+        }
+      }
+    }
+  ],
+  "before_equals_after_gpu_reset": true,
+  "port1_request": {
+    "packet": [
+      "0xc0010000",
+      "0x1a10de7e",
+      "0x0",
+      "0x40",
+      "0x0"
+    ],
+    "packet_size_bytes": 20,
+    "result": {
+      "detail": "",
+      "event": "error",
+      "type": "GpuRpcTimeout"
+    },
+    "post": {
+      "event": "post",
+      "registers": {
+        "0x8f1f04": "0x80000000",
+        "0x8f1f10": "0x0",
+        "0x8f1f84": "0x8600000c",
+        "0x8f1f90": "0x85000014"
+      },
+      "writes": [
+        [
+          "0x8f1f90",
+          "0x100014"
+        ],
+        [
+          "0x8f1f94",
+          "0xc0010000"
+        ],
+        [
+          "0x8f1f94",
+          "0x1a10de7e"
+        ],
+        [
+          "0x8f1f94",
+          "0x0"
+        ],
+        [
+          "0x8f1f94",
+          "0x40"
+        ],
+        [
+          "0x8f1f94",
+          "0x0"
+        ]
+      ]
+    },
+    "request_size_equals_retained_receive_size": true,
+    "expected_success_response_bytes": 84
+  },
+  "terminology": {
+    "MESSAGE_SIZE": "Byte size of that mailbox message, not queue occupancy or a payload offset; RECEIVE size is host-programmed.",
+    "INTR_STATUS": "Latched interrupt status; bit31 is write-one-to-clear, not a busy/ready bit.",
+    "RECEIVE_READY": "FSP receive side can accept a host message.",
+    "MESSAGE_READY": "FSP send side has a message available for host consumption.",
+    "ERR": "Mailbox transport error; not the FSP RPC completion-status word."
+  },
+  "receive_protocol": [
+    "Poll SENDMBOX bit24 for MESSAGE_READY.",
+    "Read SENDMBOX bits19:0 for total message bytes.",
+    "Read RDATA_SENDMBOX repeatedly at the same address, once per DWORD until the byte count is consumed.",
+    "Check SENDMBOX ERR bit25.",
+    "FspRpc validates response length >=20, NVDM type0x15, echoed command type and completion status mdata[4].",
+    "GpuMnoc.receive_data contains no explicit ACK write. Native driver interrupt W1C is a distinct operation."
+  ],
+  "read_only_peek_assessment": {
+    "status": "The existing implementation repeatedly reads INFO registers for polling; these are the supported observational surface.",
+    "packet_head": "No non-consuming payload peek is established. RDATA is a stream consumed by repeated same-address reads; typed32 does not remove this state change.",
+    "unused_rx_property": "GpuMnoc.offset_rx_fifo_data exists at base+port*8 but is not used elsewhere in the inspected tool. Its semantics do not establish a safe alternate peek.",
+    "no_actions_performed": true
+  },
+  "limits": [
+    "Snapshots and the timeout do not establish that the FSP processor is hung or that a power cycle is required.",
+    "The GpuRpcTimeout establishes absence of a ready response within the bounded wait, not the reason for that absence.",
+    "Port1 RECEIVE_READY=1 is compatible with an idle input mailbox after accepting a request; the retained size20 equals the just-sent request.",
+    "Port0 error/not-ready may obstruct that input port, but its root cause and persistence mechanism are not identified here.",
+    "The GB100 register header supplies field semantics matching the generic MNOC transport used by gpu-admin-tools on Blackwell+. The 580 kernel HAL binds its C transport to listed datacenter chips, so its C code is corroborating protocol evidence, not proof that GB202 invokes that driver function."
+  ],
+  "source_hashes": [
+    {
+      "path": "work/arch-source-audit/gpu-admin-tools/gpu/mnoc.py",
+      "sha256": "7ef15ba834c17092753e343ddda720467fb45d63e37f40fef330622491b7ac38"
+    },
+    {
+      "path": "work/arch-source-audit/gpu-admin-tools/gpu/fsp_mnoc_rpc.py",
+      "sha256": "17c3d82967f4a6e7bce3486e1065393716f3c5918b7e473eed6f6f72898557e1"
+    },
+    {
+      "path": "work/arch-source-audit/gpu-admin-tools/gpu/fsp_mctp.py",
+      "sha256": "28f6cdb6a862bf879ba2206b755bc58a1f54e43189b8bfed183a8a3b0d24a4a2"
+    },
+    {
+      "path": "work/arch-source-audit/gpu-admin-tools/nvidia_gpu_tools.py",
+      "sha256": "b50943880a841e6b8880d683ee090c2661c62f5c4d484eb259ebe774ebb73868"
+    },
+    {
+      "path": "work/arch-source-audit/open-gpu-580.95.05/src/common/inc/swref/published/blackwell/gb100/dev_mnoc_pri_zb.h",
+      "sha256": "a1f4e6f220eec62bd1785b30e07b41af6bbdebbe55fb0f28bf0d063180e77224"
+    },
+    {
+      "path": "work/arch-source-audit/open-gpu-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c",
+      "sha256": "3bddbe919ccbf9688d078b5b0ee576be355b9b64b7ab9b9d6b1ee3c077c23506"
+    }
+  ],
+  "gpu_admin_archive": {
+    "path": "work/rtx5090-unlock/gpu-admin-tools.tar.gz",
+    "sha256": "59860970336e9a43f33f788eec2077dc2b11464c339586c2567f60261124ef95",
+    "bindings": [
+      {
+        "path": "gpu/mnoc.py",
+        "sha256": "7ef15ba834c17092753e343ddda720467fb45d63e37f40fef330622491b7ac38",
+        "matches_archive": true
+      },
+      {
+        "path": "gpu/fsp_mnoc_rpc.py",
+        "sha256": "17c3d82967f4a6e7bce3486e1065393716f3c5918b7e473eed6f6f72898557e1",
+        "matches_archive": true
+      },
+      {
+        "path": "gpu/fsp_mctp.py",
+        "sha256": "28f6cdb6a862bf879ba2206b755bc58a1f54e43189b8bfed183a8a3b0d24a4a2",
+        "matches_archive": true
+      },
+      {
+        "path": "nvidia_gpu_tools.py",
+        "sha256": "b50943880a841e6b8880d683ee090c2661c62f5c4d484eb259ebe774ebb73868",
+        "matches_archive": true
+      },
+      {
+        "path": "gpu/regs/gb100/mnoc.py",
+        "sha256": "491cada5f2edaf25c9f277696e0784613ce9378c1d6027d34902d49b2e5e0741",
+        "matches_archive": true
+      }
+    ]
+  }
+}

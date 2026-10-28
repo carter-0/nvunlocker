@@ -1,0 +1,218 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.327691s polls=35578 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.328 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 0
+head-readback 1 tail 0
+after-heads [1, 1, 3, 3]
+reply-header 0413003f10001400e1009131201feb0119000000000070000100040003000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 5
+head-readback 4 tail 3
+after-heads [4, 4, 6, 6]
+reply-header 0413003f10001400e500577040e201001901000002000000000000000b000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"mode": "enable", "requested": "0xffffffdf", "unicast": ["0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf"]}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 8
+head-readback 7 tail 6
+after-heads [7, 7, 11, 11]
+reply-header 0413003f10001400e900c727e028ed0119000000000020100040000c00000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.
+{"host_l2_control": true, "temporary_helper_active": false, "plm": "0xffffffdf", "set_mgmt0": "0xb030a0c", "evict_last_ways": 3}
+{"state":"current","gpu":"NVIDIA GeForce RTX 5090","l2_bytes":100663296}
+{"requested": "0xb030a0c", "readback": "0xb030a0c", "unicast": ["0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.304544,"cycles_per_load":421.569,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.310368,"cycles_per_load":429.594,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.304064,"cycles_per_load":421.898,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.310112,"cycles_per_load":429.507,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.305984,"cycles_per_load":424.101,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.145600,"cycles_per_load":1599.103,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.306080,"cycles_per_load":424.212,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.151904,"cycles_per_load":1617.261,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.306016,"cycles_per_load":424.705,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.297344,"cycles_per_load":1812.182,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.306176,"cycles_per_load":424.317,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.296288,"cycles_per_load":1860.926,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.301536,"cycles_per_load":430.177,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.303808,"cycles_per_load":1877.502,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways10","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.301856,"cycles_per_load":430.251,"checked":32,"errors":0}
+{"state":"sysways10","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.307616,"cycles_per_load":1883.576,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"stage_after": "sysways10", "actual_after": "0xb030a0c"}
+{"requested": "0xb030e0c", "readback": "0xb030e0c", "unicast": ["0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c", "0xb030e0c"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299584,"cycles_per_load":426.924,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.305472,"cycles_per_load":434.891,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.300352,"cycles_per_load":427.371,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.304256,"cycles_per_load":434.954,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.300896,"cycles_per_load":429.450,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.134400,"cycles_per_load":1644.844,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.301536,"cycles_per_load":429.774,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.158016,"cycles_per_load":1667.223,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.302048,"cycles_per_load":430.116,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.291328,"cycles_per_load":1844.136,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.302208,"cycles_per_load":429.897,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.297440,"cycles_per_load":1860.265,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.301760,"cycles_per_load":430.207,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.306112,"cycles_per_load":1872.234,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"sysways14","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.301952,"cycles_per_load":430.200,"checked":32,"errors":0}
+{"state":"sysways14","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.303392,"cycles_per_load":1866.344,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"stage_after": "sysways14", "actual_after": "0xb030e0c"}
+{"requested": "0xb030a0c", "readback": "0xb030a0c", "unicast": ["0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299616,"cycles_per_load":426.957,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.304256,"cycles_per_load":435.009,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.299936,"cycles_per_load":427.398,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.304448,"cycles_per_load":435.050,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.300608,"cycles_per_load":429.383,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.130144,"cycles_per_load":1643.251,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.301984,"cycles_per_load":429.747,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.160384,"cycles_per_load":1664.922,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.301728,"cycles_per_load":430.138,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.299488,"cycles_per_load":1850.903,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.301824,"cycles_per_load":429.742,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.297248,"cycles_per_load":1863.762,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 29200000 7b73 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.302144,"cycles_per_load":430.256,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.302080,"cycles_per_load":1869.696,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"restored10","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.302048,"cycles_per_load":430.349,"checked":32,"errors":0}
+{"state":"restored10","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.309280,"cycles_per_load":1878.945,"checked":32,"errors":0}
+owned host invalidate syscall=0 status=0
+{"stage_after": "restored10", "actual_after": "0xb030a0c"}
+{"requested": "0xb030a0c", "readback": "0xb030a0c", "unicast": ["0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c", "0xb030a0c"]}
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.333659s polls=35632 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.334 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 7
+head-readback 1 tail 0
+after-heads [1, 1, 10, 10]
+reply-header 0413003f10001400e800691e4032ec01190000002d3330302d41310000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 12
+head-readback 4 tail 3
+after-heads [4, 4, 13, 13]
+reply-header 0413003f10001400ec00306960e9010019010000040000000000000000000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"mode": "restore", "requested": "0xffffffcf", "unicast": ["0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf", "0xffffffcf"]}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 15
+head-readback 7 tail 6
+after-heads [7, 7, 2, 2]
+reply-header 0413003f10001400f000400f6041ed01190000000004002000800020008c0020
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.
+{"host_l2_control": false, "temporary_helper_active": false, "plm": "0xffffffcf", "set_mgmt0": "0xb030a0c", "evict_last_ways": 3}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

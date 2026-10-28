@@ -1,0 +1,20 @@
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"plm_after_stock_reload": ["0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf", "0xffffffdf"]}
+{"stage": "baseline-before", "set_mgmt0": "0x40a0305", "unicast": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "helper_type": "0d000000"}
+{"state":"cpu-baseline-60MiB","target_mib":16,"ms":0.329728,"cycles_per_load":423.208,"checked":38080,"errors":0}
+{"state":"cpu-baseline-60MiB","target_mib":64,"ms":0.436224,"cycles_per_load":589.484,"checked":38080,"errors":0}
+{"state":"cpu-baseline-60MiB","target_mib":80,"ms":0.608256,"cycles_per_load":836.224,"checked":38080,"errors":0}
+{"stage": "cpu-baseline-60MiB-after", "set_mgmt0": "0x40a0305", "unicast": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "helper_type": "0d000000"}
+{"cpu_write": "0x40e0305", "readback": "0x40e0305"}
+{"stage": "candidate-before", "set_mgmt0": "0x40e0305", "unicast": ["0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305"], "helper_type": "0d000000"}
+{"state":"cpu-candidate-14-ways","target_mib":16,"ms":0.323584,"cycles_per_load":428.816,"checked":38080,"errors":0}
+{"state":"cpu-candidate-14-ways","target_mib":64,"ms":0.323584,"cycles_per_load":428.945,"checked":38080,"errors":0}
+{"state":"cpu-candidate-14-ways","target_mib":80,"ms":0.323552,"cycles_per_load":429.017,"checked":38080,"errors":0}
+{"stage": "cpu-candidate-14-ways-after", "set_mgmt0": "0x40e0305", "unicast": ["0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305", "0x40e0305"], "helper_type": "0d000000"}
+{"cpu_write": "0x40a0305", "readback": "0x40a0305"}
+{"stage": "restored-before", "set_mgmt0": "0x40a0305", "unicast": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "helper_type": "0d000000"}
+{"state":"cpu-restored-60MiB","target_mib":16,"ms":0.323584,"cycles_per_load":428.897,"checked":38080,"errors":0}
+{"state":"cpu-restored-60MiB","target_mib":64,"ms":0.436224,"cycles_per_load":589.596,"checked":38080,"errors":0}
+{"state":"cpu-restored-60MiB","target_mib":80,"ms":0.608256,"cycles_per_load":835.015,"checked":38080,"errors":0}
+{"stage": "cpu-restored-60MiB-after", "set_mgmt0": "0x40a0305", "unicast": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "helper_type": "0d000000"}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0

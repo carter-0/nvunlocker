@@ -1,0 +1,57 @@
+01329780 lui       a5, 0x140
+01329784 c.sw      a5, 0(a2)
+01329786 c.ldsp    s0, 8(sp)
+01329788 lui       a5, 0x17e
+0132978c c.sw      a5, 0(a3)
+0132978e c.lui     a5, 2
+01329790 c.sw      a5, 0(a4)
+01329792 c.li      a0, 0
+01329794 c.addi    sp, 0x10
+01329796 c.jr      ra
+01329798 c.ldsp    s0, 8(sp)
+0132979a addi      a0, zero, 0x3d
+0132979e c.addi    sp, 0x10
+013297a0 c.jr      ra
+013297a2 c.nop     
+013297a4 c.addi    sp, -0x10
+013297a6 c.sdsp    s0, 8(sp)
+013297a8 c.lui     a5, 1
+013297aa c.addi4spn s0, sp, 0x10
+01340192 c.addi4spn s0, sp, 0x10
+01340194 c.add     a0, a5
+01340196 ld        a4, -0x528(a0)
+0134019a lui       a5, 0x17e
+0134019e lui       a3, 0xff840
+013401a2 c.add     a4, a5
+013401a4 lw        a5, 0x39c(a4)
+013401a8 c.addi    a3, -1
+013401aa c.and     a5, a3
+013401ac lui       a3, 0x40
+013401b0 c.or      a5, a3
+013401b2 sw        a5, 0x39c(a4)
+013401b6 c.ldsp    s0, 8(sp)
+013401b8 c.addi    sp, 0x10
+013401ba c.jr      ra
+013401bc c.lui     a5, 8
+013401be c.add     a1, a5
+013401c0 ld        a5, 0x6e8(a1)
+013401c4 c.beqz    a5, 0x40
+01340714 lui       a5, 0x140
+01340718 c.sw      a5, 0(a2)
+0134071a c.ldsp    s0, 8(sp)
+0134071c lui       a5, 0x17e
+01340720 c.sw      a5, 0(a3)
+01340722 c.lui     a5, 2
+01340724 c.sw      a5, 0(a4)
+01340726 c.li      a0, 0
+01340728 c.addi    sp, 0x10
+0134072a c.jr      ra
+0134072c c.ldsp    s0, 8(sp)
+0134072e addi      a0, zero, 0x3d
+01340732 c.addi    sp, 0x10
+01340734 c.jr      ra
+01340736 c.nop     
+01340738 c.addi    sp, -0x10
+0134073a c.sdsp    s0, 8(sp)
+0134073c c.addi4spn s0, sp, 0x10
+0134073e c.ldsp    s0, 8(sp)

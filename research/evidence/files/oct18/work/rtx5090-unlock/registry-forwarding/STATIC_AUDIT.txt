@@ -1,0 +1,23 @@
+RTX 5090 registry forwarding audit (stock 580.95.05)
+
+Source proof:
+- kernel-open/nvidia/os-registry.c:346 invokes rm_parse_option_string on NVreg_RegistryDwords.
+- src/nvidia/arch/nvalloc/unix/src/osapi.c:3162 parses semicolon-delimited names, converts each value using base-0 os_strtoul, and forwards names not in static nv_parms to rm_write_registry_dword.
+- src/nvidia/arch/nvalloc/unix/src/registry.c:193+ creates/updates case-insensitive global DWORD entries. RMOverrideSmSpeedSelect and RMOverrideSmSpeedSelect1 are not rejected by an allowlist.
+- registry.c:549+ regCopyEntriesToPackedBuffer copies each key name; DWORD type serializes as type1, length4, inline32-bit data. No name-specific filter exists.
+- registry.c:628+ RmPackageRegistry packages both global and per-device lists, global first.
+- src/nvidia/src/kernel/vgpu/rpc.c:10663+ rpcSetRegistry_v17_00 packages the table and enqueues SET_REGISTRY (function73) before GSP boot, with large-message handling.
+- src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c:3520+ kgspQueueAsyncInitRpcs_IMPL queues SET_SYSTEM_INFO then SET_REGISTRY. Its comment states this happens before OBJGPU is created.
+
+Runtime observation attempted:
+- Current stock nvidia.ko SHA256 c4ffb9c45b6565b0cd5405b3621747253e9fbca404f3cdbf16cd53488c066826.
+- Exact stock disassembly shows DWORD write at regCopyEntriesToPackedBuffer+0x18b; proposed read-only trace site +0x18f follows that write.
+- tracefs kernel rejected registration before any registry override trial because CONFIG_KPROBE_EVENTS_ON_NOTRACE=n and the NVIDIA function is notrace.
+- /var/log/kern.log explicitly: Could not probe notrace function regCopyEntriesToPackedBuffer [nvidia].
+- No instrumentation bypass was attempted. Cleanup restored stock driver and disabled the recovery timer.
+
+Limits:
+This source path establishes normal forwarding behavior and rules out a host-side key allowlist. It is not a live capture of these particular two packed entries, and it does not establish that the GSP consumer accepted or applied them. GSP static consumer analysis is owned by gb202_policy_trace.
+
+New lead:
+The exact 580.95.05 GSP contains RmDisableRegistryCaching. Its relationship to the cache-ready flag is being independently traced; no runtime experiment has been run with that key.

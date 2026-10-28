@@ -1,0 +1,69 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.336594s polls=35419 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.337 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: {"seed":41,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_READY
+{"seed":59,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "before", "mode": "switches", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x250031", "0x500320": "0x100364b0", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [5, 5, 1, 1]}
+{"live_vfe": 1, "status": 0, "heads": [6, 6, 3, 3]}
+child: {"seed":103,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_0", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x430058", "0x500320": "0x100386a2", "0x500324": "0x0"}}
+{"seed":211,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_0", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":104,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_1", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":212,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_1", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":105,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_2", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":213,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_2", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":106,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_3", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":214,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_3", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":107,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_4", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":215,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_4", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":108,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_5", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":216,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_5", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":109,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_6", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":217,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_6", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+child: {"seed":110,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+child: CHILD_DONE
+{"state": "child_round_7", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"seed":218,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "parent_round_7", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"state": "after_hold", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"held_seconds": 3.003940565999983, "fault": false, "runs": 16, "mode": "switches", "transient_observations": 0}
+{"seed":239,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "after_resumption", "mode": "switches", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [7, 7, 8, 8]}
+{"live_vfe": 1, "status": 0, "heads": [8, 8, 11, 11]}
+{"live_vfe": 0, "status": 0, "heads": [9, 9, 14, 14]}
+{"state": "restored", "mode": "switches", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x490066", "0x500320": "0x100366e0", "0x500324": "0x0"}}
+{"restoration_seconds": 0.12960461400007262, "fault": false}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+timed comparison passed
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

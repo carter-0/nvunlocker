@@ -1,0 +1,162 @@
+
+=== _nv050342rm @0x8510c0 size=0x16f ===
+008510c0  endbr64                                            
+008510c4  push     r15                                       
+008510c6  push     r14                                       
+008510c8  mov      r14, rsi                                  
+008510cb  mov      esi, edx                                  
+008510cd  push     r13                                       
+008510cf  mov      r13, rdi                                  
+008510d2  push     r12                                       
+008510d4  push     rbx                                       
+008510d5  sub      rbp, 0x60                                 
+008510d9  mov      ebx, ecx                                  
+008510db  mov      r15, qword ptr [rdi + 0x2058]             
+008510e2  xor      edi, edi                                  
+008510e4  test     r14, r14                                  
+008510e7  je       0x8510f0                                  
+008510e9  mov      rdi, qword ptr [r14 + 0x380]              
+008510f0  call     0x8510f5                                   ; _nv053218rm-0x4
+008510f5  mov      esi, ebx                                  
+008510f7  mov      rdi, r15                                  
+008510fa  mov      r12, rax                                  
+008510fd  call     0x851102                                   ; _nv020182rm-0x4
+00851102  mov      dword ptr [rbp + 0xc], eax                
+00851105  test     r12, r12                                  
+00851108  je       0x851200                                  
+0085110e  mov      rdi, qword ptr [r15 + 0x14b8]             
+00851115  mov      esi, ebx                                  
+00851117  mov      rax, qword ptr [rdi + 0x6c8]              
+0085111e  call     0x851123                                   ; __x86_indirect_thunk_rax-0x4
+00851123  movzx    ecx, word ptr [rax + 2]                   
+00851127  cmp      cx, 0xff                                  
+0085112c  ja       0x8511c0                                  
+00851132  mov      rdx, r12                                  
+00851135  lea      r8, [rbp + 0x24]                          
+00851139  mov      rsi, r14                                  
+0085113c  mov      rdi, r13                                  
+0085113f  mov      rax, qword ptr [r12 + 0x548]              
+00851147  call     0x85114c                                   ; __x86_indirect_thunk_rax-0x4
+0085114c  mov      r12d, dword ptr [rbp + 0x4c]              
+00851150  test     r12d, r12d                                
+00851153  je       0x851170                                  
+00851155  pop      rbx                                       
+00851156  mov      eax, r12d                                 
+00851159  pop      r12                                       
+0085115b  pop      r13                                       
+0085115d  pop      r14                                       
+0085115f  pop      r15                                       
+00851161  add      rbp, 0x60                                 
+00851165  ret                                                
+00851166  nop      word ptr cs:[rax + rax]                   
+00851170  mov      edx, dword ptr [rbp + 0xc]                
+00851173  mov      rsi, r15                                  
+00851176  mov      rdi, r13                                  
+00851179  call     0x85117e                                   ; _nv020421rm-0x4
+0085117e  test     rax, rax                                  
+00851181  je       0x85118e                                  
+00851183  mov      eax, dword ptr [rax + 0x18]               
+00851186  test     eax, eax                                  
+00851188  jne      0x851227                                  
+0085118e  sub      rsp, 8                                    
+00851192  lea      rcx, [rbp + 0x18]                         
+00851196  xor      r9d, r9d                                  
+00851199  xor      r8d, r8d                                  
+0085119c  push     0                                         
+0085119e  mov      rsi, r15                                  
+008511a1  mov      edx, dword ptr [rbp + 0xc]                
+008511a4  mov      rdi, r13                                  
+008511a7  mov      rax, qword ptr [r15 + 0x198]              
+008511ae  call     0x8511b3                                   ; __x86_indirect_thunk_rax-0x4
+008511b3  pop      rdx                                       
+008511b4  pop      rcx                                       
+008511b5  test     eax, eax                                  
+008511b7  jne      0x8511e0                                  
+008511b9  mov      r12d, dword ptr [rbp + 0x18]              
+008511bd  jmp      0x851155                                  
+008511bf  nop                                                
+008511c0  cmp      cx, -1                                    
+008511c4  je       0x8511cf                                  
+008511c6  call     0x8511cb                                   ; _nv046680rm-0x4
+008511cb  test     al, al                                    
+008511cd  jne      0x851220                                  
+008511cf  mov      ecx, 0xff                                 
+008511d4  jmp      0x851132                                  
+008511d9  nop      dword ptr [rax]                           
+008511e0  mov      edx, dword ptr [rbp + 0xc]                
+008511e3  mov      ecx, eax                                  
+008511e5  mov      esi, 0x8c31100                            
+008511ea  mov      edi, 0xe591da6                            
+008511ef  xor      eax, eax                                  
+008511f1  call     0x8511f6                                   ; _nv047786rm-0x4
+008511f6  jmp      0x851155                                  
+008511fb  nop      dword ptr [rax + rax]                     
+00851200  mov      esi, 0x89e0000                            
+00851205  mov      edi, 0xe591da6                            
+0085120a  xor      eax, eax                                  
+0085120c  call     0x851211                                   ; _nv047786rm-0x4
+00851211  mov      edi, 0x89e                                
+00851216  call     0x85121b                                   ; _nv046671rm-0x4
+0085121b  jmp      0x851155                                  
+00851220  call     0x851225                                   ; os_dbg_breakpoint-0x4
+00851225  jmp      0x8511cf                                  
+00851227  mov      r12d, eax                                 
+0085122a  jmp      0x851155                                  
+
+=== _nv019937rm @0x1934c0 size=0xb4 ===
+001934c0  endbr64                                            
+001934c4  push     r14                                       
+001934c6  mov      r14, rcx                                  
+001934c9  push     r13                                       
+001934cb  mov      r13d, edx                                 
+001934ce  push     r12                                       
+001934d0  mov      r12, rsi                                  
+001934d3  push     rbx                                       
+001934d4  sub      rsp, 8                                    
+001934d8  test     rcx, rcx                                  
+001934db  je       0x193548                                  
+001934dd  mov      rdi, qword ptr [rsi + 0x14b8]             
+001934e4  xor      ebx, ebx                                  
+001934e6  cmp      byte ptr [rdi + 0x170], 0                 
+001934ed  jne      0x19350e                                  
+001934ef  jmp      0x193530                                  
+001934f1  nop      dword ptr [rax]                           
+001934f8  mov      rdi, qword ptr [r12 + 0x14b8]             
+00193500  add      ebx, 1                                    
+00193503  movzx    eax, byte ptr [rdi + 0x170]               
+0019350a  cmp      eax, ebx                                  
+0019350c  jbe      0x193530                                  
+0019350e  mov      rax, qword ptr [rdi + 0x38]               
+00193512  mov      esi, ebx                                  
+00193514  call     0x193519                                   ; __x86_indirect_thunk_rax-0x4
+00193519  cmp      dword ptr [rax + 0x28], r13d              
+0019351d  jne      0x1934f8                                  
+0019351f  mov      dword ptr [r14], ebx                      
+00193522  add      rsp, 8                                    
+00193526  xor      eax, eax                                  
+00193528  pop      rbx                                       
+00193529  pop      r12                                       
+0019352b  pop      r13                                       
+0019352d  pop      r14                                       
+0019352f  ret                                                
+00193530  add      rsp, 8                                    
+00193534  mov      eax, 0xffff                               
+00193539  pop      rbx                                       
+0019353a  pop      r12                                       
+0019353c  pop      r13                                       
+0019353e  pop      r14                                       
+00193540  ret                                                
+00193541  nop      dword ptr [rax]                           
+00193548  mov      esi, 0x2f20000                            
+0019354d  mov      edi, 0xeadace5                            
+00193552  xor      eax, eax                                  
+00193554  call     0x193559                                   ; _nv047786rm-0x4
+00193559  mov      edi, 0x2f2                                
+0019355e  call     0x193563                                   ; _nv046671rm-0x4
+00193563  add      rsp, 8                                    
+00193567  mov      eax, 0x3d                                 
+0019356c  pop      rbx                                       
+0019356d  pop      r12                                       
+0019356f  pop      r13                                       
+00193571  pop      r14                                       
+00193573  ret                                                

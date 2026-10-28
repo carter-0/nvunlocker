@@ -1,0 +1,539 @@
+{
+  "arms": {
+    "stock-full-1": {
+      "method_packet": null,
+      "device": {
+        "arch": "sm_120",
+        "iface": "NVKIface",
+        "compute_class": "0xcec0"
+      },
+      "modes": {
+        "h16": {
+          "median_tflops": 470.6293522567869,
+          "median_flops_per_summed_sm_cycle": 958.4628013794475,
+          "cycle_metric_samples": [
+            958.4628013794475,
+            958.4825651274548,
+            958.457030710037,
+            958.4463804463899,
+            958.4675478259945
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "h32": {
+          "median_tflops": 241.57890340752664,
+          "median_flops_per_summed_sm_cycle": 487.9555228738945,
+          "cycle_metric_samples": [
+            487.902489063973,
+            487.9555228738945,
+            488.19103425302325,
+            488.13428919296575,
+            487.9168398088847
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "b32": {
+          "median_tflops": 241.80422342342345,
+          "median_flops_per_summed_sm_cycle": 488.0071426747222,
+          "cycle_metric_samples": [
+            488.0071426747222,
+            488.00837574971274,
+            487.9334206822151,
+            487.890205679488,
+            488.09046297295
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "t32": {
+          "median_tflops": 120.85599813531667,
+          "median_flops_per_summed_sm_cycle": 244.00729735906071,
+          "cycle_metric_samples": [
+            244.03243156824183,
+            244.03456125987063,
+            244.00729735906071,
+            243.9943996498725,
+            244.0055834140914
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "ffma": {
+          "median_tflops": 72.87587038740674,
+          "median_flops_per_summed_sm_cycle": 151.8043465313184,
+          "cycle_metric_samples": [
+            151.79888109895168,
+            151.82218490139832,
+            151.8043465313184,
+            151.80462632841025,
+            151.79396850504307
+          ],
+          "participating_sms": [
+            170
+          ]
+        }
+      },
+      "sample_count": 64,
+      "smi_before": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 5295, 14001, 40, 36.58, P0",
+        "monotonic_ns": 2077511921474
+      },
+      "smi_after": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 2580, 14001, 41, 66.21, P0",
+        "monotonic_ns": 2090217093606
+      },
+      "health": {
+        "params_unchanged": true,
+        "new_driver_error_lines": []
+      }
+    },
+    "throttle0-full-1": {
+      "method_packet": [
+        "0x200121ff",
+        "0x0"
+      ],
+      "device": {
+        "arch": "sm_120",
+        "iface": "NVKIface",
+        "compute_class": "0xcec0"
+      },
+      "modes": {
+        "h16": {
+          "median_tflops": 470.5128790628609,
+          "median_flops_per_summed_sm_cycle": 958.4648348460194,
+          "cycle_metric_samples": [
+            958.4648348460194,
+            958.4503541347532,
+            958.4776926951848,
+            958.4569476612243,
+            958.4716928259857
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "h32": {
+          "median_tflops": 241.76322489032069,
+          "median_flops_per_summed_sm_cycle": 487.9719158975917,
+          "cycle_metric_samples": [
+            487.8642088887497,
+            488.0114284526493,
+            487.8910384207204,
+            487.9719158975917,
+            487.9807309217853
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "b32": {
+          "median_tflops": 241.4868480216779,
+          "median_flops_per_summed_sm_cycle": 487.9594613781636,
+          "cycle_metric_samples": [
+            487.9711083208319,
+            487.968120701451,
+            487.86885730381266,
+            487.9502564142063,
+            487.9594613781636
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "t32": {
+          "median_tflops": 120.94826049154952,
+          "median_flops_per_summed_sm_cycle": 243.97741051029166,
+          "cycle_metric_samples": [
+            243.9658057127175,
+            243.90814639918676,
+            244.03294579710476,
+            243.97741051029166,
+            243.99310372387845
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "ffma": {
+          "median_tflops": 72.616076594011,
+          "median_flops_per_summed_sm_cycle": 151.81391981425307,
+          "cycle_metric_samples": [
+            151.81857910732154,
+            151.81277625003867,
+            151.80994266913075,
+            151.81757388004735,
+            151.81391981425307
+          ],
+          "participating_sms": [
+            170
+          ]
+        }
+      },
+      "sample_count": 64,
+      "smi_before": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 15, 14001, 41, 37.02, P0",
+        "monotonic_ns": 2112655343855
+      },
+      "smi_after": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 2580, 14001, 42, 66.27, P0",
+        "monotonic_ns": 2124142891796
+      },
+      "health": {
+        "params_unchanged": true,
+        "new_driver_error_lines": []
+      }
+    },
+    "throttle1-full-1": {
+      "method_packet": [
+        "0x200121ff",
+        "0x1"
+      ],
+      "device": {
+        "arch": "sm_120",
+        "iface": "NVKIface",
+        "compute_class": "0xcec0"
+      },
+      "modes": {
+        "h16": {
+          "median_tflops": 470.18318453485017,
+          "median_flops_per_summed_sm_cycle": 958.508083287149,
+          "cycle_metric_samples": [
+            958.5143378220048,
+            958.508083287149,
+            958.5071419678432,
+            958.4899267216183,
+            958.5091001154283
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "h32": {
+          "median_tflops": 243.14428732814665,
+          "median_flops_per_summed_sm_cycle": 491.72742957680583,
+          "cycle_metric_samples": [
+            491.76941236689987,
+            491.6852724866079,
+            491.60039803471113,
+            491.80742790085503,
+            491.72742957680583
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "b32": {
+          "median_tflops": 242.77170791921168,
+          "median_flops_per_summed_sm_cycle": 491.653387908238,
+          "cycle_metric_samples": [
+            491.7173433544112,
+            491.8956483554749,
+            491.653387908238,
+            491.51080757918925,
+            491.65180060853504
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "t32": {
+          "median_tflops": 121.62658591717492,
+          "median_flops_per_summed_sm_cycle": 245.78090506505967,
+          "cycle_metric_samples": [
+            245.76641830402207,
+            245.84180705819372,
+            245.78090506505967,
+            245.8190304972551,
+            245.76767753730283
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "ffma": {
+          "median_tflops": 44.24380290430681,
+          "median_flops_per_summed_sm_cycle": 90.57422734702959,
+          "cycle_metric_samples": [
+            90.57398498631537,
+            90.5742223128176,
+            90.57424784346996,
+            90.5745286815959,
+            90.57422734702959
+          ],
+          "participating_sms": [
+            170
+          ]
+        }
+      },
+      "sample_count": 64,
+      "smi_before": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 1087, 14001, 41, 37.73, P0",
+        "monotonic_ns": 2137426286248
+      },
+      "smi_after": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 2580, 14001, 42, 66.46, P0",
+        "monotonic_ns": 2149962685226
+      },
+      "health": {
+        "params_unchanged": true,
+        "new_driver_error_lines": []
+      }
+    },
+    "stock-full-2": {
+      "method_packet": null,
+      "device": {
+        "arch": "sm_120",
+        "iface": "NVKIface",
+        "compute_class": "0xcec0"
+      },
+      "modes": {
+        "h16": {
+          "median_tflops": 470.2219481429573,
+          "median_flops_per_summed_sm_cycle": 958.4741768231237,
+          "cycle_metric_samples": [
+            958.4785962054854,
+            958.4741768231237,
+            958.4663398181718,
+            958.4767992535266,
+            958.4690855236905
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "h32": {
+          "median_tflops": 241.72224025767625,
+          "median_flops_per_summed_sm_cycle": 487.9968594634282,
+          "cycle_metric_samples": [
+            487.87682743242726,
+            488.0951378908174,
+            487.9968594634282,
+            487.9537695489547,
+            488.10966444956193
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "b32": {
+          "median_tflops": 241.6556698584866,
+          "median_flops_per_summed_sm_cycle": 487.88885191045836,
+          "cycle_metric_samples": [
+            487.88885191045836,
+            487.82709907777354,
+            487.81519433454423,
+            487.98708031101995,
+            488.07144377460946
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "t32": {
+          "median_tflops": 120.98161208213135,
+          "median_flops_per_summed_sm_cycle": 244.00373183253612,
+          "cycle_metric_samples": [
+            243.99511823747292,
+            244.02231612217457,
+            244.01534089104564,
+            244.00373183253612,
+            243.90450293541352
+          ],
+          "participating_sms": [
+            170
+          ]
+        },
+        "ffma": {
+          "median_tflops": 72.43900020321074,
+          "median_flops_per_summed_sm_cycle": 151.81220649479306,
+          "cycle_metric_samples": [
+            151.813354091287,
+            151.8165919020361,
+            151.81125590203266,
+            151.80795670007197,
+            151.81220649479306
+          ],
+          "participating_sms": [
+            170
+          ]
+        }
+      },
+      "sample_count": 64,
+      "smi_before": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 37, 14001, 42, 36.84, P0",
+        "monotonic_ns": 2171348523961
+      },
+      "smi_after": {
+        "fields": [
+          "uuid",
+          "pci.bus_id",
+          "name",
+          "driver_version",
+          "clocks.current.sm",
+          "clocks.current.memory",
+          "temperature.gpu",
+          "power.draw",
+          "pstate"
+        ],
+        "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 2580, 14001, 43, 66.54, P0",
+        "monotonic_ns": 2184063068857
+      },
+      "health": {
+        "params_unchanged": true,
+        "new_driver_error_lines": []
+      }
+    }
+  },
+  "comparison": {
+    "throttle0-full-1": {
+      "h16": {
+        "grid_rate_percent": -0.024748391354567634,
+        "cycle_metric_percent": 0.0002121591541115464
+      },
+      "h32": {
+        "grid_rate_percent": 0.0762986668927379,
+        "cycle_metric_percent": 0.0033595323607915617
+      },
+      "b32": {
+        "grid_rate_percent": -0.13125304316533581,
+        "cycle_metric_percent": -0.009770614482662587
+      },
+      "t32": {
+        "grid_rate_percent": 0.0763407341434208,
+        "cycle_metric_percent": -0.01224834219817339
+      },
+      "ffma": {
+        "grid_rate_percent": -0.35648808311266045,
+        "cycle_metric_percent": 0.0063063299262644534
+      }
+    },
+    "throttle1-full-1": {
+      "h16": {
+        "grid_rate_percent": -0.09480235769342427,
+        "cycle_metric_percent": 0.004724430372915478
+      },
+      "h32": {
+        "grid_rate_percent": 0.6479803900671488,
+        "cycle_metric_percent": 0.77300215410947
+      },
+      "b32": {
+        "grid_rate_percent": 0.4001106689083933,
+        "cycle_metric_percent": 0.7471704642540766
+      },
+      "t32": {
+        "grid_rate_percent": 0.6376082228003899,
+        "cycle_metric_percent": 0.7268666655444678
+      },
+      "ffma": {
+        "grid_rate_percent": -39.288817177609545,
+        "cycle_metric_percent": -40.334891973370844
+      }
+    },
+    "stock-full-2": {
+      "h16": {
+        "grid_rate_percent": -0.08656581062698177,
+        "cycle_metric_percent": 0.0011868424794281296
+      },
+      "h32": {
+        "grid_rate_percent": 0.059333347460310826,
+        "cycle_metric_percent": 0.008471384705366347
+      },
+      "b32": {
+        "grid_rate_percent": -0.06143547157020368,
+        "cycle_metric_percent": -0.024239555924432388
+      },
+      "t32": {
+        "grid_rate_percent": 0.10393687425760412,
+        "cycle_metric_percent": -0.0014612376609934863
+      },
+      "ffma": {
+        "grid_rate_percent": -0.5994716521032339,
+        "cycle_metric_percent": 0.005177693296842811
+      }
+    }
+  },
+  "units": "source/logical FLOPs; cycle metric uses summed per-SM min-start/max-end measured spans"
+}

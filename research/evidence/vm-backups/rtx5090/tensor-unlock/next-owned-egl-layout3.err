@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/root/tensor-unlock/owned_egl_debug.py", line 81, in <module>
+    with debug.paused():debug.read([(1,0x5b0800),(1,0x5b4330)])
+  File "/root/tensor-unlock/owned_gl_debugger.py", line 79, in read
+    assert op.regStatus == 0 and op.regValueLo >> 16 != 0xbadf, result
+AssertionError: [{'address': '0x5b0800', 'status': 0, 'value': '0xbadf202b'}, {'address': '0x5b4330', 'status': 0, 'value': '0xbadf202b'}]

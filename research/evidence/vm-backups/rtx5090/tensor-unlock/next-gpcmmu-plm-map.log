@@ -1,0 +1,33 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.334449s polls=35578 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.334 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"restored_plm": "0x884cbcf"}
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/pmu_gpcmmu_plm_probe_next.py", line 27, in <module>
+    t._descriptor_write(0x500328, candidate)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 118, in _descriptor_write
+    self.submit(0, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 104, in submit
+    try: return self.request(action, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 88, in request
+    assert reply is not None, 'PMU reply missing; request was submitted, no retry'
+AssertionError: PMU reply missing; request was submitted, no retry
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/pmu_gpcmmu_plm_probe_next.py", line 35, in <module>
+    t.restore_descriptor(pending_ok=True)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 158, in restore_descriptor
+    self.submit(0, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 104, in submit
+    try: return self.request(action, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 88, in request
+    assert reply is not None, 'PMU reply missing; request was submitted, no retry'
+AssertionError: PMU reply missing; request was submitted, no retry

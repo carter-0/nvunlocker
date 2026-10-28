@@ -1,0 +1,1947 @@
+{
+  "scope": "Read-only offline audit of the completed stock/candidate/restored v3 bundle",
+  "archive": {
+    "path": "/SOURCE/oct18/work/ada-volatile/full-validation.tar.gz",
+    "expected_sha256": "d68055220b76bb297547c1e98ca6813841bf11770131c2d0a2931c066b2e08b1",
+    "actual_sha256": "d68055220b76bb297547c1e98ca6813841bf11770131c2d0a2931c066b2e08b1",
+    "verified_regular_files": 288,
+    "additional_local_files": [
+      "validation-v3-journal.jsonl"
+    ]
+  },
+  "manifests": [
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/BINARY_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "precision_cycles_probe",
+          "expected_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe",
+          "actual_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8"
+        },
+        {
+          "recorded_path": "correctness_sustained",
+          "expected_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained",
+          "actual_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/SOURCE_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "/root/crossgen-validation/precision_cycles_probe.cu",
+          "expected_sha256": "7da8dd4ad3e92a93bafe57e48dadab80e24615a4f3b08e5fb7dee625779b96cc",
+          "local_path": "/SOURCE/oct18/work/crossgen-validation/precision_cycles_probe.cu",
+          "actual_sha256": "7da8dd4ad3e92a93bafe57e48dadab80e24615a4f3b08e5fb7dee625779b96cc"
+        },
+        {
+          "recorded_path": "/root/crossgen-validation/correctness_sustained.cu",
+          "expected_sha256": "63bfa7173b4d3af31785235fd7a8c4bbf02ada7fc4e4e069c91c7c8f1d3f1deb",
+          "local_path": "/SOURCE/oct18/work/crossgen-validation/correctness_sustained.cu",
+          "actual_sha256": "63bfa7173b4d3af31785235fd7a8c4bbf02ada7fc4e4e069c91c7c8f1d3f1deb"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels.sha256",
+      "verified_entries": [
+        {
+          "recorded_path": "format_sentinels",
+          "expected_sha256": "8271d6924a2b8b7ae8bcd866e3c4ca8c279b44b87367ab80eeaff0e27b21001b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels",
+          "actual_sha256": "8271d6924a2b8b7ae8bcd866e3c4ca8c279b44b87367ab80eeaff0e27b21001b"
+        },
+        {
+          "recorded_path": "format_sentinels.cu",
+          "expected_sha256": "78f8f1febd3ad00dfc5a577803b26d4998448412af10f3813e4b3b60fe27b149",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels.cu",
+          "actual_sha256": "78f8f1febd3ad00dfc5a577803b26d4998448412af10f3813e4b3b60fe27b149"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/stock-baseline.sha256",
+      "verified_entries": [
+        {
+          "recorded_path": "/root/crossgen-validation/evidence/rtx4090-baseline-current.tsv",
+          "expected_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/rtx4090-baseline-current.tsv",
+          "actual_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3"
+        },
+        {
+          "recorded_path": "/root/crossgen-validation/evidence/rtx4090-baseline-current.tsv.runtime-fingerprint",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/rtx4090-baseline-current.tsv.runtime-fingerprint",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/probe-sha256.txt",
+      "verified_entries": [
+        {
+          "recorded_path": "/root/crossgen-validation/build/sm_89/precision_cycles_probe",
+          "expected_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe",
+          "actual_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/modules-before.sha256",
+      "verified_entries": [],
+      "unavailable_entries": [
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia.ko",
+          "expected_sha256": "a71879003ca4c5d0e91bcfd535bc8c6ec565e261500dc2c2da9087d1f892fa39",
+          "reason": "External runtime file is not supplied in the local bundle"
+        },
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia-uvm.ko",
+          "expected_sha256": "168aac646df4700cb02c0672e41e0f2763141f5cf51ec0810c0b592f32e6e1e9",
+          "reason": "External runtime file is not supplied in the local bundle"
+        },
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia-modeset.ko",
+          "expected_sha256": "6ddef31a4f63cfa91d9ffe37f3802882970a897a1c9024b9ef93287d2a808950",
+          "reason": "External runtime file is not supplied in the local bundle"
+        },
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia-drm.ko",
+          "expected_sha256": "8ad0a64a39766747c846235b9d4015800e080da0525210760a69e5c2c67c4925",
+          "reason": "External runtime file is not supplied in the local bundle"
+        }
+      ]
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/modules-after.sha256",
+      "verified_entries": [],
+      "unavailable_entries": [
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia.ko",
+          "expected_sha256": "a71879003ca4c5d0e91bcfd535bc8c6ec565e261500dc2c2da9087d1f892fa39",
+          "reason": "External runtime file is not supplied in the local bundle"
+        },
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia-uvm.ko",
+          "expected_sha256": "168aac646df4700cb02c0672e41e0f2763141f5cf51ec0810c0b592f32e6e1e9",
+          "reason": "External runtime file is not supplied in the local bundle"
+        },
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia-modeset.ko",
+          "expected_sha256": "6ddef31a4f63cfa91d9ffe37f3802882970a897a1c9024b9ef93287d2a808950",
+          "reason": "External runtime file is not supplied in the local bundle"
+        },
+        {
+          "recorded_path": "/usr/lib/modules/6.8.0-59-generic/updates/dkms/nvidia-drm.ko",
+          "expected_sha256": "8ad0a64a39766747c846235b9d4015800e080da0525210760a69e5c2c67c4925",
+          "reason": "External runtime file is not supplied in the local bundle"
+        }
+      ]
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/EVIDENCE_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "./BINARY_SHA256SUMS",
+          "expected_sha256": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/BINARY_SHA256SUMS",
+          "actual_sha256": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3"
+        },
+        {
+          "recorded_path": "./baseline-invariant-fingerprint-used.txt",
+          "expected_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/baseline-invariant-fingerprint-used.txt",
+          "actual_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b"
+        },
+        {
+          "recorded_path": "./baseline-runtime-fingerprint-used.txt",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/baseline-runtime-fingerprint-used.txt",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        },
+        {
+          "recorded_path": "./baseline-used.tsv",
+          "expected_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/baseline-used.tsv",
+          "actual_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3"
+        },
+        {
+          "recorded_path": "./binary-integrity.txt",
+          "expected_sha256": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/binary-integrity.txt",
+          "actual_sha256": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6"
+        },
+        {
+          "recorded_path": "./compute-apps-before.csv",
+          "expected_sha256": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/compute-apps-before.csv",
+          "actual_sha256": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185"
+        },
+        {
+          "recorded_path": "./compute-apps-before.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/compute-apps-before.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./correctness.jsonl",
+          "expected_sha256": "daca9e4155a17b404f38f17935b55cc4ce2707088f893ba427cee65a77bb4b6a",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/correctness.jsonl",
+          "actual_sha256": "daca9e4155a17b404f38f17935b55cc4ce2707088f893ba427cee65a77bb4b6a"
+        },
+        {
+          "recorded_path": "./correctness.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/correctness.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./invariant-fingerprint",
+          "expected_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/invariant-fingerprint",
+          "actual_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-driver-version.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-loaded-driver-version.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-driver-version.txt",
+          "expected_sha256": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-loaded-driver-version.txt",
+          "actual_sha256": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-modules.txt",
+          "expected_sha256": "1ee0161985475dfa160db375195a42154002832000a6bd9ba05f774346c8f4cd",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-loaded-modules.txt",
+          "actual_sha256": "1ee0161985475dfa160db375195a42154002832000a6bd9ba05f774346c8f4cd"
+        },
+        {
+          "recorded_path": "./nvidia-module-modinfo.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-module-modinfo.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./nvidia-module-modinfo.txt",
+          "expected_sha256": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-module-modinfo.txt",
+          "actual_sha256": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909"
+        },
+        {
+          "recorded_path": "./nvidia-smi-after.txt",
+          "expected_sha256": "ea4cb04b3291f5ae6b6444e68e07a86378311f6f65166caa04421a44153880b0",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-after.txt",
+          "actual_sha256": "ea4cb04b3291f5ae6b6444e68e07a86378311f6f65166caa04421a44153880b0"
+        },
+        {
+          "recorded_path": "./nvidia-smi-before.txt",
+          "expected_sha256": "2ac9a09b31304255452fa8657ca3845b7f45a9f6a831d51d232c658d8fe8a0a8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-before.txt",
+          "actual_sha256": "2ac9a09b31304255452fa8657ca3845b7f45a9f6a831d51d232c658d8fe8a0a8"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-after.txt",
+          "expected_sha256": "47fb4b906fb91eddd8485aea075b9ae13c418c959c8a1d1bd5f4c7c47f05434b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-after.txt",
+          "actual_sha256": "47fb4b906fb91eddd8485aea075b9ae13c418c959c8a1d1bd5f4c7c47f05434b"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-after.xml",
+          "expected_sha256": "4dfe453912f16a5625fba69d9addfad9464ba291d5ce162c517f7de9b574fc45",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-after.xml",
+          "actual_sha256": "4dfe453912f16a5625fba69d9addfad9464ba291d5ce162c517f7de9b574fc45"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-before.txt",
+          "expected_sha256": "4bb25bb7fef934ce9941feddae2e2db4ecbf6f8ffd0e68a076baedbd039c407b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-before.txt",
+          "actual_sha256": "4bb25bb7fef934ce9941feddae2e2db4ecbf6f8ffd0e68a076baedbd039c407b"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-before.xml",
+          "expected_sha256": "d0243892ec0159fa7c4ebb74aff4b29fd181923f14ad39ec90418a7fb32a2ddb",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-before.xml",
+          "actual_sha256": "d0243892ec0159fa7c4ebb74aff4b29fd181923f14ad39ec90418a7fb32a2ddb"
+        },
+        {
+          "recorded_path": "./precision-cycles.jsonl",
+          "expected_sha256": "bbdd93647fade8d04f22268ac45deea79bb219049b042126fb225b99e1c1bc25",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision-cycles.jsonl",
+          "actual_sha256": "bbdd93647fade8d04f22268ac45deea79bb219049b042126fb225b99e1c1bc25"
+        },
+        {
+          "recorded_path": "./precision-cycles.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision-cycles.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.mma-sass-lines.txt",
+          "expected_sha256": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision_cycles_probe.mma-sass-lines.txt",
+          "actual_sha256": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.resources.txt",
+          "expected_sha256": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision_cycles_probe.resources.txt",
+          "actual_sha256": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.sass",
+          "expected_sha256": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision_cycles_probe.sass",
+          "actual_sha256": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233"
+        },
+        {
+          "recorded_path": "./proc-cmdline.txt",
+          "expected_sha256": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/proc-cmdline.txt",
+          "actual_sha256": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9"
+        },
+        {
+          "recorded_path": "./run-metadata.txt",
+          "expected_sha256": "019d881775d6b588a00c2fcf7fae0aa74b1cc33a1704b0a55c1407e7f114c8f2",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/run-metadata.txt",
+          "actual_sha256": "019d881775d6b588a00c2fcf7fae0aa74b1cc33a1704b0a55c1407e7f114c8f2"
+        },
+        {
+          "recorded_path": "./runtime-environment.txt",
+          "expected_sha256": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/runtime-environment.txt",
+          "actual_sha256": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980"
+        },
+        {
+          "recorded_path": "./runtime-fingerprint",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/runtime-fingerprint",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        },
+        {
+          "recorded_path": "./telemetry-probe.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/telemetry-probe.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./telemetry.csv",
+          "expected_sha256": "90c51a8fbd40e7e01229011d45f6712bba34ca1bf7183629cc3850c76f18c2fd",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/telemetry.csv",
+          "actual_sha256": "90c51a8fbd40e7e01229011d45f6712bba34ca1bf7183629cc3850c76f18c2fd"
+        },
+        {
+          "recorded_path": "./telemetry.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/telemetry.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./uname.txt",
+          "expected_sha256": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/uname.txt",
+          "actual_sha256": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/BINARY_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "precision_cycles_probe",
+          "expected_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe",
+          "actual_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8"
+        },
+        {
+          "recorded_path": "correctness_sustained",
+          "expected_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained",
+          "actual_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/EVIDENCE_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "./BINARY_SHA256SUMS",
+          "expected_sha256": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/BINARY_SHA256SUMS",
+          "actual_sha256": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3"
+        },
+        {
+          "recorded_path": "./baseline-invariant-fingerprint-used.txt",
+          "expected_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/baseline-invariant-fingerprint-used.txt",
+          "actual_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b"
+        },
+        {
+          "recorded_path": "./baseline-runtime-fingerprint-used.txt",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/baseline-runtime-fingerprint-used.txt",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        },
+        {
+          "recorded_path": "./baseline-used.tsv",
+          "expected_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/baseline-used.tsv",
+          "actual_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3"
+        },
+        {
+          "recorded_path": "./binary-integrity.txt",
+          "expected_sha256": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/binary-integrity.txt",
+          "actual_sha256": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6"
+        },
+        {
+          "recorded_path": "./compute-apps-before.csv",
+          "expected_sha256": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/compute-apps-before.csv",
+          "actual_sha256": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185"
+        },
+        {
+          "recorded_path": "./compute-apps-before.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/compute-apps-before.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./correctness.jsonl",
+          "expected_sha256": "ff41cd4673aecfa18d4cc86b8306562dae213882edd770eb8877140a63d48e35",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/correctness.jsonl",
+          "actual_sha256": "ff41cd4673aecfa18d4cc86b8306562dae213882edd770eb8877140a63d48e35"
+        },
+        {
+          "recorded_path": "./correctness.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/correctness.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./invariant-fingerprint",
+          "expected_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/invariant-fingerprint",
+          "actual_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-driver-version.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-loaded-driver-version.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-driver-version.txt",
+          "expected_sha256": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-loaded-driver-version.txt",
+          "actual_sha256": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-modules.txt",
+          "expected_sha256": "6018f21d6d2694736dfba0f740d49c864f63e9642a8c2ad57a46ead6ba8e60e1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-loaded-modules.txt",
+          "actual_sha256": "6018f21d6d2694736dfba0f740d49c864f63e9642a8c2ad57a46ead6ba8e60e1"
+        },
+        {
+          "recorded_path": "./nvidia-module-modinfo.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-module-modinfo.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./nvidia-module-modinfo.txt",
+          "expected_sha256": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-module-modinfo.txt",
+          "actual_sha256": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909"
+        },
+        {
+          "recorded_path": "./nvidia-smi-after.txt",
+          "expected_sha256": "738071c2cb693efa775712449e6f6c36e7a12f2204bc49a48cefb85933869544",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-after.txt",
+          "actual_sha256": "738071c2cb693efa775712449e6f6c36e7a12f2204bc49a48cefb85933869544"
+        },
+        {
+          "recorded_path": "./nvidia-smi-before.txt",
+          "expected_sha256": "b65764eb42e09d80f0d5aba226f28c46308c15d7e7ff1d67a0fb8070af0acbbe",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-before.txt",
+          "actual_sha256": "b65764eb42e09d80f0d5aba226f28c46308c15d7e7ff1d67a0fb8070af0acbbe"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-after.txt",
+          "expected_sha256": "38941eb23b9a7add123a87abe344ce779d9942d53551da21e8227541cb82f5a8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-after.txt",
+          "actual_sha256": "38941eb23b9a7add123a87abe344ce779d9942d53551da21e8227541cb82f5a8"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-after.xml",
+          "expected_sha256": "1b6c0efce42cd7a70c275cac848db1114a45a1e7c1c4e2989a4700fa78d81d2d",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-after.xml",
+          "actual_sha256": "1b6c0efce42cd7a70c275cac848db1114a45a1e7c1c4e2989a4700fa78d81d2d"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-before.txt",
+          "expected_sha256": "22a052a98d2c486e3103a69dc8e205ffb44de275846778b89bd59266afcaecc4",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-before.txt",
+          "actual_sha256": "22a052a98d2c486e3103a69dc8e205ffb44de275846778b89bd59266afcaecc4"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-before.xml",
+          "expected_sha256": "bf9c7462509d4fc8a757a6c35fbc4e261d7049a7d47978224b3a5fb96f858399",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-before.xml",
+          "actual_sha256": "bf9c7462509d4fc8a757a6c35fbc4e261d7049a7d47978224b3a5fb96f858399"
+        },
+        {
+          "recorded_path": "./precision-cycles.jsonl",
+          "expected_sha256": "64b610d82b46c6fb31f0bf7cf67249ad710e9081ec9fa1d31278b20e390b9292",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision-cycles.jsonl",
+          "actual_sha256": "64b610d82b46c6fb31f0bf7cf67249ad710e9081ec9fa1d31278b20e390b9292"
+        },
+        {
+          "recorded_path": "./precision-cycles.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision-cycles.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.mma-sass-lines.txt",
+          "expected_sha256": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision_cycles_probe.mma-sass-lines.txt",
+          "actual_sha256": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.resources.txt",
+          "expected_sha256": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision_cycles_probe.resources.txt",
+          "actual_sha256": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.sass",
+          "expected_sha256": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision_cycles_probe.sass",
+          "actual_sha256": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233"
+        },
+        {
+          "recorded_path": "./proc-cmdline.txt",
+          "expected_sha256": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/proc-cmdline.txt",
+          "actual_sha256": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9"
+        },
+        {
+          "recorded_path": "./run-metadata.txt",
+          "expected_sha256": "d2ba917c01105a4f39b0edd698ab10724c0d074e89d2785cf7ddd775f58af5fa",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/run-metadata.txt",
+          "actual_sha256": "d2ba917c01105a4f39b0edd698ab10724c0d074e89d2785cf7ddd775f58af5fa"
+        },
+        {
+          "recorded_path": "./runtime-environment.txt",
+          "expected_sha256": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/runtime-environment.txt",
+          "actual_sha256": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980"
+        },
+        {
+          "recorded_path": "./runtime-fingerprint",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/runtime-fingerprint",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        },
+        {
+          "recorded_path": "./telemetry-probe.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/telemetry-probe.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./telemetry.csv",
+          "expected_sha256": "41c338de4fd0315d95d2e92ee5f853d9be566e173b2390360151250402301782",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/telemetry.csv",
+          "actual_sha256": "41c338de4fd0315d95d2e92ee5f853d9be566e173b2390360151250402301782"
+        },
+        {
+          "recorded_path": "./telemetry.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/telemetry.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./uname.txt",
+          "expected_sha256": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/uname.txt",
+          "actual_sha256": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/BINARY_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "precision_cycles_probe",
+          "expected_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe",
+          "actual_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8"
+        },
+        {
+          "recorded_path": "correctness_sustained",
+          "expected_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained",
+          "actual_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/EVIDENCE_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "./BINARY_SHA256SUMS",
+          "expected_sha256": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/BINARY_SHA256SUMS",
+          "actual_sha256": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3"
+        },
+        {
+          "recorded_path": "./baseline-invariant-fingerprint-used.txt",
+          "expected_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/baseline-invariant-fingerprint-used.txt",
+          "actual_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b"
+        },
+        {
+          "recorded_path": "./baseline-runtime-fingerprint-used.txt",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/baseline-runtime-fingerprint-used.txt",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        },
+        {
+          "recorded_path": "./baseline-used.tsv",
+          "expected_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/baseline-used.tsv",
+          "actual_sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3"
+        },
+        {
+          "recorded_path": "./binary-integrity.txt",
+          "expected_sha256": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/binary-integrity.txt",
+          "actual_sha256": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6"
+        },
+        {
+          "recorded_path": "./compute-apps-before.csv",
+          "expected_sha256": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/compute-apps-before.csv",
+          "actual_sha256": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185"
+        },
+        {
+          "recorded_path": "./compute-apps-before.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/compute-apps-before.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./correctness.jsonl",
+          "expected_sha256": "5166efdd5f5786cc160f030dd9f995c0e73006ef311e4b1351d203185649faea",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/correctness.jsonl",
+          "actual_sha256": "5166efdd5f5786cc160f030dd9f995c0e73006ef311e4b1351d203185649faea"
+        },
+        {
+          "recorded_path": "./correctness.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/correctness.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./invariant-fingerprint",
+          "expected_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/invariant-fingerprint",
+          "actual_sha256": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-driver-version.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-loaded-driver-version.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-driver-version.txt",
+          "expected_sha256": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-loaded-driver-version.txt",
+          "actual_sha256": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82"
+        },
+        {
+          "recorded_path": "./nvidia-loaded-modules.txt",
+          "expected_sha256": "1ee0161985475dfa160db375195a42154002832000a6bd9ba05f774346c8f4cd",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-loaded-modules.txt",
+          "actual_sha256": "1ee0161985475dfa160db375195a42154002832000a6bd9ba05f774346c8f4cd"
+        },
+        {
+          "recorded_path": "./nvidia-module-modinfo.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-module-modinfo.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./nvidia-module-modinfo.txt",
+          "expected_sha256": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-module-modinfo.txt",
+          "actual_sha256": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909"
+        },
+        {
+          "recorded_path": "./nvidia-smi-after.txt",
+          "expected_sha256": "d0014ff76ff41fe3006ae47d7c1e0ab7a20d84bb15e0164884c285b4fde4ee19",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-after.txt",
+          "actual_sha256": "d0014ff76ff41fe3006ae47d7c1e0ab7a20d84bb15e0164884c285b4fde4ee19"
+        },
+        {
+          "recorded_path": "./nvidia-smi-before.txt",
+          "expected_sha256": "31f476879f0e94816249086744f80cec49267f45485c5c74967e3d5a8743f065",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-before.txt",
+          "actual_sha256": "31f476879f0e94816249086744f80cec49267f45485c5c74967e3d5a8743f065"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-after.txt",
+          "expected_sha256": "0f8cc0e84dc14b8391fd20dcbe0240054eba73857076ee0973d3e7768a6c2144",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-after.txt",
+          "actual_sha256": "0f8cc0e84dc14b8391fd20dcbe0240054eba73857076ee0973d3e7768a6c2144"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-after.xml",
+          "expected_sha256": "65a318a634299662c6c8cfce10b0efb60ef925fbf503f479baf349b6d12da9af",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-after.xml",
+          "actual_sha256": "65a318a634299662c6c8cfce10b0efb60ef925fbf503f479baf349b6d12da9af"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-before.txt",
+          "expected_sha256": "c2095d1dfd06ec214dcde7f3d470a543cf988600e8b545050ff62c0deab10398",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-before.txt",
+          "actual_sha256": "c2095d1dfd06ec214dcde7f3d470a543cf988600e8b545050ff62c0deab10398"
+        },
+        {
+          "recorded_path": "./nvidia-smi-q-before.xml",
+          "expected_sha256": "043fbdfb40e5ac6117b41246f802ec91b449a4203bcde8612bdc2272266e0dc7",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-before.xml",
+          "actual_sha256": "043fbdfb40e5ac6117b41246f802ec91b449a4203bcde8612bdc2272266e0dc7"
+        },
+        {
+          "recorded_path": "./precision-cycles.jsonl",
+          "expected_sha256": "6139b6fa4dff3c50dad0b195a690c2a46ef37cda95e7821df1dbc126958a088c",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision-cycles.jsonl",
+          "actual_sha256": "6139b6fa4dff3c50dad0b195a690c2a46ef37cda95e7821df1dbc126958a088c"
+        },
+        {
+          "recorded_path": "./precision-cycles.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision-cycles.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.mma-sass-lines.txt",
+          "expected_sha256": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision_cycles_probe.mma-sass-lines.txt",
+          "actual_sha256": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.resources.txt",
+          "expected_sha256": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision_cycles_probe.resources.txt",
+          "actual_sha256": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241"
+        },
+        {
+          "recorded_path": "./precision_cycles_probe.sass",
+          "expected_sha256": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision_cycles_probe.sass",
+          "actual_sha256": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233"
+        },
+        {
+          "recorded_path": "./proc-cmdline.txt",
+          "expected_sha256": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/proc-cmdline.txt",
+          "actual_sha256": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9"
+        },
+        {
+          "recorded_path": "./run-metadata.txt",
+          "expected_sha256": "5a3e3a726395a749290eceebe900a14739d00406f61d1afc75f23952ed5d4633",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/run-metadata.txt",
+          "actual_sha256": "5a3e3a726395a749290eceebe900a14739d00406f61d1afc75f23952ed5d4633"
+        },
+        {
+          "recorded_path": "./runtime-environment.txt",
+          "expected_sha256": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/runtime-environment.txt",
+          "actual_sha256": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980"
+        },
+        {
+          "recorded_path": "./runtime-fingerprint",
+          "expected_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/runtime-fingerprint",
+          "actual_sha256": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1"
+        },
+        {
+          "recorded_path": "./telemetry-probe.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/telemetry-probe.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./telemetry.csv",
+          "expected_sha256": "7505d9b7222fa0fbb21a34641c9838b946adbcd795591fbb3b04af894942b88c",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/telemetry.csv",
+          "actual_sha256": "7505d9b7222fa0fbb21a34641c9838b946adbcd795591fbb3b04af894942b88c"
+        },
+        {
+          "recorded_path": "./telemetry.stderr.txt",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/telemetry.stderr.txt",
+          "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "recorded_path": "./uname.txt",
+          "expected_sha256": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/uname.txt",
+          "actual_sha256": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff"
+        }
+      ],
+      "unavailable_entries": []
+    },
+    {
+      "manifest": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/BINARY_SHA256SUMS",
+      "verified_entries": [
+        {
+          "recorded_path": "precision_cycles_probe",
+          "expected_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe",
+          "actual_sha256": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8"
+        },
+        {
+          "recorded_path": "correctness_sustained",
+          "expected_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b",
+          "local_path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained",
+          "actual_sha256": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b"
+        }
+      ],
+      "unavailable_entries": []
+    }
+  ],
+  "phases": {
+    "stock": {
+      "path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current",
+      "metadata": {
+        "phase": "capture-stock",
+        "utc_start": "2026-10-18T16:03:45Z",
+        "hostname": "ubuntu",
+        "kernel": "Linux 6.8.0-59-generic x86_64 GNU/Linux",
+        "cuda_visible_devices": "<unset>",
+        "cublas_workspace_config": "<unset>",
+        "sustain_seconds": "120",
+        "batch_gemms": "100",
+        "matrix_n": "4096",
+        "blocks_per_sm": "8",
+        "mma_iters": "8191",
+        "mma_repeats": "5",
+        "precision_command": "/root/crossgen-validation/build/sm_89/precision_cycles_probe 8 8191 5",
+        "correctness_command": "/root/crossgen-validation/build/sm_89/correctness_sustained --write-baseline /root/crossgen-validation/evidence/rtx4090-baseline-current.tsv --seconds 120 --batch-gemms 100 --matrix-n 4096",
+        "utc_end": "2026-10-18T16:05:52Z"
+      },
+      "reference_cases": 40,
+      "reference_elements_checked": 2404488,
+      "manifest_entries_reconstructed": 60,
+      "identity": {
+        "test": "identity",
+        "suite": "crossgen-correctness-v1",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "uuid": "147ee936c7a69291e31ba100c9b275e5",
+        "pci_bus_id": "0000:00:07.0",
+        "cc": "8.9",
+        "sms": 128,
+        "driver_api": 12090,
+        "runtime": 12080,
+        "cublas": 120805,
+        "cublas_workspace_config": "<unset>"
+      },
+      "sustained": {
+        "test": "sustained_fp16_input_fp32_accumulation",
+        "seconds_requested": 120,
+        "seconds_observed": 120.040679,
+        "matrix_n": 4096,
+        "gemms_executed": 109500,
+        "full_outputs_checked": 1095,
+        "full_output_check_fraction": 0.01,
+        "full_output_check_percent": 1.0,
+        "unchecked_intermediate_outputs_per_batch": 99,
+        "errors": 0,
+        "expected_output_hash": "fnv1a64:2924f9d2c347e057:67108864",
+        "unchecked_intermediate_gemm_outputs": 108405,
+        "checked_output_elements": 18371051520,
+        "wall_loop_gemms_per_second": 912.1907749288889,
+        "wall_loop_effective_dense_tflops": 125.37054547303919,
+        "timing_scope": "Steady-clock loop including GEMM submission, synchronization, 64MiB output copies, and CPU full-array comparisons; not CUDA-event GEMM time"
+      },
+      "telemetry": {
+        "sample_count": 476,
+        "first_utc": "2026-10-18T16:03:50.595000+00:00",
+        "last_utc": "2026-10-18T16:05:52.110000+00:00",
+        "span_seconds": 121.515,
+        "interval_seconds": {
+          "n": 475,
+          "min": 0.252,
+          "median": 0.255,
+          "max": 0.283
+        },
+        "all_samples": {
+          "temperature.gpu": {
+            "n": 476,
+            "min": 34.0,
+            "median": 61.0,
+            "max": 67.0
+          },
+          "power.draw [W]": {
+            "n": 476,
+            "min": 12.08,
+            "median": 342.49,
+            "max": 348.18
+          },
+          "clocks.current.sm [MHz]": {
+            "n": 476,
+            "min": 210.0,
+            "median": 2700.0,
+            "max": 2775.0
+          },
+          "utilization.gpu [%]": {
+            "n": 476,
+            "min": 0.0,
+            "median": 78.0,
+            "max": 93.0
+          },
+          "power.limit [W]": {
+            "n": 476,
+            "min": 450.0,
+            "median": 450.0,
+            "max": 450.0
+          }
+        },
+        "pstate_counts": {
+          "P8": 3,
+          "P0": 2,
+          "P2": 471
+        },
+        "scope": "Includes probe, reference and stress work; no exact stress-loop UTC timestamps are logged"
+      },
+      "native_probe": {
+        "f16_f16": {
+          "n": 10,
+          "min": 979.040231,
+          "median": 979.0422155,
+          "max": 979.046871
+        },
+        "f16_f32": {
+          "n": 10,
+          "min": 499.878661,
+          "median": 499.97127750000004,
+          "max": 500.087756
+        },
+        "bf16_f32": {
+          "n": 3,
+          "min": 499.85541,
+          "median": 499.871718,
+          "max": 499.898001
+        },
+        "tf32_f32": {
+          "n": 3,
+          "min": 249.907707,
+          "median": 249.927167,
+          "max": 249.933238
+        }
+      },
+      "empty_stderr_files": {
+        "compute-apps-before.stderr.txt": 0,
+        "nvidia-module-modinfo.stderr.txt": 0,
+        "telemetry-probe.stderr.txt": 0,
+        "precision-cycles.stderr.txt": 0,
+        "correctness.stderr.txt": 0,
+        "telemetry.stderr.txt": 0,
+        "nvidia-loaded-driver-version.stderr.txt": 0
+      },
+      "unlisted_files": [
+        "EVIDENCE_SHA256SUMS"
+      ]
+    },
+    "candidate": {
+      "path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate",
+      "metadata": {
+        "phase": "compare-unlocked",
+        "utc_start": "2026-10-18T16:06:40Z",
+        "hostname": "ubuntu",
+        "kernel": "Linux 6.8.0-59-generic x86_64 GNU/Linux",
+        "cuda_visible_devices": "<unset>",
+        "cublas_workspace_config": "<unset>",
+        "sustain_seconds": "120",
+        "batch_gemms": "100",
+        "matrix_n": "4096",
+        "blocks_per_sm": "8",
+        "mma_iters": "8191",
+        "mma_repeats": "5",
+        "precision_command": "/root/crossgen-validation/build/sm_89/precision_cycles_probe 8 8191 5",
+        "correctness_command": "/root/crossgen-validation/build/sm_89/correctness_sustained --expect-baseline /root/crossgen-validation/evidence/rtx4090-baseline-current.tsv --seconds 120 --batch-gemms 100 --matrix-n 4096",
+        "utc_end": "2026-10-18T16:09:01Z"
+      },
+      "reference_cases": 40,
+      "reference_elements_checked": 2404488,
+      "manifest_entries_reconstructed": 60,
+      "identity": {
+        "test": "identity",
+        "suite": "crossgen-correctness-v1",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "uuid": "147ee936c7a69291e31ba100c9b275e5",
+        "pci_bus_id": "0000:00:07.0",
+        "cc": "8.9",
+        "sms": 128,
+        "driver_api": 12090,
+        "runtime": 12080,
+        "cublas": 120805,
+        "cublas_workspace_config": "<unset>"
+      },
+      "sustained": {
+        "test": "sustained_fp16_input_fp32_accumulation",
+        "seconds_requested": 120,
+        "seconds_observed": 120.020907,
+        "matrix_n": 4096,
+        "gemms_executed": 135000,
+        "full_outputs_checked": 1350,
+        "full_output_check_fraction": 0.01,
+        "full_output_check_percent": 1.0,
+        "unchecked_intermediate_outputs_per_batch": 99,
+        "errors": 0,
+        "expected_output_hash": "fnv1a64:2924f9d2c347e057:67108864",
+        "unchecked_intermediate_gemm_outputs": 133650,
+        "checked_output_elements": 22649241600,
+        "wall_loop_gemms_per_second": 1124.804031017696,
+        "wall_loop_effective_dense_tflops": 154.59188888415915,
+        "timing_scope": "Steady-clock loop including GEMM submission, synchronization, 64MiB output copies, and CPU full-array comparisons; not CUDA-event GEMM time"
+      },
+      "telemetry": {
+        "sample_count": 476,
+        "first_utc": "2026-10-18T16:06:55.223000+00:00",
+        "last_utc": "2026-10-18T16:08:56.590000+00:00",
+        "span_seconds": 121.367,
+        "interval_seconds": {
+          "n": 475,
+          "min": 0.252,
+          "median": 0.255,
+          "max": 0.298
+        },
+        "all_samples": {
+          "temperature.gpu": {
+            "n": 476,
+            "min": 41.0,
+            "median": 62.0,
+            "max": 68.0
+          },
+          "power.draw [W]": {
+            "n": 476,
+            "min": 53.48,
+            "median": 334.92,
+            "max": 354.27
+          },
+          "clocks.current.sm [MHz]": {
+            "n": 476,
+            "min": 1733.0,
+            "median": 2325.0,
+            "max": 2745.0
+          },
+          "utilization.gpu [%]": {
+            "n": 476,
+            "min": 0.0,
+            "median": 77.0,
+            "max": 81.0
+          },
+          "power.limit [W]": {
+            "n": 476,
+            "min": 450.0,
+            "median": 450.0,
+            "max": 450.0
+          }
+        },
+        "pstate_counts": {
+          "P0": 5,
+          "P2": 471
+        },
+        "scope": "Includes probe, reference and stress work; no exact stress-loop UTC timestamps are logged"
+      },
+      "native_probe": {
+        "f16_f16": {
+          "n": 10,
+          "min": 979.041704,
+          "median": 979.0457985,
+          "max": 979.049577
+        },
+        "f16_f32": {
+          "n": 10,
+          "min": 943.780625,
+          "median": 943.7949545,
+          "max": 943.81401
+        },
+        "bf16_f32": {
+          "n": 3,
+          "min": 943.777306,
+          "median": 943.790613,
+          "max": 943.794382
+        },
+        "tf32_f32": {
+          "n": 3,
+          "min": 471.897627,
+          "median": 471.900542,
+          "max": 471.900558
+        }
+      },
+      "empty_stderr_files": {
+        "compute-apps-before.stderr.txt": 0,
+        "nvidia-module-modinfo.stderr.txt": 0,
+        "telemetry-probe.stderr.txt": 0,
+        "precision-cycles.stderr.txt": 0,
+        "correctness.stderr.txt": 0,
+        "telemetry.stderr.txt": 0,
+        "nvidia-loaded-driver-version.stderr.txt": 0
+      },
+      "unlisted_files": [
+        "EVIDENCE_SHA256SUMS",
+        "manifest-check.txt"
+      ]
+    },
+    "restored": {
+      "path": "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored",
+      "metadata": {
+        "phase": "compare-restored",
+        "utc_start": "2026-10-18T16:09:08Z",
+        "hostname": "ubuntu",
+        "kernel": "Linux 6.8.0-59-generic x86_64 GNU/Linux",
+        "cuda_visible_devices": "<unset>",
+        "cublas_workspace_config": "<unset>",
+        "sustain_seconds": "120",
+        "batch_gemms": "100",
+        "matrix_n": "4096",
+        "blocks_per_sm": "8",
+        "mma_iters": "8191",
+        "mma_repeats": "5",
+        "precision_command": "/root/crossgen-validation/build/sm_89/precision_cycles_probe 8 8191 5",
+        "correctness_command": "/root/crossgen-validation/build/sm_89/correctness_sustained --expect-baseline /root/crossgen-validation/evidence/rtx4090-baseline-current.tsv --seconds 120 --batch-gemms 100 --matrix-n 4096",
+        "utc_end": "2026-10-18T16:11:15Z"
+      },
+      "reference_cases": 40,
+      "reference_elements_checked": 2404488,
+      "manifest_entries_reconstructed": 60,
+      "identity": {
+        "test": "identity",
+        "suite": "crossgen-correctness-v1",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "uuid": "147ee936c7a69291e31ba100c9b275e5",
+        "pci_bus_id": "0000:00:07.0",
+        "cc": "8.9",
+        "sms": 128,
+        "driver_api": 12090,
+        "runtime": 12080,
+        "cublas": 120805,
+        "cublas_workspace_config": "<unset>"
+      },
+      "sustained": {
+        "test": "sustained_fp16_input_fp32_accumulation",
+        "seconds_requested": 120,
+        "seconds_observed": 120.100372,
+        "matrix_n": 4096,
+        "gemms_executed": 110100,
+        "full_outputs_checked": 1101,
+        "full_output_check_fraction": 0.01,
+        "full_output_check_percent": 1.0,
+        "unchecked_intermediate_outputs_per_batch": 99,
+        "errors": 0,
+        "expected_output_hash": "fnv1a64:2924f9d2c347e057:67108864",
+        "unchecked_intermediate_gemm_outputs": 108999,
+        "checked_output_elements": 18471714816,
+        "wall_loop_gemms_per_second": 916.7332137822189,
+        "wall_loop_effective_dense_tflops": 125.9948535152514,
+        "timing_scope": "Steady-clock loop including GEMM submission, synchronization, 64MiB output copies, and CPU full-array comparisons; not CUDA-event GEMM time"
+      },
+      "telemetry": {
+        "sample_count": 476,
+        "first_utc": "2026-10-18T16:09:13.115000+00:00",
+        "last_utc": "2026-10-18T16:11:14.517000+00:00",
+        "span_seconds": 121.402,
+        "interval_seconds": {
+          "n": 475,
+          "min": 0.253,
+          "median": 0.255,
+          "max": 0.365
+        },
+        "all_samples": {
+          "temperature.gpu": {
+            "n": 476,
+            "min": 50.0,
+            "median": 66.0,
+            "max": 68.0
+          },
+          "power.draw [W]": {
+            "n": 476,
+            "min": 62.58,
+            "median": 348.53,
+            "max": 352.38
+          },
+          "clocks.current.sm [MHz]": {
+            "n": 476,
+            "min": 2520.0,
+            "median": 2685.0,
+            "max": 2760.0
+          },
+          "utilization.gpu [%]": {
+            "n": 476,
+            "min": 0.0,
+            "median": 79.0,
+            "max": 88.0
+          },
+          "power.limit [W]": {
+            "n": 476,
+            "min": 450.0,
+            "median": 450.0,
+            "max": 450.0
+          }
+        },
+        "pstate_counts": {
+          "P0": 5,
+          "P2": 471
+        },
+        "scope": "Includes probe, reference and stress work; no exact stress-loop UTC timestamps are logged"
+      },
+      "native_probe": {
+        "f16_f16": {
+          "n": 10,
+          "min": 979.040977,
+          "median": 979.042831,
+          "max": 979.046789
+        },
+        "f16_f32": {
+          "n": 10,
+          "min": 499.862903,
+          "median": 500.025581,
+          "max": 500.09097
+        },
+        "bf16_f32": {
+          "n": 3,
+          "min": 499.784973,
+          "median": 499.786925,
+          "max": 499.904271
+        },
+        "tf32_f32": {
+          "n": 3,
+          "min": 249.884333,
+          "median": 249.896639,
+          "max": 249.90455
+        }
+      },
+      "empty_stderr_files": {
+        "compute-apps-before.stderr.txt": 0,
+        "nvidia-module-modinfo.stderr.txt": 0,
+        "telemetry-probe.stderr.txt": 0,
+        "precision-cycles.stderr.txt": 0,
+        "correctness.stderr.txt": 0,
+        "telemetry.stderr.txt": 0,
+        "nvidia-loaded-driver-version.stderr.txt": 0
+      },
+      "unlisted_files": [
+        "EVIDENCE_SHA256SUMS",
+        "manifest-check.txt"
+      ]
+    }
+  },
+  "input_hashes": {
+    "/SOURCE/oct18/work/crossgen-validation/correctness_sustained.cu": "63bfa7173b4d3af31785235fd7a8c4bbf02ada7fc4e4e069c91c7c8f1d3f1deb",
+    "/SOURCE/oct18/work/crossgen-validation/precision_cycles_probe.cu": "7da8dd4ad3e92a93bafe57e48dadab80e24615a4f3b08e5fb7dee625779b96cc",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/validation-v3-journal.jsonl": "0536dca4f04c0c6d576986b08b3cabc6f7b4282fb6384a887237e704d342c3c2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/tensor_probe_sm89": "387337c1e662b1219069bed9a3e960a82521c1f2b621f25a31f6e6572a669fdc",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/tensor_probe_sm89.cu": "220a3a028c25b5eeaffebe92bb1d1af8562a8ca05139c94c1dca796ba1c16698",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/tensor_probe.cu": "f9147e299084cc68a5b2dbcf9e81239c51f0dcf00bc23751e4b0a6de8b829d2e",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/ad102-candidate/read_ad102_bar0.py": "2c0f930efbe64d0ee551f99d0c619967dbd28c9209280a115195ebfa74cb152d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels": "8271d6924a2b8b7ae8bcd866e3c4ca8c279b44b87367ab80eeaff0e27b21001b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/module_hashes.sh": "f6817eb9d6557b313da53a4b7511a9c037591c5a1aa13350149fdbc842e49687",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/run.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels.sha256": "054c55e924eabaf1f56ef88eb9e83e478ce39381f83ff0e49c441a7ec2f81a32",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/recovery.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels.sass": "611a83a0949f413bfd9841ad89f1254c2f8cb333aa21526903109fe44ff9cf05",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/verify_snapshot.py": "ea2a65f93a22b109e250965a0954e928a34b5d9aab7407a93f48529642f18b9c",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/recovery-entry.json": "e0209ce2fae5b08eba543f8eac0509f7f92140fa94e31bdf5715a3fbb98d42be",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/selectors.py": "31af18115c2e4599a4ea8da06cfd45abe36fc9113427dc057a504d3d90ad3697",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/format_sentinels.cu": "78f8f1febd3ad00dfc5a577803b26d4998448412af10f3813e4b3b60fe27b149",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/restore.sh": "66fef048e2a3646abefc789f89d400e264f898d402463d7145d762a981d2fb83",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/pre-current-stock.json": "6dfb86296effd552730ea6d8a2932a519da3859c0ce0af8617cf3657921199b2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/formats-stock-current.jsonl": "a9b58d0d8b906394cae3ae515d60da3cb2bb8d443114fbc877c32d0149df062b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/run_stage.sh": "ae5d2b8c1bf64df24b0939ee07b05d0f129eeefdf985256ac349fe077d21c478",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/recovery.log": "ef5a9ce7e693a7a14ee734043b99e0a0724ed43d4250162c9409677cb97c3139",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/recovered-state.json": "a7cfdeec33eca52f9f94f45cbc1e91e29beb2c2cc861506987eb7365b870b798",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/before.json": "7382a76fde9772e7600526070cacb200ff7c4bc0cbd087d26c19bfef47ba06f3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/nvidia-smi-candidate.txt": "e01b5ff490c109e4878aa5da806ac44bc3c474b583e6a2a7c08097cb317e2df2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/candidate.json": "66617aa331d2a3bdc252e5cf830442fff877c1f0efe6bb0d42c48f15d9031eb5",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/run.log": "eb426119305d23d16abc5cfff7aea194da3087e442fb0d91320cf18875e140a0",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/precision-candidate.jsonl": "c7948ba4aebb5118a60a1b9a2948af7a9a622629e140aa974f18811a22919437",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/dmesg-final.txt": "0f50abe278b886cf9840b5f5e41045be2d7984cfb45e05a09d1f83033e4fb05f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/nvidia-smi-restored.txt": "cf250ffd7cbaa49b7b2b0da4b20b546a4e516f1a964f8da288203b1eafcedb95",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/after-flr.json": "f0649a304ff953fdb675c295858cc71199b7bf23a3dd76fdcc3515fa1e56f67f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/telemetry.csv": "a74ef3ed7e543cf22436d90bdaa6a4e7e1f55bb9c46db3664bbc260f3e4f6626",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/precision-restored.jsonl": "edb47d3055457c8704996a4e61ff1617ed9f0fa4d3d1582222bc5492036de98f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/restored.json": "cca408a538ea05ae485475a5c782a5a54fa269456cf52e1bc53eaed30d213c6e",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/precision-before.jsonl": "6c80f8bb5035423737b4749c82a49e6cd2a48537891dabcf91d4e2c866d41501",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both/applied.json": "efeef944d40da25814e2172f64f488c586cc81935ce27da9cc854b551b0dbb84",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/before.json": "42fea8b5d759df13de62bcb8ab2f790d8279d27944de42ac009f9515ccefe6cf",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/nvidia-smi-candidate.txt": "ca4ce92083c2a05027ea3f7f6aa3885f282d4ccbb25f44bbd680c371c2b73ccf",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/candidate.json": "d4677894efa0b61e863762d2b710520c9b89195089a89dd001dac39636866cbf",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/run.log": "59995523c3e77b99666bb37c38e8b82ac0cb22c00f6c57f4ba9fa02f0f3b37cb",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/precision-candidate.jsonl": "66db0d6ede067276ca08ca9f41079bb7435dd95d43a41db3c6009cbcdf22045d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/dmesg-final.txt": "762892647d4eb6255a7c15f4cccc18f4f80014c26d2ae28bf2844ee512be711e",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/nvidia-smi-restored.txt": "61190d90b1ba72c10e4c90ca9823a7db97b9985d803bc8b75e64685db655d9dc",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/after-flr.json": "6763ff7adc1267649c599e3e9844b368b24b26c1d78c685c8e829ac9bfbba56f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/telemetry.csv": "53a1849dc6ce326f4e9f7397624c23d91ea7cbe4943ecd2384c43b408ce00b99",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/precision-restored.jsonl": "43a56262ef669268ff545e2cbe46baff0a6465d125cf050bd7a9c6fab16fc021",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/restored.json": "9a4bcc3ecf1a74a781f18c43edd4c43abe27b135275223e5bfb7c0323c8c1af8",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/precision-before.jsonl": "4e32909270a1c84374c6c00b708f5d44a2a244b832a6d07e5644cdfd992c7b31",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation/applied.json": "efeef944d40da25814e2172f64f488c586cc81935ce27da9cc854b551b0dbb84",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/before.json": "a5156c199710995319548a92624af91ba25485ea4800cad8b3fc46fdaec35a0b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/nvidia-smi-candidate.txt": "ff12c2fd1aae8b6f4dfeba2291a0fc0ead296a707933054be5139a7a43642a95",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/candidate.json": "4284b6ad1817e57f9f9ba690df277d548e482d743d5aeb450fc8c4e36e7479ae",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/run.log": "4f9b8d421f93e7c90bb829cee7313eebc672721038c33b5bc01058534d604538",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/precision-candidate.jsonl": "ffcb56516fb5bfd4f46c2aa35e35b344e0d96abe9486f8eeec730d6a35ff53de",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/dmesg-final.txt": "201f33f80221c413b14bcbecacc67311e29c5b174556722265277bf714f53b0d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/nvidia-smi-restored.txt": "3944e48520416cf5fc097ec72415ddab6f42ed2dc7e5ca599e1cccb10f6bdc06",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/after-flr.json": "e6a793c2b692e38438a7c662fe03e5461893fe6f1dc0f64bf8865ccc93a0c693",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/telemetry.csv": "4f979b5843329d6403297bb94514ac156c5320362760c887680e4647fa526314",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/precision-restored.jsonl": "eceea589e0f91199896988eda96ecd3514bf3f4ac419c58477b31e9384e3915f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/restored.json": "3024088c2692eeac39723cd63ff685b694857c46e26d0ded9ae7fdee9ec635d5",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/precision-before.jsonl": "7258c6922ee456534a1804762246f9483efcf22eeaa6d58294f4c9da0f3e5dc9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss0/applied.json": "2b13fe0526bf3ea69030755cbade83345ca3a1b48dbd8c53048f6542876161c9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/before.json": "a0ef307a0120c36d5d916837dbe8a763f0c19fa6d2dc4ea5676c83025b87feb2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/nvidia-smi-candidate.txt": "66771d63ca6be98c3f5dbfa0a249c14ae75df3b3d7e4a38e77861a304a224161",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/candidate.json": "9178575febc7ac1e6eb0ecff36086275a1bdb41573b77abfac9ea52cc8633836",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/run.log": "033c7b7a062f639bc35c75b4a2c574737827f3e252ec4331473fda9d79ecce61",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/precision-candidate.jsonl": "1151fe9b770f9675a2fb07cbaf1eb3bdbb03e1273ae410ce71962acf1382b5e4",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/dmesg-final.txt": "264b2090d1c6049536bceb555cc54f6c95c99effb3afa0e3da010349ddcfe816",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/nvidia-smi-restored.txt": "86e3a494ad9c86138293b94aa7adb090f63cb0c1262f818b9df8f7cdf7eb2687",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/after-flr.json": "0c02d8e1ecdd1905802a2c842d3009e7721dee5568335916ede8fcd3f9a82c02",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/telemetry.csv": "c1f7bfcebe7467d11fbfa5f739a4bc5a7bfc64ccee9495b3c036f0648f4e673e",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/precision-restored.jsonl": "07f29a2daa57611a3e4f71b0c6df607fe715aaf8dad31f9e778019264e4808b9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/restored.json": "692852c9398c57756a8aff10a59bad43887f17b6349bad1edf9a775653aedf31",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/precision-before.jsonl": "7531b03ab6d82abb1503bb6caf4f489edd6ca899bf9ff85dc04e5237bc2b7376",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/ss1/applied.json": "0a1dc0d7ff2cf86f48207c886f284f7f368adc7705f0ecd0dc411d334b8ee019",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/before.json": "e6e65b0ef1c6da22b0897cb81b7fcfe702d3cefbe39a0e81a928bac87baf29e4",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/nvidia-smi-candidate.txt": "558185742c134df32c1e8c2cd38224ae0ec3926c148f8a328dce26adb4a29bbb",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/formats-restored.jsonl": "a9b58d0d8b906394cae3ae515d60da3cb2bb8d443114fbc877c32d0149df062b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/formats-candidate.jsonl": "a9b58d0d8b906394cae3ae515d60da3cb2bb8d443114fbc877c32d0149df062b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/candidate.json": "b9db7b6d28cdd326f1db331b6cb29876479be9cb7a16e8e7ae94c2e5f366046a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/run.log": "555a45945a3bb198c2fb01f9719d9247ba5736bd84a051ead5af938cd4f9afd4",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/precision-candidate.jsonl": "14eb5730290181b1397e9befefe53c9917ea450e9322503862ad17378e469733",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/stock-baseline-path.txt": "997ef66dd9a3473a33c20a17cdb361f1591322670d14d0cbd6d0ac70641ee92a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/dmesg-final.txt": "12386c4e0950e144ef390ef163fbb86c3d53bbe4aeca2960f83d84f2bedba236",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/nvidia-smi-restored.txt": "38147e6266aa157097c4b627c8f81470a71221e89a0831651a10b8862f69b4d8",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/systemd-final.txt": "50020274e1ec7d89146dcb9d6821a4645a31e3539288cb1d2de2d6bd38a017a3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/after-flr.json": "15b6b2e00649ba8e9ba55b7230964ec8260f0b5d2545315ce02abaa3d936d691",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/stock-baseline.sha256": "de049158723d155f63474f6ce03259a7f3831f55a8ee426deba0f222db3ba834",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/telemetry.csv": "107c58432e73e1bcafd5a180deb0e508b1740e03b51c54c0139cd13a65d725c4",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/precision-restored.jsonl": "c3cce5d00ea6b02bd1742e8540e26e5070f2a1633a768fb026b98b85279d9703",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/restored.json": "22922182d66597f772ba79dc255e4d350a74f73707c3c9010c701e802d524877",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/formats-before.jsonl": "a9b58d0d8b906394cae3ae515d60da3cb2bb8d443114fbc877c32d0149df062b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/precision-before.jsonl": "6fc2189ac99dc1a28327563b10c9d5531531dd876c41398ce8cc59bdcb790fdd",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/applied.json": "efeef944d40da25814e2172f64f488c586cc81935ce27da9cc854b551b0dbb84",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/compute-apps-before.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-module-modinfo.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-before.txt": "22a052a98d2c486e3103a69dc8e205ffb44de275846778b89bd59266afcaecc4",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-after.txt": "38941eb23b9a7add123a87abe344ce779d9942d53551da21e8227541cb82f5a8",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/baseline-runtime-fingerprint-used.txt": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/EVIDENCE_SHA256SUMS": "cfce4f91730ce1e5e1c6d5da57350d5ce1bfe805193c72785d48c58bb7dba04a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-loaded-driver-version.txt": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/telemetry-probe.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-before.txt": "b65764eb42e09d80f0d5aba226f28c46308c15d7e7ff1d67a0fb8070af0acbbe",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/correctness.jsonl": "ff41cd4673aecfa18d4cc86b8306562dae213882edd770eb8877140a63d48e35",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/uname.txt": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/proc-cmdline.txt": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/invariant-fingerprint": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-after.xml": "1b6c0efce42cd7a70c275cac848db1114a45a1e7c1c4e2989a4700fa78d81d2d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-q-before.xml": "bf9c7462509d4fc8a757a6c35fbc4e261d7049a7d47978224b3a5fb96f858399",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision-cycles.jsonl": "64b610d82b46c6fb31f0bf7cf67249ad710e9081ec9fa1d31278b20e390b9292",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/runtime-fingerprint": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/manifest-check.txt": "b504121f105b2f3fa404d5f4c289301b7a129e93e8e41da356c7a1c15121d4e2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/baseline-invariant-fingerprint-used.txt": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision_cycles_probe.resources.txt": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision-cycles.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/correctness.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/runtime-environment.txt": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-loaded-modules.txt": "6018f21d6d2694736dfba0f740d49c864f63e9642a8c2ad57a46ead6ba8e60e1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/baseline-used.tsv": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision_cycles_probe.mma-sass-lines.txt": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/telemetry.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/compute-apps-before.csv": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-module-modinfo.txt": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-smi-after.txt": "738071c2cb693efa775712449e6f6c36e7a12f2204bc49a48cefb85933869544",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/precision_cycles_probe.sass": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/run-metadata.txt": "d2ba917c01105a4f39b0edd698ab10724c0d074e89d2785cf7ddd775f58af5fa",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/binary-integrity.txt": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/telemetry.csv": "41c338de4fd0315d95d2e92ee5f853d9be566e173b2390360151250402301782",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/BINARY_SHA256SUMS": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate/nvidia-loaded-driver-version.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/compute-apps-before.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-module-modinfo.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-before.txt": "c2095d1dfd06ec214dcde7f3d470a543cf988600e8b545050ff62c0deab10398",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-after.txt": "0f8cc0e84dc14b8391fd20dcbe0240054eba73857076ee0973d3e7768a6c2144",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/baseline-runtime-fingerprint-used.txt": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/EVIDENCE_SHA256SUMS": "543340b9cf3e000f947aa8028740e6f9cc3e2406d44675f7806669e728dcd22d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-loaded-driver-version.txt": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/telemetry-probe.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-before.txt": "31f476879f0e94816249086744f80cec49267f45485c5c74967e3d5a8743f065",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/correctness.jsonl": "5166efdd5f5786cc160f030dd9f995c0e73006ef311e4b1351d203185649faea",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/uname.txt": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/proc-cmdline.txt": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/invariant-fingerprint": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-after.xml": "65a318a634299662c6c8cfce10b0efb60ef925fbf503f479baf349b6d12da9af",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-q-before.xml": "043fbdfb40e5ac6117b41246f802ec91b449a4203bcde8612bdc2272266e0dc7",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision-cycles.jsonl": "6139b6fa4dff3c50dad0b195a690c2a46ef37cda95e7821df1dbc126958a088c",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/runtime-fingerprint": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/manifest-check.txt": "b504121f105b2f3fa404d5f4c289301b7a129e93e8e41da356c7a1c15121d4e2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/baseline-invariant-fingerprint-used.txt": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision_cycles_probe.resources.txt": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision-cycles.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/correctness.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/runtime-environment.txt": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-loaded-modules.txt": "1ee0161985475dfa160db375195a42154002832000a6bd9ba05f774346c8f4cd",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/baseline-used.tsv": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision_cycles_probe.mma-sass-lines.txt": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/telemetry.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/compute-apps-before.csv": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-module-modinfo.txt": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-smi-after.txt": "d0014ff76ff41fe3006ae47d7c1e0ab7a20d84bb15e0164884c285b4fde4ee19",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/precision_cycles_probe.sass": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/run-metadata.txt": "5a3e3a726395a749290eceebe900a14739d00406f61d1afc75f23952ed5d4633",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/binary-integrity.txt": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/telemetry.csv": "7505d9b7222fa0fbb21a34641c9838b946adbcd795591fbb3b04af894942b88c",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/BINARY_SHA256SUMS": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored/nvidia-loaded-driver-version.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/before.json": "8cc88ba517f6d111fbedd0e36ad00f3620a82a049d044f20e8c17fc28260d0b0",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/nvidia-smi-candidate.txt": "ec579097929acd9143947f742f42d851ec712edb12c405245b158eacde6c427b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/candidate.json": "44022e374c8c9c77bb15d3c0fb295622754e62b98c91b03ece4cc8d51ca3a664",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/run.log": "0125c72860585d3f60fe3f3945aa70d9697d5004f540f6d972dd612d1453d049",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/precision-candidate.jsonl": "130db7b61623e3b260057be882bd837c271cd252512f5176c426a73597c973f0",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/dmesg-final.txt": "300ae6a33c48c50ed01c9ad480419f7c67c70a1ec12fd28ffa580b3a0eac185d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/nvidia-smi-restored.txt": "fcf2ebe6f820cfd7b6df527a4533ab79d45383d1a4dc93f2b0d27f10e7ee797a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/after-flr.json": "097dae20fd567ca6dbce2f3207cb0067f58c022d8f8b06ee64f2eb427450d16a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/telemetry.csv": "10b3b5d8426741de39e9e2680f7dd2e7160aaf9397ee3abec886fe6409306ab2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/precision-restored.jsonl": "88760f8b78e3e6cea643a0016e64659d1116eb50905034cbf34238ac996d6bce",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/restored.json": "de553179843f0eb9382f9e75bb9fe91f2e43cb7dd8c7da92e28b1e9af02136d1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/precision-before.jsonl": "c55a53cd48cb4734cc89e7aba4c763effe09c0cd0495022d95aadb883f8e0ed7",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/applied.json": "efeef944d40da25814e2172f64f488c586cc81935ce27da9cc854b551b0dbb84",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/compute-apps-before.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-module-modinfo.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-smi-q-before.txt": "704523d679474ff31de938421c169f0e73f0c4346dadb3b285f5aa1c5a44eb6d",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-loaded-driver-version.txt": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-smi-before.txt": "dfb0ccfce1dfcc1ddf8d3a47a048863afd11692a70d3d495c9f8914a327d7977",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/baseline-invariant-derived.txt": "cb380800a4a13500ca4df2c6983e59b55e8334a2e19501a87f74780969e8c836",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/uname.txt": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/proc-cmdline.txt": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/invariant-fingerprint": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-smi-q-before.xml": "f14e57573d27d51dfd3bcb29282d22285c86b5edae1f66bc9d75b2597eecbfa6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/runtime-fingerprint": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/precision_cycles_probe.resources.txt": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/runtime-environment.txt": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-loaded-modules.txt": "6018f21d6d2694736dfba0f740d49c864f63e9642a8c2ad57a46ead6ba8e60e1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/invariant-fingerprint.diff": "fb4adae20b3b1e474f36ff3992869367051113c301c80f5eabf7aeb04e9418e6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/precision_cycles_probe.mma-sass-lines.txt": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/compute-apps-before.csv": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-module-modinfo.txt": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/precision_cycles_probe.sass": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/run-metadata.txt": "97cd2dc01f4a9e3d7741fa421a3f39600f739f640ca38c0ea45e5da5d9c4a1ea",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/binary-integrity.txt": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/BINARY_SHA256SUMS": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/evidence/both-validation-v2/full-candidate/nvidia-loaded-driver-version.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/rtx4090-unlock/volatile-selectors/__pycache__/selectors.cpython-310.pyc": "cd19c5c9431f8cebe7e88111631893aa7c7d560575165a8d51a027beb337a46f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/run_validation.sh": "4790b64b82eb07882e90fd400568cc4e3cef6de2c68460e2a76c12439e21aabf",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/rtx4090-baseline-current.tsv": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/rtx4090-baseline-current.tsv.runtime-fingerprint": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/rtx4090-baseline-current.tsv.invariant-fingerprint": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/compute-apps-before.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-module-modinfo.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-before.txt": "4bb25bb7fef934ce9941feddae2e2db4ecbf6f8ffd0e68a076baedbd039c407b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-after.txt": "47fb4b906fb91eddd8485aea075b9ae13c418c959c8a1d1bd5f4c7c47f05434b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/baseline-runtime-fingerprint-used.txt": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/EVIDENCE_SHA256SUMS": "750dcd2d7031bf456f35d3ff79e1b4153eb255db0e84583dab0007574f7d0878",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-loaded-driver-version.txt": "fa7823a877cf3106ec3cf05fc5513a04e1b8b928edb91e68b5d82f1c659e6a82",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/telemetry-probe.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-before.txt": "2ac9a09b31304255452fa8657ca3845b7f45a9f6a831d51d232c658d8fe8a0a8",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/correctness.jsonl": "daca9e4155a17b404f38f17935b55cc4ce2707088f893ba427cee65a77bb4b6a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/uname.txt": "b63f53a3aadd2fed0dc232715319d641129ce2f352f80b8dae3e1c07711626ff",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/proc-cmdline.txt": "bf86ff806b91add33c09836fa3557ee6c7b7d10b8c20062c4741c0bb7decdba9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/invariant-fingerprint": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-after.xml": "4dfe453912f16a5625fba69d9addfad9464ba291d5ce162c517f7de9b574fc45",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-q-before.xml": "d0243892ec0159fa7c4ebb74aff4b29fd181923f14ad39ec90418a7fb32a2ddb",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision-cycles.jsonl": "bbdd93647fade8d04f22268ac45deea79bb219049b042126fb225b99e1c1bc25",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/runtime-fingerprint": "39d9d0aba695f352bd18a85e35c729dde59b1ff94bdbb6b3753bc664c70fedc1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/baseline-invariant-fingerprint-used.txt": "5031ceea953d7b89fb79696de298c9adca8942e69d9633ed420ef88614436d6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision_cycles_probe.resources.txt": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision-cycles.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/correctness.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/runtime-environment.txt": "8d3e682fa589e5e0061435a2acc7fb5a06c405cdc28ec8b04da453072a4ab980",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-loaded-modules.txt": "1ee0161985475dfa160db375195a42154002832000a6bd9ba05f774346c8f4cd",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/baseline-used.tsv": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision_cycles_probe.mma-sass-lines.txt": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/telemetry.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/compute-apps-before.csv": "185facacd43b2b47152f1040bb6d81a57e8f284965fbf5ff6e6fbf0276871185",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-module-modinfo.txt": "aded294c2ac3a7ab97fc088b03ed4bdb0aa3c35ad95832b3c3327786dad0f909",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-smi-after.txt": "ea4cb04b3291f5ae6b6444e68e07a86378311f6f65166caa04421a44153880b0",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/precision_cycles_probe.sass": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/run-metadata.txt": "019d881775d6b588a00c2fcf7fae0aa74b1cc33a1704b0a55c1407e7f114c8f2",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/binary-integrity.txt": "5cf4eb643a652aca8d5fc2a5fef2eb8a0b2d99efe84deb13b4d06a1d5df6a0d6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/telemetry.csv": "90c51a8fbd40e7e01229011d45f6712bba34ca1bf7183629cc3850c76f18c2fd",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/BINARY_SHA256SUMS": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/stock-current/nvidia-loaded-driver-version.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained.sass": "5dc0d9d16456dbfaf1e0ca1f146311165d03a673299ec58094a1e233632bd023",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained.ldd.txt": "4c4f16e86b50756d805e10bed7c2b4b85863bc26aeab014b11c1076d0e9b07e9",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness-build.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/nvcc-version.txt": "68f8b0a1301428031e307cf5260142a517bff25cc232a09eae2734be475d721f",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision-build.stderr.txt": "59b8714372b24df9d35d3e76b8e07bf1ea125dc2e5a0aae58b34314136abe3f1",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained.resources.txt": "d85fbf6eb50bb52cac3768b445866dfc1e09007be6a8cfc237dff6139b304978",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe": "cfb4b93175f3ef7f18ae145a98f9d908c04d0984779042ec9629808d9bd9f6c8",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe.resources.txt": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/cuobjdump-version.txt": "157d181422abcec788126267a332f951918897ba615a87e6eb621da0fbd04395",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe.mma-sass-lines.txt": "2bdb666c7e00e83dee3e101da05d9ce563e219b1698be1a4a2fedc67821dac81",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe.ldd.txt": "9ae9d98d51d47182e1d9bfcc0f42ae59f1bb245ab17201ceb1e9cd89c08555c6",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe.ptx.txt": "11358817202ff2322c35d353f001f1a9b7cae9f3f61ee5efb7be7d08ffbda88a",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness-build.stderr.txt": "dfa59f79c1e0147937e2e5c9321d9eb7047feb3bfd2991d6f862282392cf8eec",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision-build.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/precision_cycles_probe.sass": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/correctness_sustained": "93de9c5326d50252e1d110127085ec92d3fe2f0f5997bb10d5c64e739b3b5b6b",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/SOURCE_SHA256SUMS": "9f744cdbfbd26de922e23d03a6042b98e2504008401b1bb8833e254d7a88ddf8",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/BINARY_SHA256SUMS": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+    "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/build/sm_89/build-metadata.txt": "97443bffa893c570b724b5cbd2d9c1d186383adf04fcfc347fdf511dfb1f17d6"
+  },
+  "runtime_fingerprints_all_identical": true,
+  "invariant_fingerprints_all_identical": true,
+  "native_candidate_vs_stock_and_restored": {
+    "f16_f16": {
+      "candidate_over_stock": 1.000003659699187,
+      "candidate_over_restored": 1.0000030310216326,
+      "restored_over_stock": 1.0000006286756487
+    },
+    "f16_f32": {
+      "candidate_over_stock": 1.887698347831591,
+      "candidate_over_restored": 1.8874933410656844,
+      "restored_over_stock": 1.0001086132392873
+    },
+    "bf16_f32": {
+      "candidate_over_stock": 1.8880656356717505,
+      "candidate_over_restored": 1.888385961677569,
+      "restored_over_stock": 0.9998303704791717
+    },
+    "tf32_f32": {
+      "candidate_over_stock": 1.8881522471704726,
+      "candidate_over_restored": 1.8883829085832562,
+      "restored_over_stock": 0.9998778524144996
+    }
+  },
+  "baseline": {
+    "path": "/SOURCE/oct18/work/ada-volatile/full-validation/crossgen-validation/evidence/rtx4090-baseline-current.tsv",
+    "sha256": "aadaeeba0d24f0202e5d13bc9160544c262e7852e30fb0bd600c1e4a62261cc3",
+    "entries": 60,
+    "all_entries_reconstructed_from_each_run": true,
+    "hash_semantics": "FNV-1a64 identifies recorded float32 output bytes; full output arrays are not supplied"
+  },
+  "supplemental_formats": {
+    "phases": {
+      "before": [
+        {
+          "test": "format_sentinel",
+          "case": "fp16_small_increments",
+          "elements": 512,
+          "expected": 1025.00390625,
+          "observed": 1025.00390625,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "fp16_mantissa",
+          "elements": 512,
+          "expected": 192.312744141,
+          "observed": 192.312744141,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_small_increments",
+          "elements": 512,
+          "expected": 1025.00390625,
+          "observed": 1025.00390625,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_mantissa",
+          "elements": 512,
+          "expected": 1088.75195312,
+          "observed": 1088.75195312,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_range",
+          "elements": 512,
+          "expected": 112,
+          "observed": 112,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_small_increments",
+          "elements": 512,
+          "expected": 1024.50195312,
+          "observed": 1024.50195312,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_mantissa",
+          "elements": 512,
+          "expected": 160.15637207,
+          "observed": 160.15637207,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_range",
+          "elements": 512,
+          "expected": 56,
+          "observed": 56,
+          "errors": 0
+        }
+      ],
+      "candidate": [
+        {
+          "test": "format_sentinel",
+          "case": "fp16_small_increments",
+          "elements": 512,
+          "expected": 1025.00390625,
+          "observed": 1025.00390625,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "fp16_mantissa",
+          "elements": 512,
+          "expected": 192.312744141,
+          "observed": 192.312744141,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_small_increments",
+          "elements": 512,
+          "expected": 1025.00390625,
+          "observed": 1025.00390625,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_mantissa",
+          "elements": 512,
+          "expected": 1088.75195312,
+          "observed": 1088.75195312,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_range",
+          "elements": 512,
+          "expected": 112,
+          "observed": 112,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_small_increments",
+          "elements": 512,
+          "expected": 1024.50195312,
+          "observed": 1024.50195312,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_mantissa",
+          "elements": 512,
+          "expected": 160.15637207,
+          "observed": 160.15637207,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_range",
+          "elements": 512,
+          "expected": 56,
+          "observed": 56,
+          "errors": 0
+        }
+      ],
+      "restored": [
+        {
+          "test": "format_sentinel",
+          "case": "fp16_small_increments",
+          "elements": 512,
+          "expected": 1025.00390625,
+          "observed": 1025.00390625,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "fp16_mantissa",
+          "elements": 512,
+          "expected": 192.312744141,
+          "observed": 192.312744141,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_small_increments",
+          "elements": 512,
+          "expected": 1025.00390625,
+          "observed": 1025.00390625,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_mantissa",
+          "elements": 512,
+          "expected": 1088.75195312,
+          "observed": 1088.75195312,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "bf16_range",
+          "elements": 512,
+          "expected": 112,
+          "observed": 112,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_small_increments",
+          "elements": 512,
+          "expected": 1024.50195312,
+          "observed": 1024.50195312,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_mantissa",
+          "elements": 512,
+          "expected": 160.15637207,
+          "observed": 160.15637207,
+          "errors": 0
+        },
+        {
+          "test": "format_sentinel",
+          "case": "tf32_range",
+          "elements": 512,
+          "expected": 56,
+          "observed": 56,
+          "errors": 0
+        }
+      ]
+    },
+    "total_element_checks": 12288,
+    "scope": "FP16/BF16/TF32 small-increment and mantissa cases, plus BF16/TF32 range beyond finite FP16; exact equality, not broad exhaustive numerical coverage"
+  },
+  "restoration": {
+    "all_recorded_registers_equal_before_restored": true,
+    "all_four_module_hash_records_equal": true,
+    "registers": {
+      "before": {
+        "FEATURE_READOUT_1": "0x00410080",
+        "FEAT_OVR_PLM": "0xffffffff",
+        "FUSE_EN_SW_OVERRIDE": "0x00000001",
+        "FUSE_FEAT_OVR_DIS": "0x00000000",
+        "SS0": "0x41102053",
+        "SS1": "0x00000004"
+      },
+      "candidate": {
+        "FEATURE_READOUT_1": "0x00000000",
+        "FEAT_OVR_PLM": "0xffffffff",
+        "FUSE_EN_SW_OVERRIDE": "0x00000001",
+        "FUSE_FEAT_OVR_DIS": "0x00000000",
+        "SS0": "0x88888888",
+        "SS1": "0x00000008"
+      },
+      "restored": {
+        "FEATURE_READOUT_1": "0x00410080",
+        "FEAT_OVR_PLM": "0xffffffff",
+        "FUSE_EN_SW_OVERRIDE": "0x00000001",
+        "FUSE_FEAT_OVR_DIS": "0x00000000",
+        "SS0": "0x41102053",
+        "SS1": "0x00000004"
+      }
+    },
+    "scope": "Original recorded performance words/readout restored; already-open security/access mask is only a precondition"
+  },
+  "completion_and_health": {
+    "journal_critical_events": [
+      {
+        "utc": "2026-10-18T16:09:01.835628+00:00",
+        "message": "Validation phase 'compare-unlocked' passed; evidence: /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-candidate",
+        "invocation": "e717b80e59cb48669da03bd5ac8ddcc7"
+      },
+      {
+        "utc": "2026-10-18T16:11:15.226034+00:00",
+        "message": "Validation phase 'compare-restored' passed; evidence: /root/rtx4090-unlock/volatile-selectors/evidence/both-validation-v3/full-restored",
+        "invocation": "e717b80e59cb48669da03bd5ac8ddcc7"
+      },
+      {
+        "utc": "2026-10-18T16:11:15.777062+00:00",
+        "message": "ada-volatile-validation-v3.service: Deactivated successfully.",
+        "invocation": "e717b80e59cb48669da03bd5ac8ddcc7"
+      }
+    ],
+    "journal_boot_id": "69046f4bcafb4946b068bdf1075dd1c8",
+    "journal_monotonic_to_utc_offset_seconds": 1792336092.462139,
+    "v3_window_utc": [
+      "2026-10-18T16:06:30.629850+00:00",
+      "2026-10-18T16:11:15.777062+00:00"
+    ],
+    "dmesg_first_event_utc": "2026-10-18T15:37:44.025962+00:00",
+    "dmesg_last_event_utc": "2026-10-18T16:09:05.972384+00:00",
+    "dmesg_xid_count_entire_capture": 0,
+    "dmesg_v3_window_event_count": 17,
+    "dmesg_v3_window_events": [
+      {
+        "boot_seconds": 3499.411014,
+        "utc": "2026-10-18T16:06:31.873153+00:00",
+        "message": "[drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver"
+      },
+      {
+        "boot_seconds": 3499.67652,
+        "utc": "2026-10-18T16:06:32.138659+00:00",
+        "message": "nvidia-modeset: Unloading"
+      },
+      {
+        "boot_seconds": 3499.854646,
+        "utc": "2026-10-18T16:06:32.316785+00:00",
+        "message": "nvidia-nvlink: Unregistered Nvlink Core, major device number 238"
+      },
+      {
+        "boot_seconds": 3502.086747,
+        "utc": "2026-10-18T16:06:34.548886+00:00",
+        "message": "nvidia-nvlink: Nvlink Core is being initialized, major device number 238"
+      },
+      {
+        "boot_seconds": 3502.1531,
+        "utc": "2026-10-18T16:06:34.615239+00:00",
+        "message": "nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem"
+      },
+      {
+        "boot_seconds": 3502.197952,
+        "utc": "2026-10-18T16:06:34.660091+00:00",
+        "message": "NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025"
+      },
+      {
+        "boot_seconds": 3502.224536,
+        "utc": "2026-10-18T16:06:34.686675+00:00",
+        "message": "nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint."
+      },
+      {
+        "boot_seconds": 3649.750085,
+        "utc": "2026-10-18T16:09:02.212224+00:00",
+        "message": "nvidia-nvlink: Unregistered Nvlink Core, major device number 238"
+      },
+      {
+        "boot_seconds": 3651.847575,
+        "utc": "2026-10-18T16:09:04.309714+00:00",
+        "message": "nvidia-nvlink: Nvlink Core is being initialized, major device number 238"
+      },
+      {
+        "boot_seconds": 3651.913709,
+        "utc": "2026-10-18T16:09:04.375848+00:00",
+        "message": "nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem"
+      },
+      {
+        "boot_seconds": 3651.96284,
+        "utc": "2026-10-18T16:09:04.424979+00:00",
+        "message": "NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025"
+      },
+      {
+        "boot_seconds": 3652.013063,
+        "utc": "2026-10-18T16:09:04.475202+00:00",
+        "message": "nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025"
+      },
+      {
+        "boot_seconds": 3652.057589,
+        "utc": "2026-10-18T16:09:04.519728+00:00",
+        "message": "nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint."
+      },
+      {
+        "boot_seconds": 3652.141207,
+        "utc": "2026-10-18T16:09:04.603346+00:00",
+        "message": "[drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver"
+      },
+      {
+        "boot_seconds": 3653.509165,
+        "utc": "2026-10-18T16:09:05.971304+00:00",
+        "message": "[drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0"
+      },
+      {
+        "boot_seconds": 3653.509174,
+        "utc": "2026-10-18T16:09:05.971313+00:00",
+        "message": "nvidia 0000:00:07.0: vgaarb: deactivate vga console"
+      },
+      {
+        "boot_seconds": 3653.510245,
+        "utc": "2026-10-18T16:09:05.972384+00:00",
+        "message": "nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes"
+      }
+    ],
+    "historical_initialization_failures_before_v3": 4,
+    "caveat": "No Xid is logged in the captured buffer. Earlier boot/initialization failures are historical; dmesg is not a proof of absence of every possible hardware error.",
+    "systemd_final_file_caveat": "The later systemd-final.txt reports LoadState=not-found after transient unit collection; the timestamped journal establishes successful deactivation."
+  },
+  "wall_loop_comparisons": {
+    "candidate_over_stock": 1.2330798139296921,
+    "candidate_over_restored": 1.226969868776792,
+    "caution": "These are whole stress-loop throughput ratios, not isolated cuBLAS CUDA-event performance ratios; use the native precision probe to adjudicate tensor throughput uplift."
+  },
+  "manifest_verified_entry_count": 117,
+  "external_manifest_entry_count": 8
+}

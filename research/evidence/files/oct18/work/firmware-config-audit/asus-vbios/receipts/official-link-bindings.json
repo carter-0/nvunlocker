@@ -1,0 +1,14 @@
+[
+  {
+    "local_file": "assets/3839d10161103.js",
+    "needle": "getProductSupportBIOS",
+    "character_offset": 25994,
+    "excerpt": "id:e.M1Id?e.M1Id:\"0\",mode:\"\",cpu:e.cpu?e.cpu:\"\",osid:e.osid?e.osid:\"\",active:e.active?e.active:\"\",LevelTagId:e.LevelTagId}})];case 1:return[2,t.sent()]}}))}))},getProductSupportBIOS:function(e){return c(this,void 0,Promise,(function(){return u(this,(function(t){switch(t.label){case 0:return[4,a({method:\"get\",url:\"https://\".concat(m,\"/support/webapi/ProductV2/GetPDBIOS\"),params:{website:e.WebSitePath,model:e.ModelName?e.ModelName:\"\",pdid:e.ProductId?e.ProductId:\"0\",m1id:e.M1Id?e.M1Id:\"0\",cpu:e.cpu?e.cpu:\"\""
+  },
+  {
+    "local_file": "assets/4e0fb10161103.js",
+    "needle": "https://dlcdnets.asus.com",
+    "character_offset": 123243,
+    "excerpt": "a=\"\".concat(o,\"?model=\").concat(n,\"&st=\").concat(e.st,\"&e=\").concat(e.e,\"&service=myasus_update\");window.open(a,\"_blank\")}}))}else t=this.downloadLink.replace(\"https://dlcdnets.asus.com\",\"\"),e=e?\"\".concat(e,\"?model=\").concat(a,\"&service=myasus_update\"):\"https://dlcdnta.asus.com\".concat(t,\"?model=\").concat(a,\"&service=myasus_update\"),i=encodeURI(e),_.a.getSupportCDNHQToken({params:{filePath:i}}).then((function(t){if(t&&\"FAIL\"!==t.data.Status){var a=t.data.result,s=\"\".concat(e,\"&Signature=\").concat(a.signat"
+  }
+]

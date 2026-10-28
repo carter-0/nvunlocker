@@ -1,0 +1,51 @@
+Attaching 2 probes...
+external ptes status=0 cache=0 mapping=1 count=2 size=16 first=400681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=800681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=a00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=c00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1400681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=10240 size=8 first=11745668d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=15f52b685 aperture=2 volatile=0
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=1676a768d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1600681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1800681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=16635e68d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=19831168d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1a00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1c00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=15ec4468d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1e00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=11a69568d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=2000681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=15f4c568d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=2200681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=2400681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=2600681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=512 size=8 first=18ead6685 aperture=2 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1516 size=8 first=135cd068d aperture=2 volatile=1
+external ptes status=0 cache=0 mapping=1 count=33 size=16 first=2800681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=6a00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=200 size=16 first=6c00681 aperture=0 volatile=0
+external ptes status=0 cache=0 mapping=1 count=1 size=16 first=1fc00681 aperture=0 volatile=0
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00054 5c000002 5c000085 71 40001010 0 27200000 726e 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+external ptes status=0 cache=2 mapping=1 count=512 size=8 first=148281685 aperture=2 volatile=0
+owned PTE query syscall=0 status=0 va=5c000008
+owned host invalidate syscall=0 status=0
+{"state":"current","gpu":"NVIDIA GeForce RTX 5090","l2_bytes":100663296}
+pte_query_result=0
+{"state":"current","memory":"vram","mib":1,"blocks":1,"round":0,"ms":0.297536,"cycles_per_load":424.390,"checked":32,"errors":0}
+{"state":"current","memory":"mapped_host","mib":1,"blocks":1,"round":0,"ms":1.325024,"cycles_per_load":1904.879,"checked":32,"errors":0}
+{"state":"current","memory":"vram","mib":1,"blocks":170,"round":0,"ms":0.318688,"cycles_per_load":422.384,"checked":5440,"errors":0}
+{"state":"current","memory":"mapped_host","mib":1,"blocks":170,"round":0,"ms":20.640640,"cycles_per_load":29640.944,"checked":5440,"errors":0}
+owned host invalidate syscall=0 status=0
+{"state":"current","memory":"vram","mib":1,"blocks":1,"round":1,"ms":0.298016,"cycles_per_load":424.334,"checked":32,"errors":0}
+{"state":"current","memory":"mapped_host","mib":1,"blocks":1,"round":1,"ms":1.325280,"cycles_per_load":1904.596,"checked":32,"errors":0}
+{"state":"current","memory":"vram","mib":1,"blocks":170,"round":1,"ms":0.318880,"cycles_per_load":422.250,"checked":5440,"errors":0}
+{"state":"current","memory":"mapped_host","mib":1,"blocks":170,"round":1,"ms":20.616385,"cycles_per_load":29618.639,"checked":5440,"errors":0}
+owned host invalidate syscall=0 status=0
+
+
+

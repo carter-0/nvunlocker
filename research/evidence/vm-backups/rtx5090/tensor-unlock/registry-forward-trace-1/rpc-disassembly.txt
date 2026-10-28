@@ -1,0 +1,121 @@
+
+/lib/modules/6.8.0-59-generic/updates/dkms/nvidia.ko:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000003887a0 <rpcSetRegistry_v17_00>:
+  3887a0:	f3 0f 1e fa          	endbr64 
+  3887a4:	80 bf c1 08 00 00 00 	cmp    BYTE PTR [rdi+0x8c1],0x0
+  3887ab:	b8 56 00 00 00       	mov    eax,0x56
+  3887b0:	75 06                	jne    3887b8 <rpcSetRegistry_v17_00+0x18>
+  3887b2:	c3                   	ret    
+  3887b3:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+  3887b8:	55                   	push   rbp
+  3887b9:	31 c9                	xor    ecx,ecx
+  3887bb:	ba 49 00 00 00       	mov    edx,0x49
+  3887c0:	48 89 e5             	mov    rbp,rsp
+  3887c3:	41 57                	push   r15
+  3887c5:	41 56                	push   r14
+  3887c7:	41 55                	push   r13
+  3887c9:	49 89 f5             	mov    r13,rsi
+  3887cc:	41 54                	push   r12
+  3887ce:	49 89 fc             	mov    r12,rdi
+  3887d1:	53                   	push   rbx
+  3887d2:	48 83 ec 28          	sub    rsp,0x28
+  3887d6:	c7 45 cc 00 00 00 00 	mov    DWORD PTR [rbp-0x34],0x0
+  3887dd:	e8 00 00 00 00       	call   3887e2 <rpcSetRegistry_v17_00+0x42>
+  3887e2:	85 c0                	test   eax,eax
+  3887e4:	75 6a                	jne    388850 <rpcSetRegistry_v17_00+0xb0>
+  3887e6:	31 f6                	xor    esi,esi
+  3887e8:	48 8d 55 cc          	lea    rdx,[rbp-0x34]
+  3887ec:	4c 89 e7             	mov    rdi,r12
+  3887ef:	41 8b 9d e8 04 00 00 	mov    ebx,DWORD PTR [r13+0x4e8]
+  3887f6:	e8 00 00 00 00       	call   3887fb <rpcSetRegistry_v17_00+0x5b>
+  3887fb:	85 c0                	test   eax,eax
+  3887fd:	75 51                	jne    388850 <rpcSetRegistry_v17_00+0xb0>
+  3887ff:	8b 45 cc             	mov    eax,DWORD PTR [rbp-0x34]
+  388802:	49 8b 95 08 05 00 00 	mov    rdx,QWORD PTR [r13+0x508]
+  388809:	44 8d 40 20          	lea    r8d,[rax+0x20]
+  38880d:	4d 89 c6             	mov    r14,r8
+  388810:	4c 3b 02             	cmp    r8,QWORD PTR [rdx]
+  388813:	0f 83 cf 00 00 00    	jae    3888e8 <rpcSetRegistry_v17_00+0x148>
+  388819:	83 eb 20             	sub    ebx,0x20
+  38881c:	39 c3                	cmp    ebx,eax
+  38881e:	72 40                	jb     388860 <rpcSetRegistry_v17_00+0xc0>
+  388820:	49 8b 85 d0 04 00 00 	mov    rax,QWORD PTR [r13+0x4d0]
+  388827:	48 8d 55 cc          	lea    rdx,[rbp-0x34]
+  38882b:	4c 89 e7             	mov    rdi,r12
+  38882e:	45 31 ff             	xor    r15d,r15d
+  388831:	48 8d 70 20          	lea    rsi,[rax+0x20]
+  388835:	e8 00 00 00 00       	call   38883a <rpcSetRegistry_v17_00+0x9a>
+  38883a:	85 c0                	test   eax,eax
+  38883c:	0f 84 86 00 00 00    	je     3888c8 <rpcSetRegistry_v17_00+0x128>
+  388842:	4c 89 ff             	mov    rdi,r15
+  388845:	89 45 b8             	mov    DWORD PTR [rbp-0x48],eax
+  388848:	e8 00 00 00 00       	call   38884d <rpcSetRegistry_v17_00+0xad>
+  38884d:	8b 45 b8             	mov    eax,DWORD PTR [rbp-0x48]
+  388850:	48 83 c4 28          	add    rsp,0x28
+  388854:	5b                   	pop    rbx
+  388855:	41 5c                	pop    r12
+  388857:	41 5d                	pop    r13
+  388859:	41 5e                	pop    r14
+  38885b:	41 5f                	pop    r15
+  38885d:	5d                   	pop    rbp
+  38885e:	c3                   	ret    
+  38885f:	90                   	nop
+  388860:	4c 89 c7             	mov    rdi,r8
+  388863:	4c 89 45 b8          	mov    QWORD PTR [rbp-0x48],r8
+  388867:	e8 00 00 00 00       	call   38886c <rpcSetRegistry_v17_00+0xcc>
+  38886c:	49 89 c7             	mov    r15,rax
+  38886f:	b8 51 00 00 00       	mov    eax,0x51
+  388874:	4d 85 ff             	test   r15,r15
+  388877:	74 d7                	je     388850 <rpcSetRegistry_v17_00+0xb0>
+  388879:	4c 8b 45 b8          	mov    r8,QWORD PTR [rbp-0x48]
+  38887d:	49 8b 95 d0 04 00 00 	mov    rdx,QWORD PTR [r13+0x4d0]
+  388884:	4c 89 ff             	mov    rdi,r15
+  388887:	b9 20 00 00 00       	mov    ecx,0x20
+  38888c:	4c 89 c6             	mov    rsi,r8
+  38888f:	e8 00 00 00 00       	call   388894 <rpcSetRegistry_v17_00+0xf4>
+  388894:	49 8d 77 20          	lea    rsi,[r15+0x20]
+  388898:	48 8d 55 cc          	lea    rdx,[rbp-0x34]
+  38889c:	4c 89 e7             	mov    rdi,r12
+  38889f:	e8 00 00 00 00       	call   3888a4 <rpcSetRegistry_v17_00+0x104>
+  3888a4:	85 c0                	test   eax,eax
+  3888a6:	75 9a                	jne    388842 <rpcSetRegistry_v17_00+0xa2>
+  3888a8:	45 31 c9             	xor    r9d,r9d
+  3888ab:	45 31 c0             	xor    r8d,r8d
+  3888ae:	4c 89 f9             	mov    rcx,r15
+  3888b1:	44 89 f2             	mov    edx,r14d
+  3888b4:	4c 89 ee             	mov    rsi,r13
+  3888b7:	4c 89 e7             	mov    rdi,r12
+  3888ba:	e8 00 00 00 00       	call   3888bf <rpcSetRegistry_v17_00+0x11f>
+  3888bf:	eb 81                	jmp    388842 <rpcSetRegistry_v17_00+0xa2>
+  3888c1:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  3888c8:	49 8b 85 d0 04 00 00 	mov    rax,QWORD PTR [r13+0x4d0]
+  3888cf:	4c 89 ee             	mov    rsi,r13
+  3888d2:	4c 89 e7             	mov    rdi,r12
+  3888d5:	44 89 70 08          	mov    DWORD PTR [rax+0x8],r14d
+  3888d9:	e8 00 00 00 00       	call   3888de <rpcSetRegistry_v17_00+0x13e>
+  3888de:	e9 5f ff ff ff       	jmp    388842 <rpcSetRegistry_v17_00+0xa2>
+  3888e3:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+  3888e8:	ba c9 29 00 00       	mov    edx,0x29c9
+  3888ed:	48 c7 c6 00 00 00 00 	mov    rsi,0x0
+  3888f4:	48 c7 c7 00 00 00 00 	mov    rdi,0x0
+  3888fb:	4c 89 45 b8          	mov    QWORD PTR [rbp-0x48],r8
+  3888ff:	e8 00 00 00 00       	call   388904 <rpcSetRegistry_v17_00+0x164>
+  388904:	8b 45 cc             	mov    eax,DWORD PTR [rbp-0x34]
+  388907:	4c 8b 45 b8          	mov    r8,QWORD PTR [rbp-0x48]
+  38890b:	e9 09 ff ff ff       	jmp    388819 <rpcSetRegistry_v17_00+0x79>
+
+Disassembly of section .exit.text:
+
+Disassembly of section .text.unlikely:
+
+Disassembly of section .init.text:
+
+Disassembly of section .altinstr_replacement:
+
+Disassembly of section .altinstr_aux:
+
+Disassembly of section .static_call.text:

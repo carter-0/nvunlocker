@@ -1,0 +1,39 @@
+{
+  "role": "independent-timed-restore",
+  "deadline_seconds": 60,
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x2b85",
+    "subsystem_vendor": "0x1043",
+    "subsystem_device": "0x89e3",
+    "driver": "nvidia",
+    "bdf": "0000:00:07.0",
+    "uuid": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea",
+    "memory_mib": 32607
+  },
+  "trigger": "main-finished",
+  "final_value": "0x5007",
+  "stock_verified": true,
+  "events": [
+    {
+      "label": "guard-initial-preimage",
+      "address": "0x823820",
+      "operation": "READ32",
+      "request_hex": "0000000000000000000000002038820000000000a5a5a5a50000000000000000",
+      "rm_status": "0x00000000",
+      "op_status": "0x00",
+      "response_hex": "0000000000000000000000002038820000000000075000000000000000000000",
+      "value": "0x00005007"
+    },
+    {
+      "label": "restore-preimage",
+      "address": "0x823820",
+      "operation": "READ32",
+      "request_hex": "0000000000000000000000002038820000000000a5a5a5a50000000000000000",
+      "rm_status": "0x00000000",
+      "op_status": "0x00",
+      "response_hex": "0000000000000000000000002038820000000000075000000000000000000000",
+      "value": "0x00005007"
+    }
+  ]
+}

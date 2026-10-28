@@ -1,0 +1,122 @@
+{
+  "api": "0x20800122",
+  "operation_batches": [
+    {
+      "stage": "early",
+      "rows": [
+        {
+          "address": "0x820040",
+          "value": "0x0",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x8203f0",
+          "value": "0x0",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x823804",
+          "value": "0x80842bcf",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x82381c",
+          "value": "0x73776045",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x823820",
+          "value": "0x5007",
+          "status": 0,
+          "request_op": 0
+        }
+      ]
+    },
+    {
+      "stage": "postcompute",
+      "rows": [
+        {
+          "address": "0x820040",
+          "value": "0x0",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x8203f0",
+          "value": "0x0",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x823804",
+          "value": "0x80842bcf",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x82381c",
+          "value": "0x73776045",
+          "status": 0,
+          "request_op": 0
+        },
+        {
+          "address": "0x823820",
+          "value": "0x5007",
+          "status": 0,
+          "request_op": 0
+        }
+      ]
+    }
+  ],
+  "raw_records": [
+    {
+      "stage": "raw-early",
+      "sha256": "dbec461d73d968f9c6aae5b25801e411df87e6915e9f0da281aac900d488e828",
+      "put": 213,
+      "ring_words": 8191,
+      "records": [
+        {
+          "metadata_counter": 208,
+          "metadata_file_offset": 1744,
+          "token": "0x3030000002971f0",
+          "value": "0x88888888",
+          "timestamp": 1912455202737760
+        },
+        {
+          "metadata_counter": 211,
+          "metadata_file_offset": 1768,
+          "token": "0x303000000297208",
+          "value": "0x8",
+          "timestamp": 1912455202750304
+        }
+      ]
+    },
+    {
+      "stage": "raw-postcompute",
+      "sha256": "dbec461d73d968f9c6aae5b25801e411df87e6915e9f0da281aac900d488e828",
+      "put": 213,
+      "ring_words": 8191,
+      "records": [
+        {
+          "metadata_counter": 208,
+          "metadata_file_offset": 1744,
+          "token": "0x3030000002971f0",
+          "value": "0x88888888",
+          "timestamp": 1912455202737760
+        },
+        {
+          "metadata_counter": 211,
+          "metadata_file_offset": 1768,
+          "token": "0x303000000297208",
+          "value": "0x8",
+          "timestamp": 1912455202750304
+        }
+      ]
+    }
+  ],
+  "interpretation": "Same retained consumer records with values88888888/8 at both stages; all10 requestops are READ_32 GLOBAL, responses status0 and unchanged. Positive metadata does not establish executedstore or hardwareacceptance."
+}

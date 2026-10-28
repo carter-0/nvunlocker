@@ -1,0 +1,89 @@
+{
+  "4090-control-relocated.bin": {
+    "sha256": "03dcb37484c8d26dbd78f99a92e623cc59760fe04d9102e982251913917f0c0b",
+    "size": 556544,
+    "tuple": "40060b0c01",
+    "diffs": []
+  },
+  "4090-topology70-gpc12.bin": {
+    "sha256": "f268ff18b36470f453c5eafa95f948e22a127031ce7cbb813f644073aa7d6cbe",
+    "size": 556544,
+    "tuple": "46060c0c00",
+    "diffs": [
+      {
+        "offset": "0x1784f",
+        "before": "0x40",
+        "after": "0x46"
+      },
+      {
+        "offset": "0x17851",
+        "before": "0xb",
+        "after": "0xc"
+      },
+      {
+        "offset": "0x17853",
+        "before": "0x1",
+        "after": "0x0"
+      },
+      {
+        "offset": "0x18fff",
+        "before": "0x75",
+        "after": "0x6f"
+      }
+    ]
+  },
+  "4090-topology71-rtx6000.bin": {
+    "sha256": "5d0ce0591a1d6705b734b38d144b6c57ae12ff4071da538f5446808844e58b77",
+    "size": 556544,
+    "tuple": "47060c0c00",
+    "diffs": [
+      {
+        "offset": "0x1784f",
+        "before": "0x40",
+        "after": "0x47"
+      },
+      {
+        "offset": "0x17851",
+        "before": "0xb",
+        "after": "0xc"
+      },
+      {
+        "offset": "0x17853",
+        "before": "0x1",
+        "after": "0x0"
+      },
+      {
+        "offset": "0x18fff",
+        "before": "0x75",
+        "after": "0x6e"
+      }
+    ]
+  },
+  "4090-topology72-full.bin": {
+    "sha256": "b5738c48a021ce14262a441fce2b4d285c42c03b8f6d859f99857aa2a3130544",
+    "size": 556544,
+    "tuple": "48060c0c00",
+    "diffs": [
+      {
+        "offset": "0x1784f",
+        "before": "0x40",
+        "after": "0x48"
+      },
+      {
+        "offset": "0x17851",
+        "before": "0xb",
+        "after": "0xc"
+      },
+      {
+        "offset": "0x17853",
+        "before": "0x1",
+        "after": "0x0"
+      },
+      {
+        "offset": "0x18fff",
+        "before": "0x75",
+        "after": "0x6d"
+      }
+    ]
+  }
+}

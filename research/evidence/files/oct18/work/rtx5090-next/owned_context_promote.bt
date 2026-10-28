@@ -1,0 +1,21 @@
+// Observe ordinary context promotion from the one child process launched with -c.
+// No BPF writes, no return override, no buffer contents or unrelated clients read.
+kprobe:rpcCtrlGpuPromoteCtx_v1A_20
+/pid == cpid/
+{
+    $p=arg4;
+    $n=*(uint32*)($p+40);
+    $client=*(uint32*)($p+12);
+    $object=*(uint32*)($p+16);
+    printf("{\"promotion_pid\":%d,\"client\":%u,\"object\":%u,\"entries\":%u}\n",pid,$client,$object,$n);
+    $i=0;
+    unroll(16) {
+        if($i<$n) {
+            $e=$p+48+$i*32;
+            printf("{\"promotion_entry\":%d,\"client\":%u,\"object\":%u,\"physical\":%llu,\"virtual\":%llu,\"size\":%llu,\"attributes\":%u,\"type\":%u,\"initialize\":%u,\"nonmapped\":%u}\n",
+                $i,$client,$object,*(uint64*)$e,*(uint64*)($e+8),*(uint64*)($e+16),
+                *(uint32*)($e+24),*(uint16*)($e+28),*(uint8*)($e+30),*(uint8*)($e+31));
+        }
+        $i++;
+    }
+}

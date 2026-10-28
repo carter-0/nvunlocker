@@ -1,0 +1,284 @@
+openjdk version "21.0.12" 2026-07-21
+OpenJDK Runtime Environment Homebrew (build 21.0.12)
+OpenJDK 64-Bit Server VM Homebrew (build 21.0.12, mixed mode)
+INFO  Using log config file: jar:file:/opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (845 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1658 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/Base/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/8051/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/BSim/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/BytePatterns/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /SOURCE/oct18/work/positive-gains-research/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/PDB/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/PIC/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /SOURCE/oct18/work/positive-gains-research/ghidra_projects/ad102_static_20261018b (HeadlessAnalyzer)  
+INFO  Opening project: /SOURCE/oct18/work/positive-gains-research/ghidra_projects/ad102_static_20261018b (HeadlessProject)  
+INFO  REPORT: Processing project file: /gsp_rm_inner_ad102_580.159.03.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileOverrideGpuInitConsumers.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /SOURCE/oct18/work/positive-gains-research/ghidra_scripts/DecompileOverrideGpuInitConsumers.java (HeadlessAnalyzer)  
+INFO  DecompileOverrideGpuInitConsumers.java> 
+===== FUN_ram_01b82b8c@ram:01b82b8c ===== (GhidraScript)  
+INFO  DecompileOverrideGpuInitConsumers.java> 
+int * FUN_ram_01b82b8c(long param_1,undefined8 param_2,long param_3,char *param_4,ulong param_5,
+                      undefined1 *param_6)
+
+{
+  byte bVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined8 unaff_retaddr;
+  char *pcVar6;
+  int iVar7;
+  long lVar8;
+  long lVar9;
+  int *piVar10;
+  uint uVar11;
+  int iVar12;
+  int *piVar13;
+  ulong uVar14;
+  int iStack_98;
+  int iStack_94;
+  undefined1 auStack_90 [4];
+  undefined1 auStack_8c [4];
+  ulong uStack_88;
+  undefined8 uStack_80;
+  long lStack_78;
+  
+  lStack_78 = DAT_ram_04161230;
+  lVar8 = FUN_ram_01438274(param_2);
+  *param_6 = 0;
+  if (param_5 != 0) {
+    pcVar6 = param_4 + (param_5 & 0xffffffff) * 0x20;
+    piVar13 = (int *)0x0;
+    do {
+      while ((param_4[2] != '\0' ||
+             ((bVar1 = param_4[1], 1 < (byte)(bVar1 - 1) &&
+              ((0x10 < (ulong)bVar1 || ((0x10110UL >> ((ulong)bVar1 & 0x3f) & 1) == 0))))))) {
+LAB_ram_01b82c1c:
+        param_4 = param_4 + 0x20;
+        if (pcVar6 == param_4) goto LAB_ram_01b82ce2;
+      }
+      lVar9 = *(long *)(param_1 + 0x540);
+      uVar2 = *(uint *)(param_4 + 0xc);
+      uVar14 = (ulong)(int)uVar2;
+      if (lVar9 != 0) {
+        uVar11 = 0;
+        uVar3 = *(uint *)(param_1 + 0x548);
+        do {
+          uVar5 = uVar3;
+          uVar4 = uVar5 - 1;
+          uVar3 = uVar11;
+          do {
+            uVar11 = uVar3;
+            if (uVar4 <= uVar11) {
+              piVar10 = (int *)(lVar9 + (ulong)uVar4 * 0xc);
+              if ((uVar14 < (ulong)(long)*piVar10) || ((ulong)(long)piVar10[1] < uVar14))
+              goto LAB_ram_01b82ca2;
+              if (piVar10[2] == 0x20) {
+                if ((long)*piVar10 != (long)piVar10[1]) {
+                  uStack_88 = 0x202aac50;
+                  FUN_ram_01a98dde(1,&uStack_88);
+                  FUN_ram_01b49c84(0,unaff_retaddr);
+                  lVar9 = DAT_ram_04161788;
+                  if (DAT_ram_0419b588 == '\0') {
+                    ebreak();
+                  }
+                  else {
+                    *(uint *)(DAT_ram_04161788 + 0x11152c) =
+                         *(uint *)(DAT_ram_04161788 + 0x11152c) | 0x400000;
+                    *(undefined4 *)(lVar9 + 0x111520) = 0x400000;
+                    *(undefined4 *)(lVar9 + 0x1113d0) = 0;
+                    ebreak();
+                  }
+                  goto LAB_ram_01b82ca2;
+                }
+              }
+              else if (piVar10[2] != 7) goto LAB_ram_01b82ca2;
+              (**(code **)(lVar8 + 0xac0))(param_2,lVar8);
+              iVar7 = FUN_ram_01492498(param_2,lVar8,uVar14,&iStack_98,auStack_8c);
+              if ((iVar7 != 0) || (iStack_98 == 0)) goto LAB_ram_01b82d44;
+              if (1 < (byte)(*param_4 - 2U)) goto LAB_ram_01b82cd6;
+              iVar7 = FUN_ram_01492498(param_2,lVar8,(long)(int)(uVar2 + 4),&iStack_94,auStack_8c);
+              if ((iVar7 != 0) || (iStack_94 == 0)) goto LAB_ram_01b82d44;
+              param_4[2] = '\0';
+              goto LAB_ram_01b82cda;
+            }
+            uVar3 = (uVar5 - uVar11 >> 1) + uVar11;
+          } while ((ulong)(long)*(int *)((ulong)uVar3 * 0xc + lVar9) <= uVar14);
+        } while( true );
+      }
+LAB_ram_01b82ca2:
+      iVar7 = FUN_ram_0148c9d8(param_2,lVar8,uVar14,1,&iStack_98,auStack_8c,auStack_90);
+      if ((iVar7 != 0) ||
+         (((byte)(*param_4 - 2U) < 2 &&
+          (iVar7 = FUN_ram_0148c9d8(param_2,lVar8,(long)(int)(uVar2 + 4),1,&iStack_94,auStack_8c,
+                                    auStack_90), iVar7 != 0)))) {
+LAB_ram_01b82d44:
+        uStack_88 = (ulong)uVar2;
+        param_4[2] = '\x04';
+        uStack_80 = 0x20352420;
+        FUN_ram_01a98dde(2,&uStack_88);
+        piVar13 = (int *)0x1f;
+        piVar10 = (int *)0x1f;
+        if (param_3 != 0) goto LAB_ram_01b82c1c;
+        goto LAB_ram_01b82cec;
+      }
+LAB_ram_01b82cd6:
+      param_4[2] = '\0';
+LAB_ram_01b82cda:
+      param_4 = param_4 + 0x20;
+    } while (pcVar6 != param_4);
+LAB_ram_01b82ce2:
+    piVar10 = piVar13;
+    if (piVar13 != (int *)0x0) goto joined_r0x01b82e00;
+  }
+  *param_6 = 1;
+  piVar10 = (int *)0x0;
+joined_r0x01b82e00:
+  if (param_3 == 1) {
+    piVar10 = (int *)0x0;
+  }
+LAB_ram_01b82cec:
+  if (DAT_ram_04161230 == lStack_78) {
+    return piVar10;
+  }
+  piVar13 = (int *)FUN_ram_01a9b6b0();
+  if (*piVar13 != 2) {
+    return piVar13;
+  }
+  iVar7 = piVar13[2];
+  piVar10 = (int *)(long)iVar7;
+  if ((char)piVar13[1] == '\0') {
+    if ((int *)0x3 < piVar10) {
+      return piVar10;
+    }
+    lVar8 = (long)(iVar7 * 0x1000 + 0x15d1010);
+    uVar14 = FUN_ram_01a9cd44(lVar8);
+    if ((uVar14 & 1) == 0) {
+      return (int *)0x0;
+    }
+    FUN_ram_01a9ce84(lVar8,2);
+    iVar7 = 0x15d1000;
+    do {
+      iVar12 = piVar13[2] * 0x1000;
+      uVar14 = FUN_ram_01a9cd44((long)(iVar12 + 0x15d1010));
+    } while ((uVar14 & 1) != 0);
+    lVar8 = FUN_ram_01a9cd44((long)(iVar12 + 0x15d1010));
+    piVar13[8] = (uint)((ulong)(lVar8 << 0x28) >> 0x2c);
+  }
+  else {
+    if (&DAT_ram_00000007 < piVar10) {
+      return piVar10;
+    }
+    uVar14 = FUN_ram_01a9cd44((long)(iVar7 * 0x1000 + 0x15c1010));
+    if ((uVar14 & 1) == 0) {
+      return (int *)0x0;
+    }
+    FUN_ram_01a9ce84((long)(iVar7 * 0x1000 + 0x15c100c),2);
+    iVar7 = 0x15c1000;
+    do {
+      iVar12 = piVar13[2] * 0x1000;
+      uVar14 = FUN_ram_01a9cd44((long)(iVar12 + 0x15c1010));
+    } while ((uVar14 & 1) != 0);
+  }
+  FUN_ram_01a9ce84((long)(iVar7 + iVar12),0);
+  FUN_ram_01a9ce84((long)(iVar7 + 4 + piVar13[2] * 0x1000),0);
+  piVar10 = (int *)FUN_ram_01a9ce84((long)(piVar13[2] * 0x1000 + iVar7 + 8),0);
+  *piVar13 = 3;
+  piVar13[7] = 3;
+  return piVar10;
+}
+
+ (GhidraScript)  
+INFO  DecompileOverrideGpuInitConsumers.java> 
+===== FUN_ram_01bc6d8c@ram:01bc6d8c ===== (GhidraScript)  
+INFO  DecompileOverrideGpuInitConsumers.java> 
+void FUN_ram_01bc6d8c(long param_1,long param_2,long param_3,undefined8 param_4,undefined8 param_5)
+
+{
+  int iVar1;
+  uint uVar2;
+  ulong uVar3;
+  ulong uVar4;
+  undefined4 *puVar5;
+  int iVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  
+  piVar9 = *(int **)(param_1 + 0x6540);
+  if (piVar9 != (int *)0x0) {
+    iVar6 = *(int *)(param_1 + 0x6548);
+    if ((long)iVar6 != 0) {
+      uVar4 = 0;
+      piVar8 = piVar9;
+      do {
+        iVar1 = *piVar8;
+        piVar8 = piVar8 + 3;
+        if (iVar1 == param_3) {
+          iVar6 = iVar6 + -1;
+          if (uVar4 < (ulong)(long)iVar6) {
+            uVar2 = (int)uVar4 + 1;
+            uVar3 = (ulong)(int)uVar2;
+            piVar8 = piVar9 + (ulong)uVar2 * 3;
+            piVar9 = piVar9 + (uVar4 & 0xffffffff) * 3;
+            *piVar9 = *piVar8;
+            piVar9[1] = piVar8[1];
+            piVar9[2] = piVar8[2];
+            iVar6 = *(int *)(param_1 + 0x6548) + -1;
+            if (uVar3 < (ulong)(long)iVar6) {
+              do {
+                uVar2 = (int)uVar3 + 1;
+                uVar4 = uVar3 & 0xffffffff;
+                uVar3 = (ulong)(int)uVar2;
+                puVar5 = (undefined4 *)((ulong)uVar2 * 0xc + *(long *)(param_1 + 0x6540));
+                puVar7 = (undefined4 *)(*(long *)(param_1 + 0x6540) + uVar4 * 0xc);
+                *puVar7 = *puVar5;
+                puVar7[1] = puVar5[1];
+                puVar7[2] = puVar5[2];
+                iVar6 = *(int *)(param_1 + 0x6548) + -1;
+              } while (uVar3 < (ulong)(long)iVar6);
+            }
+          }
+          *(int *)(param_1 + 0x6548) = iVar6;
+          break;
+        }
+        uVar4 = (ulong)((int)uVar4 + 1);
+      } while (uVar4 != (long)iVar6);
+    }
+  }
+  FUN_ram_01b679cc(param_2 + 0xe40,param_3,param_4,param_5);
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /gsp_rm_inner_ad102_580.159.03.elf (HeadlessAnalyzer)  

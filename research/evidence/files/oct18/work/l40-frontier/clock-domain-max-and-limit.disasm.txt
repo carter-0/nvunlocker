@@ -1,0 +1,239 @@
+
+=== _nv012585rm @0x19f220 size=0x1c ===
+0019f220  endbr64                                            
+0019f224  mov      rax, qword ptr [rsi]                      
+0019f227  movsx    rax, word ptr [rax]                       
+0019f22b  sub      rsi, rax                                  
+0019f22e  movsx    eax, word ptr [rsi + 0x148]               
+0019f235  imul     eax, eax, 0x3e8                           
+0019f23b  ret                                                
+
+=== _nv050541rm @0x851ce0 size=0x348 ===
+00851ce0  endbr64                                            
+00851ce4  push     r15                                       
+00851ce6  push     r14                                       
+00851ce8  push     r13                                       
+00851cea  push     r12                                       
+00851cec  mov      r12, rdi                                  
+00851cef  push     rbx                                       
+00851cf0  sub      rbp, 0x40                                 
+00851cf4  mov      r15, qword ptr [rdi + 0x22e0]             
+00851cfb  mov      dword ptr [rbp + 0xc], esi                
+00851cfe  mov      dword ptr [rbp + 4], edx                  
+00851d01  mov      dword ptr [rbp + 8], ecx                  
+00851d04  test     r15, r15                                  
+00851d07  je       0x851dd0                                  
+00851d0d  lea      rcx, [rbp + 0x14]                         
+00851d11  lea      rdx, [rbp + 0x18]                         
+00851d15  mov      rsi, r15                                  
+00851d18  call     0x851d1d                                   ; _nv037051rm-0x4
+00851d1d  mov      r14d, eax                                 
+00851d20  test     eax, eax                                  
+00851d22  jne      0x851e28                                  
+00851d28  cmp      qword ptr [rbp + 0x18], 0                 
+00851d2d  je       0x851dd0                                  
+00851d33  mov      edi, dword ptr [rbp + 0x14]               
+00851d36  call     0x851d3b                                   ; _nv052603rm-0x4
+00851d3b  mov      r13, rax                                  
+00851d3e  test     rax, rax                                  
+00851d41  je       0x851e40                                  
+00851d47  mov      esi, dword ptr [rbp + 0x14]               
+00851d4a  mov      rdx, qword ptr [rbp + 0x18]               
+00851d4e  mov      rdi, rax                                  
+00851d51  mov      rcx, rsi                                  
+00851d54  call     0x851d59                                   ; _nv052611rm-0x4
+00851d59  xor      r8d, r8d                                  
+00851d5c  lea      rcx, [rbp + 0x30]                         
+00851d60  xor      edx, edx                                  
+00851d62  mov      rsi, r13                                  
+00851d65  mov      rdi, 0                                     ; .rodata+0x4d33533
+00851d6c  call     0x851d71                                   ; _nv000302rm-0x4
+00851d71  mov      r14d, eax                                 
+00851d74  test     eax, eax                                  
+00851d76  jne      0x851e68                                  
+00851d7c  mov      eax, dword ptr [rbp + 0x30]               
+00851d7f  test     eax, eax                                  
+00851d81  jne      0x851df8                                  
+00851d83  movabs   rbx, 0x400000010                          
+00851d8d  cmp      dword ptr [rbp + 0x14], 9                 
+00851d91  mov      esi, 1                                    
+00851d96  mov      qword ptr [rbp + 0x38], 6                 
+00851d9e  mov      qword ptr [rbp + 0x30], rbx               
+00851da2  ja       0x852010                                  
+00851da8  mov      esi, 0xba90000                            
+00851dad  mov      edi, 0xe591da6                            
+00851db2  xor      eax, eax                                  
+00851db4  mov      r14d, 0x1a                                
+00851dba  call     0x851dbf                                   ; _nv047786rm-0x4
+00851dbf  mov      edi, 0xba9                                
+00851dc4  call     0x851dc9                                   ; _nv046671rm-0x4
+00851dc9  jmp      0x851de1                                  
+00851dcb  nop      dword ptr [rax + rax]                     
+00851dd0  mov      r14d, 0x56                                
+00851dd6  xor      r13d, r13d                                
+00851dd9  mov      rdi, r13                                  
+00851ddc  call     0x851de1                                   ; _nv052617rm-0x4
+00851de1  pop      rbx                                       
+00851de2  mov      eax, r14d                                 
+00851de5  pop      r12                                       
+00851de7  pop      r13                                       
+00851de9  pop      r14                                       
+00851deb  pop      r15                                       
+00851ded  add      rbp, 0x40                                 
+00851df1  ret                                                
+00851df2  nop      word ptr [rax + rax]                      
+00851df8  mov      ecx, dword ptr [rbp + 0x34]               
+00851dfb  cmp      ecx, 3                                    
+00851dfe  jbe      0x851e08                                  
+00851e00  mov      edx, dword ptr [rbp + 0x38]               
+00851e03  cmp      edx, 5                                    
+00851e06  ja       0x851e80                                  
+00851e08  mov      esi, 0xba40000                            
+00851e0d  mov      edi, 0xe591da6                            
+00851e12  xor      eax, eax                                  
+00851e14  mov      r14d, 0x40                                
+00851e1a  call     0x851e1f                                   ; _nv047786rm-0x4
+00851e1f  jmp      0x851dd9                                  
+00851e21  nop      dword ptr [rax]                           
+00851e28  mov      edx, eax                                  
+00851e2a  mov      esi, 0xb7c1000                            
+00851e2f  mov      edi, 0xe591da6                            
+00851e34  xor      eax, eax                                  
+00851e36  call     0x851e3b                                   ; _nv047786rm-0x4
+00851e3b  xor      r13d, r13d                                
+00851e3e  jmp      0x851dd9                                  
+00851e40  mov      edx, 0x51                                 
+00851e45  mov      esi, 0xb8a1000                            
+00851e4a  mov      edi, 0xe591da6                            
+00851e4f  xor      eax, eax                                  
+00851e51  call     0x851e56                                   ; _nv047786rm-0x4
+00851e56  mov      r14d, 0x51                                
+00851e5c  jmp      0x851dd9                                  
+00851e61  nop      dword ptr [rax]                           
+00851e68  mov      edx, eax                                  
+00851e6a  mov      esi, 0xb931000                            
+00851e6f  mov      edi, 0xe591da6                            
+00851e74  xor      eax, eax                                  
+00851e76  call     0x851e7b                                   ; _nv047786rm-0x4
+00851e7b  jmp      0x851dd9                                  
+00851e80  mov      eax, dword ptr [rbp + 0x3c]               
+00851e83  lea      esi, [rax + 1]                            
+00851e86  imul     esi, edx                                  
+00851e89  add      esi, ecx                                  
+00851e8b  cmp      esi, dword ptr [rbp + 0x14]               
+00851e8e  ja       0x851da8                                  
+00851e94  test     eax, eax                                  
+00851e96  je       0x85201b                                  
+00851e9c  lea      rbx, [rbp + 0x24]                         
+00851ea0  jmp      0x851eba                                  
+00851ea2  nop      word ptr [rax + rax]                      
+00851ea8  mov      eax, dword ptr [rbp + 0x3c]               
+00851eab  add      r14d, 1                                   
+00851eaf  mov      edx, dword ptr [rbp + 0x38]               
+00851eb2  cmp      eax, r14d                                 
+00851eb5  jbe      0x851f03                                  
+00851eb7  mov      ecx, dword ptr [rbp + 0x34]               
+00851eba  imul     edx, r14d                                 
+00851ebe  xor      r8d, r8d                                  
+00851ec1  mov      rsi, r13                                  
+00851ec4  mov      rdi, 0                                     ; .rodata+0x4d33536 '2b1d'
+00851ecb  add      edx, ecx                                  
+00851ecd  mov      rcx, rbx                                  
+00851ed0  call     0x851ed5                                   ; _nv000302rm-0x4
+00851ed5  mov      edx, eax                                  
+00851ed7  test     eax, eax                                  
+00851ed9  jne      0x851f90                                  
+00851edf  mov      eax, dword ptr [rbp + 0x24]               
+00851ee2  mov      edx, eax                                  
+00851ee4  and      edx, 2                                    
+00851ee7  cmp      edx, dword ptr [rbp + 4]                  
+00851eea  jne      0x851ea8                                  
+00851eec  mov      edi, dword ptr [rbp + 8]                  
+00851eef  cmp      dword ptr [rbp + 0x28], edi               
+00851ef2  jne      0x851ea8                                  
+00851ef4  mov      edi, dword ptr [rbp + 0xc]                
+00851ef7  or       eax, 1                                    
+00851efa  mov      dword ptr [rbp + 0x24], eax               
+00851efd  mov      eax, dword ptr [rbp + 0x3c]               
+00851f00  mov      dword ptr [rbp + 0x2c], edi               
+00851f03  mov      edx, dword ptr [rbp + 0x38]               
+00851f06  mov      ecx, dword ptr [rbp + 0x34]               
+00851f09  imul     edx, r14d                                 
+00851f0d  cmp      r14d, eax                                 
+00851f10  je       0x851fd0                                  
+00851f16  add      edx, ecx                                  
+00851f18  xor      r8d, r8d                                  
+00851f1b  mov      rcx, r13                                  
+00851f1e  mov      rsi, rbx                                  
+00851f21  mov      rdi, 0                                     ; .rodata+0x4d33536 '2b1d'
+00851f28  call     0x851f2d                                   ; _nv000305rm-0x4
+00851f2d  mov      r14d, eax                                 
+00851f30  test     eax, eax                                  
+00851f32  jne      0x851fb0                                  
+00851f34  xor      r8d, r8d                                  
+00851f37  mov      rcx, r13                                  
+00851f3a  xor      edx, edx                                  
+00851f3c  mov      rdi, 0                                     ; .rodata+0x4d33533
+00851f43  lea      rsi, [rbp + 0x30]                         
+00851f47  call     0x851f4c                                   ; _nv000305rm-0x4
+00851f4c  mov      r14d, eax                                 
+00851f4f  test     eax, eax                                  
+00851f51  jne      0x851ff8                                  
+00851f57  mov      ecx, dword ptr [rbp + 0x14]               
+00851f5a  mov      rdx, r13                                  
+00851f5d  mov      rsi, r15                                  
+00851f60  mov      rdi, r12                                  
+00851f63  call     0x851f68                                   ; _nv037344rm-0x4
+00851f68  mov      r14d, eax                                 
+00851f6b  test     eax, eax                                  
+00851f6d  je       0x851dd9                                  
+00851f73  mov      edx, eax                                  
+00851f75  mov      esi, 0xbdf1000                            
+00851f7a  mov      edi, 0xe591da6                            
+00851f7f  xor      eax, eax                                  
+00851f81  call     0x851f86                                   ; _nv047786rm-0x4
+00851f86  jmp      0x851dd9                                  
+00851f8b  nop      dword ptr [rax + rax]                     
+00851f90  mov      dword ptr [rbp + 4], eax                  
+00851f93  mov      esi, 0xbb41000                            
+00851f98  mov      edi, 0xe591da6                            
+00851f9d  xor      eax, eax                                  
+00851f9f  call     0x851fa4                                   ; _nv047786rm-0x4
+00851fa4  mov      edx, dword ptr [rbp + 4]                  
+00851fa7  mov      r14d, edx                                 
+00851faa  jmp      0x851dd9                                  
+00851faf  nop                                                
+00851fb0  mov      edx, eax                                  
+00851fb2  mov      esi, 0xbd01000                            
+00851fb7  mov      edi, 0xe591da6                            
+00851fbc  xor      eax, eax                                  
+00851fbe  call     0x851fc3                                   ; _nv047786rm-0x4
+00851fc3  jmp      0x851dd9                                  
+00851fc8  nop      dword ptr [rax + rax]                     
+00851fd0  lea      esi, [rax + 1]                            
+00851fd3  mov      edi, dword ptr [rbp + 4]                  
+00851fd6  or       edi, 1                                    
+00851fd9  cmp      esi, eax                                  
+00851fdb  mov      dword ptr [rbp + 0x24], edi               
+00851fde  mov      edi, dword ptr [rbp + 0xc]                
+00851fe1  cmovae   eax, esi                                  
+00851fe4  mov      dword ptr [rbp + 0x2c], edi               
+00851fe7  mov      edi, dword ptr [rbp + 8]                  
+00851fea  mov      dword ptr [rbp + 0x3c], eax               
+00851fed  mov      dword ptr [rbp + 0x28], edi               
+00851ff0  jmp      0x851f16                                  
+00851ff5  nop      dword ptr [rax]                           
+00851ff8  mov      edx, eax                                  
+00851ffa  mov      esi, 0xbd81000                            
+00851fff  mov      edi, 0xe591da6                            
+00852004  xor      eax, eax                                  
+00852006  call     0x85200b                                   ; _nv047786rm-0x4
+0085200b  jmp      0x851dd9                                  
+00852010  mov      ecx, dword ptr [rbp + 0x34]               
+00852013  xor      edx, edx                                  
+00852015  lea      rbx, [rbp + 0x24]                         
+00852019  jmp      0x851fd3                                  
+0085201b  xor      edx, edx                                  
+0085201d  mov      esi, 1                                    
+00852022  lea      rbx, [rbp + 0x24]                         
+00852026  jmp      0x851fd3                                  

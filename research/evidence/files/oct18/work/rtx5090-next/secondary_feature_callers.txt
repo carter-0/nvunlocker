@@ -1,0 +1,251 @@
+candidate 0x1088518 slot 0x1e8
+1088506 lbu        a4, -0x6d7(s2)
+108850a c.add      a5, a0
+108850c c.mv       s1, a1
+108850e ld         a1, -0x4e0(a5)
+1088512 sb         a3, -0x1f6(s2)
+1088516 c.bnez     a4, 0x10
+1088518 ld         a5, 0x1e8(a1)
+108851c c.jalr     a5
+108851e c.beqz     a0, 0x26
+1088520 lbu        a5, -0x1f6(s2)
+1088524 c.beqz     a5, 0x20
+1088526 c.lui      a5, 1
+1088528 c.add      s1, a5
+108852a c.li       a5, 1
+108852c sb         a5, -0x6d7(s1)
+1088530 addi       a5, zero, 0x101
+1088534 sh         a5, -0x1f8(s1)
+1088538 c.ldsp     ra, 0x18(sp)
+108853a c.ldsp     s0, 0x10(sp)
+
+candidate 0x1088580 slot 0x1e8
+108856e lbu        a4, -0x6d5(s2)
+1088572 c.add      a5, a0
+1088574 c.mv       s1, a1
+1088576 ld         a1, -0x4e0(a5)
+108857a sb         a3, -0x21e(s2)
+108857e c.bnez     a4, 0x10
+1088580 ld         a5, 0x1e8(a1)
+1088584 c.jalr     a5
+1088586 c.beqz     a0, 0x26
+1088588 lbu        a5, -0x21e(s2)
+108858c c.beqz     a5, 0x20
+108858e c.lui      a5, 1
+1088590 c.add      s1, a5
+1088592 c.li       a5, 1
+1088594 sb         a5, -0x6d5(s1)
+1088598 addi       a5, zero, 0x101
+108859c sh         a5, -0x220(s1)
+10885a0 c.ldsp     ra, 0x18(sp)
+10885a2 c.ldsp     s0, 0x10(sp)
+
+candidate 0x10885e8 slot 0x1e8
+10885d6 lbu        a4, -0x6d3(s2)
+10885da c.add      a5, a0
+10885dc c.mv       s1, a1
+10885de ld         a1, -0x4e0(a5)
+10885e2 sb         a3, -0x1ce(s2)
+10885e6 c.bnez     a4, 0x10
+10885e8 ld         a5, 0x1e8(a1)
+10885ec c.jalr     a5
+10885ee c.beqz     a0, 0x26
+10885f0 lbu        a5, -0x1ce(s2)
+10885f4 c.beqz     a5, 0x20
+10885f6 c.lui      a5, 1
+10885f8 c.add      s1, a5
+10885fa c.li       a5, 1
+10885fc sb         a5, -0x6d3(s1)
+1088600 addi       a5, zero, 0x101
+1088604 sh         a5, -0x1d0(s1)
+1088608 c.ldsp     ra, 0x18(sp)
+108860a c.ldsp     s0, 0x10(sp)
+
+candidate 0x118f3fc slot 0x208
+118f3c0 c.lui      a5, 2
+118f3c2 lbu        a4, 0x62a(a3)
+118f3c6 c.add      a5, a3
+118f3c8 ld         a1, -0x4e0(a5)
+118f3cc beqz       a4, 0x4b8
+118f3d0 c.li       a5, 1
+118f3d2 sb         a5, 0x5fe(a3)
+118f3d6 c.slli     s3, 0x30
+118f3d8 c.lui      a5, 1
+118f3da srli       s3, s3, 0x30
+118f3de addi       a5, a5, 0x7aa
+118f3e2 beq        s3, a5, 8
+118f3e6 j          -0x1914
+118f3ea ld         a5, -0x350(s0)
+118f3ee c.li       a4, 1
+118f3f0 sb         a4, 0x639(a5)
+118f3f4 auipc      a5, 0x300c
+118f3f8 ld         a5, -0x74(a5)
+118f3fc ld         a5, 0x208(a5)
+118f400 c.bnez     a5, 6
+118f402 j          -0x1930
+118f406 sb         a4, 0x53(a5)
+118f40a j          -0x1938
+118f40e slli       a5, s2, 0x20
+118f412 c.srli     a5, 0x20
+118f414 sd         a5, -0x150(s0)
+118f418 auipc      a5, 0x1f0ac
+118f41c addi       a5, a5, -0x720
+
+candidate 0x1368a8a slot 0x1d8
+1368a7a c.sdsp     s3, 8(sp)
+1368a7c c.addi4spn s0, sp, 0x30
+1368a7e c.lui      a5, 2
+1368a80 c.add      a5, a0
+1368a82 ld         s3, -0x4e0(a5)
+1368a86 c.mv       s2, a1
+1368a88 c.mv       s1, a0
+1368a8a ld         a5, 0x1d8(s3)
+1368a8e c.mv       a1, s3
+1368a90 c.jalr     a5
+1368a92 c.beqz     a0, 0x18
+1368a94 c.lui      a5, 1
+1368a96 c.add      a5, s2
+1368a98 lbu        a3, -0x34e(a5)
+1368a9c slliw      a4, a3, 8
+1368aa0 c.or       a4, a3
+1368aa2 sb         a3, 0x1ca(a5)
+1368aa6 sh         a4, 0x1c8(a5)
+1368aaa ld         a5, 0x1e0(s3)
+
+candidate 0x1572a1c slot 0x228
+1572a04 addi       a2, a2, -0x7c0
+1572a08 c.mv       a1, s1
+1572a0a c.mv       a0, s2
+1572a0c ld         s6, -0x4e0(s5)
+1572a10 auipc      ra, 0xffffe
+1572a14 jalr       ra, ra, -0x4e8
+1572a18 c.addiw    a0, 0
+1572a1a c.bnez     a0, -0x78
+1572a1c ld         a5, 0x228(s6)
+1572a20 c.mv       a1, s6
+1572a22 c.mv       a0, s2
+1572a24 c.jalr     a5
+1572a26 beqz       a0, 0x10c
+1572a2a ld         a1, -0x2a8(s5)
+1572a2e c.mv       a0, s2
+1572a30 ld         a5, 0x218(a1)
+1572a34 c.jalr     a5
+1572a36 c.bnez     a0, -0x94
+1572a38 ld         a5, 0x520(s1)
+1572a3c addi       a3, zero, 0x2a
+
+candidate 0x15f2998 slot 0x208
+15f2988 c.sdsp     s4, 0(sp)
+15f298a c.addi4spn s0, sp, 0x30
+15f298c c.lui      a5, 2
+15f298e c.add      a5, a0
+15f2990 ld         s4, -0x4e0(a5)
+15f2994 c.mv       s1, a1
+15f2996 c.mv       s3, a0
+15f2998 ld         a5, 0x208(s4)
+15f299c c.mv       a1, s4
+15f299e c.jalr     a5
+15f29a0 ld         a5, 0x210(s4)
+15f29a4 c.mv       s2, a0
+15f29a6 c.mv       a1, s4
+15f29a8 c.mv       a0, s3
+15f29aa c.jalr     a5
+15f29ac lui        a5, 0x30
+15f29b0 c.add      a5, s1
+15f29b2 sb         s2, 0x710(a5)
+15f29b6 sb         a0, 0x738(a5)
+
+candidate 0x15f29a0 slot 0x210
+15f2988 c.sdsp     s4, 0(sp)
+15f298a c.addi4spn s0, sp, 0x30
+15f298c c.lui      a5, 2
+15f298e c.add      a5, a0
+15f2990 ld         s4, -0x4e0(a5)
+15f2994 c.mv       s1, a1
+15f2996 c.mv       s3, a0
+15f2998 ld         a5, 0x208(s4)
+15f299c c.mv       a1, s4
+15f299e c.jalr     a5
+15f29a0 ld         a5, 0x210(s4)
+15f29a4 c.mv       s2, a0
+15f29a6 c.mv       a1, s4
+15f29a8 c.mv       a0, s3
+15f29aa c.jalr     a5
+15f29ac lui        a5, 0x30
+15f29b0 c.add      a5, s1
+15f29b2 sb         s2, 0x710(a5)
+15f29b6 sb         a0, 0x738(a5)
+15f29ba sb         a0, 0x760(a5)
+15f29be sb         a0, 0x788(a5)
+
+candidate 0x182bc98 slot 0x200
+182bc3a c.addi4spn s0, sp, 0x30
+182bc3c c.sdsp     ra, 0x28(sp)
+182bc3e c.lui      a5, 2
+182bc40 c.add      a5, a0
+182bc42 ld         a1, -0x4e0(a5)
+182bc46 auipc      s1, 0x2935
+182bc4a addi       s1, s1, 0x39a
+182bc4e c.li       a4, 0
+182bc50 ld         a5, 0x100(a1)
+182bc54 addi       a3, s0, -0x2c
+182bc58 addi       a2, zero, 0x640
+182bc5c ld         a6, 0(s1)
+182bc60 sd         a6, -0x28(s0)
+182bc64 c.li       a6, 0
+182bc66 c.jalr     a5
+182bc68 ld         a4, -0x28(s0)
+182bc6c c.ld       a5, 0(s1)
+182bc6e c.xor      a5, a4
+182bc70 c.li       a4, 0
+182bc72 lw         a0, -0x2c(s0)
+182bc76 c.bnez     a5, 0x12
+182bc78 c.ldsp     ra, 0x28(sp)
+182bc7a c.ldsp     s0, 0x20(sp)
+182bc7c not        a0, a0
+182bc80 c.ldsp     s1, 0x18(sp)
+182bc82 c.andi     a0, 1
+182bc84 c.addi16sp sp, 0x30
+182bc86 c.jr       ra
+182bc88 auipc      ra, 0x25e
+182bc8c jalr       ra, ra, -0x426
+182bc90 c.addi     sp, -0x10
+182bc92 c.sdsp     s0, 8(sp)
+182bc94 c.addi4spn s0, sp, 0x10
+182bc96 c.beqz     a1, 0x14
+182bc98 ld         a5, 0x200(a1)
+182bc9c c.li       a4, 1
+182bc9e c.ld       a5, 0x18(a5)
+182bca0 sb         a4, 0x251(a5)
+182bca4 c.ldsp     s0, 8(sp)
+182bca6 c.addi     sp, 0x10
+182bca8 c.jr       ra
+182bcaa ld         a5, 0x18(zero)
+182bcae c.ebreak   
+182bcb0 c.addi     sp, -0x10
+182bcb2 c.sdsp     s0, 8(sp)
+182bcb4 c.addi4spn s0, sp, 0x10
+182bcb6 c.ldsp     s0, 8(sp)
+182bcb8 c.li       a0, 1
+182bcba c.addi     sp, 0x10
+
+candidate 0x1857188 slot 0x200
+185717a c.sdsp     ra, 0x18(sp)
+185717c c.addi4spn s0, sp, 0x20
+185717e c.lui      a5, 2
+1857180 c.add      a5, a0
+1857182 ld         a5, -0x4e0(a5)
+1857186 c.mv       s1, a1
+1857188 ld         a4, 0x200(a5)
+185718c c.mv       a1, a5
+185718e c.jalr     a4
+1857190 c.lui      a5, 1
+1857192 c.add      a5, s1
+1857194 sb         a0, -0x30(a5)
+1857198 c.beqz     a0, 8
+185719a c.li       a4, 1
+185719c sb         a4, -0x2f(a5)
+18571a0 lbu        a5, 0x477(s1)
+18571a4 c.lui      a4, 1
+18571a6 c.add      s1, a4
+18571a8 sb         a5, -0x2e(s1)

@@ -1,0 +1,14 @@
+assembly=/root/rtx4090-unlock/ad102-candidate/booter_load_dbg_fuc6.asm
+payload words=19 fill=0x0000019c
+DMA epilogue: RA=0x21b2, next SP=0xff54, r0=0xffffffff
+value elevator: RA=0x33fc, next SP=0xff6c, r0=0x00823804
+address elevator: RA=0x256f, next SP=0xff80, r0=0x00000000
+BAR0 return -> first eater: RA=0x7a02, next SP=0xff84
+first eater: RA=0x7a02, next SP=0xff90
+second eater: RA=0x33fc, next SP=0xff9c
+tail elevator: RA=0x302f, next SP=0xffb0
+canary-only eater: RA=0x21b2, next SP=0xffc0
+cleanup elevator 1: RA=0x33fc, next SP=0xffd8, r0=0x3
+cleanup elevator 2: RA=0x21c0, next SP=0xffec
+cleanup return: RA=0x771e (secure teardown)
+PASS: all AD102 targets and stack transitions validated

@@ -1,0 +1,25 @@
+[ 6631.657133] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SCAN addr=207 addr_read=007 raw=ffffffff cmd=ffffffff state=e0040000 spins=3
+[ 6631.657145] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SCAN addr=208 addr_read=008 raw=ffffffff cmd=ffffffff state=e0040000 spins=3
+[ 6631.657232] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SCAN addr=20f addr_read=00f raw=ffffffff cmd=ffffffff state=e0040000 spins=3
+[ 6631.657396] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SCAN addr=21f addr_read=01f raw=ffffffff cmd=ffffffff state=e0040000 spins=3
+[ 6631.657401] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SCAN_DONE checked=64 non_all_ones=1 addr_restore=000001fb gate=00000002
+[ 6631.704893] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 6631.704904] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] RIR_GATE_RESTORE status=0xffff value=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[ 6631.704909] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 6631.704952] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=10ccd8000 size=1000
+[ 8062.930230] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[ 8062.980342] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 8062.980373] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[ 8063.027867] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 8063.027884] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[ 8063.074541] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 8063.074559] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[ 8063.120897] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 8063.120909] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[ 8063.166868] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 8063.213556] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x31
+[ 8063.213564] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: HBM bridge control before=00000013 status=00000000 write_status=ffff after_write=00000012 restore_status=ffff after_restore=00000013
+[ 8063.213570] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[ 8063.213592] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=10cc73000 size=1000
+[ 8063.780399] NVRM: Xid (PCI:0000:01:00): 120, GSP task exception: illegal instruction (cause:0x2) @ pc:0x5addcac, task:1
+[ 8069.294649] NVRM: Xid (PCI:0000:01:00): 140, An uncorrectable ECC error detected (possible firmware handling failure) DRAM:169, LTC:0, MMU:0, PCIE:0

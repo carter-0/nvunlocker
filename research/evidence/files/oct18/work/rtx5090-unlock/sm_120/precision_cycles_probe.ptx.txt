@@ -1,0 +1,2946 @@
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /root/tensor-unlock/crossgen-validation/precision_cycles_probe.cu 
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /root/tensor-unlock/crossgen-validation/precision_cycles_probe.cu
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /root/tensor-unlock/crossgen-validation/precision_cycles_probe.cu
+ptxasOptions = -v  --generate-line-info 
+
+//
+//
+//
+//
+//
+//
+
+.version 8.7
+.target sm_120
+.address_size 64
+
+//
+//
+//
+//
+//
+
+.visible .entry _Z18precision_sentinelIL4Mode1EEvPf(
+.param .u64 _Z18precision_sentinelIL4Mode1EEvPf_param_0
+)
+{
+.reg .pred %p<2>;
+.reg .b32 %r<34>;
+.reg .b64 %rd<5>;
+.loc	1 112 0
+
+ld.param.u64 %rd1, [_Z18precision_sentinelIL4Mode1EEvPf_param_0];
+mov.b32 %r33, 0;
+mov.b32 %r29, 1149239296;
+mov.u32 %r30, %r29;
+mov.u32 %r31, %r29;
+mov.u32 %r32, %r29;
+$L__BB0_1:
+.pragma "nounroll";
+.loc	1 117 3
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 117 3
+mov.b32 %r22, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r32,%r31,%r30,%r29}, {%r22,%r22,%r22,%r22}, {%r22,%r22}, {%r32,%r31,%r30,%r29};
+//
+.loc	1 117 3
+add.s32 %r33, %r33, 1;
+setp.ne.s32 %p1, %r33, 257;
+@%p1 bra $L__BB0_1;
+.loc	1 0 3
+mov.u32 %r27, %tid.x;
+shl.b32 %r28, %r27, 2;
+cvta.to.global.u64 %rd2, %rd1;
+.loc	1 119 3
+mul.wide.u32 %rd3, %r28, 4;
+add.s64 %rd4, %rd2, %rd3;
+st.global.u32 [%rd4], %r32;
+st.global.u32 [%rd4+4], %r31;
+st.global.u32 [%rd4+8], %r30;
+st.global.u32 [%rd4+12], %r29;
+.loc	1 120 1
+ret;
+
+}
+//
+.visible .entry _Z18precision_sentinelIL4Mode0EEvPf(
+.param .u64 _Z18precision_sentinelIL4Mode0EEvPf_param_0
+)
+{
+.reg .pred %p<2>;
+.reg .b16 %rs<5>;
+.reg .b32 %r<24>;
+.reg .f32 %f<5>;
+.reg .b64 %rd<5>;
+.loc	1 112 0
+
+ld.param.u64 %rd1, [_Z18precision_sentinelIL4Mode0EEvPf_param_0];
+mov.b32 %r23, 0;
+mov.b32 %r21, 1677747200;
+mov.u32 %r22, %r21;
+$L__BB1_1:
+.pragma "nounroll";
+.loc	1 117 3
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 117 3
+mov.b32 %r16, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r22,%r21}, {%r16,%r16,%r16,%r16}, {%r16,%r16}, {%r22,%r21};
+//
+.loc	1 117 3
+add.s32 %r23, %r23, 1;
+setp.ne.s32 %p1, %r23, 257;
+@%p1 bra $L__BB1_1;
+.loc	1 0 3
+mov.u32 %r19, %tid.x;
+shl.b32 %r20, %r19, 2;
+cvta.to.global.u64 %rd2, %rd1;
+.loc	1 119 3
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 119 3
+cvt.u16.u32 %rs1, %r22;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 119 3
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f1, %rs1;}
+
+//
+.loc	1 119 3
+mul.wide.u32 %rd3, %r20, 4;
+add.s64 %rd4, %rd2, %rd3;
+st.global.f32 [%rd4], %f1;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 119 3
+{ .reg .b16 tmp; mov.b32 {tmp, %rs2}, %r22; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f2, %rs2;}
+
+//
+.loc	1 119 3
+st.global.f32 [%rd4+4], %f2;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 119 3
+cvt.u16.u32 %rs3, %r21;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f3, %rs3;}
+
+//
+.loc	1 119 3
+st.global.f32 [%rd4+8], %f3;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 119 3
+{ .reg .b16 tmp; mov.b32 {tmp, %rs4}, %r21; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f4, %rs4;}
+
+//
+.loc	1 119 3
+st.global.f32 [%rd4+12], %f4;
+.loc	1 120 1
+ret;
+
+}
+//
+.visible .entry _Z10throughputIL4Mode0EEvPfP6Timingi(
+.param .u64 _Z10throughputIL4Mode0EEvPfP6Timingi_param_0,
+.param .u64 _Z10throughputIL4Mode0EEvPfP6Timingi_param_1,
+.param .u32 _Z10throughputIL4Mode0EEvPfP6Timingi_param_2
+)
+{
+.reg .pred %p<16>;
+.reg .b16 %rs<49>;
+.reg .b32 %r<364>;
+.reg .f32 %f<308>;
+.reg .b64 %rd<19>;
+.loc	1 60 0
+//
+.shared .align 4 .b8 _ZZ10throughputIL4Mode0EEvPfP6TimingiE10completion[512];
+ld.param.u64 %rd3, [_Z10throughputIL4Mode0EEvPfP6Timingi_param_1];
+ld.param.u32 %r88, [_Z10throughputIL4Mode0EEvPfP6Timingi_param_2];
+cvta.to.global.u64 %rd1, %rd3;
+.loc	1 74 3
+mov.u32 %r1, %tid.x;
+setp.ne.s32 %p1, %r1, 0;
+@%p1 bra $L__BB2_2;
+.loc	1 74 3
+.loc	1 56 3, function_name $L__info_string4, inlined_at 1 74 3
+//
+mov.u32 %r89, %smid;
+//
+.loc	1 74 3
+mov.u32 %r90, %ctaid.x;
+mul.wide.u32 %rd5, %r90, 24;
+add.s64 %rd6, %rd1, %rd5;
+st.global.u32 [%rd6+16], %r89;
+.loc	1 74 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 74 3
+//
+mov.u64 %rd4, %clock64;
+//
+.loc	1 74 3
+st.global.u64 [%rd6], %rd4;
+$L__BB2_2:
+.loc	1 75 3
+bar.sync 0;
+.loc	1 76 3
+setp.lt.s32 %p2, %r88, 1;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r312, 0;
+mov.u32 %r313, %r312;
+mov.u32 %r314, %r312;
+mov.u32 %r315, %r312;
+mov.u32 %r316, %r312;
+mov.u32 %r317, %r312;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r318, %r312;
+mov.u32 %r319, %r312;
+@%p2 bra $L__BB2_25;
+.loc	1 78 5
+and.b32 %r2, %r88, 3;
+setp.lt.u32 %p3, %r88, 4;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r312, 0;
+mov.u32 %r320, %r312;
+@%p3 bra $L__BB2_14;
+.loc	1 78 5
+and.b32 %r94, %r88, 2147483644;
+neg.s32 %r310, %r94;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r311, 0;
+mov.u32 %r312, %r311;
+mov.u32 %r313, %r311;
+mov.u32 %r314, %r311;
+mov.u32 %r315, %r311;
+mov.u32 %r316, %r311;
+mov.u32 %r317, %r311;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r318, %r311;
+mov.u32 %r319, %r311;
+mov.u32 %r320, %r311;
+$L__BB2_5:
+.loc	1 79 7
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r222, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r317,%r316}, {%r222,%r222,%r222,%r222}, {%r222,%r222}, {%r317,%r316};
+//
+mov.b32 %r190, 671098880;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r315,%r314}, {%r190,%r190,%r190,%r190}, {%r222,%r222}, {%r315,%r314};
+//
+mov.b32 %r200, 738208768;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r313,%r312}, {%r200,%r200,%r200,%r200}, {%r222,%r222}, {%r313,%r312};
+//
+mov.b32 %r210, 805318656;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r318,%r319}, {%r210,%r210,%r210,%r210}, {%r222,%r222}, {%r318,%r319};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r317,%r316}, {%r222,%r222,%r222,%r222}, {%r222,%r222}, {%r317,%r316};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r315,%r314}, {%r190,%r190,%r190,%r190}, {%r222,%r222}, {%r315,%r314};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r313,%r312}, {%r200,%r200,%r200,%r200}, {%r222,%r222}, {%r313,%r312};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r318,%r319}, {%r210,%r210,%r210,%r210}, {%r222,%r222}, {%r318,%r319};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r317,%r316}, {%r222,%r222,%r222,%r222}, {%r222,%r222}, {%r317,%r316};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r315,%r314}, {%r190,%r190,%r190,%r190}, {%r222,%r222}, {%r315,%r314};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r313,%r312}, {%r200,%r200,%r200,%r200}, {%r222,%r222}, {%r313,%r312};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r318,%r319}, {%r210,%r210,%r210,%r210}, {%r222,%r222}, {%r318,%r319};
+//
+add.s32 %r225, %r311, 252;
+and.b32 %r21, %r225, 252;
+setp.eq.s32 %p4, %r21, 0;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r317,%r316}, {%r222,%r222,%r222,%r222}, {%r222,%r222}, {%r317,%r316};
+//
+.loc	1 83 7
+@%p4 bra $L__BB2_6;
+bra.uni $L__BB2_7;
+$L__BB2_6:
+.loc	1 85 9
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs1, %r317;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f148, %rs1;}
+
+//
+.loc	1 85 9
+add.f32 %f307, %f148, %f307;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs2}, %r317; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f149, %rs2;}
+
+//
+.loc	1 85 9
+add.f32 %f306, %f149, %f306;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs3, %r316;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f150, %rs3;}
+
+//
+.loc	1 85 9
+add.f32 %f305, %f150, %f305;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs4}, %r316; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f151, %rs4;}
+
+//
+.loc	1 85 9
+add.f32 %f304, %f151, %f304;
+mov.b32 %r316, 0;
+mov.u32 %r317, %r316;
+$L__BB2_7:
+.loc	1 0 9
+setp.ne.s32 %p5, %r21, 0;
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r232, 671098880;
+mov.b32 %r234, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r315,%r314}, {%r232,%r232,%r232,%r232}, {%r234,%r234}, {%r315,%r314};
+//
+@%p5 bra $L__BB2_9;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs5, %r315;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f152, %rs5;}
+
+//
+.loc	1 85 9
+add.f32 %f303, %f152, %f303;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs6}, %r315; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f153, %rs6;}
+
+//
+.loc	1 85 9
+add.f32 %f302, %f153, %f302;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs7, %r314;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f154, %rs7;}
+
+//
+.loc	1 85 9
+add.f32 %f301, %f154, %f301;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs8}, %r314; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f155, %rs8;}
+
+//
+.loc	1 85 9
+add.f32 %f300, %f155, %f300;
+mov.b32 %r314, 0;
+mov.u32 %r315, %r314;
+$L__BB2_9:
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r243, 738208768;
+mov.b32 %r245, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r313,%r312}, {%r243,%r243,%r243,%r243}, {%r245,%r245}, {%r313,%r312};
+//
+@%p5 bra $L__BB2_11;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs9, %r313;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f156, %rs9;}
+
+//
+.loc	1 85 9
+add.f32 %f299, %f156, %f299;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs10}, %r313; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f157, %rs10;}
+
+//
+.loc	1 85 9
+add.f32 %f298, %f157, %f298;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs11, %r312;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f158, %rs11;}
+
+//
+.loc	1 85 9
+add.f32 %f297, %f158, %f297;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs12}, %r312; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f159, %rs12;}
+
+//
+.loc	1 85 9
+add.f32 %f296, %f159, %f296;
+mov.b32 %r312, 0;
+mov.u32 %r313, %r312;
+$L__BB2_11:
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r254, 805318656;
+mov.b32 %r256, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r318,%r319}, {%r254,%r254,%r254,%r254}, {%r256,%r256}, {%r318,%r319};
+//
+@%p5 bra $L__BB2_13;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs13, %r318;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f160, %rs13;}
+
+//
+.loc	1 85 9
+add.f32 %f295, %f160, %f295;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs14}, %r318; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f161, %rs14;}
+
+//
+.loc	1 85 9
+add.f32 %f294, %f161, %f294;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs15, %r319;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f162, %rs15;}
+
+//
+.loc	1 85 9
+add.f32 %f293, %f162, %f293;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs16}, %r319; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f163, %rs16;}
+
+//
+.loc	1 85 9
+add.f32 %f292, %f163, %f292;
+mov.b32 %r318, 0;
+mov.u32 %r319, %r318;
+$L__BB2_13:
+.loc	1 76 23
+add.s32 %r320, %r320, 4;
+.loc	1 76 3
+add.s32 %r311, %r311, -4;
+add.s32 %r310, %r310, 4;
+setp.eq.s32 %p8, %r310, 0;
+@%p8 bra $L__BB2_14;
+bra.uni $L__BB2_5;
+$L__BB2_14:
+.loc	1 78 5
+setp.eq.s32 %p9, %r2, 0;
+@%p9 bra $L__BB2_25;
+.loc	1 83 7
+neg.s32 %r330, %r2;
+$L__BB2_16:
+.pragma "nounroll";
+.loc	1 0 7
+and.b32 %r44, %r320, 255;
+setp.ne.s32 %p10, %r44, 255;
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r267, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r317,%r316}, {%r267,%r267,%r267,%r267}, {%r267,%r267}, {%r317,%r316};
+//
+.loc	1 83 7
+@%p10 bra $L__BB2_18;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs17, %r317;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f164, %rs17;}
+
+//
+.loc	1 85 9
+add.f32 %f307, %f164, %f307;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs18}, %r317; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f165, %rs18;}
+
+//
+.loc	1 85 9
+add.f32 %f306, %f165, %f306;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs19, %r316;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f166, %rs19;}
+
+//
+.loc	1 85 9
+add.f32 %f305, %f166, %f305;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs20}, %r316; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f167, %rs20;}
+
+//
+.loc	1 85 9
+add.f32 %f304, %f167, %f304;
+mov.b32 %r316, 0;
+mov.u32 %r317, %r316;
+$L__BB2_18:
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r276, 671098880;
+mov.b32 %r278, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r315,%r314}, {%r276,%r276,%r276,%r276}, {%r278,%r278}, {%r315,%r314};
+//
+.loc	1 83 7
+@%p10 bra $L__BB2_20;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs21, %r315;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f168, %rs21;}
+
+//
+.loc	1 85 9
+add.f32 %f303, %f168, %f303;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs22}, %r315; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f169, %rs22;}
+
+//
+.loc	1 85 9
+add.f32 %f302, %f169, %f302;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs23, %r314;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f170, %rs23;}
+
+//
+.loc	1 85 9
+add.f32 %f301, %f170, %f301;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs24}, %r314; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f171, %rs24;}
+
+//
+.loc	1 85 9
+add.f32 %f300, %f171, %f300;
+mov.b32 %r314, 0;
+mov.u32 %r315, %r314;
+$L__BB2_20:
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r287, 738208768;
+mov.b32 %r289, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r313,%r312}, {%r287,%r287,%r287,%r287}, {%r289,%r289}, {%r313,%r312};
+//
+.loc	1 83 7
+@%p10 bra $L__BB2_22;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs25, %r313;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f172, %rs25;}
+
+//
+.loc	1 85 9
+add.f32 %f299, %f172, %f299;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs26}, %r313; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f173, %rs26;}
+
+//
+.loc	1 85 9
+add.f32 %f298, %f173, %f298;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs27, %r312;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f174, %rs27;}
+
+//
+.loc	1 85 9
+add.f32 %f297, %f174, %f297;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs28}, %r312; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f175, %rs28;}
+
+//
+.loc	1 85 9
+add.f32 %f296, %f175, %f296;
+mov.b32 %r312, 0;
+mov.u32 %r313, %r312;
+$L__BB2_22:
+.loc	1 27 13, function_name $L__info_string1, inlined_at 1 79 7
+mov.b32 %r298, 805318656;
+mov.b32 %r300, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r318,%r319}, {%r298,%r298,%r298,%r298}, {%r300,%r300}, {%r318,%r319};
+//
+.loc	1 83 7
+@%p10 bra $L__BB2_24;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs29, %r318;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f176, %rs29;}
+
+//
+.loc	1 85 9
+add.f32 %f295, %f176, %f295;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs30}, %r318; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f177, %rs30;}
+
+//
+.loc	1 85 9
+add.f32 %f294, %f177, %f294;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+cvt.u16.u32 %rs31, %r319;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f178, %rs31;}
+
+//
+.loc	1 85 9
+add.f32 %f293, %f178, %f293;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 85 9
+{ .reg .b16 tmp; mov.b32 {tmp, %rs32}, %r319; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f179, %rs32;}
+
+//
+.loc	1 85 9
+add.f32 %f292, %f179, %f292;
+mov.b32 %r318, 0;
+mov.u32 %r319, %r318;
+$L__BB2_24:
+.loc	1 76 23
+add.s32 %r320, %r320, 1;
+.loc	1 76 3
+add.s32 %r330, %r330, 1;
+setp.eq.s32 %p14, %r330, 0;
+@%p14 bra $L__BB2_25;
+bra.uni $L__BB2_16;
+$L__BB2_25:
+.loc	1 74 3
+setp.ne.s32 %p15, %r1, 0;
+.loc	1 96 5
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs33, %r317;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f180, %rs33;}
+
+//
+.loc	1 96 5
+add.f32 %f129, %f307, %f180;
+add.f32 %f196, %f129, 0f00000000;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs34}, %r317; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f181, %rs34;}
+
+//
+.loc	1 96 5
+add.f32 %f130, %f306, %f181;
+add.f32 %f197, %f196, %f130;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs35, %r316;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f182, %rs35;}
+
+//
+.loc	1 96 5
+add.f32 %f131, %f305, %f182;
+add.f32 %f198, %f197, %f131;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs36}, %r316; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f183, %rs36;}
+
+//
+.loc	1 96 5
+add.f32 %f132, %f304, %f183;
+add.f32 %f199, %f198, %f132;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs37, %r315;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f184, %rs37;}
+
+//
+.loc	1 96 5
+add.f32 %f133, %f303, %f184;
+add.f32 %f200, %f199, %f133;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs38}, %r315; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f185, %rs38;}
+
+//
+.loc	1 96 5
+add.f32 %f134, %f302, %f185;
+add.f32 %f201, %f200, %f134;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs39, %r314;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f186, %rs39;}
+
+//
+.loc	1 96 5
+add.f32 %f135, %f301, %f186;
+add.f32 %f202, %f201, %f135;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs40}, %r314; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f187, %rs40;}
+
+//
+.loc	1 96 5
+add.f32 %f136, %f300, %f187;
+add.f32 %f203, %f202, %f136;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs41, %r313;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f188, %rs41;}
+
+//
+.loc	1 96 5
+add.f32 %f137, %f299, %f188;
+add.f32 %f204, %f203, %f137;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs42}, %r313; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f189, %rs42;}
+
+//
+.loc	1 96 5
+add.f32 %f138, %f298, %f189;
+add.f32 %f205, %f204, %f138;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs43, %r312;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f190, %rs43;}
+
+//
+.loc	1 96 5
+add.f32 %f139, %f297, %f190;
+add.f32 %f206, %f205, %f139;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs44}, %r312; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f191, %rs44;}
+
+//
+.loc	1 96 5
+add.f32 %f140, %f296, %f191;
+add.f32 %f207, %f206, %f140;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs45, %r318;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f192, %rs45;}
+
+//
+.loc	1 96 5
+add.f32 %f141, %f295, %f192;
+add.f32 %f208, %f207, %f141;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs46}, %r318; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f193, %rs46;}
+
+//
+.loc	1 96 5
+add.f32 %f142, %f294, %f193;
+add.f32 %f209, %f208, %f142;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+cvt.u16.u32 %rs47, %r319;
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f194, %rs47;}
+
+//
+.loc	1 96 5
+add.f32 %f143, %f293, %f194;
+add.f32 %f210, %f209, %f143;
+.loc	1 48 5, function_name $L__info_string2, inlined_at 1 96 5
+{ .reg .b16 tmp; mov.b32 {tmp, %rs48}, %r319; }
+.loc	2 708 1, function_name $L__info_string3, inlined_at 1 48 5
+//
+{ cvt.f32.f16 %f195, %rs48;}
+
+//
+.loc	1 96 5
+add.f32 %f144, %f292, %f195;
+add.f32 %f211, %f210, %f144;
+.loc	1 98 3
+shl.b32 %r304, %r1, 2;
+mov.u32 %r305, _ZZ10throughputIL4Mode0EEvPfP6TimingiE10completion;
+add.s32 %r306, %r305, %r304;
+st.volatile.shared.f32 [%r306], %f211;
+.loc	1 99 3
+bar.sync 0;
+.loc	1 100 3
+@%p15 bra $L__BB2_27;
+.loc	1 0 3
+ld.param.u64 %rd18, [_Z10throughputIL4Mode0EEvPfP6Timingi_param_1];
+.loc	1 100 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 100 3
+//
+mov.u64 %rd7, %clock64;
+//
+.loc	1 100 3
+mov.u32 %r307, %ctaid.x;
+cvta.to.global.u64 %rd8, %rd18;
+mul.wide.u32 %rd9, %r307, 24;
+add.s64 %rd10, %rd8, %rd9;
+st.global.u64 [%rd10+8], %rd7;
+$L__BB2_27:
+.loc	1 0 3
+ld.param.u64 %rd17, [_Z10throughputIL4Mode0EEvPfP6Timingi_param_0];
+cvta.to.global.u64 %rd11, %rd17;
+.loc	1 101 3
+mov.u32 %r308, %ctaid.x;
+shl.b32 %r309, %r1, 4;
+mul.wide.u32 %rd12, %r308, 2048;
+cvt.u64.u32 %rd13, %r309;
+add.s64 %rd14, %rd12, %rd13;
+.loc	1 105 5
+shl.b64 %rd15, %rd14, 2;
+add.s64 %rd16, %rd11, %rd15;
+st.global.f32 [%rd16], %f129;
+st.global.f32 [%rd16+4], %f130;
+st.global.f32 [%rd16+8], %f131;
+st.global.f32 [%rd16+12], %f132;
+st.global.f32 [%rd16+16], %f133;
+st.global.f32 [%rd16+20], %f134;
+st.global.f32 [%rd16+24], %f135;
+st.global.f32 [%rd16+28], %f136;
+st.global.f32 [%rd16+32], %f137;
+st.global.f32 [%rd16+36], %f138;
+st.global.f32 [%rd16+40], %f139;
+st.global.f32 [%rd16+44], %f140;
+st.global.f32 [%rd16+48], %f141;
+st.global.f32 [%rd16+52], %f142;
+st.global.f32 [%rd16+56], %f143;
+st.global.f32 [%rd16+60], %f144;
+.loc	1 107 1
+ret;
+
+}
+//
+.visible .entry _Z10throughputIL4Mode1EEvPfP6Timingi(
+.param .u64 _Z10throughputIL4Mode1EEvPfP6Timingi_param_0,
+.param .u64 _Z10throughputIL4Mode1EEvPfP6Timingi_param_1,
+.param .u32 _Z10throughputIL4Mode1EEvPfP6Timingi_param_2
+)
+{
+.reg .pred %p<16>;
+.reg .b32 %r<562>;
+.reg .f32 %f<308>;
+.reg .b64 %rd<19>;
+.loc	1 60 0
+//
+.shared .align 4 .b8 _ZZ10throughputIL4Mode1EEvPfP6TimingiE10completion[512];
+ld.param.u64 %rd3, [_Z10throughputIL4Mode1EEvPfP6Timingi_param_1];
+ld.param.u32 %r158, [_Z10throughputIL4Mode1EEvPfP6Timingi_param_2];
+cvta.to.global.u64 %rd1, %rd3;
+.loc	1 74 3
+mov.u32 %r1, %tid.x;
+setp.ne.s32 %p1, %r1, 0;
+@%p1 bra $L__BB3_2;
+.loc	1 74 3
+.loc	1 56 3, function_name $L__info_string4, inlined_at 1 74 3
+//
+mov.u32 %r159, %smid;
+//
+.loc	1 74 3
+mov.u32 %r160, %ctaid.x;
+mul.wide.u32 %rd5, %r160, 24;
+add.s64 %rd6, %rd1, %rd5;
+st.global.u32 [%rd6+16], %r159;
+.loc	1 74 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 74 3
+//
+mov.u64 %rd4, %clock64;
+//
+.loc	1 74 3
+st.global.u64 [%rd6], %rd4;
+$L__BB3_2:
+.loc	1 75 3
+bar.sync 0;
+.loc	1 76 3
+setp.lt.s32 %p2, %r158, 1;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+mov.u32 %r466, %r462;
+mov.u32 %r467, %r462;
+mov.u32 %r468, %r462;
+mov.u32 %r469, %r462;
+mov.u32 %r470, %r462;
+mov.u32 %r471, %r462;
+mov.u32 %r472, %r462;
+mov.u32 %r473, %r462;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r474, %r462;
+mov.u32 %r475, %r462;
+mov.u32 %r476, %r462;
+mov.u32 %r477, %r462;
+@%p2 bra $L__BB3_25;
+.loc	1 78 5
+and.b32 %r2, %r158, 3;
+setp.lt.u32 %p3, %r158, 4;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r462, 0;
+mov.u32 %r478, %r462;
+@%p3 bra $L__BB3_14;
+.loc	1 78 5
+and.b32 %r164, %r158, 2147483644;
+neg.s32 %r460, %r164;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r461, 0;
+mov.u32 %r462, %r461;
+mov.u32 %r463, %r461;
+mov.u32 %r464, %r461;
+mov.u32 %r465, %r461;
+mov.u32 %r466, %r461;
+mov.u32 %r467, %r461;
+mov.u32 %r468, %r461;
+mov.u32 %r469, %r461;
+mov.u32 %r470, %r461;
+mov.u32 %r471, %r461;
+mov.u32 %r472, %r461;
+mov.u32 %r473, %r461;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r474, %r461;
+mov.u32 %r475, %r461;
+mov.u32 %r476, %r461;
+mov.u32 %r477, %r461;
+mov.u32 %r478, %r461;
+$L__BB3_5:
+.loc	1 79 7
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r342, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+mov.b32 %r298, 671098880;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+mov.b32 %r312, 738208768;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+mov.b32 %r326, 805318656;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+add.s32 %r347, %r461, 252;
+and.b32 %r35, %r347, 252;
+setp.eq.s32 %p4, %r35, 0;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+.loc	1 83 7
+@%p4 bra $L__BB3_6;
+bra.uni $L__BB3_7;
+$L__BB3_6:
+.loc	1 85 9
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f148, %r473;
+.loc	1 85 9
+add.f32 %f307, %f307, %f148;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f149, %r472;
+.loc	1 85 9
+add.f32 %f306, %f306, %f149;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f150, %r471;
+.loc	1 85 9
+add.f32 %f305, %f305, %f150;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f151, %r470;
+.loc	1 85 9
+add.f32 %f304, %f304, %f151;
+mov.b32 %r470, 0;
+mov.u32 %r471, %r470;
+mov.u32 %r472, %r470;
+mov.u32 %r473, %r470;
+$L__BB3_7:
+.loc	1 0 9
+setp.ne.s32 %p5, %r35, 0;
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r356, 671098880;
+mov.b32 %r358, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r469,%r468,%r467,%r466}, {%r356,%r356,%r356,%r356}, {%r358,%r358}, {%r469,%r468,%r467,%r466};
+//
+@%p5 bra $L__BB3_9;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f152, %r469;
+.loc	1 85 9
+add.f32 %f303, %f303, %f152;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f153, %r468;
+.loc	1 85 9
+add.f32 %f302, %f302, %f153;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f154, %r467;
+.loc	1 85 9
+add.f32 %f301, %f301, %f154;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f155, %r466;
+.loc	1 85 9
+add.f32 %f300, %f300, %f155;
+mov.b32 %r466, 0;
+mov.u32 %r467, %r466;
+mov.u32 %r468, %r466;
+mov.u32 %r469, %r466;
+$L__BB3_9:
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r371, 738208768;
+mov.b32 %r373, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r465,%r464,%r463,%r462}, {%r371,%r371,%r371,%r371}, {%r373,%r373}, {%r465,%r464,%r463,%r462};
+//
+@%p5 bra $L__BB3_11;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f156, %r465;
+.loc	1 85 9
+add.f32 %f299, %f299, %f156;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f157, %r464;
+.loc	1 85 9
+add.f32 %f298, %f298, %f157;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f158, %r463;
+.loc	1 85 9
+add.f32 %f297, %f297, %f158;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f159, %r462;
+.loc	1 85 9
+add.f32 %f296, %f296, %f159;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+$L__BB3_11:
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r386, 805318656;
+mov.b32 %r388, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r474,%r475,%r476,%r477}, {%r386,%r386,%r386,%r386}, {%r388,%r388}, {%r474,%r475,%r476,%r477};
+//
+@%p5 bra $L__BB3_13;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f160, %r474;
+.loc	1 85 9
+add.f32 %f295, %f295, %f160;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f161, %r475;
+.loc	1 85 9
+add.f32 %f294, %f294, %f161;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f162, %r476;
+.loc	1 85 9
+add.f32 %f293, %f293, %f162;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f163, %r477;
+.loc	1 85 9
+add.f32 %f292, %f292, %f163;
+mov.b32 %r474, 0;
+mov.u32 %r475, %r474;
+mov.u32 %r476, %r474;
+mov.u32 %r477, %r474;
+$L__BB3_13:
+.loc	1 76 23
+add.s32 %r478, %r478, 4;
+.loc	1 76 3
+add.s32 %r461, %r461, -4;
+add.s32 %r460, %r460, 4;
+setp.eq.s32 %p8, %r460, 0;
+@%p8 bra $L__BB3_14;
+bra.uni $L__BB3_5;
+$L__BB3_14:
+.loc	1 78 5
+setp.eq.s32 %p9, %r2, 0;
+@%p9 bra $L__BB3_25;
+.loc	1 83 7
+neg.s32 %r496, %r2;
+$L__BB3_16:
+.pragma "nounroll";
+.loc	1 0 7
+and.b32 %r76, %r478, 255;
+setp.ne.s32 %p10, %r76, 255;
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r403, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r473,%r472,%r471,%r470}, {%r403,%r403,%r403,%r403}, {%r403,%r403}, {%r473,%r472,%r471,%r470};
+//
+.loc	1 83 7
+@%p10 bra $L__BB3_18;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f164, %r473;
+.loc	1 85 9
+add.f32 %f307, %f307, %f164;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f165, %r472;
+.loc	1 85 9
+add.f32 %f306, %f306, %f165;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f166, %r471;
+.loc	1 85 9
+add.f32 %f305, %f305, %f166;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f167, %r470;
+.loc	1 85 9
+add.f32 %f304, %f304, %f167;
+mov.b32 %r470, 0;
+mov.u32 %r471, %r470;
+mov.u32 %r472, %r470;
+mov.u32 %r473, %r470;
+$L__BB3_18:
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r416, 671098880;
+mov.b32 %r418, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r469,%r468,%r467,%r466}, {%r416,%r416,%r416,%r416}, {%r418,%r418}, {%r469,%r468,%r467,%r466};
+//
+.loc	1 83 7
+@%p10 bra $L__BB3_20;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f168, %r469;
+.loc	1 85 9
+add.f32 %f303, %f303, %f168;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f169, %r468;
+.loc	1 85 9
+add.f32 %f302, %f302, %f169;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f170, %r467;
+.loc	1 85 9
+add.f32 %f301, %f301, %f170;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f171, %r466;
+.loc	1 85 9
+add.f32 %f300, %f300, %f171;
+mov.b32 %r466, 0;
+mov.u32 %r467, %r466;
+mov.u32 %r468, %r466;
+mov.u32 %r469, %r466;
+$L__BB3_20:
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r431, 738208768;
+mov.b32 %r433, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r465,%r464,%r463,%r462}, {%r431,%r431,%r431,%r431}, {%r433,%r433}, {%r465,%r464,%r463,%r462};
+//
+.loc	1 83 7
+@%p10 bra $L__BB3_22;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f172, %r465;
+.loc	1 85 9
+add.f32 %f299, %f299, %f172;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f173, %r464;
+.loc	1 85 9
+add.f32 %f298, %f298, %f173;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f174, %r463;
+.loc	1 85 9
+add.f32 %f297, %f297, %f174;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f175, %r462;
+.loc	1 85 9
+add.f32 %f296, %f296, %f175;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+$L__BB3_22:
+.loc	1 32 13, function_name $L__info_string0, inlined_at 1 79 7
+mov.b32 %r446, 805318656;
+mov.b32 %r448, 603988992;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.f16.f16.f32 {%r474,%r475,%r476,%r477}, {%r446,%r446,%r446,%r446}, {%r448,%r448}, {%r474,%r475,%r476,%r477};
+//
+.loc	1 83 7
+@%p10 bra $L__BB3_24;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f176, %r474;
+.loc	1 85 9
+add.f32 %f295, %f295, %f176;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f177, %r475;
+.loc	1 85 9
+add.f32 %f294, %f294, %f177;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f178, %r476;
+.loc	1 85 9
+add.f32 %f293, %f293, %f178;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 85 9
+mov.b32 %f179, %r477;
+.loc	1 85 9
+add.f32 %f292, %f292, %f179;
+mov.b32 %r474, 0;
+mov.u32 %r475, %r474;
+mov.u32 %r476, %r474;
+mov.u32 %r477, %r474;
+$L__BB3_24:
+.loc	1 76 23
+add.s32 %r478, %r478, 1;
+.loc	1 76 3
+add.s32 %r496, %r496, 1;
+setp.eq.s32 %p14, %r496, 0;
+@%p14 bra $L__BB3_25;
+bra.uni $L__BB3_16;
+$L__BB3_25:
+.loc	1 74 3
+setp.ne.s32 %p15, %r1, 0;
+.loc	1 96 5
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f180, %r473;
+.loc	1 96 5
+add.f32 %f129, %f307, %f180;
+add.f32 %f181, %f129, 0f00000000;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f182, %r472;
+.loc	1 96 5
+add.f32 %f130, %f306, %f182;
+add.f32 %f183, %f181, %f130;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f184, %r471;
+.loc	1 96 5
+add.f32 %f131, %f305, %f184;
+add.f32 %f185, %f183, %f131;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f186, %r470;
+.loc	1 96 5
+add.f32 %f132, %f304, %f186;
+add.f32 %f187, %f185, %f132;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f188, %r469;
+.loc	1 96 5
+add.f32 %f133, %f303, %f188;
+add.f32 %f189, %f187, %f133;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f190, %r468;
+.loc	1 96 5
+add.f32 %f134, %f302, %f190;
+add.f32 %f191, %f189, %f134;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f192, %r467;
+.loc	1 96 5
+add.f32 %f135, %f301, %f192;
+add.f32 %f193, %f191, %f135;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f194, %r466;
+.loc	1 96 5
+add.f32 %f136, %f300, %f194;
+add.f32 %f195, %f193, %f136;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f196, %r465;
+.loc	1 96 5
+add.f32 %f137, %f299, %f196;
+add.f32 %f197, %f195, %f137;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f198, %r464;
+.loc	1 96 5
+add.f32 %f138, %f298, %f198;
+add.f32 %f199, %f197, %f138;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f200, %r463;
+.loc	1 96 5
+add.f32 %f139, %f297, %f200;
+add.f32 %f201, %f199, %f139;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f202, %r462;
+.loc	1 96 5
+add.f32 %f140, %f296, %f202;
+add.f32 %f203, %f201, %f140;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f204, %r474;
+.loc	1 96 5
+add.f32 %f141, %f295, %f204;
+add.f32 %f205, %f203, %f141;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f206, %r475;
+.loc	1 96 5
+add.f32 %f142, %f294, %f206;
+add.f32 %f207, %f205, %f142;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f208, %r476;
+.loc	1 96 5
+add.f32 %f143, %f293, %f208;
+add.f32 %f209, %f207, %f143;
+.loc	1 49 8, function_name $L__info_string6, inlined_at 1 96 5
+mov.b32 %f210, %r477;
+.loc	1 96 5
+add.f32 %f144, %f292, %f210;
+add.f32 %f211, %f209, %f144;
+.loc	1 98 3
+shl.b32 %r454, %r1, 2;
+mov.u32 %r455, _ZZ10throughputIL4Mode1EEvPfP6TimingiE10completion;
+add.s32 %r456, %r455, %r454;
+st.volatile.shared.f32 [%r456], %f211;
+.loc	1 99 3
+bar.sync 0;
+.loc	1 100 3
+@%p15 bra $L__BB3_27;
+.loc	1 0 3
+ld.param.u64 %rd18, [_Z10throughputIL4Mode1EEvPfP6Timingi_param_1];
+.loc	1 100 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 100 3
+//
+mov.u64 %rd7, %clock64;
+//
+.loc	1 100 3
+mov.u32 %r457, %ctaid.x;
+cvta.to.global.u64 %rd8, %rd18;
+mul.wide.u32 %rd9, %r457, 24;
+add.s64 %rd10, %rd8, %rd9;
+st.global.u64 [%rd10+8], %rd7;
+$L__BB3_27:
+.loc	1 0 3
+ld.param.u64 %rd17, [_Z10throughputIL4Mode1EEvPfP6Timingi_param_0];
+cvta.to.global.u64 %rd11, %rd17;
+.loc	1 101 3
+mov.u32 %r458, %ctaid.x;
+shl.b32 %r459, %r1, 4;
+mul.wide.u32 %rd12, %r458, 2048;
+cvt.u64.u32 %rd13, %r459;
+add.s64 %rd14, %rd12, %rd13;
+.loc	1 105 5
+shl.b64 %rd15, %rd14, 2;
+add.s64 %rd16, %rd11, %rd15;
+st.global.f32 [%rd16], %f129;
+st.global.f32 [%rd16+4], %f130;
+st.global.f32 [%rd16+8], %f131;
+st.global.f32 [%rd16+12], %f132;
+st.global.f32 [%rd16+16], %f133;
+st.global.f32 [%rd16+20], %f134;
+st.global.f32 [%rd16+24], %f135;
+st.global.f32 [%rd16+28], %f136;
+st.global.f32 [%rd16+32], %f137;
+st.global.f32 [%rd16+36], %f138;
+st.global.f32 [%rd16+40], %f139;
+st.global.f32 [%rd16+44], %f140;
+st.global.f32 [%rd16+48], %f141;
+st.global.f32 [%rd16+52], %f142;
+st.global.f32 [%rd16+56], %f143;
+st.global.f32 [%rd16+60], %f144;
+.loc	1 107 1
+ret;
+
+}
+//
+.visible .entry _Z10throughputIL4Mode2EEvPfP6Timingi(
+.param .u64 _Z10throughputIL4Mode2EEvPfP6Timingi_param_0,
+.param .u64 _Z10throughputIL4Mode2EEvPfP6Timingi_param_1,
+.param .u32 _Z10throughputIL4Mode2EEvPfP6Timingi_param_2
+)
+{
+.reg .pred %p<16>;
+.reg .b32 %r<562>;
+.reg .f32 %f<308>;
+.reg .b64 %rd<19>;
+.loc	1 60 0
+//
+.shared .align 4 .b8 _ZZ10throughputIL4Mode2EEvPfP6TimingiE10completion[512];
+ld.param.u64 %rd3, [_Z10throughputIL4Mode2EEvPfP6Timingi_param_1];
+ld.param.u32 %r158, [_Z10throughputIL4Mode2EEvPfP6Timingi_param_2];
+cvta.to.global.u64 %rd1, %rd3;
+.loc	1 74 3
+mov.u32 %r1, %tid.x;
+setp.ne.s32 %p1, %r1, 0;
+@%p1 bra $L__BB4_2;
+.loc	1 74 3
+.loc	1 56 3, function_name $L__info_string4, inlined_at 1 74 3
+//
+mov.u32 %r159, %smid;
+//
+.loc	1 74 3
+mov.u32 %r160, %ctaid.x;
+mul.wide.u32 %rd5, %r160, 24;
+add.s64 %rd6, %rd1, %rd5;
+st.global.u32 [%rd6+16], %r159;
+.loc	1 74 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 74 3
+//
+mov.u64 %rd4, %clock64;
+//
+.loc	1 74 3
+st.global.u64 [%rd6], %rd4;
+$L__BB4_2:
+.loc	1 75 3
+bar.sync 0;
+.loc	1 76 3
+setp.lt.s32 %p2, %r158, 1;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+mov.u32 %r466, %r462;
+mov.u32 %r467, %r462;
+mov.u32 %r468, %r462;
+mov.u32 %r469, %r462;
+mov.u32 %r470, %r462;
+mov.u32 %r471, %r462;
+mov.u32 %r472, %r462;
+mov.u32 %r473, %r462;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r474, %r462;
+mov.u32 %r475, %r462;
+mov.u32 %r476, %r462;
+mov.u32 %r477, %r462;
+@%p2 bra $L__BB4_25;
+.loc	1 78 5
+and.b32 %r2, %r158, 3;
+setp.lt.u32 %p3, %r158, 4;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r462, 0;
+mov.u32 %r478, %r462;
+@%p3 bra $L__BB4_14;
+.loc	1 78 5
+and.b32 %r164, %r158, 2147483644;
+neg.s32 %r460, %r164;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r461, 0;
+mov.u32 %r462, %r461;
+mov.u32 %r463, %r461;
+mov.u32 %r464, %r461;
+mov.u32 %r465, %r461;
+mov.u32 %r466, %r461;
+mov.u32 %r467, %r461;
+mov.u32 %r468, %r461;
+mov.u32 %r469, %r461;
+mov.u32 %r470, %r461;
+mov.u32 %r471, %r461;
+mov.u32 %r472, %r461;
+mov.u32 %r473, %r461;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r474, %r461;
+mov.u32 %r475, %r461;
+mov.u32 %r476, %r461;
+mov.u32 %r477, %r461;
+mov.u32 %r478, %r461;
+$L__BB4_5:
+.loc	1 79 7
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r342, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+mov.b32 %r298, 1023425792;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+mov.b32 %r312, 1031814528;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+mov.b32 %r326, 1040203264;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+add.s32 %r347, %r461, 252;
+and.b32 %r35, %r347, 252;
+setp.eq.s32 %p4, %r35, 0;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+.loc	1 83 7
+@%p4 bra $L__BB4_6;
+bra.uni $L__BB4_7;
+$L__BB4_6:
+.loc	1 85 9
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f148, %r473;
+.loc	1 85 9
+add.f32 %f307, %f307, %f148;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f149, %r472;
+.loc	1 85 9
+add.f32 %f306, %f306, %f149;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f150, %r471;
+.loc	1 85 9
+add.f32 %f305, %f305, %f150;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f151, %r470;
+.loc	1 85 9
+add.f32 %f304, %f304, %f151;
+mov.b32 %r470, 0;
+mov.u32 %r471, %r470;
+mov.u32 %r472, %r470;
+mov.u32 %r473, %r470;
+$L__BB4_7:
+.loc	1 0 9
+setp.ne.s32 %p5, %r35, 0;
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r356, 1023425792;
+mov.b32 %r358, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r469,%r468,%r467,%r466}, {%r356,%r356,%r356,%r356}, {%r358,%r358}, {%r469,%r468,%r467,%r466};
+//
+@%p5 bra $L__BB4_9;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f152, %r469;
+.loc	1 85 9
+add.f32 %f303, %f303, %f152;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f153, %r468;
+.loc	1 85 9
+add.f32 %f302, %f302, %f153;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f154, %r467;
+.loc	1 85 9
+add.f32 %f301, %f301, %f154;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f155, %r466;
+.loc	1 85 9
+add.f32 %f300, %f300, %f155;
+mov.b32 %r466, 0;
+mov.u32 %r467, %r466;
+mov.u32 %r468, %r466;
+mov.u32 %r469, %r466;
+$L__BB4_9:
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r371, 1031814528;
+mov.b32 %r373, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r465,%r464,%r463,%r462}, {%r371,%r371,%r371,%r371}, {%r373,%r373}, {%r465,%r464,%r463,%r462};
+//
+@%p5 bra $L__BB4_11;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f156, %r465;
+.loc	1 85 9
+add.f32 %f299, %f299, %f156;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f157, %r464;
+.loc	1 85 9
+add.f32 %f298, %f298, %f157;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f158, %r463;
+.loc	1 85 9
+add.f32 %f297, %f297, %f158;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f159, %r462;
+.loc	1 85 9
+add.f32 %f296, %f296, %f159;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+$L__BB4_11:
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r386, 1040203264;
+mov.b32 %r388, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r474,%r475,%r476,%r477}, {%r386,%r386,%r386,%r386}, {%r388,%r388}, {%r474,%r475,%r476,%r477};
+//
+@%p5 bra $L__BB4_13;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f160, %r474;
+.loc	1 85 9
+add.f32 %f295, %f295, %f160;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f161, %r475;
+.loc	1 85 9
+add.f32 %f294, %f294, %f161;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f162, %r476;
+.loc	1 85 9
+add.f32 %f293, %f293, %f162;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f163, %r477;
+.loc	1 85 9
+add.f32 %f292, %f292, %f163;
+mov.b32 %r474, 0;
+mov.u32 %r475, %r474;
+mov.u32 %r476, %r474;
+mov.u32 %r477, %r474;
+$L__BB4_13:
+.loc	1 76 23
+add.s32 %r478, %r478, 4;
+.loc	1 76 3
+add.s32 %r461, %r461, -4;
+add.s32 %r460, %r460, 4;
+setp.eq.s32 %p8, %r460, 0;
+@%p8 bra $L__BB4_14;
+bra.uni $L__BB4_5;
+$L__BB4_14:
+.loc	1 78 5
+setp.eq.s32 %p9, %r2, 0;
+@%p9 bra $L__BB4_25;
+.loc	1 83 7
+neg.s32 %r496, %r2;
+$L__BB4_16:
+.pragma "nounroll";
+.loc	1 0 7
+and.b32 %r76, %r478, 255;
+setp.ne.s32 %p10, %r76, 255;
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r403, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r473,%r472,%r471,%r470}, {%r403,%r403,%r403,%r403}, {%r403,%r403}, {%r473,%r472,%r471,%r470};
+//
+.loc	1 83 7
+@%p10 bra $L__BB4_18;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f164, %r473;
+.loc	1 85 9
+add.f32 %f307, %f307, %f164;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f165, %r472;
+.loc	1 85 9
+add.f32 %f306, %f306, %f165;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f166, %r471;
+.loc	1 85 9
+add.f32 %f305, %f305, %f166;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f167, %r470;
+.loc	1 85 9
+add.f32 %f304, %f304, %f167;
+mov.b32 %r470, 0;
+mov.u32 %r471, %r470;
+mov.u32 %r472, %r470;
+mov.u32 %r473, %r470;
+$L__BB4_18:
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r416, 1023425792;
+mov.b32 %r418, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r469,%r468,%r467,%r466}, {%r416,%r416,%r416,%r416}, {%r418,%r418}, {%r469,%r468,%r467,%r466};
+//
+.loc	1 83 7
+@%p10 bra $L__BB4_20;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f168, %r469;
+.loc	1 85 9
+add.f32 %f303, %f303, %f168;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f169, %r468;
+.loc	1 85 9
+add.f32 %f302, %f302, %f169;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f170, %r467;
+.loc	1 85 9
+add.f32 %f301, %f301, %f170;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f171, %r466;
+.loc	1 85 9
+add.f32 %f300, %f300, %f171;
+mov.b32 %r466, 0;
+mov.u32 %r467, %r466;
+mov.u32 %r468, %r466;
+mov.u32 %r469, %r466;
+$L__BB4_20:
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r431, 1031814528;
+mov.b32 %r433, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r465,%r464,%r463,%r462}, {%r431,%r431,%r431,%r431}, {%r433,%r433}, {%r465,%r464,%r463,%r462};
+//
+.loc	1 83 7
+@%p10 bra $L__BB4_22;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f172, %r465;
+.loc	1 85 9
+add.f32 %f299, %f299, %f172;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f173, %r464;
+.loc	1 85 9
+add.f32 %f298, %f298, %f173;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f174, %r463;
+.loc	1 85 9
+add.f32 %f297, %f297, %f174;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f175, %r462;
+.loc	1 85 9
+add.f32 %f296, %f296, %f175;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+$L__BB4_22:
+.loc	1 37 13, function_name $L__info_string7, inlined_at 1 79 7
+mov.b32 %r446, 1040203264;
+mov.b32 %r448, 1015037056;
+//
+mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 {%r474,%r475,%r476,%r477}, {%r446,%r446,%r446,%r446}, {%r448,%r448}, {%r474,%r475,%r476,%r477};
+//
+.loc	1 83 7
+@%p10 bra $L__BB4_24;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f176, %r474;
+.loc	1 85 9
+add.f32 %f295, %f295, %f176;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f177, %r475;
+.loc	1 85 9
+add.f32 %f294, %f294, %f177;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f178, %r476;
+.loc	1 85 9
+add.f32 %f293, %f293, %f178;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 85 9
+mov.b32 %f179, %r477;
+.loc	1 85 9
+add.f32 %f292, %f292, %f179;
+mov.b32 %r474, 0;
+mov.u32 %r475, %r474;
+mov.u32 %r476, %r474;
+mov.u32 %r477, %r474;
+$L__BB4_24:
+.loc	1 76 23
+add.s32 %r478, %r478, 1;
+.loc	1 76 3
+add.s32 %r496, %r496, 1;
+setp.eq.s32 %p14, %r496, 0;
+@%p14 bra $L__BB4_25;
+bra.uni $L__BB4_16;
+$L__BB4_25:
+.loc	1 74 3
+setp.ne.s32 %p15, %r1, 0;
+.loc	1 96 5
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f180, %r473;
+.loc	1 96 5
+add.f32 %f129, %f307, %f180;
+add.f32 %f181, %f129, 0f00000000;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f182, %r472;
+.loc	1 96 5
+add.f32 %f130, %f306, %f182;
+add.f32 %f183, %f181, %f130;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f184, %r471;
+.loc	1 96 5
+add.f32 %f131, %f305, %f184;
+add.f32 %f185, %f183, %f131;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f186, %r470;
+.loc	1 96 5
+add.f32 %f132, %f304, %f186;
+add.f32 %f187, %f185, %f132;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f188, %r469;
+.loc	1 96 5
+add.f32 %f133, %f303, %f188;
+add.f32 %f189, %f187, %f133;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f190, %r468;
+.loc	1 96 5
+add.f32 %f134, %f302, %f190;
+add.f32 %f191, %f189, %f134;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f192, %r467;
+.loc	1 96 5
+add.f32 %f135, %f301, %f192;
+add.f32 %f193, %f191, %f135;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f194, %r466;
+.loc	1 96 5
+add.f32 %f136, %f300, %f194;
+add.f32 %f195, %f193, %f136;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f196, %r465;
+.loc	1 96 5
+add.f32 %f137, %f299, %f196;
+add.f32 %f197, %f195, %f137;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f198, %r464;
+.loc	1 96 5
+add.f32 %f138, %f298, %f198;
+add.f32 %f199, %f197, %f138;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f200, %r463;
+.loc	1 96 5
+add.f32 %f139, %f297, %f200;
+add.f32 %f201, %f199, %f139;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f202, %r462;
+.loc	1 96 5
+add.f32 %f140, %f296, %f202;
+add.f32 %f203, %f201, %f140;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f204, %r474;
+.loc	1 96 5
+add.f32 %f141, %f295, %f204;
+add.f32 %f205, %f203, %f141;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f206, %r475;
+.loc	1 96 5
+add.f32 %f142, %f294, %f206;
+add.f32 %f207, %f205, %f142;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f208, %r476;
+.loc	1 96 5
+add.f32 %f143, %f293, %f208;
+add.f32 %f209, %f207, %f143;
+.loc	1 49 8, function_name $L__info_string8, inlined_at 1 96 5
+mov.b32 %f210, %r477;
+.loc	1 96 5
+add.f32 %f144, %f292, %f210;
+add.f32 %f211, %f209, %f144;
+.loc	1 98 3
+shl.b32 %r454, %r1, 2;
+mov.u32 %r455, _ZZ10throughputIL4Mode2EEvPfP6TimingiE10completion;
+add.s32 %r456, %r455, %r454;
+st.volatile.shared.f32 [%r456], %f211;
+.loc	1 99 3
+bar.sync 0;
+.loc	1 100 3
+@%p15 bra $L__BB4_27;
+.loc	1 0 3
+ld.param.u64 %rd18, [_Z10throughputIL4Mode2EEvPfP6Timingi_param_1];
+.loc	1 100 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 100 3
+//
+mov.u64 %rd7, %clock64;
+//
+.loc	1 100 3
+mov.u32 %r457, %ctaid.x;
+cvta.to.global.u64 %rd8, %rd18;
+mul.wide.u32 %rd9, %r457, 24;
+add.s64 %rd10, %rd8, %rd9;
+st.global.u64 [%rd10+8], %rd7;
+$L__BB4_27:
+.loc	1 0 3
+ld.param.u64 %rd17, [_Z10throughputIL4Mode2EEvPfP6Timingi_param_0];
+cvta.to.global.u64 %rd11, %rd17;
+.loc	1 101 3
+mov.u32 %r458, %ctaid.x;
+shl.b32 %r459, %r1, 4;
+mul.wide.u32 %rd12, %r458, 2048;
+cvt.u64.u32 %rd13, %r459;
+add.s64 %rd14, %rd12, %rd13;
+.loc	1 105 5
+shl.b64 %rd15, %rd14, 2;
+add.s64 %rd16, %rd11, %rd15;
+st.global.f32 [%rd16], %f129;
+st.global.f32 [%rd16+4], %f130;
+st.global.f32 [%rd16+8], %f131;
+st.global.f32 [%rd16+12], %f132;
+st.global.f32 [%rd16+16], %f133;
+st.global.f32 [%rd16+20], %f134;
+st.global.f32 [%rd16+24], %f135;
+st.global.f32 [%rd16+28], %f136;
+st.global.f32 [%rd16+32], %f137;
+st.global.f32 [%rd16+36], %f138;
+st.global.f32 [%rd16+40], %f139;
+st.global.f32 [%rd16+44], %f140;
+st.global.f32 [%rd16+48], %f141;
+st.global.f32 [%rd16+52], %f142;
+st.global.f32 [%rd16+56], %f143;
+st.global.f32 [%rd16+60], %f144;
+.loc	1 107 1
+ret;
+
+}
+//
+.visible .entry _Z10throughputIL4Mode3EEvPfP6Timingi(
+.param .u64 _Z10throughputIL4Mode3EEvPfP6Timingi_param_0,
+.param .u64 _Z10throughputIL4Mode3EEvPfP6Timingi_param_1,
+.param .u32 _Z10throughputIL4Mode3EEvPfP6Timingi_param_2
+)
+{
+.reg .pred %p<16>;
+.reg .b32 %r<562>;
+.reg .f32 %f<308>;
+.reg .b64 %rd<19>;
+.loc	1 60 0
+//
+.shared .align 4 .b8 _ZZ10throughputIL4Mode3EEvPfP6TimingiE10completion[512];
+ld.param.u64 %rd3, [_Z10throughputIL4Mode3EEvPfP6Timingi_param_1];
+ld.param.u32 %r158, [_Z10throughputIL4Mode3EEvPfP6Timingi_param_2];
+cvta.to.global.u64 %rd1, %rd3;
+.loc	1 74 3
+mov.u32 %r1, %tid.x;
+setp.ne.s32 %p1, %r1, 0;
+@%p1 bra $L__BB5_2;
+.loc	1 74 3
+.loc	1 56 3, function_name $L__info_string4, inlined_at 1 74 3
+//
+mov.u32 %r159, %smid;
+//
+.loc	1 74 3
+mov.u32 %r160, %ctaid.x;
+mul.wide.u32 %rd5, %r160, 24;
+add.s64 %rd6, %rd1, %rd5;
+st.global.u32 [%rd6+16], %r159;
+.loc	1 74 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 74 3
+//
+mov.u64 %rd4, %clock64;
+//
+.loc	1 74 3
+st.global.u64 [%rd6], %rd4;
+$L__BB5_2:
+.loc	1 75 3
+bar.sync 0;
+.loc	1 76 3
+setp.lt.s32 %p2, %r158, 1;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+mov.u32 %r466, %r462;
+mov.u32 %r467, %r462;
+mov.u32 %r468, %r462;
+mov.u32 %r469, %r462;
+mov.u32 %r470, %r462;
+mov.u32 %r471, %r462;
+mov.u32 %r472, %r462;
+mov.u32 %r473, %r462;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r474, %r462;
+mov.u32 %r475, %r462;
+mov.u32 %r476, %r462;
+mov.u32 %r477, %r462;
+@%p2 bra $L__BB5_25;
+.loc	1 78 5
+and.b32 %r2, %r158, 3;
+setp.lt.u32 %p3, %r158, 4;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r462, 0;
+mov.u32 %r478, %r462;
+@%p3 bra $L__BB5_14;
+.loc	1 78 5
+and.b32 %r164, %r158, 2147483644;
+neg.s32 %r460, %r164;
+mov.f32 %f292, 0f00000000;
+mov.b32 %r461, 0;
+mov.u32 %r462, %r461;
+mov.u32 %r463, %r461;
+mov.u32 %r464, %r461;
+mov.u32 %r465, %r461;
+mov.u32 %r466, %r461;
+mov.u32 %r467, %r461;
+mov.u32 %r468, %r461;
+mov.u32 %r469, %r461;
+mov.u32 %r470, %r461;
+mov.u32 %r471, %r461;
+mov.u32 %r472, %r461;
+mov.u32 %r473, %r461;
+mov.f32 %f293, %f292;
+mov.f32 %f294, %f292;
+mov.f32 %f295, %f292;
+mov.f32 %f296, %f292;
+mov.f32 %f297, %f292;
+mov.f32 %f298, %f292;
+mov.f32 %f299, %f292;
+mov.f32 %f300, %f292;
+mov.f32 %f301, %f292;
+mov.f32 %f302, %f292;
+mov.f32 %f303, %f292;
+mov.f32 %f304, %f292;
+mov.f32 %f305, %f292;
+mov.f32 %f306, %f292;
+mov.f32 %f307, %f292;
+mov.u32 %r474, %r461;
+mov.u32 %r475, %r461;
+mov.u32 %r476, %r461;
+mov.u32 %r477, %r461;
+mov.u32 %r478, %r461;
+$L__BB5_5:
+.loc	1 79 7
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r342, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+mov.b32 %r298, 1023410176;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+mov.b32 %r312, 1031798784;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+mov.b32 %r326, 1040187392;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r469,%r468,%r467,%r466}, {%r298,%r298,%r298,%r298}, {%r342,%r342}, {%r469,%r468,%r467,%r466};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r465,%r464,%r463,%r462}, {%r312,%r312,%r312,%r312}, {%r342,%r342}, {%r465,%r464,%r463,%r462};
+//
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r474,%r475,%r476,%r477}, {%r326,%r326,%r326,%r326}, {%r342,%r342}, {%r474,%r475,%r476,%r477};
+//
+add.s32 %r347, %r461, 252;
+and.b32 %r35, %r347, 252;
+setp.eq.s32 %p4, %r35, 0;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r473,%r472,%r471,%r470}, {%r342,%r342,%r342,%r342}, {%r342,%r342}, {%r473,%r472,%r471,%r470};
+//
+.loc	1 83 7
+@%p4 bra $L__BB5_6;
+bra.uni $L__BB5_7;
+$L__BB5_6:
+.loc	1 85 9
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f148, %r473;
+.loc	1 85 9
+add.f32 %f307, %f307, %f148;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f149, %r472;
+.loc	1 85 9
+add.f32 %f306, %f306, %f149;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f150, %r471;
+.loc	1 85 9
+add.f32 %f305, %f305, %f150;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f151, %r470;
+.loc	1 85 9
+add.f32 %f304, %f304, %f151;
+mov.b32 %r470, 0;
+mov.u32 %r471, %r470;
+mov.u32 %r472, %r470;
+mov.u32 %r473, %r470;
+$L__BB5_7:
+.loc	1 0 9
+setp.ne.s32 %p5, %r35, 0;
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r356, 1023410176;
+mov.b32 %r358, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r469,%r468,%r467,%r466}, {%r356,%r356,%r356,%r356}, {%r358,%r358}, {%r469,%r468,%r467,%r466};
+//
+@%p5 bra $L__BB5_9;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f152, %r469;
+.loc	1 85 9
+add.f32 %f303, %f303, %f152;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f153, %r468;
+.loc	1 85 9
+add.f32 %f302, %f302, %f153;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f154, %r467;
+.loc	1 85 9
+add.f32 %f301, %f301, %f154;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f155, %r466;
+.loc	1 85 9
+add.f32 %f300, %f300, %f155;
+mov.b32 %r466, 0;
+mov.u32 %r467, %r466;
+mov.u32 %r468, %r466;
+mov.u32 %r469, %r466;
+$L__BB5_9:
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r371, 1031798784;
+mov.b32 %r373, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r465,%r464,%r463,%r462}, {%r371,%r371,%r371,%r371}, {%r373,%r373}, {%r465,%r464,%r463,%r462};
+//
+@%p5 bra $L__BB5_11;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f156, %r465;
+.loc	1 85 9
+add.f32 %f299, %f299, %f156;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f157, %r464;
+.loc	1 85 9
+add.f32 %f298, %f298, %f157;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f158, %r463;
+.loc	1 85 9
+add.f32 %f297, %f297, %f158;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f159, %r462;
+.loc	1 85 9
+add.f32 %f296, %f296, %f159;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+$L__BB5_11:
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r386, 1040187392;
+mov.b32 %r388, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r474,%r475,%r476,%r477}, {%r386,%r386,%r386,%r386}, {%r388,%r388}, {%r474,%r475,%r476,%r477};
+//
+@%p5 bra $L__BB5_13;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f160, %r474;
+.loc	1 85 9
+add.f32 %f295, %f295, %f160;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f161, %r475;
+.loc	1 85 9
+add.f32 %f294, %f294, %f161;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f162, %r476;
+.loc	1 85 9
+add.f32 %f293, %f293, %f162;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f163, %r477;
+.loc	1 85 9
+add.f32 %f292, %f292, %f163;
+mov.b32 %r474, 0;
+mov.u32 %r475, %r474;
+mov.u32 %r476, %r474;
+mov.u32 %r477, %r474;
+$L__BB5_13:
+.loc	1 76 23
+add.s32 %r478, %r478, 4;
+.loc	1 76 3
+add.s32 %r461, %r461, -4;
+add.s32 %r460, %r460, 4;
+setp.eq.s32 %p8, %r460, 0;
+@%p8 bra $L__BB5_14;
+bra.uni $L__BB5_5;
+$L__BB5_14:
+.loc	1 78 5
+setp.eq.s32 %p9, %r2, 0;
+@%p9 bra $L__BB5_25;
+.loc	1 83 7
+neg.s32 %r496, %r2;
+$L__BB5_16:
+.pragma "nounroll";
+.loc	1 0 7
+and.b32 %r76, %r478, 255;
+setp.ne.s32 %p10, %r76, 255;
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r403, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r473,%r472,%r471,%r470}, {%r403,%r403,%r403,%r403}, {%r403,%r403}, {%r473,%r472,%r471,%r470};
+//
+.loc	1 83 7
+@%p10 bra $L__BB5_18;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f164, %r473;
+.loc	1 85 9
+add.f32 %f307, %f307, %f164;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f165, %r472;
+.loc	1 85 9
+add.f32 %f306, %f306, %f165;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f166, %r471;
+.loc	1 85 9
+add.f32 %f305, %f305, %f166;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f167, %r470;
+.loc	1 85 9
+add.f32 %f304, %f304, %f167;
+mov.b32 %r470, 0;
+mov.u32 %r471, %r470;
+mov.u32 %r472, %r470;
+mov.u32 %r473, %r470;
+$L__BB5_18:
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r416, 1023410176;
+mov.b32 %r418, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r469,%r468,%r467,%r466}, {%r416,%r416,%r416,%r416}, {%r418,%r418}, {%r469,%r468,%r467,%r466};
+//
+.loc	1 83 7
+@%p10 bra $L__BB5_20;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f168, %r469;
+.loc	1 85 9
+add.f32 %f303, %f303, %f168;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f169, %r468;
+.loc	1 85 9
+add.f32 %f302, %f302, %f169;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f170, %r467;
+.loc	1 85 9
+add.f32 %f301, %f301, %f170;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f171, %r466;
+.loc	1 85 9
+add.f32 %f300, %f300, %f171;
+mov.b32 %r466, 0;
+mov.u32 %r467, %r466;
+mov.u32 %r468, %r466;
+mov.u32 %r469, %r466;
+$L__BB5_20:
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r431, 1031798784;
+mov.b32 %r433, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r465,%r464,%r463,%r462}, {%r431,%r431,%r431,%r431}, {%r433,%r433}, {%r465,%r464,%r463,%r462};
+//
+.loc	1 83 7
+@%p10 bra $L__BB5_22;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f172, %r465;
+.loc	1 85 9
+add.f32 %f299, %f299, %f172;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f173, %r464;
+.loc	1 85 9
+add.f32 %f298, %f298, %f173;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f174, %r463;
+.loc	1 85 9
+add.f32 %f297, %f297, %f174;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f175, %r462;
+.loc	1 85 9
+add.f32 %f296, %f296, %f175;
+mov.b32 %r462, 0;
+mov.u32 %r463, %r462;
+mov.u32 %r464, %r462;
+mov.u32 %r465, %r462;
+$L__BB5_22:
+.loc	1 42 13, function_name $L__info_string9, inlined_at 1 79 7
+mov.b32 %r446, 1040187392;
+mov.b32 %r448, 1015021568;
+//
+mma.sync.aligned.m16n8k8.row.col.f32.tf32.tf32.f32 {%r474,%r475,%r476,%r477}, {%r446,%r446,%r446,%r446}, {%r448,%r448}, {%r474,%r475,%r476,%r477};
+//
+.loc	1 83 7
+@%p10 bra $L__BB5_24;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f176, %r474;
+.loc	1 85 9
+add.f32 %f295, %f295, %f176;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f177, %r475;
+.loc	1 85 9
+add.f32 %f294, %f294, %f177;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f178, %r476;
+.loc	1 85 9
+add.f32 %f293, %f293, %f178;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 85 9
+mov.b32 %f179, %r477;
+.loc	1 85 9
+add.f32 %f292, %f292, %f179;
+mov.b32 %r474, 0;
+mov.u32 %r475, %r474;
+mov.u32 %r476, %r474;
+mov.u32 %r477, %r474;
+$L__BB5_24:
+.loc	1 76 23
+add.s32 %r478, %r478, 1;
+.loc	1 76 3
+add.s32 %r496, %r496, 1;
+setp.eq.s32 %p14, %r496, 0;
+@%p14 bra $L__BB5_25;
+bra.uni $L__BB5_16;
+$L__BB5_25:
+.loc	1 74 3
+setp.ne.s32 %p15, %r1, 0;
+.loc	1 96 5
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f180, %r473;
+.loc	1 96 5
+add.f32 %f129, %f307, %f180;
+add.f32 %f181, %f129, 0f00000000;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f182, %r472;
+.loc	1 96 5
+add.f32 %f130, %f306, %f182;
+add.f32 %f183, %f181, %f130;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f184, %r471;
+.loc	1 96 5
+add.f32 %f131, %f305, %f184;
+add.f32 %f185, %f183, %f131;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f186, %r470;
+.loc	1 96 5
+add.f32 %f132, %f304, %f186;
+add.f32 %f187, %f185, %f132;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f188, %r469;
+.loc	1 96 5
+add.f32 %f133, %f303, %f188;
+add.f32 %f189, %f187, %f133;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f190, %r468;
+.loc	1 96 5
+add.f32 %f134, %f302, %f190;
+add.f32 %f191, %f189, %f134;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f192, %r467;
+.loc	1 96 5
+add.f32 %f135, %f301, %f192;
+add.f32 %f193, %f191, %f135;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f194, %r466;
+.loc	1 96 5
+add.f32 %f136, %f300, %f194;
+add.f32 %f195, %f193, %f136;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f196, %r465;
+.loc	1 96 5
+add.f32 %f137, %f299, %f196;
+add.f32 %f197, %f195, %f137;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f198, %r464;
+.loc	1 96 5
+add.f32 %f138, %f298, %f198;
+add.f32 %f199, %f197, %f138;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f200, %r463;
+.loc	1 96 5
+add.f32 %f139, %f297, %f200;
+add.f32 %f201, %f199, %f139;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f202, %r462;
+.loc	1 96 5
+add.f32 %f140, %f296, %f202;
+add.f32 %f203, %f201, %f140;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f204, %r474;
+.loc	1 96 5
+add.f32 %f141, %f295, %f204;
+add.f32 %f205, %f203, %f141;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f206, %r475;
+.loc	1 96 5
+add.f32 %f142, %f294, %f206;
+add.f32 %f207, %f205, %f142;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f208, %r476;
+.loc	1 96 5
+add.f32 %f143, %f293, %f208;
+add.f32 %f209, %f207, %f143;
+.loc	1 49 8, function_name $L__info_string10, inlined_at 1 96 5
+mov.b32 %f210, %r477;
+.loc	1 96 5
+add.f32 %f144, %f292, %f210;
+add.f32 %f211, %f209, %f144;
+.loc	1 98 3
+shl.b32 %r454, %r1, 2;
+mov.u32 %r455, _ZZ10throughputIL4Mode3EEvPfP6TimingiE10completion;
+add.s32 %r456, %r455, %r454;
+st.volatile.shared.f32 [%r456], %f211;
+.loc	1 99 3
+bar.sync 0;
+.loc	1 100 3
+@%p15 bra $L__BB5_27;
+.loc	1 0 3
+ld.param.u64 %rd18, [_Z10throughputIL4Mode3EEvPfP6Timingi_param_1];
+.loc	1 100 3
+.loc	1 53 3, function_name $L__info_string5, inlined_at 1 100 3
+//
+mov.u64 %rd7, %clock64;
+//
+.loc	1 100 3
+mov.u32 %r457, %ctaid.x;
+cvta.to.global.u64 %rd8, %rd18;
+mul.wide.u32 %rd9, %r457, 24;
+add.s64 %rd10, %rd8, %rd9;
+st.global.u64 [%rd10+8], %rd7;
+$L__BB5_27:
+.loc	1 0 3
+ld.param.u64 %rd17, [_Z10throughputIL4Mode3EEvPfP6Timingi_param_0];
+cvta.to.global.u64 %rd11, %rd17;
+.loc	1 101 3
+mov.u32 %r458, %ctaid.x;
+shl.b32 %r459, %r1, 4;
+mul.wide.u32 %rd12, %r458, 2048;
+cvt.u64.u32 %rd13, %r459;
+add.s64 %rd14, %rd12, %rd13;
+.loc	1 105 5
+shl.b64 %rd15, %rd14, 2;
+add.s64 %rd16, %rd11, %rd15;
+st.global.f32 [%rd16], %f129;
+st.global.f32 [%rd16+4], %f130;
+st.global.f32 [%rd16+8], %f131;
+st.global.f32 [%rd16+12], %f132;
+st.global.f32 [%rd16+16], %f133;
+st.global.f32 [%rd16+20], %f134;
+st.global.f32 [%rd16+24], %f135;
+st.global.f32 [%rd16+28], %f136;
+st.global.f32 [%rd16+32], %f137;
+st.global.f32 [%rd16+36], %f138;
+st.global.f32 [%rd16+40], %f139;
+st.global.f32 [%rd16+44], %f140;
+st.global.f32 [%rd16+48], %f141;
+st.global.f32 [%rd16+52], %f142;
+st.global.f32 [%rd16+56], %f143;
+st.global.f32 [%rd16+60], %f144;
+.loc	1 107 1
+ret;
+
+}
+.file	1 "/root/tensor-unlock/crossgen-validation/precision_cycles_probe.cu"
+.file	2 "/usr/local/cuda-12.8/bin/../targets/x86_64-linux/include/cuda_fp16.hpp"
+.section	.debug_str
+{
+$L__info_string0:
+.b8 95
+.b8 90
+.b8 51
+.b8 109
+.b8 109
+.b8 97
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 49
+.b8 69
+.b8 69
+.b8 118
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 106
+.b8 106
+.b8 106
+.b8 0
+$L__info_string1:
+.b8 95
+.b8 90
+.b8 51
+.b8 109
+.b8 109
+.b8 97
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 48
+.b8 69
+.b8 69
+.b8 118
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 106
+.b8 106
+.b8 106
+.b8 0
+$L__info_string2:
+.b8 95
+.b8 90
+.b8 54
+.b8 117
+.b8 110
+.b8 112
+.b8 97
+.b8 99
+.b8 107
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 48
+.b8 69
+.b8 69
+.b8 102
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 75
+.b8 106
+.b8 105
+.b8 0
+$L__info_string3:
+.b8 95
+.b8 90
+.b8 78
+.b8 53
+.b8 50
+.b8 95
+.b8 73
+.b8 78
+.b8 84
+.b8 69
+.b8 82
+.b8 78
+.b8 65
+.b8 76
+.b8 95
+.b8 98
+.b8 97
+.b8 54
+.b8 50
+.b8 54
+.b8 49
+.b8 48
+.b8 98
+.b8 95
+.b8 50
+.b8 53
+.b8 95
+.b8 112
+.b8 114
+.b8 101
+.b8 99
+.b8 105
+.b8 115
+.b8 105
+.b8 111
+.b8 110
+.b8 95
+.b8 99
+.b8 121
+.b8 99
+.b8 108
+.b8 101
+.b8 115
+.b8 95
+.b8 112
+.b8 114
+.b8 111
+.b8 98
+.b8 101
+.b8 95
+.b8 99
+.b8 117
+.b8 95
+.b8 109
+.b8 97
+.b8 105
+.b8 110
+.b8 49
+.b8 50
+.b8 95
+.b8 95
+.b8 104
+.b8 97
+.b8 108
+.b8 102
+.b8 50
+.b8 102
+.b8 108
+.b8 111
+.b8 97
+.b8 116
+.b8 69
+.b8 54
+.b8 95
+.b8 95
+.b8 104
+.b8 97
+.b8 108
+.b8 102
+.b8 0
+$L__info_string4:
+.b8 95
+.b8 90
+.b8 52
+.b8 115
+.b8 109
+.b8 105
+.b8 100
+.b8 118
+.b8 0
+$L__info_string5:
+.b8 95
+.b8 90
+.b8 54
+.b8 99
+.b8 121
+.b8 99
+.b8 108
+.b8 101
+.b8 115
+.b8 118
+.b8 0
+$L__info_string6:
+.b8 95
+.b8 90
+.b8 54
+.b8 117
+.b8 110
+.b8 112
+.b8 97
+.b8 99
+.b8 107
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 49
+.b8 69
+.b8 69
+.b8 102
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 75
+.b8 106
+.b8 105
+.b8 0
+$L__info_string7:
+.b8 95
+.b8 90
+.b8 51
+.b8 109
+.b8 109
+.b8 97
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 50
+.b8 69
+.b8 69
+.b8 118
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 106
+.b8 106
+.b8 106
+.b8 0
+$L__info_string8:
+.b8 95
+.b8 90
+.b8 54
+.b8 117
+.b8 110
+.b8 112
+.b8 97
+.b8 99
+.b8 107
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 50
+.b8 69
+.b8 69
+.b8 102
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 75
+.b8 106
+.b8 105
+.b8 0
+$L__info_string9:
+.b8 95
+.b8 90
+.b8 51
+.b8 109
+.b8 109
+.b8 97
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 51
+.b8 69
+.b8 69
+.b8 118
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 106
+.b8 106
+.b8 106
+.b8 0
+$L__info_string10:
+.b8 95
+.b8 90
+.b8 54
+.b8 117
+.b8 110
+.b8 112
+.b8 97
+.b8 99
+.b8 107
+.b8 73
+.b8 76
+.b8 52
+.b8 77
+.b8 111
+.b8 100
+.b8 101
+.b8 51
+.b8 69
+.b8 69
+.b8 102
+.b8 82
+.b8 65
+.b8 52
+.b8 95
+.b8 75
+.b8 106
+.b8 105
+.b8 0
+}
+

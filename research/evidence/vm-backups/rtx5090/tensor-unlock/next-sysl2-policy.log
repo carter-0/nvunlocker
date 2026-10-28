@@ -1,0 +1,509 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.328320s polls=35530 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.328 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 0
+head-readback 1 tail 0
+after-heads [1, 1, 3, 3]
+reply-header 0413003f10001400e1005b6560ebe10119000000000070000100040003000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 5
+head-readback 4 tail 3
+after-heads [4, 4, 6, 6]
+reply-header 0413003f10001400e500376e60e401001901000002000000000000000b000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"mode": "enable", "requested": "0xffffffdf", "unicast": ["0xffffffdf", "0xffffffdf"]}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 8
+head-readback 7 tail 6
+after-heads [7, 7, 11, 11]
+reply-header 0413003f10001400e900ac290027e80119000000000020100040000c00000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.
+{"state":"current","gpu":"NVIDIA GeForce RTX 5090","l2_bytes":100663296}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.304000,"cycles_per_load":421.624,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":1.219744,"cycles_per_load":1712.754,"checked":32,"errors":0}
+{"state":"baseline_cached0","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.304352,"cycles_per_load":421.922,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":1.227616,"cycles_per_load":1714.966,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.306080,"cycles_per_load":423.948,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.264896,"cycles_per_load":1766.019,"checked":32,"errors":0}
+{"state":"baseline_cached0","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.305312,"cycles_per_load":424.283,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.260768,"cycles_per_load":1760.838,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.306592,"cycles_per_load":424.715,"checked":32,"errors":0}
+{"state":"baseline_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.324544,"cycles_per_load":1852.646,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.306080,"cycles_per_load":424.390,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.324512,"cycles_per_load":1849.184,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.305280,"cycles_per_load":425.786,"checked":32,"errors":0}
+{"state":"baseline_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.321696,"cycles_per_load":1896.097,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.302112,"cycles_per_load":430.332,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.319520,"cycles_per_load":1898.672,"checked":32,"errors":0}
+{"requested": "0x18c00001", "slices": ["0x18c00001", "0x18c00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299904,"cycles_per_load":426.925,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":1.229760,"cycles_per_load":1766.596,"checked":32,"errors":0}
+{"state":"native_clear25_cached0","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.300064,"cycles_per_load":427.258,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":1.231808,"cycles_per_load":1769.830,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.301728,"cycles_per_load":429.479,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.274816,"cycles_per_load":1828.759,"checked":32,"errors":0}
+{"state":"native_clear25_cached0","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.301120,"cycles_per_load":429.719,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.273056,"cycles_per_load":1827.617,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.301920,"cycles_per_load":430.043,"checked":32,"errors":0}
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.326336,"cycles_per_load":1905.125,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.301920,"cycles_per_load":429.679,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.324096,"cycles_per_load":1906.384,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.302048,"cycles_per_load":430.264,"checked":32,"errors":0}
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.321984,"cycles_per_load":1895.200,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.302080,"cycles_per_load":430.289,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.319872,"cycles_per_load":1895.016,"checked":32,"errors":0}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299424,"cycles_per_load":426.820,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":1.230016,"cycles_per_load":1766.270,"checked":32,"errors":0}
+{"state":"restored25_cached0","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.300064,"cycles_per_load":427.304,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":1.234208,"cycles_per_load":1771.804,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.301408,"cycles_per_load":429.366,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.299392,"cycles_per_load":1867.808,"checked":32,"errors":0}
+{"state":"restored25_cached0","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.301920,"cycles_per_load":429.680,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.291488,"cycles_per_load":1854.787,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.301056,"cycles_per_load":430.058,"checked":32,"errors":0}
+{"state":"restored25_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.328128,"cycles_per_load":1909.652,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.300864,"cycles_per_load":429.712,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.327808,"cycles_per_load":1905.570,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.302176,"cycles_per_load":430.277,"checked":32,"errors":0}
+{"state":"restored25_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.321952,"cycles_per_load":1900.210,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.302144,"cycles_per_load":430.319,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.324096,"cycles_per_load":1900.422,"checked":32,"errors":0}
+{"requested": "0x1a800001", "slices": ["0x1a800001", "0x1a800001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299552,"cycles_per_load":426.811,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":1.241920,"cycles_per_load":1781.653,"checked":32,"errors":0}
+{"state":"native_clear22_cached0","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.300128,"cycles_per_load":427.367,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":1.242432,"cycles_per_load":1785.577,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.300416,"cycles_per_load":429.295,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.299488,"cycles_per_load":1867.708,"checked":32,"errors":0}
+{"state":"native_clear22_cached0","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.301184,"cycles_per_load":429.785,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.301280,"cycles_per_load":1867.979,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.301664,"cycles_per_load":429.981,"checked":32,"errors":0}
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.328128,"cycles_per_load":1909.711,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.301888,"cycles_per_load":429.657,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.325984,"cycles_per_load":1900.869,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.301984,"cycles_per_load":430.253,"checked":32,"errors":0}
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.321600,"cycles_per_load":1896.269,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.301888,"cycles_per_load":430.350,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.319968,"cycles_per_load":1894.711,"checked":32,"errors":0}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299744,"cycles_per_load":426.861,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":1.247424,"cycles_per_load":1791.562,"checked":32,"errors":0}
+{"state":"restored22_cached0","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.300352,"cycles_per_load":427.349,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":1.246336,"cycles_per_load":1792.494,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.300128,"cycles_per_load":429.370,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.303776,"cycles_per_load":1873.106,"checked":32,"errors":0}
+{"state":"restored22_cached0","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.301152,"cycles_per_load":429.705,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.307552,"cycles_per_load":1877.277,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.302112,"cycles_per_load":430.023,"checked":32,"errors":0}
+{"state":"restored22_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.324128,"cycles_per_load":1906.449,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.301920,"cycles_per_load":429.689,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.328192,"cycles_per_load":1911.406,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00014 5c000002 5c000085 71 40001010 0 1f200000 7cac 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.301696,"cycles_per_load":430.260,"checked":32,"errors":0}
+{"state":"restored22_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.320128,"cycles_per_load":1898.055,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.301920,"cycles_per_load":430.262,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached0","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.319776,"cycles_per_load":1895.485,"checked":32,"errors":0}
+{"state":"current","gpu":"NVIDIA GeForce RTX 5090","l2_bytes":100663296}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.299712,"cycles_per_load":426.882,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.304288,"cycles_per_load":435.036,"checked":32,"errors":0}
+{"state":"baseline_cached1","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.298592,"cycles_per_load":427.323,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.304704,"cycles_per_load":434.980,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.300416,"cycles_per_load":429.416,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.023040,"cycles_per_load":1462.847,"checked":32,"errors":0}
+{"state":"baseline_cached1","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.300064,"cycles_per_load":429.706,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.030944,"cycles_per_load":1472.074,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.302016,"cycles_per_load":430.033,"checked":32,"errors":0}
+{"state":"baseline_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.328864,"cycles_per_load":1906.646,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.300192,"cycles_per_load":429.747,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.329440,"cycles_per_load":1907.231,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.302112,"cycles_per_load":430.246,"checked":32,"errors":0}
+{"state":"baseline_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.330464,"cycles_per_load":1911.054,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.302176,"cycles_per_load":430.288,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"baseline_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.330400,"cycles_per_load":1911.023,"checked":32,"errors":0}
+{"requested": "0x18c00001", "slices": ["0x18c00001", "0x18c00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.300096,"cycles_per_load":426.865,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.304224,"cycles_per_load":435.046,"checked":32,"errors":0}
+{"state":"native_clear25_cached1","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.300032,"cycles_per_load":427.299,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.304416,"cycles_per_load":434.951,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.300512,"cycles_per_load":429.426,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.172224,"cycles_per_load":1686.795,"checked":32,"errors":0}
+{"state":"native_clear25_cached1","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.299840,"cycles_per_load":423.712,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.158400,"cycles_per_load":1664.572,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.298080,"cycles_per_load":424.241,"checked":32,"errors":0}
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.328352,"cycles_per_load":1907.809,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.297984,"cycles_per_load":423.995,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.326144,"cycles_per_load":1906.206,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.298080,"cycles_per_load":424.435,"checked":32,"errors":0}
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.330176,"cycles_per_load":1910.406,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.297568,"cycles_per_load":424.509,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear25_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.330272,"cycles_per_load":1909.912,"checked":32,"errors":0}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.295712,"cycles_per_load":421.143,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.301376,"cycles_per_load":429.426,"checked":32,"errors":0}
+{"state":"restored25_cached1","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.295680,"cycles_per_load":421.608,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.300416,"cycles_per_load":429.659,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.297728,"cycles_per_load":423.524,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.117344,"cycles_per_load":1602.441,"checked":32,"errors":0}
+{"state":"restored25_cached1","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.297088,"cycles_per_load":423.899,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.125408,"cycles_per_load":1615.251,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.297888,"cycles_per_load":424.203,"checked":32,"errors":0}
+{"state":"restored25_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.328416,"cycles_per_load":1908.154,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.296704,"cycles_per_load":423.866,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.328160,"cycles_per_load":1906.000,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.297120,"cycles_per_load":424.459,"checked":32,"errors":0}
+{"state":"restored25_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.330368,"cycles_per_load":1911.034,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.297888,"cycles_per_load":424.472,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored25_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.330432,"cycles_per_load":1910.474,"checked":32,"errors":0}
+{"requested": "0x1a800001", "slices": ["0x1a800001", "0x1a800001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.296032,"cycles_per_load":421.069,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.302208,"cycles_per_load":429.682,"checked":32,"errors":0}
+{"state":"native_clear22_cached1","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.295968,"cycles_per_load":421.587,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.301984,"cycles_per_load":429.684,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.296192,"cycles_per_load":423.568,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.145920,"cycles_per_load":1649.439,"checked":32,"errors":0}
+{"state":"native_clear22_cached1","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.296288,"cycles_per_load":423.892,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.147936,"cycles_per_load":1648.241,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.298144,"cycles_per_load":424.191,"checked":32,"errors":0}
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.328128,"cycles_per_load":1906.132,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.296288,"cycles_per_load":423.884,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.328160,"cycles_per_load":1906.530,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.297056,"cycles_per_load":424.543,"checked":32,"errors":0}
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.330368,"cycles_per_load":1911.069,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.297632,"cycles_per_load":424.495,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"native_clear22_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.330016,"cycles_per_load":1911.023,"checked":32,"errors":0}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"vram","bytes":65536,"blocks":1,"round":0,"ms":0.295712,"cycles_per_load":421.114,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":0,"ms":0.300352,"cycles_per_load":429.491,"checked":32,"errors":0}
+{"state":"restored22_cached1","memory":"vram","bytes":65536,"blocks":1,"round":1,"ms":0.295904,"cycles_per_load":421.620,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"mapped_host","bytes":65536,"blocks":1,"round":1,"ms":0.301984,"cycles_per_load":429.593,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"vram","bytes":262144,"blocks":1,"round":0,"ms":0.297888,"cycles_per_load":423.547,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":0,"ms":1.149888,"cycles_per_load":1650.855,"checked":32,"errors":0}
+{"state":"restored22_cached1","memory":"vram","bytes":262144,"blocks":1,"round":1,"ms":0.297888,"cycles_per_load":423.785,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"mapped_host","bytes":262144,"blocks":1,"round":1,"ms":1.146016,"cycles_per_load":1646.479,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"vram","bytes":524288,"blocks":1,"round":0,"ms":0.298080,"cycles_per_load":424.185,"checked":32,"errors":0}
+{"state":"restored22_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":0,"ms":1.327744,"cycles_per_load":1906.186,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"vram","bytes":524288,"blocks":1,"round":1,"ms":0.297824,"cycles_per_load":423.871,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"mapped_host","bytes":524288,"blocks":1,"round":1,"ms":1.328832,"cycles_per_load":1903.979,"checked":32,"errors":0}
+host trace pre fd=12 request=c0384627 type=46 nr=27 size=56 c1d00018 5c000002 5c000085 71 40001010 0 f3200000 77dd 1fffff 0 0 0 ffffffff 0
+host trace pre fd=9 request=49 type=0 nr=49 size=0
+owned host map cache 0 -> 2, bytes=2097152
+host trace pre fd=9 request=21 type=0 nr=21 size=0
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":0,"ms":0.297888,"cycles_per_load":424.514,"checked":32,"errors":0}
+{"state":"restored22_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":0,"ms":1.330464,"cycles_per_load":1911.163,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"vram","bytes":1048576,"blocks":1,"round":1,"ms":0.298144,"cycles_per_load":424.503,"checked":32,"errors":0}
+owned host cache flags=19 syscall=0 status=0
+{"state":"restored22_cached1","memory":"mapped_host","bytes":1048576,"blocks":1,"round":1,"ms":1.330240,"cycles_per_load":1910.754,"checked":32,"errors":0}
+{"requested": "0x1ac00001", "slices": ["0x1ac00001", "0x1ac00001"]}
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.332327s polls=35521 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.332 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 7
+head-readback 1 tail 0
+after-heads [1, 1, 10, 10]
+reply-header 0413003f10001400e800477060e0ee01190000002d3330302d41310000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 12
+head-readback 4 tail 3
+after-heads [4, 4, 13, 13]
+reply-header 0413003f10001400ec00d067c0ea010019010000020000000000000000000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"mode": "restore", "requested": "0xffffffcf", "unicast": ["0xffffffcf", "0xffffffcf"]}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 15
+head-readback 7 tail 6
+after-heads [7, 7, 2, 2]
+reply-header 0413003f10001400f000e593a0bc0802190000000004002000800020008c0020
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

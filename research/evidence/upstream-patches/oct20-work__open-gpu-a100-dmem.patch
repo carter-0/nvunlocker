@@ -1,0 +1,78 @@
+diff --git a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+index 6f76e5a..f561042 100644
+--- a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
++++ b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+@@ -3770,6 +3770,14 @@ kgspInitRm_IMPL
+                               GPUS_LOCK_FLAGS_NONE, RM_LOCK_MODULES_INIT, &gpusLockedMask),
+         done);
+ 
++    if ((pGpu->idInfo.PCIDeviceID >> 16) == 0x20B2U)
++        NV_PRINTF(LEVEL_ERROR,
++                  "A100_DEVINIT_ID: init-entry gfw=%08x fbp=%08x ring=%08x fbpa12=%08x\n",
++                  GPU_REG_RD32(pGpu, 0x00118234U),
++                  GPU_REG_RD32(pGpu, 0x00820d38U),
++                  GPU_REG_RD32(pGpu, 0x00120074U),
++                  GPU_REG_RD32(pGpu, 0x00930204U));
++
+     /*
+      * For GSP-RM boot, we must trigger FRTS (if it exists for the chip)
+      * before loading GSP-RM so that FRTS data and GSP-RM code/data/heap can coexist
+@@ -3897,6 +3905,58 @@ kgspInitRm_IMPL
+     threadStateResetTimeout(pGpu);
+     NV_CHECK_OK_OR_GOTO(status, LEVEL_ERROR, kgspWaitForGfwBootOk_HAL(pGpu, pKernelGsp), done);
+ 
++    // A100 read-only devinit PMU DMEM snapshot immediately after GFW_BOOT.
++    // Devinit stores six 82-bit HBM DEVICE_ID replies at DMEM 0x790..0x7d7.
++    // The runtime PMU replaces this area, so the normal OS-visible dump is zero.
++    if ((pGpu->idInfo.PCIDeviceID >> 16) == 0x20B2U)
++    {
++        NvU32 savedCursor = GPU_REG_RD32(pGpu, 0x0010a1c0U);
++        NvU32 sizeReg = GPU_REG_RD32(pGpu, 0x0010a278U);
++        NvU32 probeCursor = 0x02000774U;
++        NvU32 words[26];
++        NvU32 j;
++
++        NV_PRINTF(LEVEL_ERROR,
++                  "A100_DEVINIT_ID: before cursor=%08x size=%08x PMU=%08x\n",
++                  savedCursor, sizeReg, GPU_REG_RD32(pGpu, 0x0010a044U));
++        NV_PRINTF(LEVEL_ERROR,
++                  "A100_DEVINIT_ID: site4 route status=%08x ring=%08x fbpa12=%08x fbpa13=%08x fbpa22=%08x fbpa23=%08x\n",
++                  GPU_REG_RD32(pGpu, 0x00820d38U),
++                  GPU_REG_RD32(pGpu, 0x00120074U),
++                  GPU_REG_RD32(pGpu, 0x00930204U),
++                  GPU_REG_RD32(pGpu, 0x00934204U),
++                  GPU_REG_RD32(pGpu, 0x00958204U),
++                  GPU_REG_RD32(pGpu, 0x0095c204U));
++        if (((sizeReg >> 16) * 256U) >= 0x8000U)
++        {
++            GPU_REG_WR32(pGpu, 0x0010a1c0U, probeCursor);
++            if (GPU_REG_RD32(pGpu, 0x0010a1c0U) == probeCursor)
++            {
++                for (j = 0; j < 26; j++)
++                    words[j] = GPU_REG_RD32(pGpu, 0x0010a1c4U);
++
++                NV_PRINTF(LEVEL_ERROR,
++                          "A100_DEVINIT_ID: header %08x %08x %08x %08x %08x %08x %08x %08x\n",
++                          words[0], words[1], words[2], words[3],
++                          words[4], words[5], words[6], words[7]);
++                for (j = 0; j < 6; j++)
++                    NV_PRINTF(LEVEL_ERROR,
++                              "A100_DEVINIT_ID: site %u %08x %08x %08x\n",
++                              j, words[7 + j * 3], words[8 + j * 3],
++                              words[9 + j * 3]);
++            }
++            else
++            {
++                NV_PRINTF(LEVEL_ERROR,
++                          "A100_DEVINIT_ID: cursor did not latch: %08x\n",
++                          GPU_REG_RD32(pGpu, 0x0010a1c0U));
++            }
++            GPU_REG_WR32(pGpu, 0x0010a1c0U, savedCursor);
++            NV_PRINTF(LEVEL_ERROR, "A100_DEVINIT_ID: restored cursor=%08x\n",
++                      GPU_REG_RD32(pGpu, 0x0010a1c0U));
++        }
++    }
++
+     //
+     // Set the GPU time to the wall-clock time after GFW boot is complete
+     // (to avoid PLM collisions) but before loading GSP-RM ucode (which

@@ -1,0 +1,23 @@
+#!/bin/bash
+set -euo pipefail
+cd /root/tensor-unlock/pmu-unlock
+test "$(cat /sys/module/nvidia_uvm/parameters/uvm_perf_access_counter_migration_enable)" = -1
+test -z "$(nvidia-smi --query-compute-apps=pid --format=csv,noheader)"
+trial_conf=/run/modprobe.d/rtx5090-access-migration-trial.conf
+test ! -e "$trial_conf"
+mkdir -p /run/modprobe.d
+restore_uvm() {
+    rm -f "$trial_conf"
+    timeout -k 3 15 modprobe -r nvidia_uvm
+    modprobe nvidia_uvm
+    test "$(cat /sys/module/nvidia_uvm/parameters/uvm_perf_access_counter_migration_enable)" = -1
+}
+trap restore_uvm EXIT
+printf '%s\n' 'options nvidia_uvm uvm_perf_access_counter_migration_enable=1' > "$trial_conf"
+timeout -k 3 15 modprobe -r nvidia_uvm
+modprobe nvidia_uvm
+test "$(cat /sys/module/nvidia_uvm/parameters/uvm_perf_access_counter_migration_enable)" = 1
+timeout -k 3 40 python3 access_counter_watch_next.py
+restore_uvm
+trap - EXIT
+bash ../next-step/all.sh status

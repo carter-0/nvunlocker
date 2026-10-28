@@ -1,0 +1,232 @@
+make -C src/nvidia
+make[1]: Entering directory '/root/tensor-unlock/nvidia-open-580.95.05/src/nvidia'
+make -C src/nvidia-modeset
+make[1]: Entering directory '/root/tensor-unlock/nvidia-open-580.95.05/src/nvidia-modeset'
+make[1]: Nothing to be done for 'default'.
+make[1]: Leaving directory '/root/tensor-unlock/nvidia-open-580.95.05/src/nvidia-modeset'
+cd kernel-open/nvidia-modeset/ && ln -sf ../../src/nvidia-modeset/_out/Linux_x86_64/nv-modeset-kernel.o nv-modeset-kernel.o_binary
+ [ nvidia            ]  CC           src/kernel/gpu/gr/kernel_graphics_context.c
+ [ nvidia            ]  CC           _out/Linux_x86_64/g_nvid_string.c
+ [ nvidia            ]  LD           _out/Linux_x86_64/nv-kernel.o
+ [ nvidia            ]  OBJCOPY      _out/Linux_x86_64/nv-kernel.o
+make[1]: Leaving directory '/root/tensor-unlock/nvidia-open-580.95.05/src/nvidia'
+cd kernel-open/nvidia/ && ln -sf ../../src/nvidia/_out/Linux_x86_64/nv-kernel.o nv-kernel.o_binary
+make -C kernel-open modules
+make[1]: Entering directory '/root/tensor-unlock/nvidia-open-580.95.05/kernel-open'
+make[2]: Entering directory '/usr/src/linux-headers-6.8.0-59-generic'
+  SYMLINK /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-modeset/nv-modeset-kernel.o
+ CONFTEST: iommu_is_dma_domain
+ CONFTEST: for_each_sgtable_dma_page
+ CONFTEST: folio_test_swapcache
+ CONFTEST: page_pgmap
+ CONFTEST: acpi_video_backlight_use_native
+ CONFTEST: acpi_video_register_backlight
+ CONFTEST: drm_driver_has_gem_prime_res_obj
+ CONFTEST: drm_connector_funcs_have_mode_in_name
+ CONFTEST: drm_connector_has_vrr_capable_property
+ CONFTEST: drm_connector_for_each_possible_encoder
+ CONFTEST: nvhost_dma_fence_unpack
+ CONFTEST: drm_aperture_remove_conflicting_framebuffers
+ CONFTEST: drm_aperture_remove_conflicting_pci_framebuffers
+ CONFTEST: aperture_remove_conflicting_devices
+ CONFTEST: aperture_remove_conflicting_pci_devices
+ CONFTEST: drm_fbdev_generic_setup
+ CONFTEST: drm_fbdev_ttm_setup
+ CONFTEST: drm_client_setup
+ CONFTEST: drm_connector_attach_hdr_output_metadata_property
+ CONFTEST: drm_plane_create_color_properties
+ CONFTEST: drm_atomic_helper_legacy_gamma_set
+ CONFTEST: vmf_insert_mixed
+ CONFTEST: drm_gem_prime_mmap
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-platform.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-dsi-parse-panel-props.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-bpmp.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-gpio.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-backlight.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-imp.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-platform-pm.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-ipc-soc.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-pci.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-dmabuf.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-nano-timer.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-acpi.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-cray.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-dma.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-i2c.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-mmap.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-p2p.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-pat.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-procfs.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-usermap.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-vm.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-vtophys.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/os-interface.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/os-mlock.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/os-pci.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/os-registry.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/os-usermap.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-modeset-interface.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-pci-table.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-kthread-q.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-memdbg.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-report-err.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-rsync.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-msi.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-caps.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-caps-imex.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-clk.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv-host1x.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nv_uvm_interface.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_aead.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_ecc.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_hkdf.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_rand.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_shash.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_rsa.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_aead_aes_gcm.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_sha.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_hmac_sha.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_internal_crypt_lib.o
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_rand.c:34:6: warning: no previous prototype for ‘libspdm_random_seed’ [-Wmissing-prototypes]
+   34 | bool libspdm_random_seed(const uint8_t *seed, size_t seed_size)
+      |      ^~~~~~~~~~~~~~~~~~~
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_hkdf_sha.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_ec.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.o
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_internal_crypt_lib.c:31:6: warning: no previous prototype for ‘libspdm_check_crypto_backend’ [-Wmissing-prototypes]
+   31 | bool libspdm_check_crypto_backend(void)
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_rsa_ext.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nvlink_linux.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/nvlink_caps.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/linux_nvswitch.o
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_hkdf_sha.c:29:6: warning: no previous prototype for ‘libspdm_hkdf_sha256_extract_and_expand’ [-Wmissing-prototypes]
+   29 | bool libspdm_hkdf_sha256_extract_and_expand(const uint8_t *key, size_t key_size,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_hkdf_sha.c:57:6: warning: no previous prototype for ‘libspdm_hkdf_sha384_extract_and_expand’ [-Wmissing-prototypes]
+   57 | bool libspdm_hkdf_sha384_extract_and_expand(const uint8_t *key, size_t key_size,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_hkdf_sha.c:85:6: warning: no previous prototype for ‘libspdm_hkdf_sha512_extract_and_expand’ [-Wmissing-prototypes]
+   85 | bool libspdm_hkdf_sha512_extract_and_expand(const uint8_t *key, size_t key_size,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/procfs_nvswitch.o
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:35:6: warning: no previous prototype for ‘libspdm_x509_construct_certificate’ [-Wmissing-prototypes]
+   35 | bool libspdm_x509_construct_certificate(const uint8_t *cert, size_t cert_size,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:42:6: warning: no previous prototype for ‘libspdm_x509_construct_certificate_stack’ [-Wmissing-prototypes]
+   42 | bool libspdm_x509_construct_certificate_stack(uint8_t **x509_stack, ...)
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:48:6: warning: no previous prototype for ‘libspdm_x509_free’ [-Wmissing-prototypes]
+   48 | void libspdm_x509_free(void *x509_cert)
+      |      ^~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:53:6: warning: no previous prototype for ‘libspdm_x509_stack_free’ [-Wmissing-prototypes]
+   53 | void libspdm_x509_stack_free(void *x509_stack)
+      |      ^~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:59:6: warning: no previous prototype for ‘libspdm_encode_base64’ [-Wmissing-prototypes]
+   59 | bool libspdm_encode_base64(const uint8_t *src, uint8_t *dst, size_t srclen, size_t *p_dstlen)
+      |      ^~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c: In function ‘libspdm_encode_base64’:
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:64:12: warning: unused variable ‘size’ [-Wunused-variable]
+   64 |     size_t size;
+      |            ^~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c: At top level:
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:224:6: warning: no previous prototype for ‘libspdm_decode_base64’ [-Wmissing-prototypes]
+  224 | bool libspdm_decode_base64(const uint8_t *src, uint8_t *dst, size_t srclen, size_t *p_dstlen)
+      |      ^~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:337:6: warning: no previous prototype for ‘libspdm_x509_get_common_name’ [-Wmissing-prototypes]
+  337 | bool libspdm_x509_get_common_name(const uint8_t *cert, size_t cert_size,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:346:1: warning: no previous prototype for ‘libspdm_x509_get_organization_name’ [-Wmissing-prototypes]
+  346 | libspdm_x509_get_organization_name(const uint8_t *cert, size_t cert_size,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:566:6: warning: no previous prototype for ‘libspdm_x509_get_tbs_cert’ [-Wmissing-prototypes]
+  566 | bool libspdm_x509_get_tbs_cert(const uint8_t *cert, size_t cert_size,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:597:1: warning: no previous prototype for ‘libspdm_x509_get_issuer_common_name’ [-Wmissing-prototypes]
+  597 | libspdm_x509_get_issuer_common_name(const uint8_t *cert, size_t cert_size,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:606:1: warning: no previous prototype for ‘libspdm_x509_get_issuer_orgnization_name’ [-Wmissing-prototypes]
+  606 | libspdm_x509_get_issuer_orgnization_name(const uint8_t *cert, size_t cert_size,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:614:6: warning: no previous prototype for ‘libspdm_x509_get_signature_algorithm’ [-Wmissing-prototypes]
+  614 | bool libspdm_x509_get_signature_algorithm(const uint8_t *cert,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_x509.c:675:6: warning: no previous prototype for ‘libspdm_gen_x509_csr’ [-Wmissing-prototypes]
+  675 | bool libspdm_gen_x509_csr(size_t hash_nid, size_t asym_nid,
+      |      ^~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_ec.c:36:6: warning: no previous prototype for ‘libspdm_ec_set_pub_key’ [-Wmissing-prototypes]
+   36 | bool libspdm_ec_set_pub_key(void *ec_context, const uint8_t *public_key,
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_ec.c:46:6: warning: no previous prototype for ‘libspdm_ec_get_pub_key’ [-Wmissing-prototypes]
+   46 | bool libspdm_ec_get_pub_key(void *ec_context, uint8_t *public_key,
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/libspdm_ec.c:60:6: warning: no previous prototype for ‘libspdm_ec_check_key’ [-Wmissing-prototypes]
+   60 | bool libspdm_ec_check_key(const void *ec_context)
+      |      ^~~~~~~~~~~~~~~~~~~~
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia/i2c_nvswitch.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_common.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/nvstatus.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/nvCpuUuid.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/nv-kthread-q.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/nv-kthread-q-selftest.o
+  CC [M]  /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm.o
+In file included from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.c:24:
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:173:9: error: "NV_IS_EXPORT_SYMBOL_PRESENT_int_active_memcg" is not defined, evaluates to 0 [-Werror=undef]
+  173 |     #if NV_IS_EXPORT_SYMBOL_PRESENT_int_active_memcg
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:240:12: error: redefinition of ‘struct sg_dma_page_iter’
+  240 |     struct sg_dma_page_iter {
+      |            ^~~~~~~~~~~~~~~~
+In file included from ./include/linux/dmapool.h:14,
+                 from ./include/linux/pci.h:1655,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/common/inc/nv-linux.h:123,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:40:
+./include/linux/scatterlist.h:567:8: note: originally defined here
+  567 | struct sg_dma_page_iter {
+      |        ^~~~~~~~~~~~~~~~
+cc1: some warnings being treated as errors
+In file included from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_common.h:43,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_common.c:20:
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:173:9: error: "NV_IS_EXPORT_SYMBOL_PRESENT_int_active_memcg" is not defined, evaluates to 0 [-Werror=undef]
+  173 |     #if NV_IS_EXPORT_SYMBOL_PRESENT_int_active_memcg
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:240:12: error: redefinition of ‘struct sg_dma_page_iter’
+  240 |     struct sg_dma_page_iter {
+      |            ^~~~~~~~~~~~~~~~
+In file included from ./include/linux/dmapool.h:14,
+                 from ./include/linux/pci.h:1655,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/common/inc/nv-linux.h:123,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:40:
+./include/linux/scatterlist.h:567:8: note: originally defined here
+  567 | struct sg_dma_page_iter {
+      |        ^~~~~~~~~~~~~~~~
+make[4]: *** [scripts/Makefile.build:243: /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.o] Error 1
+make[4]: *** Waiting for unfinished jobs....
+cc1: some warnings being treated as errors
+make[4]: *** [scripts/Makefile.build:243: /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_common.o] Error 1
+In file included from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_common.h:43,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_api.h:28,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm.c:24:
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:173:9: error: "NV_IS_EXPORT_SYMBOL_PRESENT_int_active_memcg" is not defined, evaluates to 0 [-Werror=undef]
+  173 |     #if NV_IS_EXPORT_SYMBOL_PRESENT_int_active_memcg
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:240:12: error: redefinition of ‘struct sg_dma_page_iter’
+  240 |     struct sg_dma_page_iter {
+      |            ^~~~~~~~~~~~~~~~
+In file included from ./include/linux/dmapool.h:14,
+                 from ./include/linux/pci.h:1655,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/common/inc/nv-linux.h:123,
+                 from /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm_linux.h:40:
+./include/linux/scatterlist.h:567:8: note: originally defined here
+  567 | struct sg_dma_page_iter {
+      |        ^~~~~~~~~~~~~~~~
+cc1: some warnings being treated as errors
+make[4]: *** [scripts/Makefile.build:243: /root/tensor-unlock/nvidia-open-580.95.05/kernel-open/nvidia-uvm/uvm.o] Error 1
+make[3]: *** [/usr/src/linux-headers-6.8.0-59-generic/Makefile:1925: /root/tensor-unlock/nvidia-open-580.95.05/kernel-open] Error 2
+make[2]: *** [Makefile:240: __sub-make] Error 2
+make[2]: Leaving directory '/usr/src/linux-headers-6.8.0-59-generic'
+make[1]: *** [Makefile:138: modules] Error 2
+make[1]: Leaving directory '/root/tensor-unlock/nvidia-open-580.95.05/kernel-open'
+make: *** [Makefile:59: modules] Error 2

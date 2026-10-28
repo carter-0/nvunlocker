@@ -1,0 +1,205 @@
+{
+  "verified_at_utc": "2026-10-18T16:07:49.374733+00:00",
+  "primary_provenance": {
+    "support_page": "https://rog.asus.com/nz/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-gaming/helpdesk_bios/",
+    "api_url": "https://rog.asus.com/support/webapi/ProductV2/GetPDBIOS?website=nz&model=ROG-ASTRAL-RTX5090-O32G-GAMING&pdid=0&m1id=0&cpu=&LevelTagId=0",
+    "api_local": "bios-api.json",
+    "api_function_script": "https://rog.asus.com/_nuxt/3839d10161103.js",
+    "official_cdn_origin_script": "https://rog.asus.com/_nuxt/4e0fb10161103.js",
+    "download_url": "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/NVIDIA/BIOSUPDATE_TOOL/RTX5090/ASTRAL-RTX5090_V2.zip",
+    "published_filename": "ASTRAL-RTX5090_V2.zip",
+    "published_release_date": "2026/07/01",
+    "published_title": "BIOS update tool",
+    "published_description_html": "Name: ASTRAL-RTX5090_V2.zip<br/>Update:1. Enhanced system and driver security.<br/>               2.BIOS update for \"Quiet Mode\", for a more silent fan curve.",
+    "published_sha256": "d52d16ce5178eab7a87df5dc55c0ea186c3a50d6eee5403856fe2ab1f53f1987"
+  },
+  "downloaded_archive": {
+    "size": 26282216,
+    "sha256": "d52d16ce5178eab7a87df5dc55c0ea186c3a50d6eee5403856fe2ab1f53f1987",
+    "checksum_matches": true,
+    "zip_entries": [
+      {
+        "filename": "ASTRAL-RTX5090_V2/",
+        "size": 0,
+        "compressed_size": 0,
+        "crc32": "00000000"
+      },
+      {
+        "filename": "ASTRAL-RTX5090_V2/Default Quiet Mode.exe",
+        "size": 13376632,
+        "compressed_size": 13140878,
+        "crc32": "2c9e842a"
+      },
+      {
+        "filename": "ASTRAL-RTX5090_V2/New Quiet Mode.exe",
+        "size": 13376640,
+        "compressed_size": 13140792,
+        "crc32": "75068bee"
+      }
+    ]
+  },
+  "extraction": {
+    "method": "Python zipfile with path validation; bsdtar used for RAR5 SFX overlay after p7zip lacked compression support",
+    "executed_updaters": false,
+    "RAR5_overlay_offset": 274432,
+    "standalone_nvflash_windows_PE_sha256": "c0620a7be0ffdad3782d9ddf238d1a19c31b587cbcfee7036819c8a50e2d89cd",
+    "extracted_files": [
+      {
+        "path": "package/ASTRAL-RTX5090_V2/Default Quiet Mode.exe",
+        "size": 13376632,
+        "sha256": "8ea1daa3cebb5dc0b8bc56d20eab3bd0d14fee325d4f1638c2126147ae0610de"
+      },
+      {
+        "path": "package/ASTRAL-RTX5090_V2/New Quiet Mode.exe",
+        "size": 13376640,
+        "sha256": "5290a4e8934a4722b519854e9d033392ff2ecb1deedd18bb1597796bd58dc1ee"
+      },
+      {
+        "path": "default-quiet/98.02.2E.00.AS05.rom",
+        "size": 1912272,
+        "sha256": "413d7c4a42193ba3ddada2c3cf4e86229dafad1c6de75cfe6abda346db67640e"
+      },
+      {
+        "path": "default-quiet/98.02.2E.00.AS06.rom",
+        "size": 1912272,
+        "sha256": "7b62618886181b0d1a7c85dcf9383f582b3b438e298ae94471193949fa18d38d"
+      },
+      {
+        "path": "default-quiet/98.02.2E.00.AS07.rom",
+        "size": 1912272,
+        "sha256": "4ee02d70169cde335cb29302f58d0087a85966c0c0236c5513d5383cbd09f306"
+      },
+      {
+        "path": "default-quiet/98.02.2E.00.AS08.rom",
+        "size": 1912272,
+        "sha256": "5ab484e919d19c2905de76ba103823472fd43e5b4c014fb4471756b71afa0999"
+      },
+      {
+        "path": "default-quiet/BIOS_Compare.ini",
+        "size": 404,
+        "sha256": "335871bebd8e9f2d5476d5302b5d1f9e2e9f9676909416f7e99a7facb53fd1d0"
+      },
+      {
+        "path": "default-quiet/EIO.dll",
+        "size": 107936,
+        "sha256": "770f16764c2031999ee47e3fcf00a07352fde3c344a58c0c76ff82db758938ed"
+      },
+      {
+        "path": "default-quiet/Exeio.dll",
+        "size": 1706912,
+        "sha256": "b1547c7a32910113ca0ec7f05f044954bd539845d2f504b1af4795283e00a84f"
+      },
+      {
+        "path": "default-quiet/IOMap.sys",
+        "size": 48784,
+        "sha256": "79f222eec0b4f0c05994707a3f47bb7e4a55d13ff82767d839b6c20f166f8277"
+      },
+      {
+        "path": "default-quiet/IOMap64.sys",
+        "size": 55432,
+        "sha256": "b5506027f98dc298555d3898f7b6bde4018ccfc100c7b71b1d508d7e37b108df"
+      },
+      {
+        "path": "default-quiet/SwitchGPIO.exe",
+        "size": 2231712,
+        "sha256": "f0451f123885ad3ace3841baf8ac4bd8077153b2758f243bdc7f10ef52951d85"
+      },
+      {
+        "path": "default-quiet/Switch_GPIO.ini",
+        "size": 39,
+        "sha256": "493e5e35e0adedb8efd1add6e8eca4bf57b93243ba1c5f3772e09fa072376278"
+      },
+      {
+        "path": "default-quiet/UpdateVBIOS.exe",
+        "size": 2227104,
+        "sha256": "adde54313e95b9fd6427fb0fb81dfb0efcbd5ec9ec6717110d4804ddf3c67fb8"
+      },
+      {
+        "path": "default-quiet/Win81OS.dll",
+        "size": 1807360,
+        "sha256": "b65afe7a8ad0091d1978ab00c6b615b72766c73c25649cf4b834314b22a19f7b"
+      },
+      {
+        "path": "default-quiet/nvflash.exe",
+        "size": 23535616,
+        "sha256": "c0620a7be0ffdad3782d9ddf238d1a19c31b587cbcfee7036819c8a50e2d89cd"
+      },
+      {
+        "path": "new-quiet/98.02.2E.00.AS21.rom",
+        "size": 1912272,
+        "sha256": "66cabab82009a5cafe5045f9f856a2f43b455164557b492bc885c58ecb4c3766"
+      },
+      {
+        "path": "new-quiet/98.02.2E.00.AS25.rom",
+        "size": 1912272,
+        "sha256": "262e7f1991649372116494fd4ad336243b028ea78abe8272812c4f8036a39597"
+      },
+      {
+        "path": "new-quiet/98.02.2E.40.AS01.rom",
+        "size": 1912272,
+        "sha256": "ad86152770d848ad016f54832456e07c89cd530a0e837683016ba1c04bae9bc4"
+      },
+      {
+        "path": "new-quiet/98.02.2E.40.AS02.rom",
+        "size": 1912272,
+        "sha256": "bb659273d533ddc973199dd4dab04ac60402fe8629f4c9e21a122601fb4653c9"
+      },
+      {
+        "path": "new-quiet/BIOS_Compare.ini",
+        "size": 402,
+        "sha256": "75e559e77f2e2d8bab960ca5cb398fa52e5a9ad6784d03e44cc959c6cd9ac0d2"
+      },
+      {
+        "path": "new-quiet/EIO.dll",
+        "size": 107936,
+        "sha256": "770f16764c2031999ee47e3fcf00a07352fde3c344a58c0c76ff82db758938ed"
+      },
+      {
+        "path": "new-quiet/Exeio.dll",
+        "size": 1706912,
+        "sha256": "b1547c7a32910113ca0ec7f05f044954bd539845d2f504b1af4795283e00a84f"
+      },
+      {
+        "path": "new-quiet/IOMap.sys",
+        "size": 48784,
+        "sha256": "79f222eec0b4f0c05994707a3f47bb7e4a55d13ff82767d839b6c20f166f8277"
+      },
+      {
+        "path": "new-quiet/IOMap64.sys",
+        "size": 55432,
+        "sha256": "b5506027f98dc298555d3898f7b6bde4018ccfc100c7b71b1d508d7e37b108df"
+      },
+      {
+        "path": "new-quiet/SwitchGPIO.exe",
+        "size": 2231712,
+        "sha256": "f0451f123885ad3ace3841baf8ac4bd8077153b2758f243bdc7f10ef52951d85"
+      },
+      {
+        "path": "new-quiet/Switch_GPIO.ini",
+        "size": 39,
+        "sha256": "493e5e35e0adedb8efd1add6e8eca4bf57b93243ba1c5f3772e09fa072376278"
+      },
+      {
+        "path": "new-quiet/UpdateVBIOS.exe",
+        "size": 2227104,
+        "sha256": "adde54313e95b9fd6427fb0fb81dfb0efcbd5ec9ec6717110d4804ddf3c67fb8"
+      },
+      {
+        "path": "new-quiet/Win81OS.dll",
+        "size": 1807360,
+        "sha256": "b65afe7a8ad0091d1978ab00c6b615b72766c73c25649cf4b834314b22a19f7b"
+      },
+      {
+        "path": "new-quiet/nvflash.exe",
+        "size": 23535616,
+        "sha256": "c0620a7be0ffdad3782d9ddf238d1a19c31b587cbcfee7036819c8a50e2d89cd"
+      }
+    ]
+  },
+  "analysis": {
+    "helper_path": "work/rtx5090-unlock/vbios-comparison/compare_rom_objects.py",
+    "helper_sha256": "424ace3c418c50bf433a3736a66c2e4921bef085642bbd82c2a596a224e6bd03",
+    "comparison_count": 12,
+    "integrity_scope": "Known-format SHA384 object and directory hashes, additive image checksums; no cryptographic signature verification"
+  }
+}

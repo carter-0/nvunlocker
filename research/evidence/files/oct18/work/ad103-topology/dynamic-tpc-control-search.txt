@@ -1,0 +1,289 @@
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4648- *
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4649- *  tpcReconfigMask[OUT]
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4650- *     Mask of reconfigurable TPCs in the specified GPC
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4651- *
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4652- * Possible status values returned are:
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4653- *   NV_OK
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4654- *   NV_ERR_NOT_SUPPORTED
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4655- */
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h:4656:#define NV2080_CTRL_CMD_GPU_GET_TPC_RECONFIG_MASK (0x208001e7U) /* finn: Evaluated from "(FINN_NV20_SUBDEVICE_0_GPU_INTERFACE_ID << 8) | NV2080_CTRL_GPU_GET_TPC_RECONFIG_MASK_PARAMS_MESSAGE_ID" */
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4657-
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4658-#define NV2080_CTRL_GPU_GET_TPC_RECONFIG_MASK_PARAMS_MESSAGE_ID (0xe7U)
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4659-
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4660-typedef struct NV2080_CTRL_GPU_GET_TPC_RECONFIG_MASK_PARAMS {
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4661-    NvU32 gpc;
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4662-    NvU32 tpcReconfigMask;
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4663-} NV2080_CTRL_GPU_GET_TPC_RECONFIG_MASK_PARAMS;
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gpu.h-4664-
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-55-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-56-// static functions
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-57-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-58-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-59-static NV_STATUS objClInitPcieChipset(OBJGPU *, OBJCL *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-60-static void      objClBuildPcieAtomicsAllowList(OBJGPU *, OBJCL *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-61-static NvBool    objClInitGpuPortData(OBJGPU *, OBJCL *pCl);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-62-static NV_STATUS objClSetPortCapsOffsets(OBJCL *, PORTDATA *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:63:static NV_STATUS objClSetPortPcieEnhancedCapsOffsets(OBJCL *, PORTDATA *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-64-static void *    objClFindRootPort(OBJGPU *, OBJCL *, NvU32, NvU8, NvU8 *, NvU8 *, NvU8 *, NvU16 *, NvU16 *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-65-static NvBool    objClBR03Exists(OBJGPU *, OBJCL *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-66-static NvBool    objClBR04Exists(OBJGPU *, OBJCL *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-67-static void *    objClPcieMapEnhCfgSpace(OBJCL *, NvU32, NvU8, NvU8, NvU8);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-68-static void      objClPcieUnmapEnhCfgSpace(OBJCL *, void *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-69-static void       _objClPostSetupFuncRegkeyOverrides(OBJGPU *, OBJCL *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-70-static void      objClGpuMapRootPort(OBJGPU *, OBJCL *);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-71-static void      objClGpuUnmapRootPort(OBJGPU *);
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-569-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-570-        // make sure handle was found
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-571-        if (!pHandleUp)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-572-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-573-            status = NV_ERR_NOT_SUPPORTED;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-574-            goto clCheckUpstreamLtrSupport_exit;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-575-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-576-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:577:        status = clSetPortPcieCapOffset(pCl, pHandleUp, &PCIECapPtr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-578-        if (status != NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-579-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-580-            NV_PRINTF(LEVEL_INFO, "Capability pointer not found.\n");
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-581-            status = NV_ERR_NOT_SUPPORTED;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-582-            goto clCheckUpstreamLtrSupport_exit;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-583-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-584-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-585-        devCap2  = osPciReadDword(pHandleUp,
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-649-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-650-        // make sure handle was found
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-651-        if (!pHandleUp)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-652-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-653-            status = NV_ERR_NOT_SUPPORTED;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-654-            goto clGetAtomicTypesSupported_exit;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-655-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-656-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:657:        status = clSetPortPcieCapOffset(pCl, pHandleUp, &PCIECapPtr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-658-        if (status != NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-659-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-660-            NV_PRINTF(LEVEL_INFO, "Capability pointer not found.\n");
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-661-            status = NV_ERR_NOT_SUPPORTED;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-662-            goto clGetAtomicTypesSupported_exit;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-663-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-664-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-665-        // Read PCIe Capability
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1622-static NV_STATUS
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1623-objClSetPortCapsOffsets
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1624-(
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1625-    OBJCL *pCl,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1626-    PORTDATA     *pPort
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1627-)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1628-{
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1629-    NV_CHECK_OK_OR_RETURN(LEVEL_INFO, 
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:1630:                          clSetPortPcieCapOffset(pCl, pPort->addr.handle,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1631-                          &pPort->PCIECapPtr));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1632-    NV_CHECK_OK_OR_RETURN(LEVEL_INFO,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:1633:                          objClSetPortPcieEnhancedCapsOffsets(pCl, pPort));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1634-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1635-    return NV_OK;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1636-}
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1637-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1638-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1639-// Look for the PCI Express capability offset
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1640-// Copied from nvagp.c and modified
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1641-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1642-NV_STATUS
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:1643:clSetPortPcieCapOffset_IMPL
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1644-(
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1645-    OBJCL *pCl,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1646-    void *handle,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1647-    NvU32 *cap_offset
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1648-)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1649-{
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1650-    NvU8   cap_next;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1651-    NvU32  pcie_caps;
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1678-    *cap_offset = cap_next;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1679-    return NV_OK;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1680-}
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1681-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1682-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1683-// Look for the PCI Express Enhanced capability list
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1684-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1685-static NV_STATUS
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:1686:objClSetPortPcieEnhancedCapsOffsets
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1687-(
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1688-    OBJCL *pCl,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1689-    PORTDATA     *pPort
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1690-)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1691-{
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1692-    NvU32  cap_next, cap_type, value;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1693-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-1694-    // make sure we can access the enhanced configuration space
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2008-        handleUp = clFindP2PBrdg(pCl, domain, bus,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2009-                                 &busUp, &devUp, &funcUp,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2010-                                 &vendorIDUp, &deviceIDUp);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2011-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2012-        // make sure handle was found
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2013-        if (!handleUp)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2014-            return NULL;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2015-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:2016:        status = clSetPortPcieCapOffset(pCl, handleUp, &PCIECapPtr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2017-        if (status != NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2018-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2019-            // If capability pointer is not found ignore and move to next upstream port.
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2020-            bus = busUp;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2021-            continue;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2022-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2023-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2024-        portCaps = osPciReadDword(handleUp,
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2912-        // make sure handle was found
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2913-        if (!handleUp)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2914-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2915-            return NV_FALSE;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2916-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2917-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2918-        bus = busUp;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2919-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:2920:        if (NV_OK != clSetPortPcieCapOffset(pCl, handleUp, &PCIECapPtr))
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2921-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2922-            //
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2923-            // If capability pointer is not found, ignore and move to next
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2924-            // upstream port.
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2925-            //
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2926-            continue;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2927-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-2928-
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5427-    portData.addr.domain = domain;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5428-    portData.addr.bus    = bus;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5429-    portData.addr.device = device;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5430-    portData.addr.func   = func;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5431-    portData.addr.valid  = 0x1;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5432-    portData.addr.handle = osPciInitHandle(domain, bus, device, func, 0, 0);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5433-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5434-    // This could be faster if RM implemented caching of extended config space.
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c:5435:    NV_ASSERT_OK_OR_RETURN(objClSetPortPcieEnhancedCapsOffsets(pCl, &portData));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5436-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5437-    // If ACS is not implemented by the bridge or RC, RM will return here. This is not an error.
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5438-    if (clPcieReadPortConfigReg(pGpu, pCl, &portData, CL_ACS_CAP, &acsCap) != NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5439-    {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5440-        return NV_OK;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5441-    }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5442-    if (clPcieReadPortConfigReg(pGpu, pCl, &portData, CL_ACS_CTRL, &acsCtrl) != NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/platform/chipset/chipset_pcie.c-5443-    {
+--
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2018- *
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2019- *  tpcReconfigMask[OUT]
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2020- *     Mask of reconfigurable TPCs in the specified GPC
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2021- *
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2022- *  grRouteInfo[IN]
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2023- *     This parameter specifies the routing information used to
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2024- *     disambiguate the target GR engine.
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2025- */
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h:2026:#define NV2080_CTRL_CMD_GR_GET_TPC_RECONFIG_MASK (0x2080123bU) /* finn: Evaluated from "(FINN_NV20_SUBDEVICE_0_GR_INTERFACE_ID << 8) | NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS_MESSAGE_ID" */
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2027-
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2028-#define NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS_MESSAGE_ID (0x3bU)
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2029-
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2030-typedef struct NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS {
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2031-    NvU32 gpc;
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2032-    NvU32 tpcReconfigMask;
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2033-    NV_DECLARE_ALIGNED(NV2080_CTRL_GR_ROUTE_INFO grRouteInfo, 8);
+work/ad103-topology/source-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080gr.h-2034-} NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS;
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1781-    NV2080_CTRL_GR_GET_GPC_MASK_PARAMS gpcMaskParams;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1782-    RM_API *pRmApi = rmapiGetInterface(RMAPI_GPU_LOCK_INTERNAL);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1783-    NvHandle  hClient = RES_GET_CLIENT_HANDLE(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1784-    NvHandle  hSubdevice = RES_GET_HANDLE(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1785-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1786-    NV_ASSERT_OR_RETURN(rmapiLockIsOwner() && rmDeviceGpuLockIsOwner(GPU_RES_GET_GPU(pSubdevice)->gpuInstance),
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1787-        NV_ERR_INVALID_LOCK_STATE);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1788-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c:1789:    portMemSet(&gpcMaskParams, 0, sizeof(gpcMaskParams));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1790-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1791-    NV_CHECK_OK_OR_RETURN(
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1792-        LEVEL_ERROR,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1793-        pRmApi->Control(pRmApi,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1794-                        hClient,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1795-                        hSubdevice,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1796-                        NV2080_CTRL_CMD_GR_GET_GPC_MASK,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1797-                        &gpcMaskParams,
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1817-    NV2080_CTRL_GR_GET_TPC_MASK_PARAMS tpcMaskParams;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1818-    RM_API *pRmApi = rmapiGetInterface(RMAPI_GPU_LOCK_INTERNAL);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1819-    NvHandle  hClient = RES_GET_CLIENT_HANDLE(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1820-    NvHandle  hSubdevice = RES_GET_HANDLE(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1821-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1822-    NV_ASSERT_OR_RETURN(rmapiLockIsOwner() && rmDeviceGpuLockIsOwner(GPU_RES_GET_GPU(pSubdevice)->gpuInstance),
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1823-        NV_ERR_INVALID_LOCK_STATE);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1824-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c:1825:    portMemSet(&tpcMaskParams, 0, sizeof(tpcMaskParams));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1826-    tpcMaskParams.gpcId = pParams->gpcId;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1827-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1828-    NV_CHECK_OK_OR_RETURN(
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1829-        LEVEL_ERROR,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1830-        pRmApi->Control(pRmApi,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1831-                        hClient,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1832-                        hSubdevice,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1833-                        NV2080_CTRL_CMD_GR_GET_TPC_MASK,
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1852-    NV2080_CTRL_GPU_GET_TPC_RECONFIG_MASK_PARAMS *pParams
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1853-)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1854-{
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1855-    OBJGPU   *pGpu       = GPU_RES_GET_GPU(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1856-    RM_API   *pRmApi     = GPU_GET_PHYSICAL_RMAPI(pGpu);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1857-    NvHandle  hClient    = RES_GET_CLIENT_HANDLE(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1858-    NvHandle  hSubdevice = RES_GET_HANDLE(pSubdevice);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1859-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c:1860:    NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS tpcReconfigMaskParams;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1861-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1862-    NV_ASSERT_OR_RETURN(rmapiLockIsOwner() && rmDeviceGpuLockIsOwner(GPU_RES_GET_GPU(pSubdevice)->gpuInstance),
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1863-        NV_ERR_INVALID_LOCK_STATE);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1864-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c:1865:    portMemSet(&tpcReconfigMaskParams, 0, sizeof(tpcReconfigMaskParams));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1866-    tpcReconfigMaskParams.gpc = pParams->gpc;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1867-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1868-    NV_CHECK_OK_OR_RETURN(
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1869-        LEVEL_ERROR,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1870-        pRmApi->Control(pRmApi,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1871-                        hClient,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1872-                        hSubdevice,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1873-                        NV2080_CTRL_CMD_GR_GET_TPC_RECONFIG_MASK,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1874-                        &tpcReconfigMaskParams,
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1875-                        sizeof(tpcReconfigMaskParams)));
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1876-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c:1877:    pParams->tpcReconfigMask = tpcReconfigMaskParams.tpcReconfigMask;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1878-    return NV_OK;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1879-}
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1880-#endif // defined(DEBUG) || defined(DEVELOP)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1881-
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1882-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1883-// subdeviceCtrlCmdGpuGetFermiZcullInfo
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1884-//
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_kernel.c-1885-// Lock Requirements:
+--
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-259-        capBaseAddr = NV_PCIE_PARTITION_ID_TYPE0_HEADER_BASE_ADDR;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-260-        offset      = hwDefAddr;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-261-    }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-262-    else if (partitionId == NV_PCIE_PARTITION_ID_CFG_SPACE)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-263-    {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-264-        status = _gpuGetPcieCfgCapBaseAddr_GB100(pGpu, hwDefAddr, &capBaseAddr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-265-        if (status == NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-266-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c:267:            offset = _gpuGetPcieCfgRegOffset_GB100(pGpu, hwDefAddr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-268-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-269-    }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-270-    else if (partitionId == NV_PCIE_PARTITION_ID_EXT_CFG_SPACE)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-271-    {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-272-        status = _gpuGetPcieExtCfgCapBaseAddr_GB100(pGpu, hwDefAddr, &capBaseAddr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-273-        if (status == NV_OK)
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-274-        {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c:275:            offset = _gpuGetPcieExtCfgRegOffset_GB100(pGpu, hwDefAddr);
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-276-        }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-277-    }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-278-    else
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-279-    {
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-280-        status = NV_ERR_NOT_SUPPORTED;
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-281-        DBG_BREAKPOINT();
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-282-    }
+work/ad103-topology/source-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c-283-

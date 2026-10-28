@@ -1,0 +1,745 @@
+
+64-bit ELF: type=ET_EXEC, ABI=8, sm=120, toolkit=12.8, flags=0xa007802
+Sections:
+Index Offset   Size ES Align                      Type    Flags Link     Info Name
+    1     40    2d2  0  1                       STRTAB        0    0        0 .shstrtab
+    2    336    1dc  0  1                       STRTAB        0    0        0 .strtab
+    3    518    120 18  8                       SYMTAB        0    2        a .symtab
+    4    638     68  0  1                     PROGBITS        0    0        0 .debug_frame
+    5    6a0    184  0  1                     PROGBITS        0    0        0 .debug_line
+    6    824     80  0  1                     PROGBITS        0    0        0 .debug_str
+    7    8a4     79  0  1                     PROGBITS        0    0        0 .nv_debug_line_sass
+    8    91d    521  0  1                     PROGBITS        0    0        0 .nv_debug_ptx_txt
+    9    e40     b4  0  4                         NOTE  2000000    0        0 .note.nv.tkinfo
+    a    ef4     24  0  4                         NOTE  1000040    9        d .note.nv.cuver
+    b    f18     24  0  4                    CUDA_INFO        0    3        0 .nv.info
+    c    f3c     44  0  4                    CUDA_INFO       40    3       12 .nv.info.sentinel
+    d    f80     10  0  4             CUDA_COMPAT_INFO        0    0        0 .nv.compat
+    e    f90     20  8  4               CUDA_CALLGRAPH        0    3        0 .nv.callgraph
+    f    fb0     18 18  8                         RELA       40    3        5 .rela.debug_line
+   10    fc8     18 18  8                         RELA       40    3        7 .rela.nv_debug_line_sass
+   11    fe0     18 18  8                         RELA       40    3        4 .rela.debug_frame
+   12   1000    280  0 80                     PROGBITS        6    3        a .text.sentinel
+   13   1280     40  0  1                       NOBITS        3    0        0 .nv.shared.reserved.0
+   14   1280    388  0  4                     PROGBITS       42    0       12 .nv.constant0.sentinel
+   15   1610     fe  0 10                 CUDA_CAPMERC 10000000   21        a .nv.capmerc.text.sentinel
+   16   170e     70  0  1                     PROGBITS 10000000    0        0 .nv.merc.debug_frame
+   17   177e    18d  0  1                     PROGBITS 10000000    0        0 .nv.merc.debug_line
+   18    824     80  0  1                     PROGBITS 10000000    0        0 .nv.merc.debug_str
+   19   190b     98  0  1                     PROGBITS 10000000    0        0 .nv.merc.nv_debug_line_sass
+   1a    91d    521  0  1                     PROGBITS 10000000    0        0 .nv.merc.nv_debug_ptx_txt
+   1b   19a4     24  0  4                    CUDA_INFO 10000000   21        0 .nv.merc.nv.info
+   1c   19c8     60  0  4                    CUDA_INFO 10000040   21       15 .nv.merc.nv.info.sentinel
+   1d   1a28     18 18  8                         RELA 10000040   21       17 .nv.merc.rela.debug_line
+   1e   1a40     18 18  8                         RELA 10000040   21       19 .nv.merc.rela.nv_debug_line_sass
+   1f   1a58     18 18  8                         RELA 10000040   21       16 .nv.merc.rela.debug_frame
+   20   1a70      0  0  1         CUDA_RESERVED_SHARED 10000003    0        0 .nv.merc.nv.shared.reserved.0
+   21   1a70    108 18  8                       SYMTAB 10000000    2        a .nv.merc.symtab
+
+.section .strtab
+
+.section .shstrtab
+
+.section .symtab
+ index           value           size      info    other  shndx    name  
+   0               0               0        0        0      0     (null)
+ 0x1               0               0      0x3        0   0x12     .text.sentinel
+ 0x2            0x40             0x4     0x21        0      0     .nv.reservedSmem.offset0
+ 0x3            0x40               0     0x20     0xa0   0x13     __nv_reservedSMEM_offset_0_alias
+ 0x4               0               0      0x3        0    0x4     .debug_frame
+ 0x5               0               0      0x3        0    0x5     .debug_line
+ 0x6               0               0      0x3        0    0x6     .debug_str
+ 0x7               0               0      0x3        0    0x7     .nv_debug_line_sass
+ 0x8               0               0      0x3        0    0x8     .nv_debug_ptx_txt
+ 0x9               0               0      0x3        0    0xe     .nv.callgraph
+ 0xa               0           0x280     0x12     0x10   0x12     sentinel
+ 0xb               0               0      0x3        0   0x14     .nv.constant0.sentinel
+
+
+.nv.shared.reserved.0
+   No data to be dumped. 
+
+
+.nv.constant0.sentinel
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 0x00000000 0x00000000
+0x00000000 0x00000000 
+
+
+.section .note.nv.tkinfo
+  Owner                  Data size        Description
+  NVIDIA Corp            156              NVIDIA Cuda Toolkit Information
+  Entry - 1
+	Toolkit Version 128
+	Tool Name: ptxas
+	Tool Version: Cuda compilation tools, release 12.8, V12.8.93
+	Tool Branch: Build cuda_12.8.r12.8/compiler.35583870_0
+	Tool Command Line Arguments: -v  -lineinfo  -arch sm_120 -m 64 
+
+
+.section .note.nv.cuver
+  Owner                  Data size        Description
+  NVIDIA Corp            12               NVIDIA Cuda Version
+	Note Version: 1
+	Cuda Virtual SM: sm_120
+
+
+.nv.info
+	<0x1>
+	Attribute:	EIATTR_REGCOUNT
+	Format:	EIFMT_SVAL
+	Value:	function: sentinel(0xa)	register count: 14
+	<0x2>
+	Attribute:	EIATTR_FRAME_SIZE
+	Format:	EIFMT_SVAL
+	Value:	function: sentinel(0xa)	frame size: 0x0
+	<0x3>
+	Attribute:	EIATTR_MIN_STACK_SIZE
+	Format:	EIFMT_SVAL
+	Value:	function: sentinel(0xa)	min stack size: 0x0
+
+
+.nv.info.sentinel
+	<0x1>
+	Attribute:	EIATTR_CUDA_API_VERSION
+	Format:	EIFMT_SVAL
+	Value:	0x80 
+	<0x2>
+	Attribute:	EIATTR_KPARAM_INFO
+	Format:	EIFMT_SVAL
+	Value:	Index : 0x0	Ordinal : 0x0	Offset  : 0x0	Size    : 0x8
+		Pointee's logAlignment : 0x0	Space : 0x0	cbank : 0x1f	Parameter Space : CBANK	
+	<0x3>
+	Attribute:	EIATTR_SPARSE_MMA_MASK
+	Format:	EIFMT_HVAL
+	Value:	0x0
+	<0x4>
+	Attribute:	EIATTR_MAXREG_COUNT
+	Format:	EIFMT_HVAL
+	Value:	0xff
+	<0x5>
+	Attribute:	EIATTR_VRC_CTA_INIT_COUNT
+	Format:	EIFMT_BVAL
+	Value:	0x0
+	<0x6>
+	Attribute:	EIATTR_EXIT_INSTR_OFFSETS
+	Format:	EIFMT_SVAL
+	Value:	0x1c0 
+	<0x7>
+	Attribute:	EIATTR_CBANK_PARAM_SIZE
+	Format:	EIFMT_HVAL
+	Value:	0x8
+	<0x8>
+	Attribute:	EIATTR_PARAM_CBANK
+	Format:	EIFMT_SVAL
+	Value:	0xb 0x80380 
+	<0x9>
+	Attribute:	EIATTR_SW_WAR
+	Format:	EIFMT_SVAL
+	Value:	0x0 
+
+
+.nv.compat
+	<0x1>
+	Attribute:	EICOMPAT_ATTR_ISA_CLASS
+	Format:	EIFMT_BVAL
+	Value:	0x1
+	<0x2>
+	Attribute:	EICOMPAT_ATTR_INST_TCGEN05_MMA
+	Format:	EIFMT_BVAL
+	Value:	0x5
+	<0x3>
+	Attribute:	EICOMPAT_ATTR_INST_TENSORMAP_V1
+	Format:	EIFMT_BVAL
+	Value:	0x0
+	<0x4>
+	Attribute:	EICOMPAT_ATTR_ENABLE_OPPORTUNISTIC_FINALIZATION
+	Format:	EIFMT_BVAL
+	Value:	0x1
+
+
+.nv.callgraph
+ <0,-1>
+ <0,-2>
+ <0,-3>
+ <0,-4>
+
+
+.text.sentinel
+lmem=0	smem=0
+0xff017b82 0x0000df00 0x00000800 0x000e2200
+0x00007202 0x000000ff 0x00000f00 0x000fe200
+0x00057802 0x64006400 0x00000f00 0x000fe200
+0x00047802 0x64006400 0x00000f00 0x000fe200
+0x00027802 0x24002400 0x00000f00 0x000fe200
+0x00037802 0x24002400 0x00000f00 0x000fe200
+0x00087802 0x24002400 0x00000f00 0x000fe200
+0x00097802 0x24002400 0x00000f00 0x000fe200
+0x000a7802 0x24002400 0x00000f00 0x000fe200
+0x000b7802 0x24002400 0x00000f00 0x000fe200
+0xff0477ac 0x00006b00 0x08000a00 0x000e6200
+0x00007918 0x00000000 0x00000000 0x000fca00
+0x00007810 0x00000001 0x07ffe0ff 0x000fe200
+0x0804723c 0x00000002 0x00000804 0x000fe800
+0x0000780c 0x00000101 0x03f05270 0x000fda00
+0x00f00947 0xfffffffc 0x0383ffff 0x000fd800
+0x00077919 0x00000000 0x00002100 0x000ea200
+0xff027b82 0x0000e000 0x00000a00 0x000ee200
+0xff0b7230 0x20000005 0x00004100 0x100fe400
+0xff097230 0x20000004 0x00004100 0x000fe400
+0xff057230 0x30000005 0x00004100 0x000fe400
+0x07077824 0x00000004 0x078e00ff 0x004fc800
+0x07027825 0x00000004 0x078e0002 0x008fc800
+0xff077230 0x30000004 0x00004100 0x000fe200
+0x02007986 0x00000009 0x0c101904 0x002fe800
+0x02007986 0x00000407 0x0c101904 0x000fe800
+0x02007986 0x0000080b 0x0c101904 0x000fe800
+0x02007986 0x00000c05 0x0c101904 0x000fe200
+0x0000794d 0x00000000 0x03800000 0x000fea00
+0x00fc7947 0xfffffffc 0x0383ffff 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+0x00007918 0x00000000 0x00000000 0x000fc000
+
+
+.section .debug_str
+_Z4stepIL4Mode0EEvRA4_jjj
+_Z6unpackIL4Mode0EEfRA4_Kji
+_ZN46_INTERNAL_4e97d8e5_15_native_probe_cu_sentinel12__half2floatE6__half
+
+.section .debug_line
+  Offset:                         0
+  Length:                         384
+  DWARF Version:                   2
+  Prologue Length:                166
+  Minimum instruction length:      1
+  Initial value of is_stmt:        1
+  Line base:                       -5
+  Line range:                      14
+  Opcode base:                     10
+
+Opcodes:
+  Opcode 1 has 0 args
+  Opcode 2 has 1 args
+  Opcode 3 has 1 args
+  Opcode 4 has 1 args
+  Opcode 5 has 1 args
+  Opcode 6 has 0 args
+  Opcode 7 has 0 args
+  Opcode 8 has 0 args
+  Opcode 9 has 1 args
+
+The Directory Table:
+ /root/tensor-unlock/cec0-context-throttle
+ /usr/local/cuda-12.8/bin/../targets/x86_64-linux/include
+
+The File Name Table:
+ Entry   Dir         Time    Size     Name
+     1     1   1792342226    4374     native_probe.cu
+     2     2   1739446172  120927     cuda_fp16.hpp
+
+Offset in .debug_str:            0
+
+Line Number Statements:
+  Extended opcode 2: set Address to 0x0
+  Set File Name to entry 1 in the File Name Table
+  Advance Line by 51 to 52
+  Copy
+  Advance Line by 7 to 59
+  Advance PC by 64 to 0x40
+  Copy
+  Extended opcode 144: Set context to 2 and function offset to 0x0
+  Advance Line by -38 to 21
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 38 to 59
+  Advance PC by 128 to 0xc0
+  Copy
+  Extended opcode 144: Set context to 2 and function offset to 0x0
+  Advance Line by -38 to 21
+  Advance PC by 16 to 0xd0
+  Copy
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by 38 to 59
+  Advance PC by 16 to 0xe0
+  Copy
+  Advance Line by 2 to 61
+  Advance PC by 48 to 0x110
+  Copy
+  Advance PC by 16 to 0x120
+  Copy
+  Extended opcode 144: Set context to 8 and function offset to 0x1a
+  Advance Line by -20 to 41
+  Copy
+  Set File Name to entry 2 in the File Name Table
+  Extended opcode 144: Set context to 9 and function offset to 0x36
+  Advance Line by 667 to 708
+  Copy
+  Set File Name to entry 1 in the File Name Table
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by -647 to 61
+  Advance PC by 16 to 0x130
+  Copy
+  Extended opcode 144: Set context to 11 and function offset to 0x1a
+  Advance Line by -20 to 41
+  Copy
+  Set File Name to entry 2 in the File Name Table
+  Extended opcode 144: Set context to 12 and function offset to 0x36
+  Advance Line by 667 to 708
+  Copy
+  Set File Name to entry 1 in the File Name Table
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by -647 to 61
+  Advance PC by 16 to 0x140
+  Copy
+  Extended opcode 144: Set context to 14 and function offset to 0x1a
+  Advance Line by -20 to 41
+  Copy
+  Set File Name to entry 2 in the File Name Table
+  Extended opcode 144: Set context to 15 and function offset to 0x36
+  Advance Line by 667 to 708
+  Copy
+  Set File Name to entry 1 in the File Name Table
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by -647 to 61
+  Advance PC by 32 to 0x160
+  Copy
+  Advance PC by 16 to 0x170
+  Copy
+  Extended opcode 144: Set context to 18 and function offset to 0x1a
+  Advance Line by -20 to 41
+  Copy
+  Set File Name to entry 2 in the File Name Table
+  Extended opcode 144: Set context to 19 and function offset to 0x36
+  Advance Line by 667 to 708
+  Copy
+  Set File Name to entry 1 in the File Name Table
+  Extended opcode 144: Set context to 0 and function offset to 0x0
+  Advance Line by -647 to 61
+  Advance PC by 16 to 0x180
+  Copy
+  Advance Line by 1 to 62
+  Advance PC by 64 to 0x1c0
+  Copy
+  Advance PC by 192 to 0x280
+  Extended opcode 1: End of Sequence
+
+
+
+.section .rela.debug_line	RELA
+0xb3    sentinel    R_CUDA_64    0x0
+
+.section .nv_debug_line_sass
+  Offset:                         0
+  Length:                         117
+  DWARF Version:                   2
+  Prologue Length:                16
+  Minimum instruction length:      1
+  Initial value of is_stmt:        1
+  Line base:                       -5
+  Line range:                      14
+  Opcode base:                     10
+
+Opcodes:
+  Opcode 1 has 0 args
+  Opcode 2 has 1 args
+  Opcode 3 has 1 args
+  Opcode 4 has 1 args
+  Opcode 5 has 1 args
+  Opcode 6 has 0 args
+  Opcode 7 has 0 args
+  Opcode 8 has 0 args
+  Opcode 9 has 1 args
+
+The Directory Table:
+
+The File Name Table:
+ Entry   Dir         Time    Size     Name
+
+Line Number Statements:
+  Extended opcode 2: set Address to 0x0
+  Set File Name to entry 0 in the File Name Table
+  Advance Line by 17 to 18
+  Copy
+  Advance Line by 11 to 29
+  Advance PC by 16 to 0x10
+  Copy
+  Advance Line by 7 to 36
+  Advance PC by 48 to 0x40
+  Copy
+  Advance Line by -18 to 18
+  Advance PC by 96 to 0xa0
+  Copy
+  Advance Line by 21 to 39
+  Advance PC by 32 to 0xc0
+  Copy
+  Special opcode 226: advance Address by 16 to 0xd0 and Line by -3 to 36
+  Special opcode 233: advance Address by 16 to 0xe0 and Line by 4 to 40
+  Special opcode 230: advance Address by 16 to 0xf0 and Line by 1 to 41
+  Special opcode 231: advance Address by 16 to 0x100 and Line by 2 to 43
+  Advance Line by 14 to 57
+  Advance PC by 16 to 0x110
+  Copy
+  Advance Line by 15 to 72
+  Advance PC by 16 to 0x120
+  Copy
+  Advance Line by -20 to 52
+  Advance PC by 16 to 0x130
+  Copy
+  Advance Line by 29 to 81
+  Advance PC by 16 to 0x140
+  Copy
+  Advance Line by -37 to 44
+  Advance PC by 16 to 0x150
+  Copy
+  Advance Line by 13 to 57
+  Advance PC by 16 to 0x160
+  Copy
+  Special opcode 235: advance Address by 16 to 0x170 and Line by 6 to 63
+  Special opcode 224: advance Address by 16 to 0x180 and Line by -5 to 58
+  Advance Line by 9 to 67
+  Advance PC by 16 to 0x190
+  Copy
+  Advance Line by 9 to 76
+  Advance PC by 16 to 0x1a0
+  Copy
+  Advance Line by 9 to 85
+  Advance PC by 16 to 0x1b0
+  Copy
+  Special opcode 231: advance Address by 16 to 0x1c0 and Line by 2 to 87
+  Advance PC by 192 to 0x280
+  Extended opcode 1: End of Sequence
+
+
+
+.section .rela.nv_debug_line_sass	RELA
+0x1d    sentinel    R_CUDA_64    0x0
+
+.section .nv_debug_ptx_txt
+
+
+
+
+
+
+
+
+.version 8.7
+.target sm_120
+.address_size 64
+
+
+
+.visible .entry sentinel(
+.param .u64 sentinel_param_0
+)
+{
+.reg .pred 	%p<2>;
+.reg .b16 	%rs<5>;
+.reg .b32 	%r<24>;
+.reg .f32 	%f<5>;
+.reg .b64 	%rd<5>;
+
+
+ld.param.u64 	%rd1, [sentinel_param_0];
+mov.b32 	%r23, 0;
+mov.b32 	%r21, 1677747200;
+mov.u32 	%r22, %r21;
+$L__BB0_1:
+.pragma "nounroll";
+
+
+mov.b32 	%r16, 603988992;
+
+mma.sync.aligned.m16n8k16.row.col.f16.f16.f16.f16 {%r22,%r21}, {%r16,%r16,%r16,%r16}, {%r16,%r16}, {%r22,%r21};
+
+
+add.s32 	%r23, %r23, 1;
+setp.ne.s32 	%p1, %r23, 257;
+@%p1 bra 	$L__BB0_1;
+
+mov.u32 	%r19, %tid.x;
+shl.b32 	%r20, %r19, 2;
+cvta.to.global.u64 	%rd2, %rd1;
+
+
+cvt.u16.u32 	%rs1, %r22;
+
+
+
+{  cvt.f32.f16 %f1, %rs1;}
+
+
+
+mul.wide.u32 	%rd3, %r20, 4;
+add.s64 	%rd4, %rd2, %rd3;
+st.global.f32 	[%rd4], %f1;
+
+{ .reg .b16 tmp; mov.b32 {tmp, %rs2}, %r22; }
+
+
+{  cvt.f32.f16 %f2, %rs2;}
+
+
+
+st.global.f32 	[%rd4+4], %f2;
+
+cvt.u16.u32 	%rs3, %r21;
+
+
+{  cvt.f32.f16 %f3, %rs3;}
+
+
+
+st.global.f32 	[%rd4+8], %f3;
+
+{ .reg .b16 tmp; mov.b32 {tmp, %rs4}, %r21; }
+
+
+{  cvt.f32.f16 %f4, %rs4;}
+
+
+
+st.global.f32 	[%rd4+12], %f4;
+
+ret;
+
+}
+
+
+.section	.debug_str
+{
+$L__info_string0:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+$L__info_string1:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+$L__info_string2:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+.section .debug_frame
+decodeDebugFrame, frameBuf 0xffffffff, total_length 104
+CIE length 36, cie_id -1
+version 3
+augmentation slen 1
+augmentation 
+code_align_factor slen 1
+data_align_factor slen 1
+ Debug Frame Common Information Entry
+  length:                 36
+  CIE_id :                -1
+  version:                3
+  augmentation:           
+  code align factor:      4
+  data align factor:      -4
+  return address register 0xffffffff
+  initial instructions: 19 bytes, ptr = 0x8080810c, frameBuf = 0xffffffff
+  DW_CFA_def_cfa register R1, offset 0
+  DW_CFA_same_value R255
+  DW_CFA_same_value R1
+  DW_CFA_nop
+  DW_CFA_nop
+  DW_CFA_nop
+ Debug Frame Description Entry
+  length:                 44
+  CIE_pointer:            0
+  initial_location:       0x0
+  address_range:          0x280
+  function:               sentinel
+  instructions: 20 bytes
+  DW_CFA_advance_loc4 delta 48
+  DW_CFA_def_cfa register R1, offset 0
+  DW_CFA_advance_loc4 delta 64
+  DW_CFA_nop
+  DW_CFA_nop
+  DW_CFA_nop
+  DW_CFA_nop
+
+.section .rela.debug_frame	RELA
+0x44    sentinel    R_CUDA_64    0x0

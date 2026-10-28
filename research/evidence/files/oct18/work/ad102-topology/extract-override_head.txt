@@ -1,0 +1,211 @@
+        uVar10 = uStack_fc;
+      }
+      if ((uVar10 == 0) && (*(char *)(lVar4 + 0x11) == '\0')) {
+        *(undefined1 *)(lVar4 + 0x12) = 0;
+      }
+      else {
+        *(undefined **)(lVar4 + 0x12) = &sedeleg;
+      }
+    }
+LAB_ram_014f05fe:
+    plVar25 = plVar25 + 4;
+  } while (plVar25 != (long *)&UNK_ram_01d57e10);
+  *(undefined1 *)(param_2 + 0x690) = 0;
+  iVar8 = FUN_ram_01043100(param_1,&UNK_ram_01e47a28,&uStack_fc);
+  if (iVar8 == 0) {
+    *(bool *)(param_2 + 0x690) = uStack_fc == 1;
+  }
+  *(long *)(*(long *)(param_2 + 0x2b0) + 0x250) = lVar11 + 0xe88;
+  lVar4 = 0;
+LAB_ram_014f0652:
+  if (DAT_ram_04160fe0 == lStack_78) {
+    return lVar4;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_ram_01a89862();
+}
+
+ (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> MATCH RMDebugOverrideSMCHwGpcReorder target=ram:01e479f0 auipc=ram:014f03ca auipc a1,0x957 addi=ram:014f03ce addi a1,a1,0x626 function=FUN_ram_014f0048@ram:014f0048 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> MATCH OverrideGpuInit target=ram:01e562b0 auipc=ram:01a95a2a auipc a0,0x3c1 addi=ram:01a95a2e addi a0,a0,-0x77a function=FUN_ram_01a948a4@ram:01a948a4 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> 
+/* WARNING: Restarted to delay deadcode elimination for space: ram */
+
+char * FUN_ram_01a948a4(void)
+
+{
+  undefined2 uVar1;
+  undefined2 uVar2;
+  undefined2 uVar3;
+  undefined2 uVar4;
+  undefined2 uVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  undefined8 unaff_retaddr;
+  char *pcVar8;
+  undefined1 uVar9;
+  int iVar10;
+  uint uVar11;
+  undefined8 uVar12;
+  ulong uVar13;
+  long lVar14;
+  undefined8 uVar15;
+  long lVar16;
+  uint *puVar17;
+  undefined8 uVar18;
+  undefined4 uVar19;
+  int *piVar20;
+  long lVar21;
+  undefined8 uVar22;
+  long lVar23;
+  ulong uVar24;
+  ulong uVar25;
+  undefined8 *puVar26;
+  undefined8 *puVar27;
+  long lVar28;
+  ulong uVar29;
+  long *plVar30;
+  long *plVar31;
+  undefined8 *puVar32;
+  char *pcVar33;
+  char *pcVar34;
+  int *piVar35;
+  undefined8 uVar36;
+  undefined8 uVar37;
+  uint uVar38;
+  ulong uVar39;
+  uint uVar40;
+  uint *puVar41;
+  char *pcVar42;
+  ulong uVar43;
+  undefined8 uVar44;
+  undefined4 uStack_1388;
+  uint uStack_1384;
+  uint uStack_1380;
+  uint uStack_137c;
+  char *pcStack_1378;
+  ulong uStack_1370;
+  ulong uStack_1368;
+  undefined8 uStack_1360;
+  undefined8 uStack_1358;
+  undefined8 uStack_1350;
+  char *pcStack_1348;
+  ulong uStack_1340;
+  ulong uStack_1338;
+  long lStack_1330;
+  undefined8 uStack_1328;
+  long lStack_1320;
+  undefined8 uStack_1318;
+  ulong uStack_1310;
+  undefined4 uStack_1308;
+  ulong uStack_1300;
+  undefined4 uStack_12f8;
+  undefined4 uStack_12f4;
+  undefined8 uStack_12f0;
+  char cStack_12e8;
+  undefined4 uStack_3e0;
+  undefined4 uStack_3dc;
+  undefined4 uStack_3d4;
+  undefined4 uStack_3cc;
+  char cStack_3c8;
+  char cStack_3c7;
+  undefined8 auStack_3c0 [104];
+  undefined4 uStack_7c;
+  long lStack_78;
+  
+  lVar16 = DAT_ram_0419b380;
+  lVar28 = *(long *)(DAT_ram_0419b380 + 0x1c0);
+  *(byte *)(lVar28 + 0x48) = (byte)DAT_ram_041622b8 & 1;
+  lStack_78 = DAT_ram_04160fe0;
+  *(byte *)(lVar28 + 0x4e) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 1) & 1;
+  *(byte *)(lVar28 + 0x49) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 2) & 1;
+  *(byte *)(lVar28 + 0x4a) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 3) & 1;
+  *(byte *)(lVar28 + 0x4b) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 4) & 1;
+  *(byte *)(lVar28 + 0x4c) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 5) & 1;
+  *(byte *)(lVar28 + 0x4d) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 6) & 1;
+  *(byte *)(lVar28 + 0x4f) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 7) & 1;
+  *(byte *)(lVar28 + 0x50) = DAT_ram_041622b8._1_1_ & 1;
+  *(byte *)(lVar28 + 0x51) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 9) & 1;
+  *(byte *)(lVar28 + 0x52) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 10) & 1;
+  *(byte *)(lVar28 + 0x53) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 0xb) & 1;
+  *(byte *)(lVar28 + 0x54) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 0xc) & 1;
+  *(byte *)(lVar28 + 0x55) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 0xd) & 1;
+  *(byte *)(lVar28 + 0x56) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 0xe) & 1;
+  *(byte *)(lVar28 + 0x57) =
+       (byte)(CONCAT44(DAT_ram_041622b8._4_4_,
+                       CONCAT13(DAT_ram_041622b8._3_1_,
+                                CONCAT12(DAT_ram_041622b8._2_1_,
+                                         CONCAT11(DAT_ram_041622b8._1_1_,(byte)DAT_ram_041622b8))))
+             >> 0xf) & 1;
+  *(byte *)(lVar28 + 0x58) = DAT_ram_041622b8._2_1_ & 1;
+  *(byte *)(lVar28 + 0x59) =
+       (byte)(CONCAT42(DAT_ram_041622b8._4_4_,
+                       CONCAT11(DAT_ram_041622b8._3_1_,DAT_ram_041622b8._2_1_)) >> 1) & 1;
+  *(byte *)(lVar28 + 0x5a) =
+       (byte)(CONCAT42(DAT_ram_041622b8._4_4_,
+                       CONCAT11(DAT_ram_041622b8._3_1_,DAT_ram_041622b8._2_1_)) >> 2) & 1;

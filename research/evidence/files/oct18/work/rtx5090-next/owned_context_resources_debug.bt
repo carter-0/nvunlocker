@@ -1,0 +1,28 @@
+// Read only descriptors for the process started with bpftrace -c.
+kprobe:nvUvmInterfaceRetainChannel
+/pid == cpid/
+{
+    @info[tid]=arg4;
+    @client[tid]=arg1;
+    @channel[tid]=arg2;
+}
+kretprobe:nvUvmInterfaceRetainChannel
+/@info[tid]/
+{
+    $p=@info[tid];
+    $n=*(uint32*)($p+1080);
+    printf("{\"retain_status\":%u,\"client\":%u,\"channel\":%u,\"count\":%u}\n",retval,@client[tid],@channel[tid],$n);
+    printf("raw-resource=%r\n",buf($p+40,80));
+    printf("direct-size=%llu direct-type=%u direct-phys=%llu\n",*(uint64*)($p+96),*(uint32*)($p+48),*(uint64*)($p+88));
+    $i=(uint32)0;
+    unroll(13) {
+        if(retval==0 && $i<$n) {
+            $e=$p+40+$i*80;
+            printf("{\"resource\":%u,\"client\":%u,\"channel\":%u,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+                $i,@client[tid],@channel[tid],*(uint32*)($e+8),*(uint64*)($e+48),
+                *(uint64*)($e+56),*(uint64*)($e+32),*(uint8*)($e+40),*(uint8*)($e+28),*(uint32*)($e+24));
+        }
+        $i++;
+    }
+    delete(@info[tid]);delete(@client[tid]);delete(@channel[tid]);
+}

@@ -1,0 +1,85 @@
+{
+  "address": "0x82381c",
+  "stock": "0x73776045",
+  "test": "0x88888888",
+  "write_count_test": 1,
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x2b85",
+    "subsystem_vendor": "0x1043",
+    "subsystem_device": "0x89e3",
+    "driver": "nvidia",
+    "bdf": "0000:00:07.0",
+    "uuid": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea",
+    "memory_mib": 32607
+  },
+  "rates_before": {
+    "f16_f16": 841.08183,
+    "f16_f32": 478.590682,
+    "bf16_f32": 481.90569,
+    "tf32_f32": 239.948676
+  },
+  "preimage": "0x73776045",
+  "request_accepted": true,
+  "observed": "0x73776045",
+  "rates_after_request": {
+    "f16_f16": 839.721605,
+    "f16_f32": 478.61987,
+    "bf16_f32": 481.525554,
+    "tf32_f32": 239.920205
+  },
+  "result": "request-accepted-with-functional-measurement",
+  "guard_trigger": "main-finished",
+  "restored": "0x73776045",
+  "stock_word_verified": true,
+  "rates_restored": {
+    "f16_f16": 839.620972,
+    "f16_f32": 478.620515,
+    "bf16_f32": 481.525391,
+    "tf32_f32": 239.920388
+  },
+  "stock_performance_verified": true,
+  "stock_verified": true,
+  "events": [
+    {
+      "label": "exact-stock-preimage",
+      "address": "0x82381c",
+      "operation": "READ32",
+      "request_hex": "0000000000000000000000001c38820000000000a5a5a5a50000000000000000",
+      "rm_status": "0x00000000",
+      "op_status": "0x00",
+      "response_hex": "0000000000000000000000001c38820000000000456077730000000000000000",
+      "value": "0x73776045"
+    },
+    {
+      "label": "single-test-write",
+      "address": "0x82381c",
+      "operation": "WRITE32",
+      "request_hex": "0100000000000000000000001c388200000000008888888800000000ffffffff",
+      "rm_status": "0x00000000",
+      "op_status": "0x00",
+      "response_hex": "0100000000000000000000001c388200000000008888888800000000ffffffff",
+      "value": "0x88888888"
+    },
+    {
+      "label": "single-test-readback",
+      "address": "0x82381c",
+      "operation": "READ32",
+      "request_hex": "0000000000000000000000001c38820000000000a5a5a5a50000000000000000",
+      "rm_status": "0x00000000",
+      "op_status": "0x00",
+      "response_hex": "0000000000000000000000001c38820000000000456077730000000000000000",
+      "value": "0x73776045"
+    },
+    {
+      "label": "main-verify-restored",
+      "address": "0x82381c",
+      "operation": "READ32",
+      "request_hex": "0000000000000000000000001c38820000000000a5a5a5a50000000000000000",
+      "rm_status": "0x00000000",
+      "op_status": "0x00",
+      "response_hex": "0000000000000000000000001c38820000000000456077730000000000000000",
+      "value": "0x73776045"
+    }
+  ]
+}

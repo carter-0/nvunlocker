@@ -1,0 +1,3 @@
+owned_context_resources_debug.bt:15:5-45: WARNING: buf() length is too long and will be shortened to 64 bytes (see BPFTRACE_STRLEN)
+    printf("raw-resource=%r\n",buf($p+40,80));
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

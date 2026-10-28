@@ -1,0 +1,48 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.321045s polls=36060 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.321 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"live_vfe": 0, "status": 0, "heads": [4, 4, 10, 10]}
+{"live_vfe": 1, "status": 0, "heads": [5, 5, 11, 11]}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"stage": "warm_map_0", "results": [0], "fault": false}
+{"state": "warm_map_0", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x0", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"seed":103,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"stage": "warm_read_0", "results": [0], "fault": false}
+{"state": "warm_read_0", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"stage": "warm_map_1", "results": [0], "fault": false}
+{"state": "warm_map_1", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+{"seed":104,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"stage": "warm_read_1", "results": [0], "fault": false}
+{"state": "warm_read_1", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"stage": "prepare_fresh_mapping", "results": [0], "fault": false}
+{"state": "prepare_fresh_mapping", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+{"state": "before_injection", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+{"gsp_diagnostic": 0, "ops": [["0x4041f4", 1, 0, "0x2000"], ["0x4041f4", 0, 0, "0x2000"], ["0x500310", 1, 0, "0x20"], ["0x500310", 0, 0, "0x0"], ["0x4041f4", 1, 0, "0x0"]]}
+{"state": "after_arm", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+{"seed":211,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"stage": "diagnostic_read", "results": [0], "fault": false}
+{"state": "diagnostic_read", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+{"state": "after_diagnostic_read", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+{"injected_uncorrected_count_delta": 0, "diagnostic_observed": false}
+{"live_vfe": 0, "status": 0, "heads": [6, 6, 14, 14]}
+{"live_vfe": 1, "status": 0, "heads": [7, 7, 15, 15]}
+{"live_vfe": 0, "status": 0, "heads": [8, 8, 2, 2]}
+{"state": "restored", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e000", "0x500324": "0x0"}}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/gpcmmu_inject_probe_next.py", line 72, in <module>
+    assert delta > 0, 'No diagnostic error was observed; do not claim active checking'
+AssertionError: No diagnostic error was observed; do not claim active checking

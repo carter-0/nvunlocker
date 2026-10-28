@@ -1,0 +1,425 @@
+/SOURCE/oct18/work/arch-source-audit/gpu-admin-tools/gpu/regs/gb202/top.py
+    27  NV_PTOP_DEVICE_INFO_CFG = RegisterMetadata(
+    28      name='NV_PTOP_DEVICE_INFO_CFG',
+    29      address=0x224fc
+    30  )
+    31  
+    32  NV_PTOP_DEVICE_INFO_CFG_MAX_DEVICES = FieldMetadata(
+    33      name='NV_PTOP_DEVICE_INFO_CFG_MAX_DEVICES',
+    34      msb=15,
+    35      lsb=4,
+    36      register=NV_PTOP_DEVICE_INFO_CFG
+    37  )
+    38  
+    39  NV_PTOP_DEVICE_INFO_CFG_MAX_DEVICES_INIT = ValueMetadata(
+    40      name='NV_PTOP_DEVICE_INFO_CFG_MAX_DEVICES_INIT',
+    41      value=60,
+    42      field=NV_PTOP_DEVICE_INFO_CFG_MAX_DEVICES
+    43  )
+    44  
+    45  NV_PTOP_DEVICE_INFO_CFG_MAX_ROWS_PER_DEVICE = FieldMetadata(
+    46      name='NV_PTOP_DEVICE_INFO_CFG_MAX_ROWS_PER_DEVICE',
+    47      msb=19,
+    48      lsb=16,
+    49      register=NV_PTOP_DEVICE_INFO_CFG
+    50  )
+    51  
+    52  NV_PTOP_DEVICE_INFO_CFG_MAX_ROWS_PER_DEVICE_INIT = ValueMetadata(
+    53      name='NV_PTOP_DEVICE_INFO_CFG_MAX_ROWS_PER_DEVICE_INIT',
+    54      value=3,
+    55      field=NV_PTOP_DEVICE_INFO_CFG_MAX_ROWS_PER_DEVICE
+    56  )
+    57  
+    58  NV_PTOP_DEVICE_INFO_CFG_NUM_ROWS = FieldMetadata(
+    59      name='NV_PTOP_DEVICE_INFO_CFG_NUM_ROWS',
+    60      msb=31,
+    61      lsb=20,
+    62      register=NV_PTOP_DEVICE_INFO_CFG
+    63  )
+    64  
+    65  NV_PTOP_DEVICE_INFO_CFG_NUM_ROWS_INIT = ValueMetadata(
+    66      name='NV_PTOP_DEVICE_INFO_CFG_NUM_ROWS_INIT',
+    67      value=152,
+    68      field=NV_PTOP_DEVICE_INFO_CFG_NUM_ROWS
+    69  )
+    70  
+    71  NV_PTOP_DEVICE_INFO_CFG_VERSION = FieldMetadata(
+    72      name='NV_PTOP_DEVICE_INFO_CFG_VERSION',
+    73      msb=3,
+    74      lsb=0,
+    75      register=NV_PTOP_DEVICE_INFO_CFG
+    76  )
+    77  
+    78  NV_PTOP_DEVICE_INFO_CFG_VERSION_INIT = ValueMetadata(
+    79      name='NV_PTOP_DEVICE_INFO_CFG_VERSION_INIT',
+    80      value=2,
+    81      field=NV_PTOP_DEVICE_INFO_CFG_VERSION
+    82  )
+    83  
+    84  # Array definitions
+    85  NV_PTOP_DEVICE_INFO2 = ArrayMetadata(
+    86      name='NV_PTOP_DEVICE_INFO2',
+    87      base_address=0x22800,
+    88      stride=4,
+    89      size=152
+    90  )
+    91  
+    92  NV_PTOP_DEVICE_INFO2_DEV_DEVICE_PRI_BASE = FieldMetadata(
+    93      name='NV_PTOP_DEVICE_INFO2_DEV_DEVICE_PRI_BASE',
+    94      msb=57,
+    95      lsb=40,
+    96      register=NV_PTOP_DEVICE_INFO2
+    97  )
+    98  
+    99  NV_PTOP_DEVICE_INFO2_DEV_FAULT_ID = FieldMetadata(
+   100      name='NV_PTOP_DEVICE_INFO2_DEV_FAULT_ID',
+   101      msb=10,
+   102      lsb=0,
+   103      register=NV_PTOP_DEVICE_INFO2
+   104  )
+   105  
+   106  NV_PTOP_DEVICE_INFO2_DEV_FAULT_ID_INVALID = ValueMetadata(
+   107      name='NV_PTOP_DEVICE_INFO2_DEV_FAULT_ID_INVALID',
+   108      value=0,
+   109      field=NV_PTOP_DEVICE_INFO2_DEV_FAULT_ID
+   110  )
+   111  
+   112  NV_PTOP_DEVICE_INFO2_DEV_GROUP_ID = FieldMetadata(
+   113      name='NV_PTOP_DEVICE_INFO2_DEV_GROUP_ID',
+   114      msb=15,
+   115      lsb=11,
+   116      register=NV_PTOP_DEVICE_INFO2
+   117  )
+   118  
+   119  NV_PTOP_DEVICE_INFO2_DEV_INSTANCE_ID = FieldMetadata(
+   120      name='NV_PTOP_DEVICE_INFO2_DEV_INSTANCE_ID',
+   121      msb=23,
+   122      lsb=16,
+   123      register=NV_PTOP_DEVICE_INFO2
+   124  )
+   125  
+   126  NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE = FieldMetadata(
+   127      name='NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE',
+   128      msb=62,
+   129      lsb=62,
+   130      register=NV_PTOP_DEVICE_INFO2
+   131  )
+   132  
+   133  NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE_FALSE = ValueMetadata(
+   134      name='NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE_FALSE',
+   135      value=0,
+   136      field=NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE
+   137  )
+   138  NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE_TRUE = ValueMetadata(
+   139      name='NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE_TRUE',
+   140      value=1,
+   141      field=NV_PTOP_DEVICE_INFO2_DEV_IS_ENGINE
+   142  )
+   143  
+   144  NV_PTOP_DEVICE_INFO2_DEV_RESET_ID = FieldMetadata(
+   145      name='NV_PTOP_DEVICE_INFO2_DEV_RESET_ID',
+   146      msb=39,
+   147      lsb=32,
+   148      register=NV_PTOP_DEVICE_INFO2
+   149  )
+   150  
+   151  NV_PTOP_DEVICE_INFO2_DEV_RESET_ID_INVALID = ValueMetadata(
+   152      name='NV_PTOP_DEVICE_INFO2_DEV_RESET_ID_INVALID',
+   153      value=255,
+   154      field=NV_PTOP_DEVICE_INFO2_DEV_RESET_ID
+   155  )
+   156  
+   157  NV_PTOP_DEVICE_INFO2_DEV_RLENG_ID = FieldMetadata(
+   158      name='NV_PTOP_DEVICE_INFO2_DEV_RLENG_ID',
+   159      msb=65,
+   160      lsb=64,
+   161      register=NV_PTOP_DEVICE_INFO2
+   162  )
+   163  
+   164  NV_PTOP_DEVICE_INFO2_DEV_RUNLIST_PRI_BASE = FieldMetadata(
+   165      name='NV_PTOP_DEVICE_INFO2_DEV_RUNLIST_PRI_BASE',
+   166      msb=89,
+   167      lsb=74,
+   168      register=NV_PTOP_DEVICE_INFO2
+   169  )
+   170  
+   171  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM = FieldMetadata(
+   172      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM',
+   173      msb=30,
+   174      lsb=24,
+   175      register=NV_PTOP_DEVICE_INFO2
+   176  )
+   177  
+   178  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_FBHUB = ValueMetadata(
+   179      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_FBHUB',
+   180      value=27,
+   181      field=NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM
+   182  )
+   183  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_HSHUB = ValueMetadata(
+   184      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_HSHUB',
+   185      value=24,
+   186      field=NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM
+   187  )
+   188  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_HSHUBMMU = ValueMetadata(
+   189      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_HSHUBMMU',
+   190      value=32,
+   191      field=NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM
+   192  )
+   193  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_HUBMMU = ValueMetadata(
+   194      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_HUBMMU',
+   195      value=53,
+   196      field=NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM
+   197  )
+   198  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_NVLPW = ValueMetadata(
+   199      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_NVLPW',
+   200      value=28,
+   201      field=NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM
+   202  )
+   203  NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_SYSLTC = ValueMetadata(
+   204      name='NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM_SYSLTC',
+   205      value=49,
+   206      field=NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM
+   207  )
+   208  
+   209  NV_PTOP_DEVICE_INFO2_ROW_CHAIN = FieldMetadata(
+   210      name='NV_PTOP_DEVICE_INFO2_ROW_CHAIN',
+   211      msb=31,
+   212      lsb=31,
+   213      register=NV_PTOP_DEVICE_INFO2
+   214  )
+   215  
+   216  NV_PTOP_DEVICE_INFO2_ROW_CHAIN_LAST = ValueMetadata(
+   217      name='NV_PTOP_DEVICE_INFO2_ROW_CHAIN_LAST',
+   218      value=0,
+   219      field=NV_PTOP_DEVICE_INFO2_ROW_CHAIN
+   220  )
+   221  NV_PTOP_DEVICE_INFO2_ROW_CHAIN_MORE = ValueMetadata(
+   222      name='NV_PTOP_DEVICE_INFO2_ROW_CHAIN_MORE',
+   223      value=1,
+   224      field=NV_PTOP_DEVICE_INFO2_ROW_CHAIN
+   225  )
+   226  
+   227  NV_PTOP_DEVICE_INFO2_ROW_VALUE = FieldMetadata(
+   228      name='NV_PTOP_DEVICE_INFO2_ROW_VALUE',
+   229      msb=31,
+   230      lsb=0,
+   231      register=NV_PTOP_DEVICE_INFO2
+   232  )
+   233  
+   234  NV_PTOP_DEVICE_INFO2_ROW_VALUE_INVALID = ValueMetadata(
+   235      name='NV_PTOP_DEVICE_INFO2_ROW_VALUE_INVALID',
+   236      value=0,
+   237      field=NV_PTOP_DEVICE_INFO2_ROW_VALUE
+
+/SOURCE/oct18/work/arch-source-audit/gpu-admin-tools/gpu/units/top.py
+    58  class GpuTopHopper(GpuTop):
+    59      """Hopper/Blackwell TOP using DEVICE_INFO2 array."""
+    60  
+    61      def __init__(self, gpu):
+    62          super().__init__(gpu)
+    63          self.device_types = DeviceTypes(gpu.regs.top.NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM)
+    64  
+    65      @property
+    66      def device_info_instances(self):
+    67          if self._device_info_instances is not None:
+    68              return self._device_info_instances
+    69  
+    70          self._device_info_instances = collections.defaultdict(list)
+    71          num_rows = self.regs.read(self.regs.top.NV_PTOP_DEVICE_INFO_CFG_NUM_ROWS)
+    72  
+    73          in_chain = False
+    74          device = 0
+    75          device_offset = 0
+    76          for i in range(0, num_rows):
+    77              data = self.regs.read(self.regs.top.NV_PTOP_DEVICE_INFO2(i))
+    78              if in_chain or data != 0:
+    79                  device |= (data.value << device_offset)
+    80                  device_offset += 32
+    81              in_chain = data.ROW_CHAIN == 1
+    82              if not in_chain and device != 0:
+    83                  regs = self.regs.top
+    84                  type = regs.NV_PTOP_DEVICE_INFO2_DEV_TYPE_ENUM.raw_value_from_int(device)
+    85                  instance = regs.NV_PTOP_DEVICE_INFO2_DEV_INSTANCE_ID.raw_value_from_int(device)
+    86                  pri_base = regs.NV_PTOP_DEVICE_INFO2_DEV_DEVICE_PRI_BASE.raw_value_from_int(device)
+    87                  pri_base <<= (regs.NV_PTOP_DEVICE_INFO2_DEV_DEVICE_PRI_BASE.lsb & 31)
+    88  
+    89                  info = GpuDeviceInfo(type, instance, pri_base)
+    90                  self._device_info_instances[info.type].append(info)
+    91                  device = 0
+    92                  device_offset = 0
+    93  
+    94          return self._device_info_instances
+
+/SOURCE/oct18/work/arch-source-audit/gpu-admin-tools/gpu/device_info.py
+    24  class GpuDeviceInfo:
+    25      """Parsed device info entry from TOP device table."""
+    26      def __init__(self, type, instance, pri_base):
+    27          self.type = type
+    28          self.instance = instance
+    29          self.pri_base = pri_base
+    30  
+    31      def __str__(self):
+    32          return f"device type {self.type:#x} instance {self.instance} pri {self.pri_base:#x}"
+    33  
+    34      def __repr__(self):
+    35          return str(self)
+
+/SOURCE/oct18/work/arch-source-audit/open-gpu-580.95.05/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080internal.h
+   742  /**
+   743   * NV2080_CTRL_CMD_INTERNAL_GET_DEVICE_INFO_TABLE
+   744   *
+   745   * Parse the DEVICE_INFO2_TABLE on the physical side and return it to kernel.
+   746   */
+   747  typedef struct NV2080_CTRL_INTERNAL_DEVICE_INFO {
+   748      NvU32 faultId;
+   749      NvU32 instanceId;
+   750      NvU32 typeEnum;
+   751      NvU32 resetId;
+   752      NvU32 devicePriBase;
+   753      NvU32 isEngine;
+   754      NvU32 rlEngId;
+   755      NvU32 runlistPriBase;
+   756      NvU32 groupId;
+   757      NvU32 ginTargetId;
+   758      NvU32 deviceBroadcastPriBase;
+   759      NvU32 groupLocalInstanceId;
+   760  } NV2080_CTRL_INTERNAL_DEVICE_INFO;
+   761  #define NV2080_CTRL_CMD_INTERNAL_DEVICE_INFO_MAX_ENTRIES 512
+   762  
+   763  #define NV2080_CTRL_CMD_INTERNAL_GET_DEVICE_INFO_TABLE   (0x20800a40) /* finn: Evaluated from "(FINN_NV20_SUBDEVICE_0_INTERNAL_INTERFACE_ID << 8) | NV2080_CTRL_INTERNAL_GET_DEVICE_INFO_TABLE_PARAMS_MESSAGE_ID" */
+   764  
+   765  #define NV2080_CTRL_INTERNAL_GET_DEVICE_INFO_TABLE_PARAMS_MESSAGE_ID (0x40U)
+   766  
+   767  typedef struct NV2080_CTRL_INTERNAL_GET_DEVICE_INFO_TABLE_PARAMS {
+   768      NvU32                            numEntries;
+   769      NV2080_CTRL_INTERNAL_DEVICE_INFO deviceInfoTable[NV2080_CTRL_CMD_INTERNAL_DEVICE_INFO_MAX_ENTRIES];
+   770  } NV2080_CTRL_INTERNAL_GET_DEVICE_INFO_TABLE_PARAMS;
+
+/SOURCE/oct18/work/arch-source-audit/open-gpu-580.95.05/src/nvidia/src/kernel/gpu/gpu_gspclient.c
+   206  gpuConstructDeviceInfoTable_FWCLIENT
+   207  (
+   208      OBJGPU *pGpu
+   209  )
+   210  {
+   211      NV_STATUS status;
+   212      RM_API *pRmApi = GPU_GET_PHYSICAL_RMAPI(pGpu);
+   213  
+   214      NV2080_CTRL_INTERNAL_GET_DEVICE_INFO_TABLE_PARAMS *pParams;
+   215  
+   216      if (pGpu->pDeviceInfoTable) // already initialized
+   217          return NV_OK;
+   218  
+   219      pParams = portMemAllocNonPaged(sizeof *pParams);
+   220      NV_ASSERT_OR_RETURN(pParams != NULL, NV_ERR_NO_MEMORY);
+   221  
+   222      status = pRmApi->Control(pRmApi,
+   223                               pGpu->hInternalClient,
+   224                               pGpu->hInternalSubdevice,
+   225                               NV2080_CTRL_CMD_INTERNAL_GET_DEVICE_INFO_TABLE,
+   226                               pParams,
+   227                               sizeof *pParams);
+   228      if (status != NV_OK)
+   229          goto done;
+   230  
+   231      if (pParams->numEntries == 0)
+   232          goto done;
+   233  
+   234      NV_ASSERT_OR_RETURN(pParams->numEntries <= NV2080_CTRL_CMD_INTERNAL_DEVICE_INFO_MAX_ENTRIES,
+   235                          NV_ERR_INVALID_STATE);
+   236  
+   237      pGpu->pDeviceInfoTable = portMemAllocNonPaged(
+   238          pParams->numEntries * (sizeof *pGpu->pDeviceInfoTable));
+   239      NV_ASSERT_TRUE_OR_GOTO(status,
+   240                             pGpu->pDeviceInfoTable != NULL,
+   241                             NV_ERR_NO_MEMORY,
+   242                             done);
+   243  
+   244      pGpu->numDeviceInfoEntries = pParams->numEntries;
+   245      for (NvU32 i = 0; i < pParams->numEntries; i++)
+   246      {
+   247          NV2080_CTRL_INTERNAL_DEVICE_INFO *pSrc = &pParams->deviceInfoTable[i];
+   248          pGpu->pDeviceInfoTable[i] = (DEVICE_INFO2_ENTRY){
+   249              .faultId                = pSrc->faultId,
+   250              .instanceId             = pSrc->instanceId,
+   251              .typeEnum               = pSrc->typeEnum,
+   252              .resetId                = pSrc->resetId,
+   253              .devicePriBase          = pSrc->devicePriBase,
+   254              .isEngine               = pSrc->isEngine,
+   255              .rlEngId                = pSrc->rlEngId,
+   256              .runlistPriBase         = pSrc->runlistPriBase,
+   257              .groupId                = pSrc->groupId,
+   258              .ginTargetId            = pSrc->ginTargetId,
+   259              .deviceBroadcastPriBase = pSrc->deviceBroadcastPriBase,
+   260              .groupLocalInstanceId   = pSrc->groupLocalInstanceId,
+   261          };
+   262      }
+   263  done:
+   264      portMemFree(pParams);
+   265      return status;
+   266  }
+
+/SOURCE/oct18/work/arch-source-audit/open-gpu-580.95.05/src/nvidia/generated/g_gpu_nvoc.c
+   812      PORT_UNREFERENCED_VARIABLE(rmVariantHal);
+   813      PORT_UNREFERENCED_VARIABLE(rmVariantHal_HalVarIdx);
+   814  
+   815      // gpuConstructDeviceInfoTable -- halified (3 hals) body
+   816      if (( ((chipHal_HalVarIdx >> 5) == 1UL) && ((1UL << (chipHal_HalVarIdx & 0x1f)) & 0xf1f0fc00UL) ) ||
+   817          ( ((chipHal_HalVarIdx >> 5) == 2UL) && ((1UL << (chipHal_HalVarIdx & 0x1f)) & 0x00000fe6UL) )) /* ChipHal: GA100 | GA102 | GA103 | GA104 | GA106 | GA107 | AD102 | AD103 | AD104 | AD106 | AD107 | GH100 | GB100 | GB102 | GB10B | GB110 | GB112 | GB202 | GB203 | GB205 | GB206 | GB207 | GB20B | GB20C */ 
+   818      {
+   819          if (( ((rmVariantHal_HalVarIdx >> 5) == 0UL) && ((1UL << (rmVariantHal_HalVarIdx & 0x1f)) & 0x00000001UL) )) /* RmVariantHal: VF */ 
+   820          {
+   821              pThis->__gpuConstructDeviceInfoTable__ = &gpuConstructDeviceInfoTable_VF;
+   822          }
+   823          else
+   824          {
+   825              pThis->__gpuConstructDeviceInfoTable__ = &gpuConstructDeviceInfoTable_FWCLIENT;
+   826          }
+   827      }
+   828      // default
+   829      else
+   830      {
+   831          pThis->__gpuConstructDeviceInfoTable__ = &gpuConstructDeviceInfoTable_56cd7a;
+   832      }
+   833  
+
+/SOURCE/oct18/work/arch-source-audit/open-gpu-580.95.05/src/nvidia/generated/g_subdevice_nvoc.c
+  2376  #if NV_PRINTF_STRINGS_ALLOWED
+  2377          /*func=*/       "subdeviceCtrlCmdKGrInternalStaticGetFecsTraceDefines"
+  2378  #endif
+  2379      },
+  2380      {               /*  [149] */
+  2381  #if NVOC_EXPORTED_METHOD_DISABLED_BY_FLAG(0x1c4c0u)
+  2382          /*pFunc=*/      (void (*)(void)) NULL,
+  2383  #else
+  2384          /*pFunc=*/      (void (*)(void)) &subdeviceCtrlCmdInternalGetDeviceInfoTable_IMPL,
+  2385  #endif // NVOC_EXPORTED_METHOD_DISABLED_BY_FLAG(0x1c4c0u)
+  2386          /*flags=*/      0x1c4c0u,
+  2387          /*accessRight=*/0x0u,
+  2388          /*methodId=*/   0x20800a40u,
+  2389          /*paramSize=*/  sizeof(NV2080_CTRL_INTERNAL_GET_DEVICE_INFO_TABLE_PARAMS),
+  2390          /*pClassInfo=*/ &(__nvoc_class_def_Subdevice.classInfo),
+  2391  #if NV_PRINTF_STRINGS_ALLOWED
+  2392          /*func=*/       "subdeviceCtrlCmdInternalGetDeviceInfoTable"
+  2393  #endif
+  2394      },
+  2395      {               /*  [150] */
+  2396  #if NVOC_EXPORTED_METHOD_DISABLED_BY_FLAG(0x4c0u)
+  2397          /*pFunc=*/      (void (*)(void)) NULL,
+
+/SOURCE/oct18/work/arch-source-audit/open-gpu-main/src/nvidia/inc/kernel/rmapi/control.h
+   228  // physical object if called on the CPU-RM kernel.
+   229  //
+   230  #define RMCTRL_FLAGS_ROUTE_TO_PHYSICAL                        0x000000040
+   231  
+   232  //
+   233  // If the INTERNAL flag is specified, the call will only be allowed
+   234  // to be issued from RM itself. Otherwise, NV_ERR_NOT_SUPPORTED is returned.
+   235  //
+   236  #define RMCTRL_FLAGS_INTERNAL                                 0x000000080
+   237  
+   238  //
+   239  //  If the API_LOCK_READONLY flag is specified, the call will acquire the
+   240  //  read-only API lock and may run concurrently with other operations that have
+   241  //  also taken the read-only API lock. This flag is ignored if read-only API
+   242  //  locking is disabled in RM.
+

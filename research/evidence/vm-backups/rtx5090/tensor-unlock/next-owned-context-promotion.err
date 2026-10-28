@@ -1,0 +1,9 @@
+owned_context_promote_next.bt:1-3: WARNING: rpcCtrlGpuPromoteCtx_v1A_20 is not traceable (either non-existing, inlined, or marked as "notrace"); attaching to it will likely fail
+owned_context_promote_next.bt:13:9-15: WARNING: comparison of integers of different signs: 'int64' and 'unsigned int32' can lead to undefined behavior
+        if($i<$n) {
+        ~~~~~~
+owned_context_promote_next.bt:14:13-22: WARNING: arithmetic on integers of different signs: 'unsigned int64' and 'int64' can lead to undefined behavior
+            $e=$p+48+$i*32;
+            ~~~~~~~~~
+cannot attach kprobe, Invalid argument
+ERROR: Error attaching probe: 'kprobe:rpcCtrlGpuPromoteCtx_v1A_20'

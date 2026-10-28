@@ -1,0 +1,15 @@
+kprobe:nvUvmInterfaceGetExternalAllocPtes
+/comm == "host_cache_pte_"/
+{
+    @info[tid] = arg4;
+}
+kretprobe:nvUvmInterfaceGetExternalAllocPtes
+/@info[tid]/
+{
+    $p = @info[tid];
+    $buf = *(uint64*)($p+40);
+    $count = *(uint64*)($p+48);
+    $pte = *(uint64*)$buf;
+    printf("external ptes status=%x cache=%u mapping=%u count=%llu size=%u first=%llx aperture=%llu volatile=%llu\n",retval,*(uint32*)$p,*(uint32*)($p+4),$count,*(uint32*)($p+64),$pte,($pte>>1)&3,($pte>>3)&1);
+    delete(@info[tid]);
+}

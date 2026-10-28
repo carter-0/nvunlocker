@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "operation": "normalize",
+  "representation": "ada-relocated-v2",
+  "source": "../../../ad102-topology/vbios/rtx6000ada-276178-browser.rom",
+  "source_sha256": "dae26b4a7bac9f2e98eecf85e5de5f0174fc650f856ecbd13abe85f823055ab5",
+  "source_size": 2048000,
+  "output_sha256": "24fa889ad542e6a12e6b3259cc8e8965d15d84dc84e7ebaa1fc6493727886886",
+  "output_size": 560128,
+  "archival_identity_checked": false,
+  "note": "Experimental, not hardware validated. Verified only while exporting from the source ROM; inspect and verify do not recognize this payload, so re-run normalize on the source to re-verify. Transport export only. Deployment must bind and verify the original archival board identity.",
+  "output": "../../../ad102-topology/vbios/6000ada-relocated.bin"
+}

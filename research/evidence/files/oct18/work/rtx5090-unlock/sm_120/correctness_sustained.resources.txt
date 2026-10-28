@@ -1,0 +1,36 @@
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /root/tensor-unlock/crossgen-validation/correctness_sustained.cu 
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /root/tensor-unlock/crossgen-validation/correctness_sustained.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _Z16scalar_referencePK6__halfS1_Pfiiibbf:
+  REG:42 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:940 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /root/tensor-unlock/crossgen-validation/correctness_sustained.cu
+ptxasOptions = -v  --generate-line-info 

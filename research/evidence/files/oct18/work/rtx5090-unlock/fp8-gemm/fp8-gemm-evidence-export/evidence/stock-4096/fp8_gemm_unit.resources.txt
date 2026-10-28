@@ -1,0 +1,46 @@
+
+Fatbin elf code:
+================
+arch = sm_120a
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /root/tensor-unlock/crossgen-validation/fp8-gemm/fp8_gemm.cu 
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /root/tensor-unlock/crossgen-validation/fp8-gemm/fp8_gemm.cu
+ptxasOptions =  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_120a
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /root/tensor-unlock/crossgen-validation/fp8-gemm/fp8_gemm.cu
+
+Resource usage:
+ Common:
+  GLOBAL:998 CONSTANT[4]:120
+ Function _ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniversalIN4cute5tupleIJiiiiEEENS1_10collective13CollectiveMmaINS1_31MainloopSm120TmaWarpSpecializedILi2ELi2ENS5_IJNS4_1CILi1EEESB_SB_EEENS1_40KernelTmaWarpSpecializedCooperativeSm120ILi2EEEEENS5_IJNSA_ILi128EEESG_SG_EEENS_12float_e4m3_tENS5_IJlSB_lEEESI_SJ_NS4_8TiledMMAINS4_8MMA_AtomIJNS4_16SM120_16x8x32_TNISI_SI_fEEEEENS4_6LayoutINS5_IJNSA_ILi4EEENSA_ILi2EEESB_EEENS5_IJSB_SQ_NSA_ILi0EEEEEEEENS5_IJSG_NSA_ILi32EEESW_EEEEENS4_13SM90_TMA_LOADENS4_14ComposedLayoutINS4_7SwizzleILi3ELi4ELi3EEENS4_18smem_ptr_flag_bitsILi8EEENSP_INS5_IJNSA_ILi8EEESG_EEENS5_IJSG_SB_EEEEEEENS4_9Copy_AtomIJNS4_17SM75_U32x4_LDSM_NEhEEENS4_8identityESZ_S19_S1C_S1D_EENS_8epilogue10collective18CollectiveEpilogueINS1F_22Sm90TmaWarpSpecializedILi3ELi2ELi4ELb1ELb0EEEJSH_NS5_IJNSA_ILi64EEESW_EEEfSJ_fSJ_NS1F_6fusion15FusionCallbacksINS1F_23Sm120TmaWarpSpecializedILi3ELi2ELi4ELb1ELb0EEENS1M_17LinearCombinationIffffLNS_15FloatRoundStyleE2EEESH_S1L_JEEESZ_NS10_IS12_NS13_ILi32EEENSP_INS5_IJS15_SW_EEENS5_IJSW_SB_EEEEEEENS4_39AutoVectorizingCopyWithAssumedAlignmentILi128EEENS4_14SM90_TMA_STOREES1Y_S20_NS1A_IJNS4_17SM90_U32x2_STSM_NENS_6half_tEEEEvEEEvvEEEEvNT_6ParamsE:
+  REG:168 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:2112 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120a
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /root/tensor-unlock/crossgen-validation/fp8-gemm/fp8_gemm.cu
+ptxasOptions =  --generate-line-info 

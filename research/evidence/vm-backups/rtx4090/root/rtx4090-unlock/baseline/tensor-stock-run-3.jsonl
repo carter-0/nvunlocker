@@ -1,0 +1,10 @@
+{"gpu":"NVIDIA GeForce RTX 4090","sm":128,"cc":"8.9","driver":12090,"runtime":12080}
+{"test":"direct_mma","accum":"fp16","median_ms":0.775168,"tflops":354.5177,"max_abs_error":0}
+{"test":"direct_mma","accum":"fp32","median_ms":1.548128,"tflops":177.5117,"max_abs_error":0}
+{"cublas":120805}
+{"test":"cublas_gemm","n":2048,"accum":"fp16","median_ms":0.060416,"tflops":284.3596,"max_abs_error_128_samples":0.02734375,"hash":"586d79fe7af958b4"}
+{"test":"cublas_gemm","n":2048,"accum":"fp32","median_ms":0.108544,"tflops":158.2756,"max_abs_error_128_samples":0,"hash":"18052dc964ab6edc"}
+{"test":"cublas_gemm","n":4096,"accum":"fp16","median_ms":0.579584,"tflops":237.1338,"max_abs_error_128_samples":0.12890625,"hash":"07dd85697e25a84c"}
+{"test":"cublas_gemm","n":4096,"accum":"fp32","median_ms":0.902112,"tflops":152.3524,"max_abs_error_128_samples":0,"hash":"49def64b57a40161"}
+{"test":"cublas_gemm","n":8192,"accum":"fp16","median_ms":4.173824,"tflops":263.4303,"max_abs_error_128_samples":0.109375,"hash":"ae15fcb73f45b5b0"}
+{"test":"cublas_gemm","n":8192,"accum":"fp32","median_ms":6.402048,"tflops":171.7437,"max_abs_error_128_samples":0,"hash":"ea41171b48509eb3"}

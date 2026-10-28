@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/ss0_api.py",
+      "sha256": "5c4e4e7ee815bdc4844bd34b425815d38a7a7ca88af6b72bce3921eee07ca9bd"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/ss0_restore_guard.py",
+      "sha256": "85525701c626e6c5a8489746821a4552ee1e311aa5d408b07f16d565d238084d"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/ss0_direct_trial.py",
+      "sha256": "d57be7d12e143cda46a1223efe576a8da92b769a5fa1c1bdc2142f18ec45dc18"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/run_ss0_direct_trial.sh",
+      "sha256": "ca1bd08045298539deac3bf3c2690c4d5d8f4da8c4c244373982527c146ac1e6"
+    }
+  ],
+  "independent_expected_wire": {
+    "test": "0100000000000000000000001c388200000000008888888800000000ffffffff",
+    "stock": "0100000000000000000000001c388200000000004560777300000000ffffffff"
+  },
+  "source_only": true,
+  "hardware_execution": false
+}

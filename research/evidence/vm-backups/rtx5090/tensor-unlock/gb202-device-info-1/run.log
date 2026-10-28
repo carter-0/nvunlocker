@@ -1,0 +1,60 @@
+{
+  "api": "0x20800122",
+  "hardware_writes": 0,
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x2b85",
+    "subsystem_vendor": "0x1043",
+    "subsystem_device": "0x89e3",
+    "driver": "nvidia",
+    "bdf": "0000:00:07.0",
+    "uuid": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea",
+    "memory_mib": 32607
+  },
+  "bar0_size": 67108864,
+  "config": {
+    "raw": "0x98303c2",
+    "version": 2,
+    "num_rows": 152,
+    "max_rows_per_device": 3
+  },
+  "type_22_fuse_instances": [
+    {
+      "start_row": 102,
+      "row_count": 2,
+      "raw_rows": [
+        "0xa2000000",
+        "0x008200ff"
+      ],
+      "raw_entry": "0x8200ffa2000000",
+      "type": 34,
+      "instance": 0,
+      "device_pri_base": 8519680
+    }
+  ],
+  "type_33_instances": [
+    {
+      "start_row": 144,
+      "row_count": 2,
+      "raw_rows": [
+        "0xb3000000",
+        "0x000010ff"
+      ],
+      "raw_entry": "0x10ffb3000000",
+      "type": 51,
+      "instance": 0,
+      "device_pri_base": 4096
+    }
+  ],
+  "selected_fuse_base": "0x820000",
+  "derived_values": {
+    "0x40": "0x0",
+    "0x3f0": "0x0",
+    "0x3804": "0x80842bcf",
+    "0x381c": "0x73776045",
+    "0x3820": "0x5007"
+  },
+  "free_subdevice": "0x00000000",
+  "free_device": "0x00000000",
+  "free_root": "0x00000000"
+}

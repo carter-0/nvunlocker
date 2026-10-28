@@ -1,0 +1,290 @@
+{
+  "registers": {
+    "opt_fbp_disable": {
+      "address": "0x820364",
+      "value": "0x12"
+    },
+    "opt_fbpa_disable": {
+      "address": "0x820368",
+      "value": "0x30c"
+    },
+    "opt_fbio_disable": {
+      "address": "0x82036c",
+      "value": "0x30c"
+    },
+    "opt_l2_disable": {
+      "address": "0x8202c4",
+      "value": "0x30c"
+    },
+    "candidate_fbp_defective": {
+      "address": "0x8205cc",
+      "value": "0x12"
+    },
+    "candidate_fbpa_defective": {
+      "address": "0x8205d0",
+      "value": "0x30c"
+    },
+    "candidate_fbio_defective": {
+      "address": "0x8205d4",
+      "value": "0x30c"
+    },
+    "candidate_l2_defective": {
+      "address": "0x8205e8",
+      "value": "0x30c"
+    },
+    "ctrl_fbio": {
+      "address": "0x820814",
+      "value": "0x0"
+    },
+    "ctrl_fbpa": {
+      "address": "0x820818",
+      "value": "0x0"
+    },
+    "ctrl_fbp": {
+      "address": "0x820938",
+      "value": "0x0"
+    },
+    "status_fbio": {
+      "address": "0x820c14",
+      "value": "0x30c"
+    },
+    "status_fbpa": {
+      "address": "0x820c18",
+      "value": "0x30c"
+    },
+    "status_fbp": {
+      "address": "0x820d38",
+      "value": "0x12"
+    },
+    "status_half_fbpa": {
+      "address": "0x820c00",
+      "value": "0x0"
+    },
+    "lmr": {
+      "address": "0x100ce0",
+      "value": "0x28b"
+    },
+    "active_ltcs": {
+      "address": "0x100800",
+      "value": "0x14"
+    },
+    "mmu_active_ltcs": {
+      "address": "0x100ec0",
+      "value": "0x5001414"
+    },
+    "fbpa_active_fbps": {
+      "address": "0x9a0164",
+      "value": "0xa"
+    },
+    "cfg0": {
+      "address": "0x9a0200",
+      "value": "0x7981800"
+    },
+    "cfg1": {
+      "address": "0x9a0204",
+      "value": "0x2779000"
+    },
+    "cstatus": {
+      "address": "0x9a020c",
+      "value": "0xfff"
+    },
+    "fbpa_plm": {
+      "address": "0x9a0148",
+      "value": "0xffffff8f"
+    },
+    "memory_write_secure": {
+      "address": "0x820618",
+      "value": "0x1"
+    },
+    "hbm_cfg0": {
+      "address": "0x9a038c",
+      "value": "0xa7"
+    },
+    "training_status": {
+      "address": "0x9a0974",
+      "value": "0x0"
+    },
+    "i1500_shadow_wir": {
+      "address": "0x9a3cc0",
+      "value": "0xf0"
+    },
+    "i1500_shadow_wdr": {
+      "address": "0x9a3cc4",
+      "value": "0x5000f000"
+    },
+    "i1500_status": {
+      "address": "0x9a3cc8",
+      "value": "0x0"
+    }
+  },
+  "fbpas": [
+    {
+      "index": 0,
+      "base": "0x900000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 1,
+      "base": "0x904000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 2,
+      "base": "0x908000",
+      "cfg0": "0xbadf2011",
+      "cfg1": "0xbadf2011",
+      "cstatus": "0xbadf2011"
+    },
+    {
+      "index": 3,
+      "base": "0x90c000",
+      "cfg0": "0xbadf2011",
+      "cfg1": "0xbadf2011",
+      "cstatus": "0xbadf2011"
+    },
+    {
+      "index": 4,
+      "base": "0x910000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 5,
+      "base": "0x914000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 6,
+      "base": "0x918000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 7,
+      "base": "0x91c000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 8,
+      "base": "0x920000",
+      "cfg0": "0xbadf2014",
+      "cfg1": "0xbadf2014",
+      "cstatus": "0xbadf2014"
+    },
+    {
+      "index": 9,
+      "base": "0x924000",
+      "cfg0": "0xbadf2014",
+      "cfg1": "0xbadf2014",
+      "cstatus": "0xbadf2014"
+    },
+    {
+      "index": 10,
+      "base": "0x928000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 11,
+      "base": "0x92c000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 12,
+      "base": "0x930000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 13,
+      "base": "0x934000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 14,
+      "base": "0x938000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 15,
+      "base": "0x93c000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 16,
+      "base": "0x940000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 17,
+      "base": "0x944000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 18,
+      "base": "0x948000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 19,
+      "base": "0x94c000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 20,
+      "base": "0x950000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 21,
+      "base": "0x954000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 22,
+      "base": "0x958000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    },
+    {
+      "index": 23,
+      "base": "0x95c000",
+      "cfg0": "0x7981800",
+      "cfg1": "0x2779000",
+      "cstatus": "0xfff"
+    }
+  ]
+}

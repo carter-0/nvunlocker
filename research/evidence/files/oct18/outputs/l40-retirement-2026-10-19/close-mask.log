@@ -1,0 +1,6 @@
+{"mode": "read", "identity": {"vendor": "0x10de", "device": "0x26b5", "subsystem_vendor": "0x10de", "subsystem_device": "0x169d"}, "mask": "0xffffffff", "before": ["0x67813188", "0x0"], "after": ["0x67813188", "0x0"]}
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+/tmp/l40-close-mask.sh: line 37: 34877 Killed                  timeout -k 3 30 python3 -c 'import os,sys; sys.excepthook=sys.__excepthook__; os.open("/dev/nvidia0",os.O_RDWR)'
+bootstrap-trigger-exit=137
+modprobe: FATAL: Module nvidia is in use.
+modprobe: FATAL: Module nvidia is in use.

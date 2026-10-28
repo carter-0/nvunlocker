@@ -1,0 +1,55 @@
+Enabled Legacy persistence mode for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.304566s polls=35199 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.305 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "original", "registers": {"0x823808": "0x900088", "0x82380c": "0x888888", "0x823810": "0x2a2aaa", "0x823814": "0x330", "0x823818": "0x0", "0x82381c": "0x88888088", "0x823820": "0x8", "0x823824": "0x3", "0x823828": "0x1", "0x82382c": "0xa"}}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 10 phys 0x7f4c24200 message slot 10
+head-readback 11 tail 10
+after-heads [11, 11, 13, 13]
+reply-header 0413003f10001400bb0060af60a1020219000000640000007011010064000500
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 13 phys 0x7f4c25a00 message slot 15
+head-readback 14 tail 13
+after-heads [14, 14, 0, 0]
+reply-header 0413003f10001400bf009d6b20e7010019010000060000000000000009000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "candidate", "registers": {"0x823808": "0x900088", "0x82380c": "0x888888", "0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x823818": "0x0", "0x82381c": "0x88888088", "0x823820": "0x8", "0x823824": "0x3", "0x823828": "0x1", "0x82382c": "0xa"}}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 2
+head-readback 1 tail 0
+after-heads [1, 1, 5, 5]
+reply-header 0413003f10001400c300f172e0dde90119000000090000000000000000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 7
+head-readback 4 tail 3
+after-heads [4, 4, 8, 8]
+reply-header 0413003f10001400c700d576e0db0100190100000f0016001e0025002d003400
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 10
+head-readback 7 tail 6
+after-heads [7, 7, 13, 13]
+reply-header 0413003f10001400cb00e34be004ef0119000000640000007011010064000500
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "restored", "registers": {"0x823808": "0x900088", "0x82380c": "0x888888", "0x823810": "0x2a2aaa", "0x823814": "0x330", "0x823818": "0x0", "0x82381c": "0x88888088", "0x823820": "0x8", "0x823824": "0x3", "0x823828": "0x1", "0x82382c": "0xa"}}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

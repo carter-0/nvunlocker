@@ -1,0 +1,52 @@
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"stage": "baseline-before", "set_mgmt0": "0x40a0305", "unicast_mgmt0": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "set_mgmt1": "0x9060503"}
+{"state":"baseline-60MiB","target_mib":16,"ms":0.329728,"cycles_per_load":423.127,"checked":38080,"errors":0}
+{"state":"baseline-60MiB","target_mib":64,"ms":0.440320,"cycles_per_load":579.326,"checked":38080,"errors":0}
+{"state":"baseline-60MiB","target_mib":80,"ms":0.608256,"cycles_per_load":834.786,"checked":38080,"errors":0}
+{"stage": "baseline-60MiB-after", "set_mgmt0": "0x40a0305", "unicast_mgmt0": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "set_mgmt1": "0x9060503"}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 5 phys 0x7f4c21a00 message slot 3
+head-readback 6 tail 5
+after-heads [6, 6, 7, 7]
+reply-header 0413003f10001400f40089ab00a50002190000000004002000800020008c0020
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 8 phys 0x7f4c23200 message slot 9
+head-readback 9 tail 8
+after-heads [9, 9, 10, 10]
+reply-header 0413003f10001400f900236b60e7010019010000000020100040000c00000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"stage": "candidate-before", "set_mgmt0": "0x40c0305", "unicast_mgmt0": ["0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305"], "set_mgmt1": "0x9060503"}
+{"state":"candidate-12-ways","target_mib":16,"ms":0.329728,"cycles_per_load":423.233,"checked":38080,"errors":0}
+{"state":"candidate-12-ways","target_mib":64,"ms":0.327680,"cycles_per_load":423.493,"checked":38080,"errors":0}
+{"state":"candidate-12-ways","target_mib":80,"ms":0.509952,"cycles_per_load":675.104,"checked":38080,"errors":0}
+{"stage": "candidate-12-ways-after", "set_mgmt0": "0x40c0305", "unicast_mgmt0": ["0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305", "0x40c0305"], "set_mgmt1": "0x9060503"}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 11 phys 0x7f4c24a00 message slot 12
+head-readback 12 tail 11
+after-heads [12, 12, 15, 15]
+reply-header 0413003f10001400fd00bcffc0500402190000000d000000804f1200f0ef1000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 14 phys 0x7f4c26200 message slot 1
+head-readback 15 tail 14
+after-heads [15, 15, 2, 2]
+reply-header 0413003f1000140001011b6d60e50100190100000f0000000100040003000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"stage": "restored-before", "set_mgmt0": "0x40a0305", "unicast_mgmt0": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "set_mgmt1": "0x9060503"}
+{"state":"restored-60MiB","target_mib":16,"ms":0.329728,"cycles_per_load":423.075,"checked":38080,"errors":0}
+{"state":"restored-60MiB","target_mib":64,"ms":0.440320,"cycles_per_load":580.130,"checked":38080,"errors":0}
+{"state":"restored-60MiB","target_mib":80,"ms":0.612352,"cycles_per_load":817.654,"checked":38080,"errors":0}
+{"stage": "restored-60MiB-after", "set_mgmt0": "0x40a0305", "unicast_mgmt0": ["0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305", "0x40a0305"], "set_mgmt1": "0x9060503"}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 1 phys 0x7f4c1fa00 message slot 4
+head-readback 2 tail 1
+after-heads [2, 2, 7, 7]
+reply-header 0413003f1000140005012dac60a4eb011900000010000000000000000b000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0

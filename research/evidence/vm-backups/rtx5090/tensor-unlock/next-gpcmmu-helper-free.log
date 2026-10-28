@@ -1,0 +1,45 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.328684s polls=35469 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.329 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"live_vfe": 0, "status": 0, "heads": [15, 15, 0, 0]}
+{"live_vfe": 1, "status": 0, "heads": [0, 0, 3, 3]}
+{"selector": "0x3a2aaa", "readout": "0x80000330"}
+{"live_vfe": 0, "status": 0, "heads": [1, 1, 6, 6]}
+Reloading with hardware selector and SM-init parameter both enabled
+Enabled Legacy persistence mode for GPU 00000000:00:07.0.
+All done.
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "original_helper_before_work", "helper_type": 13, "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x50031c": "0x340038", "0x500320": "0x20029000", "0x500324": "0x0"}}
+{"seed":347,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"seed":349,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "worker_347", "helper_type": 13, "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x50031c": "0x340038", "0x500320": "0x20029000", "0x500324": "0x0"}}
+no owned RM/CUDA client and no BAR polling for 5 seconds
+{"seed":353,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"state": "worker_353", "helper_type": 13, "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x0", "0x50031c": "0x340038", "0x500320": "0x20029000", "0x500324": "0x0"}}
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.330516s polls=36015 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.331 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"live_vfe": 0, "status": 0, "heads": [15, 15, 1, 1]}
+{"live_vfe": 1, "status": 0, "heads": [0, 0, 3, 3]}
+{"selector": "0x2a2aaa", "readout": "0x330"}
+{"live_vfe": 0, "status": 0, "heads": [1, 1, 6, 6]}
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

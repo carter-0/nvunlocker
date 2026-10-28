@@ -1,0 +1,32 @@
+NVIDIA Firmware Update Utility (Version 5.867.0)
+Copyright (C) 1993-2024, NVIDIA Corporation. All rights reserved.
+
+-- Primary Commands --
+Update VBIOS firmware:           nvflash [options] <filename>
+Save VBIOS firmware to file:     nvflash [options] --save <filename>
+Display firmware bytes:          nvflash [options] --display [bytes]
+Change the start address:        nvflash [options] --offset [start]
+Display firmware bytes in ASCII: nvflash [options] --string
+Check for supported EEPROM:      nvflash [options] --check
+Display VBIOS version:           nvflash [options] --version [<filename>]
+List adapters:                   nvflash [options] --list
+Compare adapter firmware:        nvflash [options] --compare <filename>
+Verify adapter firmware:         nvflash [options] --verify <filename>
+Verify adapter IFR firmware:     nvflash [options] --verify --ifronly <filename>
+Display GPU ECID/PDI:            nvflash [options] --ecid
+Display License information:     nvflash [options] --licinfo <filename>
+Generate a License Request File: nvflash [options] --licreq <filename>,<reqType>
+Provide a HULK license file:     nvflash [options] --license <filename>
+List out all the PCI devices:    nvflash [options] --lspci
+Access PCI Configure register:   nvflash [options] --setpci
+Display tool building information:nvflash [options] --buildinfo
+Display GMAC MCU version:        nvflash [options] --querygmac
+Update GMAC MCU firmware:        nvflash [options] --proggmac <filename>.rom
+Save GMAC MCU firmware to file:  nvflash [options] --savegmac <filename>.rom
+List GMAC MCUs:                  nvflash [options] --listgmac
+Write protect EEPROM:            nvflash [options] --protecton
+Remove write protect:            nvflash [options] --protectoff
+
+Press 'Enter' to continue, or 'Q' to quit.
+
+ERROR: Reading from the keyboard failed

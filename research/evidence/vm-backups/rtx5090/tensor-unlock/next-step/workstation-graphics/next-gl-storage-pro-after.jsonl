@@ -1,0 +1,11 @@
+{"kind": "limits", "max3d": {"error": 0, "value": 16384}, "deep_width_height": {"error": 0, "value": 8192}, "deep_depth": {"error": 0, "value": 32768}, "samples": {"error": 0, "value": 64}}
+{"kind": "deep_texture", "api": "immutable_storage", "dimensions": [4, 4, 16384], "allocation_error": 0, "checked_texels": 262144}
+{"kind": "deep_texture", "api": "immutable_storage", "dimensions": [4, 4, 16385], "allocation_error": 0, "checked_texels": 262160}
+{"kind": "deep_texture", "api": "immutable_storage", "dimensions": [4, 4, 32767], "allocation_error": 0, "checked_texels": 524272}
+{"kind": "deep_texture", "api": "immutable_storage", "dimensions": [4, 4, 32768], "allocation_error": 0, "checked_texels": 524288}
+{"kind": "deep_texture", "api": "immutable_storage", "dimensions": [4, 4, 65536], "allocation_error": 1281}
+{"kind": "r32ui_sample_counts", "values": [64, 32, 16, 8, 4, 2]}
+{"kind": "multisample_image", "requested_samples": 8, "allocation_error": 0, "allocated_samples": 8, "checked_samples": 2048, "framebuffer_status": "0x8cd5", "distinct_sample_positions": 8, "checked_rasterized_samples": 2048}
+{"kind": "multisample_image", "requested_samples": 16, "allocation_error": 0, "allocated_samples": 16, "checked_samples": 4096, "framebuffer_status": "0x8cd5", "distinct_sample_positions": 16, "checked_rasterized_samples": 4096}
+{"kind": "multisample_image", "requested_samples": 32, "allocation_error": 0, "allocated_samples": 32, "checked_samples": 8192, "framebuffer_status": "0x8cd5", "distinct_sample_positions": 32, "checked_rasterized_samples": 8192}
+{"kind": "multisample_image", "requested_samples": 64, "allocation_error": 0, "allocated_samples": 64, "checked_samples": 16384, "framebuffer_status": "0x8cd5", "distinct_sample_positions": 64, "checked_rasterized_samples": 16384}

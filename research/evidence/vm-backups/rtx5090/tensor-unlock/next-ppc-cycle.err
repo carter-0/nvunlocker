@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/root/tensor-unlock/owned_egl_debug.py", line 102, in <module>
+    with debug.paused():debug.ppc_bit23(0)
+  File "/root/tensor-unlock/owned_gl_debugger.py", line 138, in ppc_bit23
+    q.rm_control(self.fd,self.root,self.debugger,0x83de031d,params)
+  File "/root/tensor-unlock/pmu-unlock/query_rates_v2_throttle.py", line 165, in rm_control
+    raise RuntimeError(
+RuntimeError: RM_CONTROL cmd=0x83de031d failed: 0x0000001f
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tensor-unlock/owned_egl_debug.py", line 107, in <module>
+    with debug.paused():debug.ppc_bit23(1)
+  File "/root/tensor-unlock/owned_gl_debugger.py", line 138, in ppc_bit23
+    q.rm_control(self.fd,self.root,self.debugger,0x83de031d,params)
+  File "/root/tensor-unlock/pmu-unlock/query_rates_v2_throttle.py", line 165, in rm_control
+    raise RuntimeError(
+RuntimeError: RM_CONTROL cmd=0x83de031d failed: 0x0000001f

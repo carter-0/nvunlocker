@@ -1,0 +1,37 @@
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2684",
+    "subsystem_device": "0x13b3",
+    "subsystem_vendor": "0x196e",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00010080"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x41102053"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000008"
+    }
+  },
+  "time_unix": 1792339087.766971
+}

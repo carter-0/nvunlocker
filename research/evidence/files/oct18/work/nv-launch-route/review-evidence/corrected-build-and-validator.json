@@ -1,0 +1,274 @@
+{
+  "artifacts": [
+    {
+      "file": "b32.cubin",
+      "sha256": "bb5dc584d19c0b412f72af3f341e9a2b46ecca9fb03ead4b691107614d6c79f4",
+      "entry": "bench",
+      "regs": 44,
+      "shared_bytes": 2560,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 908,
+      "arg_attrs": [
+        [
+          23,
+          "000000000100080000f01100"
+        ],
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0d00000080030c00"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.16816.F32.BF16": 40
+      }
+    },
+    {
+      "file": "ffma.cubin",
+      "sha256": "668b24f9cf0a71ecece948344eaba2b122964f17329aacc6798503e960759192",
+      "entry": "bench",
+      "regs": 40,
+      "shared_bytes": 2560,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 908,
+      "arg_attrs": [
+        [
+          23,
+          "000000000100080000f01100"
+        ],
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0d00000080030c00"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "FFMA": 112
+      }
+    },
+    {
+      "file": "h16.cubin",
+      "sha256": "fb12f854fde5b8d9a00d86a8eb7c308f8e730db0a129ec50829d4fb1778c60e6",
+      "entry": "bench",
+      "regs": 40,
+      "shared_bytes": 2560,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 908,
+      "arg_attrs": [
+        [
+          23,
+          "000000000100080000f01100"
+        ],
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0d00000080030c00"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.16816.F16": 40
+      }
+    },
+    {
+      "file": "h32.cubin",
+      "sha256": "6eaca753ec053fbd9f48032de146ff701acc8ffe0d336cac11e364c101f2b5de",
+      "entry": "bench",
+      "regs": 44,
+      "shared_bytes": 2560,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 908,
+      "arg_attrs": [
+        [
+          23,
+          "000000000100080000f01100"
+        ],
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0d00000080030c00"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.16816.F32": 40
+      }
+    },
+    {
+      "file": "sentinel-b32.cubin",
+      "sha256": "5f74f9024081865703d32de162413c58469c02c3a6506ff8c7c1b08b2676e663",
+      "entry": "sentinel",
+      "regs": 14,
+      "shared_bytes": 1024,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 904,
+      "arg_attrs": [
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0b00000080030800"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.16816.F32.BF16": 1
+      }
+    },
+    {
+      "file": "sentinel-h16.cubin",
+      "sha256": "d1cc8b0208ca01b20fd2a9d917f35e2a01d8a4963a9b3f53b8ef3c15fe2e09ee",
+      "entry": "sentinel",
+      "regs": 14,
+      "shared_bytes": 1024,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 904,
+      "arg_attrs": [
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0b00000080030800"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.16816.F16": 1
+      }
+    },
+    {
+      "file": "sentinel-h32.cubin",
+      "sha256": "7c58f7a5751462049860c29d58d6d012e583ca7fdaa00766536520bf1817850f",
+      "entry": "sentinel",
+      "regs": 14,
+      "shared_bytes": 1024,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 904,
+      "arg_attrs": [
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0b00000080030800"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.16816.F32": 1
+      }
+    },
+    {
+      "file": "t32.cubin",
+      "sha256": "78d75554658fbc8d3c6bf31d0c4ac1807ab754f493ed91c0a48ec1d1977a5de3",
+      "entry": "bench",
+      "regs": 44,
+      "shared_bytes": 2560,
+      "cbuf0_driver_bytes": 896,
+      "constant0_size": 908,
+      "arg_attrs": [
+        [
+          23,
+          "000000000100080000f01100"
+        ],
+        [
+          23,
+          "000000000000000000f02100"
+        ],
+        [
+          10,
+          "0d00000080030c00"
+        ]
+      ],
+      "reloc_types": [
+        2,
+        2,
+        2
+      ],
+      "math_instructions": {
+        "HMMA.1688.F32.TF32": 40
+      }
+    }
+  ],
+  "validator_fixtures": [
+    {
+      "mode": "h16",
+      "valid": true,
+      "rejects_numeric_canary_marker": true,
+      "sparse_sm_ids_and_span_math": true
+    },
+    {
+      "mode": "h32",
+      "valid": true,
+      "rejects_numeric_canary_marker": true,
+      "sparse_sm_ids_and_span_math": true
+    },
+    {
+      "mode": "b32",
+      "valid": true,
+      "rejects_numeric_canary_marker": true,
+      "sparse_sm_ids_and_span_math": true
+    },
+    {
+      "mode": "t32",
+      "valid": true,
+      "rejects_numeric_canary_marker": true,
+      "sparse_sm_ids_and_span_math": true
+    },
+    {
+      "mode": "ffma",
+      "valid": true,
+      "rejects_numeric_canary_marker": true,
+      "sparse_sm_ids_and_span_math": true
+    }
+  ],
+  "hashes_verified": true,
+  "gpu_devices_opened": []
+}

@@ -1,0 +1,1 @@
+#define NV_IS_EXPORT_SYMBOL_GPL___vma_start_write 0

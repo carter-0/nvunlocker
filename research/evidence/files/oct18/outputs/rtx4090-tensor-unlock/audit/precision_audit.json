@@ -1,0 +1,1838 @@
+{
+  "scope": "Offline audit of local saved evidence; no hardware/VM access or changes",
+  "method": {
+    "phase_medians": "Drop first f16_f16/f16_f32 warmup pair; retain every BF16/TF32 sample",
+    "stock_reference": "Pool before and restored samples within the same stage",
+    "paired_f16": "Per ABBA group: mean(two f16_f32 rates)/mean(two f16_f16 rates); median groups",
+    "uncertainty": "Ranges are descriptive repeats, not confidence intervals or independent-device replication"
+  },
+  "operation_count": {
+    "blocks": 1024,
+    "threads_per_block": 128,
+    "warps_per_block": 4,
+    "chains": 4,
+    "iterations": 8191,
+    "flop_per_mma_f16_or_bf16": 4096,
+    "flop_per_mma_tf32": 2048,
+    "flop_per_launch_f16_or_bf16": 549688705024,
+    "flop_per_launch_tf32": 274844352512,
+    "mma_per_warp": 32764,
+    "formula_valid": true,
+    "dense_semantics": "Dense MMA; no sparse instruction or metadata is used"
+  },
+  "stages": {
+    "ss1": {
+      "phases": {
+        "before": {
+          "sample_count_including_warmup": 16,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 979.0431255,
+                "min": 979.040065,
+                "max": 979.051391
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 312.232339,
+                "min": 311.592308,
+                "max": 312.459466
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 1.760512,
+                "min": 1.759232,
+                "max": 1.764128
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 3081350.5,
+                "min": 3080845,
+                "max": 3081939
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 500.046931,
+                "min": 499.992369,
+                "max": 500.114484
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 160.120921,
+                "min": 160.076158,
+                "max": 160.280775
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 3.43296,
+                "min": 3.429536,
+                "max": 3.43392
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 5570879.5,
+                "min": 5569944,
+                "max": 5571907
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 499.874203,
+                "min": 499.863903,
+                "max": 499.954313
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 160.289757,
+                "min": 160.25387,
+                "max": 160.310699
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.429344,
+                "min": 3.428896,
+                "max": 3.430112
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570524,
+                "min": 5564551,
+                "max": 5570885
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 249.937231,
+                "min": 249.93545,
+                "max": 249.940555
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 80.141886,
+                "min": 80.135156,
+                "max": 80.156843
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.429472,
+                "min": 3.428832,
+                "max": 3.42976
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570274,
+                "min": 5561235,
+                "max": 5570862
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 2,
+            "median": 0.5107533071469963,
+            "min": 0.5107167268826766,
+            "max": 0.5107898874113159
+          }
+        },
+        "candidate": {
+          "sample_count_including_warmup": 20,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 6,
+                "median": 979.041753,
+                "min": 979.039615,
+                "max": 979.047567
+              },
+              "tflops_dense": {
+                "n": 6,
+                "median": 311.5471075,
+                "min": 310.572629,
+                "max": 312.039453
+              },
+              "milliseconds": {
+                "n": 6,
+                "median": 1.7643840000000002,
+                "min": 1.7616,
+                "max": 1.76992
+              },
+              "median_block_cycles": {
+                "n": 6,
+                "median": 3081572.0,
+                "min": 3081222,
+                "max": 3081691
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 6,
+                "median": 500.027281,
+                "min": 499.966763,
+                "max": 500.051501
+              },
+              "tflops_dense": {
+                "n": 6,
+                "median": 160.03669050000002,
+                "min": 159.711512,
+                "max": 160.134351
+              },
+              "milliseconds": {
+                "n": 6,
+                "median": 3.434768,
+                "min": 3.432672,
+                "max": 3.44176
+              },
+              "median_block_cycles": {
+                "n": 6,
+                "median": 5570459.0,
+                "min": 5569606,
+                "max": 5571938
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 499.866617,
+                "min": 499.857353,
+                "max": 499.928108
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 159.674403,
+                "min": 159.640273,
+                "max": 160.194088
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.44256,
+                "min": 3.431392,
+                "max": 3.443296
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5569159,
+                "min": 5567246,
+                "max": 5571164
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 471.902278,
+                "min": 471.890909,
+                "max": 471.90255
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 149.856682,
+                "min": 149.081551,
+                "max": 150.110741
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 1.834048,
+                "min": 1.830944,
+                "max": 1.843584
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 3183408,
+                "min": 3183259,
+                "max": 3184153
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 3,
+            "median": 0.5107325158808298,
+            "min": 0.5106978078240512,
+            "max": 0.5107377243747336
+          }
+        },
+        "restored": {
+          "sample_count_including_warmup": 16,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 979.041619,
+                "min": 979.038532,
+                "max": 979.043579
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 312.490742,
+                "min": 311.411545,
+                "max": 312.573185
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 1.7590560000000002,
+                "min": 1.758592,
+                "max": 1.765152
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 3081329.0,
+                "min": 3080629,
+                "max": 3081579
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 500.0527875,
+                "min": 499.996907,
+                "max": 500.092156
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 160.258356,
+                "min": 160.232932,
+                "max": 160.312192
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 3.430016,
+                "min": 3.428864,
+                "max": 3.43056
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 5571048.5,
+                "min": 5570252,
+                "max": 5572097
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 499.960675,
+                "min": 499.928969,
+                "max": 500.020545
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 160.182135,
+                "min": 159.961375,
+                "max": 160.235928
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.431648,
+                "min": 3.430496,
+                "max": 3.436384
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5571212,
+                "min": 5570915,
+                "max": 5573752
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 249.97294,
+                "min": 249.961844,
+                "max": 249.996694
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 80.076881,
+                "min": 79.961326,
+                "max": 80.107503
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.432256,
+                "min": 3.430944,
+                "max": 3.437216
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5571691,
+                "min": 5566798,
+                "max": 5573117
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 2,
+            "median": 0.5107533670872595,
+            "min": 0.5107400627821855,
+            "max": 0.5107666713923334
+          }
+        }
+      },
+      "comparisons": {
+        "f16_f16": {
+          "candidate_per_clock": {
+            "n": 6,
+            "median": 979.041753,
+            "min": 979.039615,
+            "max": 979.047567
+          },
+          "bracketing_stock_per_clock": {
+            "n": 8,
+            "median": 979.041619,
+            "min": 979.038532,
+            "max": 979.051391
+          },
+          "candidate_over_stock_per_clock": 1.0000001368685432,
+          "candidate_vs_stock_percent": 1.3686854316574681e-05,
+          "candidate_over_before_per_clock": 0.9999985981209977,
+          "candidate_over_restored_per_clock": 1.0000001368685432,
+          "restored_over_before_per_clock": 0.9999984612526652,
+          "candidate_tflops": {
+            "n": 6,
+            "median": 311.5471075,
+            "min": 310.572629,
+            "max": 312.039453
+          },
+          "bracketing_stock_tflops": {
+            "n": 8,
+            "median": 312.38845249999997,
+            "min": 311.411545,
+            "max": 312.573185
+          }
+        },
+        "f16_f32": {
+          "candidate_per_clock": {
+            "n": 6,
+            "median": 500.027281,
+            "min": 499.966763,
+            "max": 500.051501
+          },
+          "bracketing_stock_per_clock": {
+            "n": 8,
+            "median": 500.046931,
+            "min": 499.992369,
+            "max": 500.114484
+          },
+          "candidate_over_stock_per_clock": 0.9999607036884305,
+          "candidate_vs_stock_percent": -0.003929631156951441,
+          "candidate_over_before_per_clock": 0.9999607036884305,
+          "candidate_over_restored_per_clock": 0.9999489923851289,
+          "restored_over_before_per_clock": 1.0000117119006977,
+          "candidate_tflops": {
+            "n": 6,
+            "median": 160.03669050000002,
+            "min": 159.711512,
+            "max": 160.134351
+          },
+          "bracketing_stock_tflops": {
+            "n": 8,
+            "median": 160.236674,
+            "min": 160.076158,
+            "max": 160.312192
+          }
+        },
+        "bf16_f32": {
+          "candidate_per_clock": {
+            "n": 3,
+            "median": 499.866617,
+            "min": 499.857353,
+            "max": 499.928108
+          },
+          "bracketing_stock_per_clock": {
+            "n": 6,
+            "median": 499.941641,
+            "min": 499.863903,
+            "max": 500.020545
+          },
+          "candidate_over_stock_per_clock": 0.9998499344846532,
+          "candidate_vs_stock_percent": -0.01500655153467978,
+          "candidate_over_before_per_clock": 0.9999848241818552,
+          "candidate_over_restored_per_clock": 0.999811869203513,
+          "restored_over_before_per_clock": 1.0001729875226226,
+          "candidate_tflops": {
+            "n": 3,
+            "median": 159.674403,
+            "min": 159.640273,
+            "max": 160.194088
+          },
+          "bracketing_stock_tflops": {
+            "n": 6,
+            "median": 160.244899,
+            "min": 159.961375,
+            "max": 160.310699
+          }
+        },
+        "tf32_f32": {
+          "candidate_per_clock": {
+            "n": 3,
+            "median": 471.902278,
+            "min": 471.890909,
+            "max": 471.90255
+          },
+          "bracketing_stock_per_clock": {
+            "n": 6,
+            "median": 249.9511995,
+            "min": 249.93545,
+            "max": 249.996694
+          },
+          "candidate_over_stock_per_clock": 1.8879776490130427,
+          "candidate_vs_stock_percent": 88.79776490130426,
+          "candidate_over_before_per_clock": 1.8880831643685771,
+          "candidate_over_restored_per_clock": 1.887813448927712,
+          "restored_over_before_per_clock": 1.000142871871698,
+          "candidate_tflops": {
+            "n": 3,
+            "median": 149.856682,
+            "min": 149.081551,
+            "max": 150.110741
+          },
+          "bracketing_stock_tflops": {
+            "n": 6,
+            "median": 80.1213295,
+            "min": 79.961326,
+            "max": 80.156843
+          }
+        }
+      },
+      "paired_control_normalized_uplift": 0.9999591755869401,
+      "register_snapshots": {
+        "before": {
+          "FEATURE_READOUT_1": "0x00410080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000004"
+        },
+        "candidate": {
+          "FEATURE_READOUT_1": "0x00010080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000008"
+        },
+        "restored": {
+          "FEATURE_READOUT_1": "0x00410080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000004"
+        }
+      },
+      "restored_registers_equal_before": true,
+      "identity_unchanged": true,
+      "module_hashes_equal_before_after": true,
+      "probe_hash_matches_stock": true,
+      "candidate_stderr_empty": true,
+      "telemetry": {
+        "n": 4,
+        "sm_mhz": {
+          "n": 4,
+          "median": 2520.0,
+          "min": 2520.0,
+          "max": 2520.0
+        },
+        "power_w": {
+          "n": 4,
+          "median": 53.36,
+          "min": 53.36,
+          "max": 53.36
+        },
+        "temperature_c": {
+          "n": 4,
+          "median": 44.0,
+          "min": 44.0,
+          "max": 44.0
+        },
+        "caution": "Only four samples, about 100 ms apart; inadequate for kernel-level power or sustained thermal claims"
+      },
+      "dmesg": {
+        "xid_line_count": 0,
+        "contains_earlier_initialization_failures": true,
+        "caution": "Historical log includes prior experiments; not a clean stage-delimited health record"
+      }
+    },
+    "ss0": {
+      "phases": {
+        "before": {
+          "sample_count_including_warmup": 16,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 979.0435135,
+                "min": 979.041804,
+                "max": 979.046273
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 312.56181549999997,
+                "min": 311.63752,
+                "max": 312.721128
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 1.758656,
+                "min": 1.75776,
+                "max": 1.763872
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 3081712.5,
+                "min": 3081533,
+                "max": 3081913
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 500.0333915,
+                "min": 500.01365,
+                "max": 500.061843
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 160.27257350000002,
+                "min": 160.18662,
+                "max": 160.331646
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 3.4297120000000003,
+                "min": 3.428448,
+                "max": 3.431552
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 5570717.5,
+                "min": 5568423,
+                "max": 5572405
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 499.96515,
+                "min": 499.94324,
+                "max": 499.974679
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 160.091074,
+                "min": 160.040356,
+                "max": 160.146297
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.4336,
+                "min": 3.432416,
+                "max": 3.434688
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5568884,
+                "min": 5568742,
+                "max": 5572469
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 249.96997,
+                "min": 249.930844,
+                "max": 249.992822
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 80.079122,
+                "min": 80.056727,
+                "max": 80.099281
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.43216,
+                "min": 3.431296,
+                "max": 3.43312
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570068,
+                "min": 5569468,
+                "max": 5570618
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 2,
+            "median": 0.5107387241136786,
+            "min": 0.5107170932434006,
+            "max": 0.5107603549839566
+          }
+        },
+        "candidate": {
+          "sample_count_including_warmup": 20,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 6,
+                "median": 979.0429664999999,
+                "min": 979.040419,
+                "max": 979.047
+              },
+              "tflops_dense": {
+                "n": 6,
+                "median": 312.3146165,
+                "min": 309.241947,
+                "max": 312.641447
+              },
+              "milliseconds": {
+                "n": 6,
+                "median": 1.7600479999999998,
+                "min": 1.758208,
+                "max": 1.777536
+              },
+              "median_block_cycles": {
+                "n": 6,
+                "median": 3081624.0,
+                "min": 3081441,
+                "max": 3081962
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 6,
+                "median": 943.7988405,
+                "min": 943.784514,
+                "max": 943.817538
+              },
+              "tflops_dense": {
+                "n": 6,
+                "median": 301.4041065,
+                "min": 301.190056,
+                "max": 301.549579
+              },
+              "milliseconds": {
+                "n": 6,
+                "median": 1.82376,
+                "min": 1.82288,
+                "max": 1.825056
+              },
+              "median_block_cycles": {
+                "n": 6,
+                "median": 3183540.0,
+                "min": 3183180,
+                "max": 3183821
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 943.797361,
+                "min": 943.791415,
+                "max": 943.79827
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 301.385576,
+                "min": 300.989503,
+                "max": 301.533705
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 1.823872,
+                "min": 1.822976,
+                "max": 1.826272
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 3183086,
+                "min": 3182577,
+                "max": 3184529
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 250.03755,
+                "min": 250.029285,
+                "max": 250.049327
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 80.084346,
+                "min": 80.065685,
+                "max": 80.153103
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.431936,
+                "min": 3.428992,
+                "max": 3.432736
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570496,
+                "min": 5569287,
+                "max": 5573041
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 3,
+            "median": 0.9640003812845941,
+            "min": 0.9639973479651881,
+            "max": 0.9640072940565162
+          }
+        },
+        "restored": {
+          "sample_count_including_warmup": 16,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 979.042686,
+                "min": 979.040716,
+                "max": 979.047232
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 311.1533045,
+                "min": 310.264103,
+                "max": 312.272029
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 1.766624,
+                "min": 1.760288,
+                "max": 1.77168
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 3081536.0,
+                "min": 3081280,
+                "max": 3081653
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 500.032055,
+                "min": 500.01268,
+                "max": 500.084279
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 159.917473,
+                "min": 159.843787,
+                "max": 160.137342
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 3.437328,
+                "min": 3.432608,
+                "max": 3.438912
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 5570817.5,
+                "min": 5569778,
+                "max": 5571897
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 499.947644,
+                "min": 499.89545,
+                "max": 499.961889
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 160.062733,
+                "min": 159.65659,
+                "max": 160.119426
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.434208,
+                "min": 3.432992,
+                "max": 3.442944
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570756,
+                "min": 5567066,
+                "max": 5572981
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 249.967851,
+                "min": 249.93385,
+                "max": 249.982701
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 79.897355,
+                "min": 79.881753,
+                "max": 79.979944
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.439968,
+                "min": 3.436416,
+                "max": 3.44064
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5571903,
+                "min": 5563785,
+                "max": 5572767
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 2,
+            "median": 0.5107437556280489,
+            "min": 0.5107182327667432,
+            "max": 0.5107692784893545
+          }
+        }
+      },
+      "comparisons": {
+        "f16_f16": {
+          "candidate_per_clock": {
+            "n": 6,
+            "median": 979.0429664999999,
+            "min": 979.040419,
+            "max": 979.047
+          },
+          "bracketing_stock_per_clock": {
+            "n": 8,
+            "median": 979.0428039999999,
+            "min": 979.040716,
+            "max": 979.047232
+          },
+          "candidate_over_stock_per_clock": 1.0000001659784428,
+          "candidate_vs_stock_percent": 1.6597844276766693e-05,
+          "candidate_over_before_per_clock": 0.9999994412914314,
+          "candidate_over_restored_per_clock": 1.0000002865043618,
+          "restored_over_before_per_clock": 0.9999991547873117,
+          "candidate_tflops": {
+            "n": 6,
+            "median": 312.3146165,
+            "min": 309.241947,
+            "max": 312.641447
+          },
+          "bracketing_stock_tflops": {
+            "n": 8,
+            "median": 312.0226545,
+            "min": 310.264103,
+            "max": 312.721128
+          }
+        },
+        "f16_f32": {
+          "candidate_per_clock": {
+            "n": 6,
+            "median": 943.7988405,
+            "min": 943.784514,
+            "max": 943.817538
+          },
+          "bracketing_stock_per_clock": {
+            "n": 8,
+            "median": 500.032055,
+            "min": 500.01268,
+            "max": 500.084279
+          },
+          "candidate_over_stock_per_clock": 1.887476674870374,
+          "candidate_vs_stock_percent": 88.74766748703739,
+          "candidate_over_before_per_clock": 1.8874716299821348,
+          "candidate_over_restored_per_clock": 1.887476674870374,
+          "restored_over_before_per_clock": 0.9999973271784991,
+          "candidate_tflops": {
+            "n": 6,
+            "median": 301.4041065,
+            "min": 301.190056,
+            "max": 301.549579
+          },
+          "bracketing_stock_tflops": {
+            "n": 8,
+            "median": 160.161981,
+            "min": 159.843787,
+            "max": 160.331646
+          }
+        },
+        "bf16_f32": {
+          "candidate_per_clock": {
+            "n": 3,
+            "median": 943.797361,
+            "min": 943.791415,
+            "max": 943.79827
+          },
+          "bracketing_stock_per_clock": {
+            "n": 6,
+            "median": 499.9547665,
+            "min": 499.89545,
+            "max": 499.974679
+          },
+          "candidate_over_stock_per_clock": 1.887765502481713,
+          "candidate_vs_stock_percent": 88.7765502481713,
+          "candidate_over_before_per_clock": 1.8877262965228676,
+          "candidate_over_restored_per_clock": 1.8877923965174241,
+          "restored_over_before_per_clock": 0.9999649855594935,
+          "candidate_tflops": {
+            "n": 3,
+            "median": 301.385576,
+            "min": 300.989503,
+            "max": 301.533705
+          },
+          "bracketing_stock_tflops": {
+            "n": 6,
+            "median": 160.07690350000001,
+            "min": 159.65659,
+            "max": 160.146297
+          }
+        },
+        "tf32_f32": {
+          "candidate_per_clock": {
+            "n": 3,
+            "median": 250.03755,
+            "min": 250.029285,
+            "max": 250.049327
+          },
+          "bracketing_stock_per_clock": {
+            "n": 6,
+            "median": 249.9689105,
+            "min": 249.930844,
+            "max": 249.992822
+          },
+          "candidate_over_stock_per_clock": 1.0002745921477303,
+          "candidate_vs_stock_percent": 0.02745921477302904,
+          "candidate_over_before_per_clock": 1.0002703524747394,
+          "candidate_over_restored_per_clock": 1.0002788318566616,
+          "restored_over_before_per_clock": 0.9999915229817405,
+          "candidate_tflops": {
+            "n": 3,
+            "median": 80.084346,
+            "min": 80.065685,
+            "max": 80.153103
+          },
+          "bracketing_stock_tflops": {
+            "n": 6,
+            "median": 80.0183355,
+            "min": 79.881753,
+            "max": 80.099281
+          }
+        }
+      },
+      "paired_control_normalized_uplift": 1.8874607707780289,
+      "register_snapshots": {
+        "before": {
+          "FEATURE_READOUT_1": "0x00410080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000004"
+        },
+        "candidate": {
+          "FEATURE_READOUT_1": "0x00400000",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x88888888",
+          "SS1": "0x00000004"
+        },
+        "restored": {
+          "FEATURE_READOUT_1": "0x00410080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000004"
+        }
+      },
+      "restored_registers_equal_before": true,
+      "identity_unchanged": true,
+      "module_hashes_equal_before_after": true,
+      "probe_hash_matches_stock": true,
+      "candidate_stderr_empty": true,
+      "telemetry": {
+        "n": 4,
+        "sm_mhz": {
+          "n": 4,
+          "median": 2520.0,
+          "min": 2520.0,
+          "max": 2520.0
+        },
+        "power_w": {
+          "n": 4,
+          "median": 51.53,
+          "min": 51.53,
+          "max": 51.53
+        },
+        "temperature_c": {
+          "n": 4,
+          "median": 38.0,
+          "min": 38.0,
+          "max": 38.0
+        },
+        "caution": "Only four samples, about 100 ms apart; inadequate for kernel-level power or sustained thermal claims"
+      },
+      "dmesg": {
+        "xid_line_count": 0,
+        "contains_earlier_initialization_failures": true,
+        "caution": "Historical log includes prior experiments; not a clean stage-delimited health record"
+      }
+    },
+    "both": {
+      "phases": {
+        "before": {
+          "sample_count_including_warmup": 16,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 979.04315,
+                "min": 979.041945,
+                "max": 979.044759
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 312.215678,
+                "min": 310.460361,
+                "max": 312.704056
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 1.760608,
+                "min": 1.757856,
+                "max": 1.77056
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 3081573.0,
+                "min": 3081106,
+                "max": 3081841
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 500.0871035,
+                "min": 499.96025,
+                "max": 500.112994
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 160.23144,
+                "min": 160.203049,
+                "max": 160.262838
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 3.430592,
+                "min": 3.42992,
+                "max": 3.4312
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 5570379.0,
+                "min": 5569588,
+                "max": 5570889
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 500.001816,
+                "min": 499.850215,
+                "max": 500.018575
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 160.217989,
+                "min": 160.188111,
+                "max": 160.223968
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.43088,
+                "min": 3.430752,
+                "max": 3.43152
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570358,
+                "min": 5570218,
+                "max": 5570838
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 249.986412,
+                "min": 249.907352,
+                "max": 250.014964
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 80.128428,
+                "min": 80.006016,
+                "max": 80.150857
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.430048,
+                "min": 3.429088,
+                "max": 3.435296
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5572502,
+                "min": 5570702,
+                "max": 5572525
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 2,
+            "median": 0.510765854517065,
+            "min": 0.5107213675696407,
+            "max": 0.5108103414644893
+          }
+        },
+        "candidate": {
+          "sample_count_including_warmup": 20,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 6,
+                "median": 979.043518,
+                "min": 979.03758,
+                "max": 979.04866
+              },
+              "tflops_dense": {
+                "n": 6,
+                "median": 312.5078115,
+                "min": 308.497757,
+                "max": 312.806558
+              },
+              "milliseconds": {
+                "n": 6,
+                "median": 1.75896,
+                "min": 1.75728,
+                "max": 1.781824
+              },
+              "median_block_cycles": {
+                "n": 6,
+                "median": 3081617.5,
+                "min": 3081570,
+                "max": 3082011
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 6,
+                "median": 943.805143,
+                "min": 943.786948,
+                "max": 943.810644
+              },
+              "tflops_dense": {
+                "n": 6,
+                "median": 301.4305325,
+                "min": 301.100294,
+                "max": 301.660782
+              },
+              "milliseconds": {
+                "n": 6,
+                "median": 1.8235999999999999,
+                "min": 1.822208,
+                "max": 1.8256
+              },
+              "median_block_cycles": {
+                "n": 6,
+                "median": 3183468.5,
+                "min": 3182758,
+                "max": 3183798
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 943.797067,
+                "min": 943.791543,
+                "max": 943.807523
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 301.364421,
+                "min": 301.242868,
+                "max": 301.438457
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 1.824,
+                "min": 1.823552,
+                "max": 1.824736
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 3183460,
+                "min": 3183168,
+                "max": 3183636
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 471.899739,
+                "min": 471.89801,
+                "max": 471.90181
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 150.772147,
+                "min": 150.66107,
+                "max": 150.830391
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 1.822912,
+                "min": 1.822208,
+                "max": 1.824256
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 3183997,
+                "min": 3183602,
+                "max": 3184164
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 3,
+            "median": 0.9640012909134733,
+            "min": 0.9639987496823599,
+            "max": 0.9640109380473456
+          }
+        },
+        "restored": {
+          "sample_count_including_warmup": 16,
+          "sentinel": {
+            "test": "precision_sentinel",
+            "elements": 512,
+            "f32_expected": 1025.00390625,
+            "f32_observed": 1025.00390625,
+            "f16_observed": 1024.0,
+            "f32_max_abs_error": 0,
+            "min_f16_separation": 1.00390625
+          },
+          "modes_after_warmup": {
+            "f16_f16": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 979.0461935,
+                "min": 979.039734,
+                "max": 979.048264
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 311.7988245,
+                "min": 311.09008,
+                "max": 312.391283
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 1.76296,
+                "min": 1.759616,
+                "max": 1.766976
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 3081434.0,
+                "min": 3080820,
+                "max": 3081632
+              }
+            },
+            "f16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 4,
+                "median": 500.06980799999997,
+                "min": 500.043969,
+                "max": 500.098461
+              },
+              "tflops_dense": {
+                "n": 4,
+                "median": 160.207535,
+                "min": 159.583919,
+                "max": 160.29125
+              },
+              "milliseconds": {
+                "n": 4,
+                "median": 3.431104,
+                "min": 3.429312,
+                "max": 3.444512
+              },
+              "median_block_cycles": {
+                "n": 4,
+                "median": 5570697.5,
+                "min": 5569816,
+                "max": 5571248
+              }
+            },
+            "bf16_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 499.897318,
+                "min": 499.801115,
+                "max": 500.014482
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 160.15227,
+                "min": 160.089585,
+                "max": 160.164208
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.432288,
+                "min": 3.432032,
+                "max": 3.433632
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570510,
+                "min": 5559388,
+                "max": 5570877
+              }
+            },
+            "tf32_f32": {
+              "observed_sm_span_flops_per_cycle": {
+                "n": 3,
+                "median": 249.911451,
+                "min": 249.879853,
+                "max": 249.971794
+              },
+              "tflops_dense": {
+                "n": 3,
+                "median": 80.076881,
+                "min": 80.072403,
+                "max": 80.098536
+              },
+              "milliseconds": {
+                "n": 3,
+                "median": 3.432256,
+                "min": 3.431328,
+                "max": 3.432448
+              },
+              "median_block_cycles": {
+                "n": 3,
+                "median": 5570319,
+                "min": 5566324,
+                "max": 5571217
+              }
+            }
+          },
+          "paired_f16_f32_over_f16_f16_per_clock": {
+            "n": 2,
+            "median": 0.5107737257411017,
+            "min": 0.5107556514423822,
+            "max": 0.5107918000398212
+          }
+        }
+      },
+      "comparisons": {
+        "f16_f16": {
+          "candidate_per_clock": {
+            "n": 6,
+            "median": 979.043518,
+            "min": 979.03758,
+            "max": 979.04866
+          },
+          "bracketing_stock_per_clock": {
+            "n": 8,
+            "median": 979.044236,
+            "min": 979.039734,
+            "max": 979.048264
+          },
+          "candidate_over_stock_per_clock": 0.9999992666317071,
+          "candidate_vs_stock_percent": -7.333682928711838e-05,
+          "candidate_over_before_per_clock": 1.000000375877202,
+          "candidate_over_restored_per_clock": 0.9999972672382388,
+          "restored_over_before_per_clock": 1.0000031086474586,
+          "candidate_tflops": {
+            "n": 6,
+            "median": 312.5078115,
+            "min": 308.497757,
+            "max": 312.806558
+          },
+          "bracketing_stock_tflops": {
+            "n": 8,
+            "median": 311.906317,
+            "min": 310.460361,
+            "max": 312.704056
+          }
+        },
+        "f16_f32": {
+          "candidate_per_clock": {
+            "n": 6,
+            "median": 943.805143,
+            "min": 943.786948,
+            "max": 943.810644
+          },
+          "bracketing_stock_per_clock": {
+            "n": 8,
+            "median": 500.077217,
+            "min": 499.96025,
+            "max": 500.112994
+          },
+          "candidate_over_stock_per_clock": 1.8873188198053823,
+          "candidate_vs_stock_percent": 88.73188198053823,
+          "candidate_over_before_per_clock": 1.887281508350275,
+          "candidate_over_restored_per_clock": 1.8873467821916576,
+          "restored_over_before_per_clock": 0.9999654150249446,
+          "candidate_tflops": {
+            "n": 6,
+            "median": 301.4305325,
+            "min": 301.100294,
+            "max": 301.660782
+          },
+          "bracketing_stock_tflops": {
+            "n": 8,
+            "median": 160.2194875,
+            "min": 159.583919,
+            "max": 160.29125
+          }
+        },
+        "bf16_f32": {
+          "candidate_per_clock": {
+            "n": 3,
+            "median": 943.797067,
+            "min": 943.791543,
+            "max": 943.807523
+          },
+          "bracketing_stock_per_clock": {
+            "n": 6,
+            "median": 499.949567,
+            "min": 499.801115,
+            "max": 500.018575
+          },
+          "candidate_over_stock_per_clock": 1.8877845472761454,
+          "candidate_vs_stock_percent": 88.77845472761454,
+          "candidate_over_before_per_clock": 1.8875872782830052,
+          "candidate_over_restored_per_clock": 1.8879818575061849,
+          "restored_over_before_per_clock": 0.9997910047590707,
+          "candidate_tflops": {
+            "n": 3,
+            "median": 301.364421,
+            "min": 301.242868,
+            "max": 301.438457
+          },
+          "bracketing_stock_tflops": {
+            "n": 6,
+            "median": 160.17615949999998,
+            "min": 160.089585,
+            "max": 160.223968
+          }
+        },
+        "tf32_f32": {
+          "candidate_per_clock": {
+            "n": 3,
+            "median": 471.899739,
+            "min": 471.89801,
+            "max": 471.90181
+          },
+          "bracketing_stock_per_clock": {
+            "n": 6,
+            "median": 249.9416225,
+            "min": 249.879853,
+            "max": 250.014964
+          },
+          "candidate_over_stock_per_clock": 1.8880398321812126,
+          "candidate_vs_stock_percent": 88.80398321812126,
+          "candidate_over_before_per_clock": 1.887701556354991,
+          "candidate_over_restored_per_clock": 1.8882677728920874,
+          "restored_over_before_per_clock": 0.9997001397019931,
+          "candidate_tflops": {
+            "n": 3,
+            "median": 150.772147,
+            "min": 150.66107,
+            "max": 150.830391
+          },
+          "bracketing_stock_tflops": {
+            "n": 6,
+            "median": 80.08770849999999,
+            "min": 80.006016,
+            "max": 80.150857
+          }
+        }
+      },
+      "paired_control_normalized_uplift": 1.8873353156816473,
+      "register_snapshots": {
+        "before": {
+          "FEATURE_READOUT_1": "0x00410080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000004"
+        },
+        "candidate": {
+          "FEATURE_READOUT_1": "0x00000000",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x88888888",
+          "SS1": "0x00000008"
+        },
+        "restored": {
+          "FEATURE_READOUT_1": "0x00410080",
+          "FEAT_OVR_PLM": "0xffffffff",
+          "FUSE_EN_SW_OVERRIDE": "0x00000001",
+          "FUSE_FEAT_OVR_DIS": "0x00000000",
+          "SS0": "0x41102053",
+          "SS1": "0x00000004"
+        }
+      },
+      "restored_registers_equal_before": true,
+      "identity_unchanged": true,
+      "module_hashes_equal_before_after": true,
+      "probe_hash_matches_stock": true,
+      "candidate_stderr_empty": true,
+      "telemetry": {
+        "n": 4,
+        "sm_mhz": {
+          "n": 4,
+          "median": 2520.0,
+          "min": 2520.0,
+          "max": 2520.0
+        },
+        "power_w": {
+          "n": 4,
+          "median": 50.95,
+          "min": 50.95,
+          "max": 50.95
+        },
+        "temperature_c": {
+          "n": 4,
+          "median": 37.0,
+          "min": 37.0,
+          "max": 37.0
+        },
+        "caution": "Only four samples, about 100 ms apart; inadequate for kernel-level power or sustained thermal claims"
+      },
+      "dmesg": {
+        "xid_line_count": 0,
+        "contains_earlier_initialization_failures": true,
+        "caution": "Historical log includes prior experiments; not a clean stage-delimited health record"
+      }
+    }
+  },
+  "input_sha256": {
+    "work/crossgen-validation/precision_cycles_probe.cu": "7da8dd4ad3e92a93bafe57e48dadab80e24615a4f3b08e5fb7dee625779b96cc",
+    "work/rtx4090-unlock/remote/crossgen-evidence/evidence/stock/BINARY_SHA256SUMS": "3fddcc382f8e6f40efd42b3bbb1133704adf8fea42d66517e062096d110ee6a3",
+    "work/rtx4090-unlock/remote/crossgen-evidence/evidence/stock/precision_cycles_probe.sass": "e99eb80973bd7bf51a6f6c92eb859bbd6fe70213fa2216aca018dbdd1240e233",
+    "work/rtx4090-unlock/remote/crossgen-evidence/evidence/stock/precision_cycles_probe.resources.txt": "e5f7a4870093da3914a95bf6ff856fd23a37ca57bf206c106dbd7e42b6d80241",
+    "work/ada-volatile/first-stages/evidence/both/after-flr.json": "f0649a304ff953fdb675c295858cc71199b7bf23a3dd76fdcc3515fa1e56f67f",
+    "work/ada-volatile/first-stages/evidence/both/applied.json": "efeef944d40da25814e2172f64f488c586cc81935ce27da9cc854b551b0dbb84",
+    "work/ada-volatile/first-stages/evidence/both/before.json": "7382a76fde9772e7600526070cacb200ff7c4bc0cbd087d26c19bfef47ba06f3",
+    "work/ada-volatile/first-stages/evidence/both/candidate.json": "66617aa331d2a3bdc252e5cf830442fff877c1f0efe6bb0d42c48f15d9031eb5",
+    "work/ada-volatile/first-stages/evidence/both/dmesg-final.txt": "0f50abe278b886cf9840b5f5e41045be2d7984cfb45e05a09d1f83033e4fb05f",
+    "work/ada-volatile/first-stages/evidence/both/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "work/ada-volatile/first-stages/evidence/both/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "work/ada-volatile/first-stages/evidence/both/nvidia-smi-candidate.txt": "e01b5ff490c109e4878aa5da806ac44bc3c474b583e6a2a7c08097cb317e2df2",
+    "work/ada-volatile/first-stages/evidence/both/nvidia-smi-restored.txt": "cf250ffd7cbaa49b7b2b0da4b20b546a4e516f1a964f8da288203b1eafcedb95",
+    "work/ada-volatile/first-stages/evidence/both/precision-before.jsonl": "6c80f8bb5035423737b4749c82a49e6cd2a48537891dabcf91d4e2c866d41501",
+    "work/ada-volatile/first-stages/evidence/both/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/ada-volatile/first-stages/evidence/both/precision-candidate.jsonl": "c7948ba4aebb5118a60a1b9a2948af7a9a622629e140aa974f18811a22919437",
+    "work/ada-volatile/first-stages/evidence/both/precision-restored.jsonl": "edb47d3055457c8704996a4e61ff1617ed9f0fa4d3d1582222bc5492036de98f",
+    "work/ada-volatile/first-stages/evidence/both/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "work/ada-volatile/first-stages/evidence/both/restored.json": "cca408a538ea05ae485475a5c782a5a54fa269456cf52e1bc53eaed30d213c6e",
+    "work/ada-volatile/first-stages/evidence/both/run.log": "eb426119305d23d16abc5cfff7aea194da3087e442fb0d91320cf18875e140a0",
+    "work/ada-volatile/first-stages/evidence/both/telemetry.csv": "a74ef3ed7e543cf22436d90bdaa6a4e7e1f55bb9c46db3664bbc260f3e4f6626",
+    "work/ada-volatile/first-stages/evidence/both/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/ada-volatile/first-stages/evidence/ss0/after-flr.json": "e6a793c2b692e38438a7c662fe03e5461893fe6f1dc0f64bf8865ccc93a0c693",
+    "work/ada-volatile/first-stages/evidence/ss0/applied.json": "2b13fe0526bf3ea69030755cbade83345ca3a1b48dbd8c53048f6542876161c9",
+    "work/ada-volatile/first-stages/evidence/ss0/before.json": "a5156c199710995319548a92624af91ba25485ea4800cad8b3fc46fdaec35a0b",
+    "work/ada-volatile/first-stages/evidence/ss0/candidate.json": "4284b6ad1817e57f9f9ba690df277d548e482d743d5aeb450fc8c4e36e7479ae",
+    "work/ada-volatile/first-stages/evidence/ss0/dmesg-final.txt": "201f33f80221c413b14bcbecacc67311e29c5b174556722265277bf714f53b0d",
+    "work/ada-volatile/first-stages/evidence/ss0/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "work/ada-volatile/first-stages/evidence/ss0/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "work/ada-volatile/first-stages/evidence/ss0/nvidia-smi-candidate.txt": "ff12c2fd1aae8b6f4dfeba2291a0fc0ead296a707933054be5139a7a43642a95",
+    "work/ada-volatile/first-stages/evidence/ss0/nvidia-smi-restored.txt": "3944e48520416cf5fc097ec72415ddab6f42ed2dc7e5ca599e1cccb10f6bdc06",
+    "work/ada-volatile/first-stages/evidence/ss0/precision-before.jsonl": "7258c6922ee456534a1804762246f9483efcf22eeaa6d58294f4c9da0f3e5dc9",
+    "work/ada-volatile/first-stages/evidence/ss0/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/ada-volatile/first-stages/evidence/ss0/precision-candidate.jsonl": "ffcb56516fb5bfd4f46c2aa35e35b344e0d96abe9486f8eeec730d6a35ff53de",
+    "work/ada-volatile/first-stages/evidence/ss0/precision-restored.jsonl": "eceea589e0f91199896988eda96ecd3514bf3f4ac419c58477b31e9384e3915f",
+    "work/ada-volatile/first-stages/evidence/ss0/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "work/ada-volatile/first-stages/evidence/ss0/restored.json": "3024088c2692eeac39723cd63ff685b694857c46e26d0ded9ae7fdee9ec635d5",
+    "work/ada-volatile/first-stages/evidence/ss0/run.log": "4f9b8d421f93e7c90bb829cee7313eebc672721038c33b5bc01058534d604538",
+    "work/ada-volatile/first-stages/evidence/ss0/telemetry.csv": "4f979b5843329d6403297bb94514ac156c5320362760c887680e4647fa526314",
+    "work/ada-volatile/first-stages/evidence/ss0/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/ada-volatile/first-stages/evidence/ss1/after-flr.json": "0c02d8e1ecdd1905802a2c842d3009e7721dee5568335916ede8fcd3f9a82c02",
+    "work/ada-volatile/first-stages/evidence/ss1/applied.json": "0a1dc0d7ff2cf86f48207c886f284f7f368adc7705f0ecd0dc411d334b8ee019",
+    "work/ada-volatile/first-stages/evidence/ss1/before.json": "a0ef307a0120c36d5d916837dbe8a763f0c19fa6d2dc4ea5676c83025b87feb2",
+    "work/ada-volatile/first-stages/evidence/ss1/candidate.json": "9178575febc7ac1e6eb0ecff36086275a1bdb41573b77abfac9ea52cc8633836",
+    "work/ada-volatile/first-stages/evidence/ss1/dmesg-final.txt": "264b2090d1c6049536bceb555cc54f6c95c99effb3afa0e3da010349ddcfe816",
+    "work/ada-volatile/first-stages/evidence/ss1/modules-after.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "work/ada-volatile/first-stages/evidence/ss1/modules-before.sha256": "0a4cbae2a9dbf8802f27ba7cd3a976ef3916771ddb7bde78fdb6398639518b92",
+    "work/ada-volatile/first-stages/evidence/ss1/nvidia-smi-candidate.txt": "66771d63ca6be98c3f5dbfa0a249c14ae75df3b3d7e4a38e77861a304a224161",
+    "work/ada-volatile/first-stages/evidence/ss1/nvidia-smi-restored.txt": "86e3a494ad9c86138293b94aa7adb090f63cb0c1262f818b9df8f7cdf7eb2687",
+    "work/ada-volatile/first-stages/evidence/ss1/precision-before.jsonl": "7531b03ab6d82abb1503bb6caf4f489edd6ca899bf9ff85dc04e5237bc2b7376",
+    "work/ada-volatile/first-stages/evidence/ss1/precision-candidate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/ada-volatile/first-stages/evidence/ss1/precision-candidate.jsonl": "1151fe9b770f9675a2fb07cbaf1eb3bdbb03e1273ae410ce71962acf1382b5e4",
+    "work/ada-volatile/first-stages/evidence/ss1/precision-restored.jsonl": "07f29a2daa57611a3e4f71b0c6df607fe715aaf8dad31f9e778019264e4808b9",
+    "work/ada-volatile/first-stages/evidence/ss1/probe-sha256.txt": "1d2a2cbfa9c4cd05d286c41ecf77e9fc53c77dc315cf2669f5cb86a07c6a1f2f",
+    "work/ada-volatile/first-stages/evidence/ss1/restored.json": "692852c9398c57756a8aff10a59bad43887f17b6349bad1edf9a775653aedf31",
+    "work/ada-volatile/first-stages/evidence/ss1/run.log": "033c7b7a062f639bc35c75b4a2c574737827f3e252ec4331473fda9d79ecce61",
+    "work/ada-volatile/first-stages/evidence/ss1/telemetry.csv": "c1f7bfcebe7467d11fbfa5f739a4bc5a7bfc64ccee9495b3c036f0648f4e673e",
+    "work/ada-volatile/first-stages/evidence/ss1/users.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "all_resources_unchanged": [
+    {
+      "test": "kernel_resources",
+      "mode": "f16_f16",
+      "registers_per_thread": 40,
+      "static_shared_bytes": 512,
+      "max_active_blocks_per_sm": 12
+    },
+    {
+      "test": "kernel_resources",
+      "mode": "f16_f32",
+      "registers_per_thread": 46,
+      "static_shared_bytes": 512,
+      "max_active_blocks_per_sm": 10
+    },
+    {
+      "test": "kernel_resources",
+      "mode": "bf16_f32",
+      "registers_per_thread": 46,
+      "static_shared_bytes": 512,
+      "max_active_blocks_per_sm": 10
+    },
+    {
+      "test": "kernel_resources",
+      "mode": "tf32_f32",
+      "registers_per_thread": 46,
+      "static_shared_bytes": 512,
+      "max_active_blocks_per_sm": 10
+    }
+  ],
+  "validation": {
+    "launches_including_warmups": 156,
+    "total_reported_exact_checked_elements": 327155712,
+    "sentinel_runs": 9,
+    "sentinel_elements_per_run": 512,
+    "all_device_records": "RTX 4090, cc 8.9, 128 SM; driver API 12090, runtime 12080",
+    "actual_output_arrays_saved": false,
+    "precision_limit": "Exact check validates these dyadic inputs. Dedicated precision-sensitive sentinel covers FP16 inputs with FP32 accumulation only, not BF16 or TF32."
+  },
+  "sass": {
+    "_Z10throughputIL4Mode3EEvPfP6Timingi": {
+      "HMMA.1688.F32.TF32": 20
+    },
+    "_Z10throughputIL4Mode2EEvPfP6Timingi": {
+      "HMMA.16816.F32.BF16": 20
+    },
+    "_Z10throughputIL4Mode1EEvPfP6Timingi": {
+      "HMMA.16816.F32": 20
+    },
+    "_Z10throughputIL4Mode0EEvPfP6Timingi": {
+      "HMMA.16816.F16": 12
+    },
+    "_Z18precision_sentinelIL4Mode0EEvPf": {
+      "HMMA.16816.F16": 1
+    },
+    "_Z18precision_sentinelIL4Mode1EEvPf": {
+      "HMMA.16816.F32": 1
+    }
+  },
+  "sass_caveat": "SASS is saved stock disassembly tied to the same recorded binary hash; no separate candidate disassembly or candidate binary bytes were supplied in these stage folders. Static instruction occurrences are not dynamic operation counts.",
+  "limitations": [
+    "One physical GPU in a passthrough environment; one short before/candidate/restored sequence per stage, not independent replication.",
+    "This is register-only repeated MMA throughput with periodic result consumption, not a GEMM/application benchmark or long duration stability test.",
+    "Per-SM rate includes barrier/scheduling/loop/reset overhead. It measures delivered dense mathematical FLOPs per SM clock, not an isolated hardware peak.",
+    "BF16 and TF32 use exact dyadic throughput checks but lack a dedicated precision-sensitive accumulation sentinel; FP32 accumulation is additionally evidenced by SASS.",
+    "No raw per-block timings or output arrays are saved, so the auditor can verify source logic and summary consistency but cannot recompute every timing span or element result.",
+    "Unchanged on-disk kernel module hashes do not prove that every runtime state, firmware byte, or loaded module memory was unchanged.",
+    "Restoration demonstrates saved selector/readout equality and baseline throughput after restoration; it is not a power-cycle persistence test.",
+    "The evidence does not establish the sole causal mechanism of the selector/readout relationship."
+  ]
+}

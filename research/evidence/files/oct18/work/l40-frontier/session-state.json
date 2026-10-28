@@ -1,0 +1,139 @@
+{
+  "objective_status": "Completed exploration: genuine350Wpowerunlockadds~20%sustainedGEMMperformance; fullTensorstartupfixed. ExceedingL40Snotdemonstrated; clockandmemoryOCexperimentsgavenogain.",
+  "hardware": "Ubuntu@gpu-host-018.invalid NVIDIA L40 GPU-66369e21-86fb-cef6-1d23-cf77247719ea 10de:26b5/169d VBIOS95.02.39.00.01 driver580.126.09 kernel6.8.0-90-generic",
+  "current_state": "RETIRED 2026-10-19. Card restored to stock: original installed open 580.126.09 driver, GSP enabled, 300 W, 2490 MHz boost/application clock, memory 9001 MHz, stock Tensor selectors and original PLM 0xffffff8f. Experiment directories and added CUDA build packages removed after local backup. User intends to destroy VM; DO NOT reconnect to gpu-host-018.invalid without renewed confirmation that it remains theirs.",
+  "changes": [
+    "Extended existing Booter mask write to 0x823800 ECC feature PLM. Verified 0xffffffff persists through driver reload and FLR. Original 0x823804 also remains open.",
+    "Scalar FP64, FP16x2, integer MAD, mulhi and DP4A stock vs all-eight speed selectors show no extra improvement.",
+    "Quadro word 0x823808 fields writable and affect readout, but no demonstrated performance gain. Extra 0x823830..40 rejected bit3 writes.",
+    "Mapped ECC0 nibble data bits to readout0 bits12..17. ECC1 paired fields affect bits18,19,23..31 and readout2 bit3. ECC2 paired data bits affect readout2 bits1,2.",
+    "Live ECC1 bit8 toggle caused L2 Xid48/172. Recovered via original restore.sh.",
+    "Temporary preboot policy module writes ECC0=0x00898888 ECC1=0x00aaaaaa ECC2=0xa, retaining DRAM ECC bit16. With production signature initialization preserved, boots and computes correctly.",
+    "Fixed-clock 1200MHz comparisons show same GEMM and memory speeds with default vs disabled SRAM flags. ECC route is controllable but offers no acceleration in these tests.",
+    "All preboot policy tests restored standard installed module and stock selectors using /opt/l40-unlock/restore.sh before PMU investigation. No installed module/firmware files overwritten. Remote source kernel_gsp.c restored from .frontier-original backup.",
+    "PMU DMEM via 0x10a1c8/0x10a1cc port1 returned structured runtime data. First 256KiB mirrored in second half of 512KiB capture. Power differential failed because GSP subsequently timed out; no write to PMU data was performed.",
+    "Possible port collision/clock gating or extended read problem, unresolved. Controller stall causal attribution not established. PCI reset while driver stuck was followed by SSH becoming unreachable."
+  ],
+  "matched_clock_tflops": {
+    "normal_ecc_stock": [
+      83.0813,
+      82.4039,
+      38.5588
+    ],
+    "disabled_sram_stock": [
+      83.1072,
+      82.4099,
+      38.5609
+    ],
+    "normal_ecc_unlocked": [
+      144.3613,
+      137.6373,
+      75.6915
+    ],
+    "disabled_sram_unlocked": [
+      144.376,
+      137.6389,
+      75.6924
+    ],
+    "formats": [
+      "fp16_f32",
+      "bf16_f32",
+      "tf32_f32"
+    ]
+  },
+  "pmu_offline_findings": {
+    "dump": "pmu-power300.bin and pmu-power250.bin are unchanged-limit snapshots; set_power failed as Not Supported after stall",
+    "voltage_not_power": "0x1ad58/6c/1adb0/1adc4 300000 values adjacent to 1300000 and 5000 likely voltage parameters; do not treat as identified power policies",
+    "board_metadata": "0x21050 300000 adjacent to InfoROM version and part number",
+    "clock_candidates": "2490000 kHz at 0x111fc,0x11208 and 0x18a14..24, 0x246c4 etc; no causal control identified",
+    "other_candidates": "350 at 0x1296c, 400 at 0x1294c, apparent packed bounds100/350; identities unknown"
+  },
+  "remote_modules": {
+    "ecc_bootstrap": "/tmp/l40-frontier/bootstrap-nvidia.ko",
+    "preboot_policy": "/tmp/l40-frontier/ecc-policy-nvidia.ko",
+    "standard_restore": "/opt/l40-unlock/restore.sh"
+  },
+  "next_actions": [],
+  "post_restart_notes": [
+    "Reboot cleared /tmp/l40-validation and /tmp/l40-unlock source tree, ECC bootstrap/policy modules, PMU captures on remote. Local copies of benchmark sources/results and runtime captures remain. /opt/l40-unlock and local outputs/l40-tensor-unlock bundle intact.",
+    "Matching proprietary module built at /tmp/l40-frontier/legacy/extracted/kernel/nvidia.ko; parameter EnableGpuFirmware:0 confirmed. No improved hardware capability/performance demonstrated. Original installed modules/firmware unchanged.",
+    "nvidia-persistenced masked at runtime, killed boot nvidia-ctk/Smi processes to prevent repeated initialization loops. Temporary proprietary module currently loaded, will revert to installed open module on next reboot.",
+    "Exact firmware copied locally as gsp_ga10x_580.126.09.bin. Host RM binary nv-kernel_580.126.09.o and NVML library copied for offline RE.",
+    "NVIDIA documents Ada support for proprietary flavor and GSP-disabled host RM. This may make power/clock-policy RE easier once card healthy. Not yet validated.",
+    "New decompilation: RmPerfRatedTdpLimit sets a Boolean, not wattage; likely rated-clock constraint, not a power-cap override. RmPmgrOverride and RmPmgrPmuOverride live, effects not mapped.",
+    "Host RM string references: RmPmgrOverride _nv051484rm 0x948b80 size118; RmPmgrPmuOverride _nv051546rm 0x94abc0 size378; RmPerfRatedTdpLimit _nv050860rm 0x8665b0 size317; RmPmgrIsenseDiffGainOverride _nv016508rm 0x8b9410 size1836. ELF .rela.text uses .rodata section-relative string offsets in addend.",
+    "Persistence daemon auto-loaded installed open nvidia-modeset after legacybase; versions match and CUDA/NVML healthy, no newXid. For cleanflavor consistency in future reloads, consider loading matchingtemporary proprietary modeset from build before startingdaemon; no issue demonstrated currently."
+  ],
+  "power_unlock": {
+    "method": "Matching proprietary580.126.09 GSP-off; one-byte .text+0x955df3 (file offset+0x40) 76->eb, upper request-bound jbe->jmp in _nv058508rm host RM PMGR client-limit setter. NVML command0x2080e61e params12. Installed modules/firmware untouched. No BIOS flash.",
+    "matched_open_driver_300w_tflops": [
+      136.44,
+      137.39,
+      102.46
+    ],
+    "settled_patched_350w_tflops": [
+      164.076336,
+      164.48899,
+      122.475953
+    ],
+    "settled_patched_300w_tflops": [
+      136.504176,
+      136.994733,
+      102.72446
+    ],
+    "validation": "151M final output values bitwise equal pre-run baseline in 300/350/300 loop, each baseline128 CPU exact positions; no new Xid after preinit route. Under continuous-loop initial tests reported ~351W with higher clocks. Full power change after500ms returns actual350W enforced. First idle limit read had lag.",
+    "startup": "Live tensor writes on proprietary driver triggered Xid62 PMU halt, recovered with normal driver unload+stock restore+FLR. Setting full8 selectors after FLR BEFORE loading proprietary driver works and remains healthy across CUDA contexts/tests. power_frontier preconfigured skips live writes.",
+    "paths": [
+      "work/l40-frontier/apply-power-test.py",
+      "work/l40-frontier/switch-legacy.sh",
+      "work/l40-validation/power_frontier.cu"
+    ],
+    "stock_selectors_new_card": [
+      "0x67813188",
+      "0x0"
+    ],
+    "stock_selectors_warning": "Different from previous L40. /opt/l40-unlock/scripts/select_l40.py updated on remote to new stock values and adds enabled-raw mode; original local output bundle still for old card.",
+    "remote_build": "/tmp/l40-frontier/legacy/extracted-complete/kernel",
+    "remote_original_module": "/tmp/l40-frontier/legacy/nvidia-stock.ko",
+    "net_gain_confirmed": true,
+    "open_reference": "power-open-reference.jsonl demonstrates baseline same as unpatched/patched legacy300W; patch350 gives ~20% net improvement against original open path",
+    "persistence": "Important: setting350W in a short NVML process with no persistent GPU client was lost when the GPU deinitialized. Starting nvidia-persistenced (unmask+start) keeps350W across NVML shutdown and a separate native CUDA test. nvidia-smi -pm1 alone was already enabled and insufficient without daemon.",
+    "restarter": "sudo bash /tmp/l40-frontier/start-power350.sh; localsource work/l40-frontier/start-power350.sh. Restore original with /opt/l40-unlock/restore.sh (new GPUstock values already adapted).",
+    "backup": "Local power350-working-modules.tgz copy complete, tar listing verified. Contains350W-only nvidia+uvm modules, stockselectorhelperandswitch script; currentlyloadedexperimental module hasadditionalclockrangeNOP patch.",
+    "backup_copy_session": 13791,
+    "backup_copy_state": "Complete106MiBcopy; tarlistingverified, noactivecopy.",
+    "persistent_package": "/opt/l40-power-unlock; localsourceoutputs/l40-power-unlock. All4matchingproprietarymoduleslocal+remote, explicitvideo/drm/drm_kms_helperdependencies. Enableincludesread-onlyfull-ratewait. Restoreuses/opt/l40-unlock/restore.shwithnewGPUstock67813188/0.",
+    "final_reapply": "Productionenable.shwithawait-selectors.py end-to-endpassed. Matchingproprietarybase+uvm+modeset+drm, noexperimentalclockpatchorregistryflags. Rebootusesstockinstalleddriver; sudo bash /opt/l40-power-unlock/enable.sh reapplies; sudo bash /opt/l40-power-unlock/restore.sh restores."
+  },
+  "clock_research": {
+    "public_gpu_debug_mode": 2,
+    "clock_rpc": "2080d031 1544byte packet; actualerror3F INVALID_REQUEST, not6C GPU_IN_DEBUG_MODE. Handler_nv057428rm tailcalls generic_nv017930rm, leaf_nv012318rm. Proven with CPUhardwarebreakpoints.",
+    "tracing": "Kernelkprobes rejectNVIDIA notracefunctions. clock_hwtrace.c perfEXECbp workswithbp_len=sizeof(long), modulecompiledin/tmp/l40-frontier/hwtrace, currentlyunloaded. Originaloffset+0x26bf0 ->linkedmoduletextoffset, runtimebase from/sys/module/nvidia/sections/.text. Traceactualsetterentryfunction963c20, leaf1b4ce0.",
+    "patch": "Clockdelta upper-bound rejection atoriginal.text18e14f (file+40),7c2c->9090. Retains350W patch955df3 76->eb. ActualNVMLsetter nowaccepts+30,+150andreadbackreflectsoffset,butnoobservedSMclockabove2490orGEMMgain. Offsetrestored0.",
+    "tests": "clock-frontier.jsonl:0/30/150/0 acrossFP16BF16TF32,g0~167,g1~164,g2~123TF at350W.201M outputcomparisonsallbitwiseequal; no additionalgain. RatedTDPclients0/1default,2/3/4forceEXCEEDalready; notblockingceiling.",
+    "outcome": "NoactualclockgainwithrangeNOP,AllPstates1,MclkProg1. Setterreadbackacceptanceisnotphysicalgain. Allthreeexcludedfromproductionpackage. SMstill2490MHz,memory9001MHz."
+  },
+  "integer_cache_discovery": {
+    "finding": "CORRECTION: staleJITcachewasmisattributed. CachefilesSHAidentical. RepeatedcacheddisabledJITallhalfimmediatelyafterload. DriverinitializationtemporarilyrestoresSS0=88988899; idletransitionafter~1.5sreturns88888888. Pollinguntilfull8thenfirstcachedbenchmarkfullINT8/4andFP16acc16. NoCUDAcachewrapperrequired.",
+    "startup_fix": "outputs/l40-power-unlock/await-selectors.py; rootread-onlyBARpollupto30s, noextrawrites. Calledafterpersistenceand350Wsetting."
+  },
+  "clock_retry": {
+    "physical_test": "clock_measure.cu computesclock64/globaltimer50msoneblock. Baseline2490;1200and2400locksmeasureexactly;2520and2640requestsclamp2490. +30/+150offsetupperNOPnotphysicalgain; newcapability+30acceptednormally, VFpointtypes127xtype7/1xtype6/1xtype4, still2490. AllPstates1 andidle3snohelp. Appclock2490accepted;2520frontendInvalidArgument.",
+    "new_patch": "apply-clock-capability.py startsfromremote nv-kernel-power350-working.o; maxword0x148 allowedoffset copiedconstructor_nv012505rm replacedwith30. Noappliedoffsetduringinit.",
+    "trace": "clock_hwtrace.ko hardwareexecuteBP, modulecurrentlyunloaded. moduletextbaseplus0x26bf0originalhostoffsetvalid. Do NOT repeat PMU DMEM scans.",
+    "table_lookup_correction": "RMcontroltablehandlerrelocationisCMDoffsetminus16, NOTplus16. D031_nv057428 correct; A026handler_nv05834285b0c0; E0AF_nv05834786b020. E0AFsetteruses_nv050427869eb0->actual_nv01500286d780.",
+    "pending": "None; taskachieved, alltemporarytracingmodulesunloaded. Noadditionalgoalcreated.",
+    "breakthrough": "2520MHz PHYSICAL CLOCK VERIFIED: domainmaxoffset30 initialization patch + GPCoffset30 + VPSTATEslots0,1,3targetandmax2490->2520 viaRM GET2080a0a6/SET2080e0a6 buffers34720. AllPstatesflagNOTneeded. Original350-only+table+offset0 stayed2490; cap30+table+offset0 stayed2490; cap30+table+offset30 measured2519.95..2519.99MHz using clock64/globaltimer andNVML2520.",
+    "runtime_table": "Headeru32(3,0x3f), restzero. GPCtarget/maxu16 at0x2e+136*slot and0x30+136*slot, slots0,1,3. Mutationsarevolatile RMcontrol, noBIOSflash. Tableotherspreserved. Normaloffsetuppervalidationretained.",
+    "final_result": "Matched2490/2520/2490run: FP16F32 331.01->334.34; BF16 330.96->334.31; TF32 165.48->167.22; FP8 656.58->662.79; INT8 693.33->700.55; INT4 1386.63->1400.40. About1%throughputgain.460652544outputchecks+FP32precision sentinelpassed.No newXid.",
+    "deliverable": "outputs/l40-power-unlock and /opt/l40-power-unlock. driver/nvidia.ko includespower350plusdomainmaxoffset30, normalclockvalidatorretained. driver/nvidia-power350-only.ko backsuppreviousmodule. enable.sh nowrunsclock-limit.py2520; clock-limit.py2490 returnsclockonlytolowertarget. Fullrestore.sh reloadsoriginalinstalleddriver+stockselectors. NoBIOSflash orinstalledsystemdriveroverwrite.",
+    "results": "work/l40-frontier/paired-clock-summary.json; remote/tmp/l40-clock-retry/paired-clock-summary.json. Clockmeasurementinstrumentclock_measure.cu observe modeREADONLY."
+  },
+  "retirement": {
+    "backup": "outputs/l40-retirement-2026-10-19/vm-experiments.tgz",
+    "sha256": "f874f84ff6772990b83e99d4fcfae38310d4aa6b897a83a454cf151c2c040a45",
+    "verified": true,
+    "remote_experiment_files_removed": true,
+    "note": "Stock Tensor check confirms stock FP32-accumulating throughput. Original access mask restored using bootstrap payload with only target value changed from ffffffff to ffffff8f; followed by FLR and stock module reload. Final verification in final-clean-state.txt."
+  }
+}

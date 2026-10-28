@@ -1,0 +1,298 @@
+{
+  "manifests": [
+    {
+      "manifest": "build/SHA256SUMS",
+      "verified": 13,
+      "missing": []
+    },
+    {
+      "manifest": "evidence/stock-4096/EVIDENCE_SHA256SUMS",
+      "verified": 32,
+      "missing": [
+        "./correctness-plain.bin",
+        "./correctness-unit.bin",
+        "./performance-plain-1.bin",
+        "./performance-plain-2.bin",
+        "./performance-plain-3.bin",
+        "./performance-plain-4.bin",
+        "./performance-plain-5.bin",
+        "./performance-plain-6.bin",
+        "./performance-unit-1.bin",
+        "./performance-unit-2.bin",
+        "./performance-unit-3.bin",
+        "./performance-unit-4.bin",
+        "./performance-unit-5.bin",
+        "./performance-unit-6.bin"
+      ]
+    },
+    {
+      "manifest": "evidence/stock-8192/EVIDENCE_SHA256SUMS",
+      "verified": 32,
+      "missing": [
+        "./correctness-plain.bin",
+        "./correctness-unit.bin",
+        "./performance-plain-1.bin",
+        "./performance-plain-2.bin",
+        "./performance-plain-3.bin",
+        "./performance-plain-4.bin",
+        "./performance-plain-5.bin",
+        "./performance-plain-6.bin",
+        "./performance-unit-1.bin",
+        "./performance-unit-2.bin",
+        "./performance-unit-3.bin",
+        "./performance-unit-4.bin",
+        "./performance-unit-5.bin",
+        "./performance-unit-6.bin"
+      ]
+    }
+  ],
+  "telemetry": {
+    "stock-4096": {
+      "plain": {
+        "telemetry_samples_within_host_timed_intervals": 118,
+        "temperature.gpu": {
+          "min": 39.0,
+          "median": 58.0,
+          "max": 61.0
+        },
+        "power.draw [W]": {
+          "min": 73.39,
+          "median": 376.03,
+          "max": 494.81
+        },
+        "clocks.current.sm [MHz]": {
+          "min": 2505.0,
+          "median": 2910.0,
+          "max": 2940.0
+        },
+        "utilization.gpu [%]": {
+          "min": 0.0,
+          "median": 100.0,
+          "max": 100.0
+        },
+        "event_ms": [
+          1000.31665039,
+          1001.68591309,
+          1003.11383057,
+          999.084106445,
+          1001.74139404,
+          1000.52386475
+        ]
+      },
+      "unit_scale": {
+        "telemetry_samples_within_host_timed_intervals": 76,
+        "temperature.gpu": {
+          "min": 42.0,
+          "median": 48.0,
+          "max": 60.0
+        },
+        "power.draw [W]": {
+          "min": 372.79,
+          "median": 405.43,
+          "max": 471.05
+        },
+        "clocks.current.sm [MHz]": {
+          "min": 2512.0,
+          "median": 2790.0,
+          "max": 2940.0
+        },
+        "utilization.gpu [%]": {
+          "min": 0.0,
+          "median": 1.0,
+          "max": 2.0
+        },
+        "event_ms": [
+          626.024353027,
+          628.079284668,
+          627.565490723,
+          628.245361328,
+          628.843566895,
+          628.912658691
+        ]
+      }
+    },
+    "stock-8192": {
+      "plain": {
+        "telemetry_samples_within_host_timed_intervals": 279,
+        "temperature.gpu": {
+          "min": 43.0,
+          "median": 64.0,
+          "max": 67.0
+        },
+        "power.draw [W]": {
+          "min": 71.5,
+          "median": 471.24,
+          "max": 608.69
+        },
+        "clocks.current.sm [MHz]": {
+          "min": 2572.0,
+          "median": 2872.0,
+          "max": 2940.0
+        },
+        "utilization.gpu [%]": {
+          "min": 0.0,
+          "median": 100.0,
+          "max": 100.0
+        },
+        "event_ms": [
+          2336.46411133,
+          2345.75805664,
+          2345.91210938,
+          2344.28125,
+          2346.87060547,
+          2334.76098633
+        ]
+      },
+      "unit_scale": {
+        "telemetry_samples_within_host_timed_intervals": 192,
+        "temperature.gpu": {
+          "min": 46.0,
+          "median": 61.0,
+          "max": 64.0
+        },
+        "power.draw [W]": {
+          "min": 97.54,
+          "median": 355.46,
+          "max": 537.06
+        },
+        "clocks.current.sm [MHz]": {
+          "min": 2235.0,
+          "median": 2257.0,
+          "max": 2940.0
+        },
+        "utilization.gpu [%]": {
+          "min": 0.0,
+          "median": 100.0,
+          "max": 100.0
+        },
+        "event_ms": [
+          1606.18737793,
+          1598.44494629,
+          1608.93347168,
+          1600.18640137,
+          1606.39221191,
+          1599.97912598
+        ]
+      }
+    }
+  },
+  "static_instruction_audit": {
+    "plain_instruction_count": 2753,
+    "unit_instruction_count": 2758,
+    "unit_minus_plain": {
+      "MOV": 3,
+      "NOP": 2,
+      "QMMA.16832.F32.E4M3.E4M3": -128,
+      "QMMA.SF.16832.F32.E4M3.E4M3.E8": 128
+    },
+    "registers_per_thread_both": 168,
+    "local_and_stack_bytes_both": 0
+  },
+  "timing_arithmetic": {
+    "4096": {
+      "timed_gemms": 36000,
+      "flops_per_gemm": 137438953472,
+      "max_relative_recalculation_error": 3.508193735513032e-12,
+      "max_host_interval_minus_cuda_event_ms": 0.02270295999994687
+    },
+    "8192": {
+      "timed_gemms": 12000,
+      "flops_per_gemm": 1099511627776,
+      "max_relative_recalculation_error": 2.774447338538266e-12,
+      "max_host_interval_minus_cuda_event_ms": 0.04145453000000998
+    }
+  },
+  "final_source_matches_build_manifest": true,
+  "full_evidence_audit": {
+    "root": "/SOURCE/oct18/work/rtx5090-unlock/fp8-gemm/fp8-gemm-evidence-export",
+    "archive_sha256": "b39acb3153231fe7b71d49f1c877fdbd3251754f6bed7febbef5c5ef7bc17df4",
+    "build_manifest_files_verified": 13,
+    "evidence_manifest_files_verified_per_shape": 46,
+    "raw_output_files_verified": 28,
+    "all_four_regenerated_summaries_match_saved_summaries": true,
+    "performance_summaries": {
+      "4096": {
+        "claim_scope": "CUDA-event kernel execution, including launch gaps; allocation, initialization, H2D, D2H, hashing, and host reference excluded",
+        "flops_per_gemm": 137438953472,
+        "host_reference_elements_checked_per_run": 1024,
+        "host_reference_kind": "tile_sample",
+        "iterations": 3000,
+        "k": 4096,
+        "m": 4096,
+        "mode_order": [
+          "plain",
+          "unit_scale",
+          "unit_scale",
+          "plain",
+          "plain",
+          "unit_scale",
+          "unit_scale",
+          "plain",
+          "plain",
+          "unit_scale",
+          "unit_scale",
+          "plain"
+        ],
+        "n": 4096,
+        "output_elements_checked_per_run": 16777216,
+        "output_fnv1a64": "0x5c59c3c67946b2b6",
+        "output_sha256": "01f52b694338598dcf52a742dff76c23ef4f827782b00edfc6177e4cfb6e750d",
+        "plain_tflops_max": 412.694844965,
+        "plain_tflops_median": 411.8619376125,
+        "plain_tflops_min": 411.036960963,
+        "runs": 12,
+        "runs_per_mode": {
+          "plain": 6,
+          "unit_scale": 6
+        },
+        "seed": 18894992,
+        "test": "fp8_gemm_performance_summary",
+        "unit_over_plain_ratio_of_medians": 1.5937036217269003,
+        "unit_scale_tflops_max": 658.627509333,
+        "unit_scale_tflops_median": 656.3858616245,
+        "unit_scale_tflops_min": 655.60273707
+      },
+      "8192": {
+        "claim_scope": "CUDA-event kernel execution, including launch gaps; allocation, initialization, H2D, D2H, hashing, and host reference excluded",
+        "flops_per_gemm": 1099511627776,
+        "host_reference_elements_checked_per_run": 4096,
+        "host_reference_kind": "tile_sample",
+        "iterations": 1000,
+        "k": 8192,
+        "m": 8192,
+        "mode_order": [
+          "plain",
+          "unit_scale",
+          "unit_scale",
+          "plain",
+          "plain",
+          "unit_scale",
+          "unit_scale",
+          "plain",
+          "plain",
+          "unit_scale",
+          "unit_scale",
+          "plain"
+        ],
+        "n": 8192,
+        "output_elements_checked_per_run": 67108864,
+        "output_fnv1a64": "0x6e631746dae04f01",
+        "output_sha256": "01b4af5bb53bf4c31e15309403ba934fa659762b8ec768ec59de868f01a34533",
+        "plain_tflops_max": 470.931129231,
+        "plain_tflops_median": 468.87101148,
+        "plain_tflops_min": 468.501171396,
+        "runs": 12,
+        "runs_per_mode": {
+          "plain": 6,
+          "unit_scale": 6
+        },
+        "seed": 18894992,
+        "test": "fp8_gemm_performance_summary",
+        "unit_over_plain_ratio_of_medians": 1.4627287998167373,
+        "unit_scale_tflops_max": 687.863307603,
+        "unit_scale_tflops_median": 685.831131891,
+        "unit_scale_tflops_min": 683.379174546
+      }
+    }
+  }
+}

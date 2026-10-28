@@ -1,0 +1,42 @@
+diff --git a/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c b/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c
+index f78f0f9..bcbb40d 100644
+--- a/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c
++++ b/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c
+@@ -1226,6 +1226,37 @@ kgraphicsLoadStaticInfo_KERNEL
+     portMemCopy(&pPrivate->staticInfo.floorsweepingMasks, sizeof(pPrivate->staticInfo.floorsweepingMasks),
+                 &pParams->floorsweepingMasks.floorsweepingMasks[grIdx], sizeof(pParams->floorsweepingMasks.floorsweepingMasks[grIdx]));
+ 
++    if (((pGpu->idInfo.PCIDeviceID >> 16) == 0x2705U) &&
++        (pGpu->idInfo.PCISubDeviceID == 0x571219DAU))
++    {
++        NV2080_CTRL_INTERNAL_STATIC_GR_FLOORSWEEPING_MASKS *pFs =
++            &pParams->floorsweepingMasks.floorsweepingMasks[grIdx];
++        NvU32 probeGpc;
++
++        NV_PRINTF(LEVEL_ERROR,
++            "AD103_RECONFIG: gr=%u gpcMask=0x%08x physGpcMask=0x%08x physGfxGpcMask=0x%08x numGfxTpc=%u\n",
++            grIdx, pFs->gpcMask, pFs->physGpcMask, pFs->physGfxGpcMask,
++            pFs->numGfxTpc);
++        for (probeGpc = 0; probeGpc < 8; probeGpc++)
++        {
++            NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS reconfigParams;
++            NV_STATUS reconfigStatus;
++
++            portMemSet(&reconfigParams, 0, sizeof(reconfigParams));
++            reconfigParams.gpc = probeGpc;
++            reconfigStatus = pRmApi->Control(pRmApi,
++                                             hClient,
++                                             hSubdevice,
++                                             NV2080_CTRL_CMD_GR_GET_TPC_RECONFIG_MASK,
++                                             &reconfigParams,
++                                             sizeof(reconfigParams));
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_RECONFIG: gpc=%u tpcMask=0x%08x tpcCount=%u reconfStatus=0x%x reconfMask=0x%08x\n",
++                probeGpc, pFs->tpcMask[probeGpc], pFs->tpcCount[probeGpc],
++                reconfigStatus, reconfigParams.tpcReconfigMask);
++        }
++    }
++
+     //
+     // Most of GR is stub'd in AMODEL. However, some tests still need the CAPS/INFO data,
+     // so we still need to generate CAPS/INFO data for AMODEL

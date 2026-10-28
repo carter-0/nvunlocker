@@ -1,0 +1,15 @@
+format_sentinels: OK
+format_sentinels.cu: OK
+2026-10-18T16:12:03Z
+SNAPSHOT_PASS stock /root/rtx4090-unlock/volatile-selectors/evidence/both-reapplied/before.json
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+SNAPSHOT_PASS both /root/rtx4090-unlock/volatile-selectors/evidence/both-reapplied/after-flr.json
+SNAPSHOT_PASS both /root/rtx4090-unlock/volatile-selectors/evidence/both-reapplied/candidate.json
+RATE_PASS f16_f16 979.041216 FLOP/SM/cycle
+RATE_PASS f16_f32 943.806977 FLOP/SM/cycle
+RATE_PASS bf16_f32 943.797600 FLOP/SM/cycle
+RATE_PASS tf32_f32 471.899115 FLOP/SM/cycle
+Validation phase 'compare-reapplied' passed; evidence: /root/rtx4090-unlock/volatile-selectors/evidence/both-reapplied/full-candidate
+STAGE_MEASURED; finalizing requested state
+SNAPSHOT_PASS both /root/rtx4090-unlock/volatile-selectors/evidence/both-reapplied/committed.json
+VALIDATED_AND_LEFT_ENABLED; performance restore remains available

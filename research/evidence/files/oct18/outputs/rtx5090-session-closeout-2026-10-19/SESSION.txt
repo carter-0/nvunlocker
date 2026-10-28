@@ -1,0 +1,21 @@
+RTX 5090 research session closeout — 2026-10-19
+
+User requested stock restoration, local preservation, and remote research file deletion.
+Research goal paused; do not resume experiments without a new request.
+
+GPU restored to stock selectors, original helper and unmodified driver; default power/clock settings, ECC off, original L2 settings. CUDA smoke passed.
+
+Archive preserves the research workspace excluding reinstallable dependencies listed in archive-exclusions.json, with package/environment versions retained. The latest research findings are appended to work/rtx5090-next/CURSOR.md. Existing local source and published unlock packages are also retained.
+
+Backup verified: SHA-256 matches the verified remote archive; complete tar scan passed with 22,913 entries and all 14 required recent files present.
+SHA-256: f8e14aa4b9a40b9322cbd2dd4d3b8f14078b657bb00b281013c5a65dcf0db31a
+
+Remote cleanup completed: /root/tensor-unlock, the temporary archive/checksum, and generated pip/NVIDIA/tinygrad/CUDA caches were removed. The GPU remains visible with its default 600 W power limit and no running compute applications.
+
+The Vast instance itself was not deleted. It is ready for the user to delete. Goal remains paused.
+
+Archive: rtx5090-session-2026-10-19.tar.gz (2,727,855,991 bytes).
+Continuation notes: CONTINUATION.md.
+Restoration and environment records: verification/.
+Integrity and deletion records: backup-verification.json, cleanup-result.json, archive-files.txt.
+Archive exclusions are only reinstallable dependencies listed in verification/archive-exclusions.json.

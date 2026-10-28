@@ -1,0 +1,165 @@
+
+=== _nv058446rm @0x8abfc0 size=0x1c7 ===
+008abfc0  endbr64                                            
+008abfc4  push     r15                                       
+008abfc6  mov      eax, 0x1f                                 
+008abfcb  push     r14                                       
+008abfcd  push     r13                                       
+008abfcf  push     r12                                       
+008abfd1  push     rbx                                       
+008abfd2  sub      rbp, 0x20                                 
+008abfd6  mov      r15d, dword ptr [rsi + 8]                 
+008abfda  cmp      r15d, 0x20                                
+008abfde  ja       0x8ac12b                                  
+008abfe4  mov      ecx, dword ptr [rsi + 0x20c]              
+008abfea  cmp      ecx, 0x20                                 
+008abfed  ja       0x8ac12b                                  
+008abff3  xor      eax, eax                                  
+008abff5  lea      r8, [rsi + 0xc]                           
+008abff9  test     r15d, r15d                                
+008abffc  mov      dword ptr [rbp + 8], ecx                  
+008abfff  cmove    r8, rax                                   
+008ac003  lea      rbx, [rsi + 0x210]                        
+008ac00a  test     ecx, ecx                                  
+008ac00c  cmove    rbx, rax                                  
+008ac010  mov      rax, qword ptr [rdi + 0x158]              
+008ac017  mov      r12, r8                                   
+008ac01a  mov      r14, qword ptr [rax + 0xe0]               
+008ac021  mov      eax, dword ptr [rsi + 4]                  
+008ac024  mov      esi, dword ptr [rsi]                      
+008ac026  mov      r13, qword ptr [r14 + 0x2068]             
+008ac02d  mov      dword ptr [rbp + 0xc], eax                
+008ac030  test     r13, r13                                  
+008ac033  je       0x8ac180                                  
+008ac039  lea      rdx, [rbp + 0x1c]                         
+008ac03d  mov      rdi, r13                                  
+008ac040  call     0x8ac045                                   ; _nv050252rm-0x4
+008ac045  test     eax, eax                                  
+008ac047  jne      0x8ac12b                                  
+008ac04d  test     r12, r12                                  
+008ac050  mov      ecx, dword ptr [rbp + 8]                  
+008ac053  je       0x8ac09d                                  
+008ac055  test     r15d, r15d                                
+008ac058  je       0x8ac09d                                  
+008ac05a  lea      edx, [r15 - 1]                            
+008ac05e  lea      rax, [r12 + 4]                            
+008ac063  shl      rdx, 4                                    
+008ac067  lea      rdi, [r12 + rdx + 0x14]                   
+008ac06c  nop      dword ptr [rax]                           
+008ac070  mov      edx, dword ptr [rax - 4]                  
+008ac073  test     edx, edx                                  
+008ac075  je       0x8ac094                                  
+008ac077  mov      esi, edx                                  
+008ac079  and      esi, dword ptr [r13 + 0x1b6c]             
+008ac080  je       0x8ac140                                  
+008ac086  lea      esi, [rdx - 1]                            
+008ac089  test     esi, edx                                  
+008ac08b  jne      0x8ac140                                  
+008ac091  and      dword ptr [rax], 0xfffffff7               
+008ac094  add      rax, 0x10                                 
+008ac098  cmp      rax, rdi                                  
+008ac09b  jne      0x8ac070                                  
+008ac09d  test     rbx, rbx                                  
+008ac0a0  je       0x8ac0d7                                  
+008ac0a2  test     ecx, ecx                                  
+008ac0a4  je       0x8ac0d7                                  
+008ac0a6  mov      eax, ecx                                  
+008ac0a8  mov      rdx, rbx                                  
+008ac0ab  lea      rax, [rax + rax*8]                        
+008ac0af  lea      rdi, [rbx + rax*4]                        
+008ac0b3  nop      dword ptr [rax + rax]                     
+008ac0b8  mov      eax, dword ptr [rdx]                      
+008ac0ba  test     eax, eax                                  
+008ac0bc  je       0x8ac0ce                                  
+008ac0be  lea      esi, [rax - 1]                            
+008ac0c1  test     esi, eax                                  
+008ac0c3  jne      0x8ac140                                  
+008ac0c5  and      eax, dword ptr [r13 + 0x1b74]             
+008ac0cc  je       0x8ac140                                  
+008ac0ce  add      rdx, 0x24                                 
+008ac0d2  cmp      rdx, rdi                                  
+008ac0d5  jne      0x8ac0b8                                  
+008ac0d7  mov      rdi, qword ptr [r13 + 0x380]              
+008ac0de  mov      esi, dword ptr [rbp + 0x1c]               
+008ac0e1  mov      dword ptr [rbp + 8], ecx                  
+008ac0e4  call     0x8ac0e9                                   ; _nv053218rm-0x4
+008ac0e9  mov      ecx, dword ptr [rbp + 8]                  
+008ac0ec  mov      rdx, rax                                  
+008ac0ef  mov      eax, dword ptr [rbp + 0xc]                
+008ac0f2  and      eax, 0x40000000                           
+008ac0f7  test     rdx, rdx                                  
+008ac0fa  je       0x8ac10c                                  
+008ac0fc  cmp      dword ptr [rdx + 0x34], 1                 
+008ac100  je       0x8ac10c                                  
+008ac102  cmp      byte ptr [r13 + 0x344], 0                 
+008ac10a  je       0x8ac158                                  
+008ac10c  test     eax, eax                                  
+008ac10e  jne      0x8ac15c                                  
+008ac110  push     rcx                                       
+008ac111  mov      r9d, r15d                                 
+008ac114  mov      r8, r12                                   
+008ac117  mov      rsi, r13                                  
+008ac11a  push     rbx                                       
+008ac11b  mov      ecx, dword ptr [rbp + 0xc]                
+008ac11e  mov      rdi, r14                                  
+008ac121  mov      edx, dword ptr [rbp + 0x1c]               
+008ac124  call     0x8ac129                                   ; _nv050283rm-0x4
+008ac129  pop      rdx                                       
+008ac12a  pop      rcx                                       
+008ac12b  pop      rbx                                       
+008ac12c  pop      r12                                       
+008ac12e  pop      r13                                       
+008ac130  pop      r14                                       
+008ac132  pop      r15                                       
+008ac134  add      rbp, 0x20                                 
+008ac138  ret                                                
+008ac139  nop      dword ptr [rax]                           
+008ac140  pop      rbx                                       
+008ac141  mov      eax, 0x1f                                 
+008ac146  pop      r12                                       
+008ac148  pop      r13                                       
+008ac14a  pop      r14                                       
+008ac14c  pop      r15                                       
+008ac14e  add      rbp, 0x20                                 
+008ac152  ret                                                
+008ac153  nop      dword ptr [rax + rax]                     
+008ac158  test     eax, eax                                  
+008ac15a  je       0x8ac12b                                  
+008ac15c  push     rcx                                       
+008ac15d  mov      rsi, r13                                  
+008ac160  mov      rdi, r14                                  
+008ac163  mov      r9d, r15d                                 
+008ac166  push     rbx                                       
+008ac167  mov      ecx, dword ptr [rbp + 0xc]                
+008ac16a  mov      r8, r12                                   
+008ac16d  mov      edx, dword ptr [rbp + 0x1c]               
+008ac170  call     0x8ac175                                   ; _nv050282rm-0x4
+008ac175  pop      rsi                                       
+008ac176  pop      rdi                                       
+008ac177  jmp      0x8ac12b                                  
+008ac179  nop      dword ptr [rax]                           
+008ac180  mov      eax, 0x56                                 
+008ac185  jmp      0x8ac12b                                  
+
+=== _nv058357rm @0x874100 size=0x4d ===
+00874100  endbr64                                            
+00874104  sub      rsp, 8                                    
+00874108  mov      rax, qword ptr [rdi + 0x158]              
+0087410f  mov      r8d, dword ptr [rsi + 8]                  
+00874113  mov      ecx, dword ptr [rsi + 4]                  
+00874116  mov      edx, dword ptr [rsi]                      
+00874118  mov      rdi, qword ptr [rax + 0xe0]               
+0087411f  mov      esi, r8d                                  
+00874122  call     0x874127                                   ; _nv050541rm-0x4
+00874127  test     eax, eax                                  
+00874129  jne      0x874130                                  
+0087412b  add      rsp, 8                                    
+0087412f  ret                                                
+00874130  mov      edx, eax                                  
+00874132  mov      esi, 0x1f71000                            
+00874137  mov      edi, 0xe213809                            
+0087413c  xor      eax, eax                                  
+0087413e  call     0x874143                                   ; _nv047786rm-0x4
+00874143  mov      eax, 0x56                                 
+00874148  add      rsp, 8                                    
+0087414c  ret                                                

@@ -1,0 +1,100 @@
+{
+  "archive_sha256": "f2955859871404c5dcf84c2e7133ac2d70234f039e0a124a72a580714acd2688",
+  "raw_buffer_hashes_verified": 36,
+  "descriptors_validated_read32": 10,
+  "same_gsp_init_records": true,
+  "default_params_restored": true,
+  "new_xids": [],
+  "snapshots": {
+    "overrides/raw-early": {
+      "rm_put": 213,
+      "rm_records": 62,
+      "consumers": [
+        {
+          "start_counter": 207,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x03030000002971f0",
+          "metadata_relative_va": "0x2971f0",
+          "timestamp": 1912455202737760,
+          "args": [
+            "0x0000000088888888"
+          ],
+          "metadata_va": "0x202971f0",
+          "known_site": "SM selector 0 consumer"
+        },
+        {
+          "start_counter": 210,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x0303000000297208",
+          "metadata_relative_va": "0x297208",
+          "timestamp": 1912455202750304,
+          "args": [
+            "0x0000000000000008"
+          ],
+          "metadata_va": "0x20297208",
+          "known_site": "SM selector 1 consumer"
+        }
+      ],
+      "known_downstream_error_records": []
+    },
+    "overrides/raw-postcompute": {
+      "rm_put": 213,
+      "rm_records": 62,
+      "consumers": [
+        {
+          "start_counter": 207,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x03030000002971f0",
+          "metadata_relative_va": "0x2971f0",
+          "timestamp": 1912455202737760,
+          "args": [
+            "0x0000000088888888"
+          ],
+          "metadata_va": "0x202971f0",
+          "known_site": "SM selector 0 consumer"
+        },
+        {
+          "start_counter": 210,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x0303000000297208",
+          "metadata_relative_va": "0x297208",
+          "timestamp": 1912455202750304,
+          "args": [
+            "0x0000000000000008"
+          ],
+          "metadata_va": "0x20297208",
+          "known_site": "SM selector 1 consumer"
+        }
+      ],
+      "known_downstream_error_records": []
+    },
+    "raw-restored": {
+      "rm_put": 207,
+      "rm_records": 60,
+      "consumers": [],
+      "known_downstream_error_records": []
+    }
+  },
+  "cycles": {
+    "overrides": {
+      "f16_f16": 38011,
+      "f16_f32": 69588,
+      "bf16_f32": 69290,
+      "tf32_f32": 69446
+    },
+    "restored": {
+      "f16_f16": 38036,
+      "f16_f32": 69593,
+      "bf16_f32": 69291,
+      "tf32_f32": 69446
+    }
+  }
+}

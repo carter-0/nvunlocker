@@ -1,0 +1,40 @@
+{
+  "run_stage.sh": {
+    "sha256": "b2234709e5e5aa5310c1e9cdf34673a503a373fa9e33c5df56870d570d630b9a",
+    "syntax": "pass"
+  },
+  "restore.sh": {
+    "sha256": "a618faaea033811e781c55a396607a8d269123f7ff132e7a309ad9878fca28ff",
+    "syntax": "pass"
+  },
+  "restore_unless_committed.sh": {
+    "sha256": "bb936c4f7ade71fb563b8b2b9a8d3662eb6b4f721da987f6064a81ac3d778158",
+    "syntax": "pass"
+  },
+  "selectors.py": {
+    "sha256": "31af18115c2e4599a4ea8da06cfd45abe36fc9113427dc057a504d3d90ad3697",
+    "syntax": "pass"
+  },
+  "verify_snapshot.py": {
+    "sha256": "ea2a65f93a22b109e250965a0954e928a34b5d9aab7407a93f48529642f18b9c",
+    "syntax": "pass"
+  },
+  "verify_rates.py": {
+    "sha256": "3368dbe61d8df5cb056d8b04d888e8ded05632199519e7299d62cb881d3aab50",
+    "syntax": "pass"
+  },
+  "module_hashes.sh": {
+    "sha256": "f6817eb9d6557b313da53a4b7511a9c037591c5a1aa13350149fdbc842e49687",
+    "syntax": "pass"
+  },
+  "verify_rates_optimized_valid": {
+    "returncode": 0,
+    "stdout": "RATE_PASS f16_f16 979.042648 FLOP/SM/cycle\nRATE_PASS f16_f32 943.804377 FLOP/SM/cycle\nRATE_PASS bf16_f32 943.797067 FLOP/SM/cycle\nRATE_PASS tf32_f32 471.899739 FLOP/SM/cycle",
+    "stderr": ""
+  },
+  "verify_rates_optimized_low_rates": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "RATE_FAIL ('f16_f16', 0, 900)"
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "test": "direct_mma",
+    "n": null,
+    "accum": "fp16",
+    "stock_tflops": 144.2319,
+    "unlocked_tflops": 143.7496,
+    "restored_tflops": 144.2357,
+    "speedup": 0.9966560795496696
+  },
+  {
+    "test": "direct_mma",
+    "n": null,
+    "accum": "fp32",
+    "stock_tflops": 72.2372,
+    "unlocked_tflops": 139.3229,
+    "restored_tflops": 72.2372,
+    "speedup": 1.9286863278200153
+  },
+  {
+    "test": "cublas_gemm",
+    "n": 2048,
+    "accum": "fp16",
+    "stock_tflops": 102.9277,
+    "unlocked_tflops": 102.9277,
+    "restored_tflops": 103.5631,
+    "speedup": 1.0,
+    "identical_output_hash": true
+  },
+  {
+    "test": "cublas_gemm",
+    "n": 2048,
+    "accum": "fp32",
+    "stock_tflops": 59.3031,
+    "unlocked_tflops": 89.2405,
+    "restored_tflops": 59.4937,
+    "speedup": 1.5048201527407503,
+    "identical_output_hash": true
+  },
+  {
+    "test": "cublas_gemm",
+    "n": 4096,
+    "accum": "fp16",
+    "stock_tflops": 124.7377,
+    "unlocked_tflops": 124.8573,
+    "restored_tflops": 124.7377,
+    "speedup": 1.00095881197104,
+    "identical_output_hash": true
+  },
+  {
+    "test": "cublas_gemm",
+    "n": 4096,
+    "accum": "fp32",
+    "stock_tflops": 62.8949,
+    "unlocked_tflops": 119.8373,
+    "restored_tflops": 62.9244,
+    "speedup": 1.9053579861006218,
+    "identical_output_hash": true
+  },
+  {
+    "test": "cublas_gemm",
+    "n": 8192,
+    "accum": "fp16",
+    "stock_tflops": 129.0555,
+    "unlocked_tflops": 129.071,
+    "restored_tflops": 128.9006,
+    "speedup": 1.0001201033663811,
+    "identical_output_hash": true
+  },
+  {
+    "test": "cublas_gemm",
+    "n": 8192,
+    "accum": "fp32",
+    "stock_tflops": 77.4929,
+    "unlocked_tflops": 119.3312,
+    "restored_tflops": 77.4817,
+    "speedup": 1.53989849392654,
+    "identical_output_hash": true
+  }
+]

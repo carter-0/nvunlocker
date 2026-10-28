@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/root/tensor-unlock/owned_setup_bench.py", line 219, in <module>
+    bench(f'pass{stage}-bit{bit}',*case)
+  File "/root/tensor-unlock/owned_setup_bench.py", line 165, in bench
+    if name in reference_hashes: assert reference_hashes[name]==digest,(name,reference_hashes[name],digest)
+AssertionError: ('smooth_lines', 'd70fa07400890088172a99f0ea1874c85013f7e3fe6207c23052b055ddfb843d', '178f6d02b04455aa413521e2861d59ebf5db4205bfe6d81c0ca7574529418bc5')

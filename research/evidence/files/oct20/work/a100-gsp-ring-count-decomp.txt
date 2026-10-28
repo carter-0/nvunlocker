@@ -1,0 +1,77 @@
+===== 0x51c82b8 =====
+Function FUN_ram_051c82b8 @ ram:051c82b8
+
+void FUN_ram_051c82b8(long param_1,long param_2)
+
+{
+  uint uVar1;
+  long lVar2;
+  undefined8 uStack_50;
+  long lStack_48;
+  
+  lStack_48 = DAT_ram_041fb5c8;
+  lVar2 = *(long *)(param_1 + 0x1b80);
+  if (*(char *)(param_2 + 0x8637) == '\0') {
+    uVar1 = *(uint *)(*(long *)(param_1 + 0xae0) + 0x120074) & 0x1f;
+    *(uint *)(param_2 + 0xd78) = uVar1;
+    if (uVar1 != 0) {
+      if ((*(char *)(param_2 + 0x8657) != '\0') && (*(char *)(param_1 + 0x5c8) == '\0')) {
+        (*(code *)(*(ulong *)(param_2 + 0x498) & 0xfffffffffffffffe))(param_1,param_2,0);
+        if (*(int *)(param_2 + 0xcc8) == 0) {
+          uStack_50 = 0x60570e0;
+          FUN_ram_05c26b7c(1,&uStack_50);
+          FUN_ram_04d32240(0,0);
+          if (DAT_ram_0435df68 == '\0') {
+            ebreak();
+          }
+          else {
+            *(undefined4 *)(DAT_ram_0435f870 + 0x111300) = 0;
+            ebreak();
+          }
+        }
+        (*(code *)(*(ulong *)(param_2 + 0x4b0) & 0xfffffffffffffffe))(param_1,param_2);
+      }
+      *(undefined1 *)(param_2 + 0x8637) = 1;
+      if (*(char *)(param_1 + 0x5c8) == '\0') {
+        (*(code *)(*(ulong *)(param_2 + 0x5f8) & 0xfffffffffffffffe))(param_1,param_2);
+        *(undefined8 *)(lVar2 + 0x638) = *(undefined8 *)(lVar2 + 0x630);
+      }
+    }
+  }
+  if (lStack_48 == DAT_ram_041fb5c8) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_ram_05c34108();
+}
+
+
+===== 0x51ca85c =====
+Creating function at target address
+Function target_2 @ ram:051ca85c
+
+void target_2(void)
+
+{
+  uint uVar1;
+  long unaff_s0;
+  long unaff_s1;
+  uint uVar2;
+  long in_a5;
+  long unaff_s2;
+  long unaff_s3;
+  long unaff_s7;
+  
+  *(uint *)(in_a5 + unaff_s3 + 0x164) =
+       *(uint *)(in_a5 + unaff_s3 + 0x164) & 0xffffffe0 | *(uint *)(in_a5 + 0x120074) & 0x1f;
+  uVar1 = *(uint *)(*(long *)(unaff_s2 + -0x520) + unaff_s3 + 0x16c);
+  uVar2 = (*(code *)(*(ulong *)(unaff_s1 + 0x670) & 0xfffffffffffffffe))();
+  *(uint *)(*(long *)(unaff_s2 + -0x520) + unaff_s3 + 0x16c) = uVar1 & 0xffffffe0 | uVar2 & 0x1f;
+  if (*(long *)(unaff_s0 + -0x58) == *(long *)(unaff_s7 + 0x5c8)) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_ram_05c34108();
+}
+
+

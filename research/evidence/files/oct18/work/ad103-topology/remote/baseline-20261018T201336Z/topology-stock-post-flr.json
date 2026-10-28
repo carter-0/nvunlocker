@@ -1,0 +1,193 @@
+{
+  "bdf": "0000:00:07.0",
+  "hardware_writes": 0,
+  "identity": {
+    "device": "0x2705",
+    "subsystem_device": "0x5712",
+    "subsystem_vendor": "0x19da",
+    "vendor": "0x10de"
+  },
+  "registers": {
+    "FEAT_OVR_ECC": {
+      "offset": "0x0082380c",
+      "value": "0x00888888"
+    },
+    "FEAT_OVR_ECC_1": {
+      "offset": "0x00823810",
+      "value": "0x00aaaaaa"
+    },
+    "FEAT_OVR_ECC_2": {
+      "offset": "0x0082382c",
+      "value": "0x0000000a"
+    },
+    "FEAT_OVR_ECC_PLM": {
+      "offset": "0x00823800",
+      "value": "0x0004abcf"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffff8f"
+    },
+    "FEAT_OVR_READOUT": {
+      "offset": "0x00823814",
+      "value": "0x00000233"
+    },
+    "FEAT_OVR_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00410080"
+    },
+    "FEAT_OVR_ROW_REMAP": {
+      "offset": "0x00823824",
+      "value": "0x00000000"
+    },
+    "FEAT_OVR_SS0": {
+      "offset": "0x0082381c",
+      "value": "0x06663026"
+    },
+    "FEAT_OVR_SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000002"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC0": {
+      "offset": "0x00820838",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC1": {
+      "offset": "0x0082083c",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC2": {
+      "offset": "0x00820840",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC3": {
+      "offset": "0x00820844",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC4": {
+      "offset": "0x00820848",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC5": {
+      "offset": "0x0082084c",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC6": {
+      "offset": "0x00820850",
+      "value": "0x00000000"
+    },
+    "FUSE_CTRL_OPT_TPC_GPC7": {
+      "offset": "0x00820854",
+      "value": "0x00000000"
+    },
+    "FUSE_DIS_SW_OVR": {
+      "offset": "0x00820084",
+      "value": "0x00000001"
+    },
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "FUSE_OPT_GPC_DEFECTIVE": {
+      "offset": "0x008205c4",
+      "value": "0x00000000"
+    },
+    "FUSE_OPT_GPC_DISABLE": {
+      "offset": "0x00820350",
+      "value": "0x00000008"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC0": {
+      "offset": "0x00820a40",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC1": {
+      "offset": "0x00820a44",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC2": {
+      "offset": "0x00820a48",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC3": {
+      "offset": "0x00820a4c",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC4": {
+      "offset": "0x00820a50",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC5": {
+      "offset": "0x00820a54",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC6": {
+      "offset": "0x00820a58",
+      "value": "0x00000000"
+    },
+    "FUSE_RECONF_OVR_TPC_GPC7": {
+      "offset": "0x00820a5c",
+      "value": "0x00000000"
+    },
+    "FUSE_STATUS_OPT_GPC": {
+      "offset": "0x00820c1c",
+      "value": "0x00000f88"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC0": {
+      "offset": "0x00820c38",
+      "value": "0x00000001"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC1": {
+      "offset": "0x00820c3c",
+      "value": "0x00000001"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC2": {
+      "offset": "0x00820c40",
+      "value": "0x00000001"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC3": {
+      "offset": "0x00820c44",
+      "value": "0x0000003f"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC4": {
+      "offset": "0x00820c48",
+      "value": "0x00000000"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC5": {
+      "offset": "0x00820c4c",
+      "value": "0x00000000"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC6": {
+      "offset": "0x00820c50",
+      "value": "0x00000000"
+    },
+    "FUSE_STATUS_OPT_TPC_GPC7": {
+      "offset": "0x00820c54",
+      "value": "0x0000003f"
+    },
+    "PBUS_SW_SCRATCH_1": {
+      "offset": "0x00001404",
+      "value": "0x20040004"
+    },
+    "PGRAPH_CWD_FS": {
+      "offset": "0x00405800",
+      "value": "0x870003bc"
+    },
+    "PMC_BOOT_0": {
+      "offset": "0x00000000",
+      "value": "0x193000a1"
+    },
+    "PTOP_SCAL_NUM_GPCS": {
+      "offset": "0x00022430",
+      "value": "0x00000007"
+    },
+    "RING_ENUM_GPC": {
+      "offset": "0x00120078",
+      "value": "0x00000006"
+    }
+  },
+  "time_unix": 1792354421.7381876
+}

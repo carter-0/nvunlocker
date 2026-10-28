@@ -1,10 +1,15 @@
 # nvunlocker
 
-A draft command-line interface and evidence catalog for NVIDIA GPU feature research.
+NVIDIA GPU feature research, with an experimental archive and a draft inventory/planning CLI.
 
-**Current status: inventory and planning only.** This repository does not contain
-firmware exploits, hardware write routines, driver patches, or an installer that
-persists hardware changes. `apply` and `install` cannot execute a plan.
+The [research archive](research/README.md) collects the RTX 3090/4090/5090, L40,
+A100/H100 and topology experiments: implementations, measured results, failed
+attempts, audits, corrections and provenance. Start with its [findings](research/FINDINGS.md).
+
+**CLI status: inventory and planning only.** The historical experimental code and
+driver patches under `research/` are archived separately. The Go CLI does not run
+those implementations or persist hardware changes; `apply` and `install` cannot
+execute a plan.
 
 ## Build
 

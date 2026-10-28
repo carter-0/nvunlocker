@@ -1,0 +1,77 @@
+{
+  "args": {
+    "out": "evidence/smoke-stock-3",
+    "throttle": null,
+    "blocks": 680,
+    "iters": 255,
+    "samples": 2,
+    "warmup": 0,
+    "smoke": true
+  },
+  "start_ns": 1999017568454,
+  "smi_before": {
+    "fields": [
+      "uuid",
+      "pci.bus_id",
+      "name",
+      "driver_version",
+      "clocks.current.sm",
+      "clocks.current.memory",
+      "temperature.gpu",
+      "power.draw",
+      "pstate"
+    ],
+    "csv": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea, 00000000:00:07.0, NVIDIA GeForce RTX 5090, 580.95.05, 270, 14001, 40, 35.72, P0",
+    "monotonic_ns": 2000249753541
+  },
+  "samples": [
+    {
+      "name": "load-h16-sentinel-0",
+      "stage": "load",
+      "mode": "h16",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.288e-06,
+      "host_start_ns": 2001446218687,
+      "host_end_ns": 2001629096198,
+      "raw_sha256": "a5f87c429ba38e927fcf383ee044d933b92279d9863067b696bd4f3d0381c207",
+      "values_verified": 512,
+      "numerical_sha256": "4ee4dea0f8794136f08b11473a063e9b7c71ae929352d0478a00aa1b194685ac",
+      "tail_verified": true
+    },
+    {
+      "name": "load-h32-sentinel-0",
+      "stage": "load",
+      "mode": "h32",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.511999999999999e-06,
+      "host_start_ns": 2001629375191,
+      "host_end_ns": 2001635968185,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    },
+    {
+      "name": "load-b32-sentinel-0",
+      "stage": "load",
+      "mode": "b32",
+      "sentinel": true,
+      "index": 0,
+      "gpu_seconds": 4.511999999999999e-06,
+      "host_start_ns": 2001636204079,
+      "host_end_ns": 2001642795532,
+      "raw_sha256": "9304a92d0b556b7d649d7ab8c18e85819c2c98203dfbe93bbe8c2377482e34f2",
+      "values_verified": 512,
+      "numerical_sha256": "39c58b81a894d4708a14f5c6f5e1c4742dd6ca337cf514fbbf1abfdf2d3668d4",
+      "tail_verified": true
+    }
+  ],
+  "device": {
+    "arch": "sm_120",
+    "iface": "NVKIface",
+    "compute_class": "0xcec0"
+  },
+  "error": "ValueError('Invalid CTA timing 0: 11936128518282651045,11936128518282651045,2779096485,0xa5a5a5a5')"
+}

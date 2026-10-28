@@ -1,0 +1,83 @@
+
+=== _nv020199rm @0x196320 size=0x7 ===
+00196320  endbr64                                            
+00196324  xor      eax, eax                                  
+00196326  ret                                                
+
+=== _nv012550rm @0x1a1f70 size=0x108 ===
+001a1f70  endbr64                                            
+001a1f74  push     r13                                       
+001a1f76  mov      r13, rdx                                  
+001a1f79  push     r12                                       
+001a1f7b  mov      r12, rdi                                  
+001a1f7e  push     rbx                                       
+001a1f7f  sub      rbp, 0x10                                 
+001a1f83  test     rsi, rsi                                  
+001a1f86  je       0x1a2040                                  
+001a1f8c  mov      rax, qword ptr [rsi]                      
+001a1f8f  mov      rbx, rsi                                  
+001a1f92  movsx    rax, word ptr [rax]                       
+001a1f96  sub      rbx, rax                                  
+001a1f99  mov      rdi, r12                                  
+001a1f9c  mov      rdx, r13                                  
+001a1f9f  call     0x1a1fa4                                   ; _nv020251rm-0x4
+001a1fa4  mov      r12d, eax                                 
+001a1fa7  test     eax, eax                                  
+001a1fa9  jne      0x1a2020                                  
+001a1fab  movzx    esi, word ptr [rbx + 0x154]               
+001a1fb2  lea      rdx, [r13 + 0x24]                         
+001a1fb6  lea      rdi, [rbx + 0x154]                        
+001a1fbd  call     0x1a1fc2                                   ; _nv018037rm-0x4
+001a1fc2  mov      r12d, eax                                 
+001a1fc5  test     eax, eax                                  
+001a1fc7  jne      0x1a1ff8                                  
+001a1fc9  movzx    esi, word ptr [rbx + 0x148]               
+001a1fd0  lea      rdx, [r13 + 0x20]                         
+001a1fd4  lea      rdi, [rbx + 0x148]                        
+001a1fdb  call     0x1a1fe0                                   ; _nv018037rm-0x4
+001a1fe0  mov      r12d, eax                                 
+001a1fe3  test     eax, eax                                  
+001a1fe5  jne      0x1a2060                                  
+001a1fe7  pop      rbx                                       
+001a1fe8  mov      eax, r12d                                 
+001a1feb  pop      r12                                       
+001a1fed  pop      r13                                       
+001a1fef  add      rbp, 0x10                                 
+001a1ff3  ret                                                
+001a1ff4  nop      dword ptr [rax]                           
+001a1ff8  mov      edx, eax                                  
+001a1ffa  mov      esi, 0xce1000                             
+001a1fff  mov      edi, 0xea0f5bb                            
+001a2004  xor      eax, eax                                  
+001a2006  call     0x1a200b                                   ; _nv047786rm-0x4
+001a200b  pop      rbx                                       
+001a200c  mov      eax, r12d                                 
+001a200f  pop      r12                                       
+001a2011  pop      r13                                       
+001a2013  add      rbp, 0x10                                 
+001a2017  ret                                                
+001a2018  nop      dword ptr [rax + rax]                     
+001a2020  mov      edx, eax                                  
+001a2022  mov      esi, 0xc11000                             
+001a2027  mov      edi, 0xea0f5bb                            
+001a202c  xor      eax, eax                                  
+001a202e  call     0x1a2033                                   ; _nv047786rm-0x4
+001a2033  pop      rbx                                       
+001a2034  mov      eax, r12d                                 
+001a2037  pop      r12                                       
+001a2039  pop      r13                                       
+001a203b  add      rbp, 0x10                                 
+001a203f  ret                                                
+001a2040  mov      edi, 0xc5                                 
+001a2045  mov      qword ptr [rbp + 8], rsi                  
+001a2049  xor      ebx, ebx                                  
+001a204b  call     0x1a2050                                   ; _nv046670rm-0x4
+001a2050  mov      rsi, qword ptr [rbp + 8]                  
+001a2054  jmp      0x1a1f99                                  
+001a2059  nop      dword ptr [rax]                           
+001a2060  mov      edx, eax                                  
+001a2062  mov      esi, 0xd91000                             
+001a2067  mov      edi, 0xea0f5bb                            
+001a206c  xor      eax, eax                                  
+001a206e  call     0x1a2073                                   ; _nv047786rm-0x4
+001a2073  jmp      0x1a1fe7                                  

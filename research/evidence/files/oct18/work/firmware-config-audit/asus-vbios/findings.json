@@ -1,0 +1,743 @@
+{
+  "conclusion": "No validated Tensor-rate policy or target-register write pair was established by this offline comparison. Object 0x89 remains semantically undecoded.",
+  "asus_vs_dell": [
+    {
+      "comparison": "98.02.2E.00.AS05.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS06.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS07.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS08.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS21.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS25.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.40.AS01.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.40.AS02.chain-vs-pro6000.json",
+      "counts": {
+        "data": {
+          "same": 44,
+          "different": 61,
+          "only_left": 2,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 14,
+          "different": 21,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "ASUS_only_data_objects": [
+        "0x23",
+        "0x35"
+      ]
+    }
+  ],
+  "quiet_update_pairs": [
+    {
+      "comparison": "98.02.2E.00.AS05-vs-98.02.2E.00.AS21.json",
+      "counts": {
+        "data": {
+          "same": 107,
+          "different": 0,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 34,
+          "different": 1,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "different_data_ids": [],
+      "different_legacy_ids": [
+        "0xbd"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS06-vs-98.02.2E.40.AS01.json",
+      "counts": {
+        "data": {
+          "same": 105,
+          "different": 2,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 32,
+          "different": 3,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "different_data_ids": [
+        "0x18",
+        "0x1e"
+      ],
+      "different_legacy_ids": [
+        "0x2e",
+        "0x69",
+        "0xbd"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS07-vs-98.02.2E.00.AS25.json",
+      "counts": {
+        "data": {
+          "same": 107,
+          "different": 0,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 34,
+          "different": 1,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "different_data_ids": [],
+      "different_legacy_ids": [
+        "0xbd"
+      ]
+    },
+    {
+      "comparison": "98.02.2E.00.AS08-vs-98.02.2E.40.AS02.json",
+      "counts": {
+        "data": {
+          "same": 105,
+          "different": 2,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "legacy": {
+          "same": 32,
+          "different": 3,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "different_data_ids": [
+        "0x18",
+        "0x1e"
+      ],
+      "different_legacy_ids": [
+        "0x2e",
+        "0x69",
+        "0xbd"
+      ]
+    }
+  ],
+  "object89": {
+    "ASUS_size": 42308,
+    "Dell_size": 44780,
+    "ASUS_groups": {
+      "a0ff75795a2910907de9f9b585e2c2794bb59e6b0dc2ba4dd83487d9afc4597f": [
+        "98.02.2E.00.AS05.chain.rom",
+        "98.02.2E.00.AS06.chain.rom",
+        "98.02.2E.00.AS21.chain.rom",
+        "98.02.2E.40.AS01.chain.rom"
+      ],
+      "7350d470e11df2001aed29c985d37a0d54885dedc9b09b711fa6a1e362c016f6": [
+        "98.02.2E.00.AS07.chain.rom",
+        "98.02.2E.00.AS08.chain.rom",
+        "98.02.2E.00.AS25.chain.rom",
+        "98.02.2E.40.AS02.chain.rom"
+      ]
+    },
+    "ASUS_two_group_delta": {
+      "left": "98.02.2E.00.AS05.chain.rom",
+      "right": "98.02.2E.00.AS07.chain.rom",
+      "bytes": [
+        {
+          "offset": 39606,
+          "left": "0xe3",
+          "right": "0xe4"
+        }
+      ]
+    },
+    "relation": "The only difference between the two ASUS object 0x89 variants is one byte at +0x9ab6. All four old/new update pairs preserve object 0x89 byte-for-byte."
+  },
+  "documented_BIT_I_layout": {
+    "98.02.2E.00.AS05.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.00.AS06.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.00.AS07.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.00.AS08.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.00.AS21.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.00.AS25.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.40.AS01.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "98.02.2E.40.AS02.chain.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18427,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18431,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18467,
+        "Init Function Table Pointer": 18431,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18467,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18343,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    },
+    "RTXPRO6000_98.02.8D.00.01_vbios.rom": {
+      "fields": {
+        "Init Script Table Pointer": 18423,
+        "Macro Index Table Pointer": 0,
+        "Macro Table Pointer": 0,
+        "Condition Table Pointer": 18427,
+        "I/O Condition Table Pointer": 0,
+        "I/O Flag Condition Table Pointer": 18463,
+        "Init Function Table Pointer": 18427,
+        "VBIOS Private Boot Script Pointer": 0,
+        "Data Arrays Table Pointer": 18463,
+        "PCIe Settings Script Pointer": 0,
+        "Devinit Tables Pointer": 18339,
+        "Devinit Tables Size": 1213,
+        "Boot Scripts Pointer": 0,
+        "Boot Scripts Size": 0,
+        "NVLink Configuration Data Pointer": 0,
+        "Boot Scripts Non-GC6 Pointer": 0,
+        "Boot Scripts Size Non-GC6": 0
+      },
+      "initial_init_script_table_u16": 0,
+      "uninterpreted_extra_bytes": "0000",
+      "caveat": "Applying the documented legacy layout explains BIT I only; it does not link to object 0x89 or prove absence of another script engine."
+    }
+  },
+  "literal_target_assessment": {
+    "98.02.2E.00.AS05.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.00.AS06.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.00.AS07.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.00.AS08.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.00.AS21.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.00.AS25.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.40.AS01.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "98.02.2E.40.AS02.chain.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 10,
+        "relative_SS1_u16le": 19,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 457
+      },
+      "object89_halfword_3820_offsets": [
+        23446,
+        23450,
+        23474
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    },
+    "RTXPRO6000_98.02.8D.00.01_vbios.rom": {
+      "counts": {
+        "MMIO_SS0_u32le": 0,
+        "MMIO_SS1_u32le": 0,
+        "relative_SS0_u32le": 0,
+        "relative_SS1_u32le": 0,
+        "relative_SS0_u16le": 17,
+        "relative_SS1_u16le": 30,
+        "observed_SS0_u32le": 0,
+        "observed_SS1_u32le": 0,
+        "observed_mask_u32le": 0,
+        "repeated_8_u32le": 5,
+        "repeated_1_u32le": 289
+      },
+      "object89_halfword_3820_offsets": [
+        24862,
+        24866,
+        24870,
+        24878,
+        24890,
+        24894
+      ],
+      "assessment": "No matching full-width target addresses or current selector/mask DWORDs. Halfword hits and 88888888 values are not register bindings. Absence of literal addresses does not exclude derived addresses."
+    }
+  },
+  "source_limits": {
+    "NVIDIA_BIT_spec": "https://download.nvidia.com/open-gpu-doc/BIOS-Information-Table/1/BIOS-Information-Table.html",
+    "NVIDIA_BIT_spec_sections": [
+      "BIT parsing requires prior knowledge of version-specific data formats",
+      "BIT_NVINIT_PTRS defines the legacy 16-bit table layout",
+      "No lowercase i layout or object 0x89 field schema is defined in this document"
+    ],
+    "local_legacy_decoder": "work/root-analysis/envytools/nvbios/nvbios.c",
+    "legacy_decoder_limit": "Script pointers and traversal use 16-bit offsets; it does not define this object 0x89 payload. Treating payload bytes as opcodes would not constitute valid disassembly.",
+    "known_source_parser": "work/arch-source-audit/vix-editor/src/nvidia_vbios/rom/blackwell.py",
+    "known_source_parser_limit": "Defines object boundaries/integrity and selected tables, but not object 0x89 semantics."
+  },
+  "known_fan_change": {
+    "pairs": [
+      "AS06 -> 40.AS01",
+      "AS08 -> 40.AS02"
+    ],
+    "object": "0x1e (Fan Policy, BIT P+0x5c)",
+    "before": {
+      "level_middle": 52,
+      "temperature_raw_1over32_C": 2208,
+      "temperature_C": 69,
+      "rpm": 1400
+    },
+    "after": {
+      "level_middle": 48,
+      "temperature_raw_1over32_C": 2368,
+      "temperature_C": 74,
+      "rpm": 1200
+    },
+    "caveat": "Decoded using the existing Vix fan schema. The data object 0x18 and three legacy objects also change in these two update pairs."
+  }
+}

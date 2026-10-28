@@ -1,0 +1,10 @@
+0199b62c 4111       c.addi     sp, -0x10
+0199b62e 22e4       c.sdsp     s0, 8(sp)
+0199b630 0008       c.addi4spn s0, sp, 0x10
+0199b632 833785fc   ld         a5, -0x38(a0)
+0199b636 2264       c.ldsp     s0, 8(sp)
+0199b638 130585fc   addi       a0, a0, -0x38
+0199b63c dc7b       c.ld       a5, 0xb0(a5)
+0199b63e 4101       c.addi     sp, 0x10
+0199b640 8287       c.jr       a5
+0199b642 0100       c.nop      

@@ -1,0 +1,384 @@
+
+CANDIDATE 0x17c87c
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000166f00 <.text>:
+  17c85e:      	clc
+  17c85f:      	mov	dword ptr [r12 + 4*rsi], r9d
+  17c863:      	movzx	esi, byte ptr [rdx - 0xc]
+  17c867:      	mov	dword ptr [rax - 0x4], ecx
+  17c86a:      	mov	dword ptr [rax + 0xffc], ecx
+  17c870:      	movzx	ecx, byte ptr [rdx - 0x4]
+  17c874:      	mov	dword ptr [rax + 0x3fc], edi
+  17c87a:      	mov	dword ptr [rax + 0x7fc], esi
+  17c880:      	mov	dword ptr [rax + 0x13fc], ecx
+  17c886:      	cmp	rax, r8
+  17c889:      	jne	0x17c838 <.text+0x15938>
+  17c88b:      	movd	xmm1, dword ptr [rbp - 0x34]
+  17c890:      	movd	xmm0, r13d
+  17c895:      	mov	rdi, r15
+  17c898:      	punpckldq	xmm0, xmm1      # xmm0 = xmm0[0],xmm1[0],xmm0[1],xmm1[1]
+  17c89c:      	movq	qword ptr [r12], xmm0
+  17c8a2:      	call	0x166210 <free@plt>
+
+CANDIDATE 0x30fce3
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000306180 <cuDeviceGetLuid>:
+  30fcc5:      	or	byte ptr [rax], al
+  30fcc7:      	add	byte ptr [rbx + 4*rcx + 0x4f], cl
+  30fccb:      	or	byte ptr [rbp - 0x7b], cl
+  30fcce:      	leave
+  30fccf:      	je	0x30fdf0 <cuDeviceGetLuid+0x9c70>
+  30fcd5:      	xor	eax, eax
+  30fcd7:      	mov	ecx, 0xff
+  30fcdc:      	mov	edx, 0x2080123c
+  30fce1:      	mov	r8d, 0x7fc
+  30fce7:      	lea	rdi, [rbp - 0x810]
+  30fcee:      	rep		stosq	qword ptr es:[rdi], rax
+  30fcf1:      	lea	rcx, [rbp - 0x810]
+  30fcf8:      	mov	dword ptr [rdi], 0x0
+  30fcfe:      	mov	esi, dword ptr [r9 + 0x8]
+  30fd02:      	mov	edi, dword ptr [r9]
+  30fd05:      	call	0x497690 <cuVDPAUCtxCreate+0xf4d40>
+  30fd0a:      	mov	r8d, eax
+
+CANDIDATE 0x30fe63
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000306180 <cuDeviceGetLuid>:
+  30fe45:      	or	byte ptr [rax], al
+  30fe47:      	add	byte ptr [rbx + 4*rcx + 0x4f], cl
+  30fe4b:      	or	byte ptr [rbp - 0x7b], cl
+  30fe4e:      	leave
+  30fe4f:      	je	0x310040 <cuDeviceGetLuid+0x9ec0>
+  30fe55:      	xor	eax, eax
+  30fe57:      	mov	ecx, 0xff
+  30fe5c:      	mov	edx, 0x2080123d
+  30fe61:      	mov	r8d, 0x7fc
+  30fe67:      	lea	rdi, [rbp - 0x810]
+  30fe6e:      	rep		stosq	qword ptr es:[rdi], rax
+  30fe71:      	lea	rcx, [rbp - 0x810]
+  30fe78:      	mov	dword ptr [rdi], 0x0
+  30fe7e:      	mov	esi, dword ptr [r9 + 0x8]
+  30fe82:      	mov	edi, dword ptr [r9]
+  30fe85:      	call	0x497690 <cuVDPAUCtxCreate+0xf4d40>
+  30fe8a:      	test	eax, eax
+  30fe8c:      	jne	0x30ffc0 <cuDeviceGetLuid+0x9e40>
+
+CANDIDATE 0x3d2880
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000003a2950 <cuVDPAUCtxCreate>:
+  3d2862:      	inc	dword ptr [rax + 8*rax + 0x2a5840f]
+  3d2869:      	add	byte ptr [rax], al
+  3d286b:      	mov	eax, dword ptr [r12 + 0x28]
+  3d2870:      	test	byte ptr [rbp + 0x20], 0x2
+  3d2874:      	jne	0x3d2884 <cuVDPAUCtxCreate+0x2ff34>
+  3d2876:      	cmp	qword ptr [r13 + 0x430], 0x0
+  3d287e:      	je	0x3d3080 <cuVDPAUCtxCreate+0x30730>
+  3d2884:      	mov	dword ptr [r12 + 0x58], 0x1
+  3d288d:      	and	eax, 0xffffef1f
+  3d2892:      	or	eax, 0x10
+  3d2895:      	mov	dword ptr [r12 + 0x28], eax
+  3d289a:      	cmp	byte ptr [r14 + 0xd6], 0x0
+  3d28a2:      	jne	0x3d2ff0 <cuVDPAUCtxCreate+0x306a0>
+  3d28a8:      	mov	eax, dword ptr [r12]
+
+CANDIDATE 0x4a14e4
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000003a2950 <cuVDPAUCtxCreate>:
+  4a14c6:      	add	eax, 0x1
+  4a14c9:      	cmp	eax, dword ptr [rip + 0x5789dc5] # 0x5c2b294 <cudbgInjectionPath+0x4d154>
+  4a14cf:      	mov	dword ptr [rip + 0x5789dc3], eax # 0x5c2b298 <cudbgInjectionPath+0x4d158>
+  4a14d5:      	je	0x4a1f99 <cuVDPAUCtxCreate+0xff649>
+  4a14db:      	mov	rax, qword ptr [rcx + 0x48]
+  4a14df:      	test	rax, rax
+  4a14e2:      	je	0x4a1ce4 <cuVDPAUCtxCreate+0xff394>
+  4a14e8:      	mov	rdi, r13
+  4a14eb:      	call	qword ptr [rax + 0x610]
+  4a14f1:      	cmp	eax, 0x3
+  4a14f4:      	jne	0x4a1514 <cuVDPAUCtxCreate+0xfebc4>
+  4a14f6:      	call	0xf9e3a0 <cudbgMain+0xaf9ed0>
+  4a14fb:      	mov	rax, qword ptr [rip + 0x5734636] # 0x5bd5b38 <cudbgIpcFlag+0x218c>
+  4a1502:      	mov	rdi, r13
+  4a1505:      	mov	rax, qword ptr [rax + 0x48]
+  4a1509:      	call	qword ptr [rax + 0x610]
+
+CANDIDATE 0x4ad94c
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  4ad92e:      	<unknown>
+  4ad92f:      	add	byte ptr [rax + rax], al
+  4ad932:      	add	byte ptr [rbx - 0x7cb7fe3a], al
+  4ad938:      	ret	0x304
+  4ad93b:      	test	byte ptr [rbp - 0x33f0], cl
+  4ad941:      	imul	eax, dword ptr [r12 + 0xed8]
+  4ad94a:      	add	eax, dword ptr [rdx + 0x7fc]
+  4ad950:      	mov	dword ptr [rdi], eax
+  4ad952:      	cmp	esi, dword ptr [rbp - 0x33b0]
+  4ad958:      	jb	0x4ad910 <cudbgMain+0x9440>
+  4ad95a:      	add	rsp, 0x33e0
+  4ad961:      	mov	eax, r8d
+  4ad964:      	pop	rbx
+  4ad965:      	pop	r12
+  4ad967:      	pop	rbp
+  4ad968:      	ret
+  4ad969:      	nop	dword ptr [rax]
+  4ad970:      	test	edx, edx
+  4ad972:      	je	0x4ad95a <cudbgMain+0x948a>
+  4ad974:      	add	rsp, 0x33e0
+
+CANDIDATE 0x7deffc
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  7defde:      	stc
+  7defdf:      	<unknown>
+  7defe0:      	cmovae	rax, rsi
+  7defe4:      	or	rax, rdx
+  7defe7:      	mov	qword ptr [rbx + 0x220], rax
+  7defee:      	mov	rdx, qword ptr [r12 + 0x30]
+  7deff3:      	shr	rdx, 0x1c
+  7deff7:      	and	edx, 0x3
+  7deffa:      	lea	ecx, [rdx + 0x7fc]
+  7df000:      	cmp	rdx, 0x1
+  7df004:      	je	0x7df017 <cudbgMain+0x33ab47>
+  7df006:      	cmp	ecx, 0x7fe
+  7df00c:      	jne	0x7df0c0 <cudbgMain+0x33abf0>
+  7df012:      	bts	rax, 0x39
+  7df017:      	mov	qword ptr [rbx + 0x220], rax
+  7df01e:      	mov	edx, dword ptr [r12 + 0x30]
+  7df023:      	shr	edx, 0x1e
+
+CANDIDATE 0x7df3cc
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  7df3ae:      	stc
+  7df3af:      	<unknown>
+  7df3b0:      	cmovae	rdx, rsi
+  7df3b4:      	or	rdx, rax
+  7df3b7:      	mov	qword ptr [rbx + 0x220], rdx
+  7df3be:      	mov	rax, qword ptr [r12 + 0x30]
+  7df3c3:      	shr	rax, 0x1c
+  7df3c7:      	and	eax, 0x3
+  7df3ca:      	lea	ecx, [rax + 0x7fc]
+  7df3d0:      	cmp	rax, 0x1
+  7df3d4:      	je	0x7df3e7 <cudbgMain+0x33af17>
+  7df3d6:      	cmp	ecx, 0x7fe
+  7df3dc:      	jne	0x7df470 <cudbgMain+0x33afa0>
+  7df3e2:      	bts	rdx, 0x38
+  7df3e7:      	mov	qword ptr [rbx + 0x220], rdx
+  7df3ee:      	mov	eax, dword ptr [r12 + 0x30]
+  7df3f3:      	shr	eax, 0x1e
+
+CANDIDATE 0x7df7d9
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  7df7bb:      	cli
+  7df7bc:      	<unknown>
+  7df7bd:      	cmovae	rcx, rsi
+  7df7c1:      	or	rax, rcx
+  7df7c4:      	mov	qword ptr [rbx + 0x220], rax
+  7df7cb:      	mov	rdx, qword ptr [r12 + 0x30]
+  7df7d0:      	shr	rdx, 0x1b
+  7df7d4:      	and	edx, 0x3
+  7df7d7:      	lea	ecx, [rdx + 0x7fc]
+  7df7dd:      	cmp	rdx, 0x1
+  7df7e1:      	je	0x7df7f4 <cudbgMain+0x33b324>
+  7df7e3:      	cmp	ecx, 0x7fe
+  7df7e9:      	jne	0x7df8c0 <cudbgMain+0x33b3f0>
+  7df7ef:      	bts	rax, 0x39
+  7df7f4:      	mov	qword ptr [rbx + 0x220], rax
+  7df7fb:      	mov	rdx, qword ptr [r12 + 0x30]
+  7df800:      	shr	rdx, 0x1d
+
+CANDIDATE 0x7dfbcd
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  7dfbaf:      	cli
+  7dfbb0:      	<unknown>
+  7dfbb1:      	cmovae	rcx, rsi
+  7dfbb5:      	or	rax, rcx
+  7dfbb8:      	mov	qword ptr [rbx + 0x220], rax
+  7dfbbf:      	mov	rdx, qword ptr [r12 + 0x30]
+  7dfbc4:      	shr	rdx, 0x14
+  7dfbc8:      	and	edx, 0x3
+  7dfbcb:      	lea	ecx, [rdx + 0x7fc]
+  7dfbd1:      	cmp	rdx, 0x1
+  7dfbd5:      	je	0x7dfbe8 <cudbgMain+0x33b718>
+  7dfbd7:      	cmp	ecx, 0x7fe
+  7dfbdd:      	jne	0x7dfcd8 <cudbgMain+0x33b808>
+  7dfbe3:      	bts	rax, 0x39
+  7dfbe8:      	mov	qword ptr [rbx + 0x220], rax
+  7dfbef:      	mov	rdx, qword ptr [r12 + 0x30]
+  7dfbf4:      	shr	rdx, 0x16
+
+CANDIDATE 0xa6a29f
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  a6a281:      	ret
+  a6a282:      	mov	rax, qword ptr [rdi + 0x30]
+  a6a286:      	shr	rax, 0x16
+  a6a28a:      	and	eax, 0x3
+  a6a28d:      	add	eax, 0x7ff
+  a6a292:      	ret
+  a6a293:      	mov	rax, qword ptr [rdi + 0x30]
+  a6a297:      	shr	rax, 0x14
+  a6a29b:      	and	eax, 0x3
+  a6a29e:      	add	eax, 0x7fc
+  a6a2a3:      	ret
+  a6a2a4:      	nop	dword ptr [rax]
+  a6a2a8:      	cmp	esi, 0x72
+  a6a2ab:      	jne	0xa6fcec <cudbgMain+0x5cb81c>
+  a6a2b1:      	mov	rax, qword ptr [rdi + 0x30]
+  a6a2b5:      	shr	rax, 0x12
+  a6a2b9:      	and	eax, 0x3
+  a6a2bc:      	add	eax, 0x1fa
+  a6a2c1:      	ret
+  a6a2c2:      	nop	word ptr [rax + rax]
+  a6a2c8:      	cmp	esi, 0x20
+
+CANDIDATE 0xa6a36e
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  a6a350:      	add	cl, byte ptr [rax]
+  a6a352:      	add	byte ptr [rax], al
+  a6a354:      	ret
+  a6a355:      	mov	rax, qword ptr [rdi + 0x30]
+  a6a359:      	shr	eax, 0x1e
+  a6a35c:      	add	eax, 0x7ff
+  a6a361:      	ret
+  a6a362:      	mov	rax, qword ptr [rdi + 0x30]
+  a6a366:      	shr	rax, 0x1c
+  a6a36a:      	and	eax, 0x3
+  a6a36d:      	add	eax, 0x7fc
+  a6a372:      	ret
+  a6a373:      	nop	dword ptr [rax + rax]
+  a6a378:      	cmp	esi, 0x1ee
+  a6a37e:      	je	0xa6e857 <cudbgMain+0x5ca387>
+  a6a384:      	cmp	esi, 0x212
+  a6a38a:      	jne	0xa6fd6c <cudbgMain+0x5cb89c>
+  a6a390:      	mov	rax, qword ptr [rdi + 0x30]
+  a6a394:      	shr	rax, 0xf
+
+CANDIDATE 0xa6c636
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  a6c618:      	ret
+  a6c619:      	mov	rax, qword ptr [rdi + 0x30]
+  a6c61d:      	shr	rax, 0x1d
+  a6c621:      	and	eax, 0x3
+  a6c624:      	add	eax, 0x7ff
+  a6c629:      	ret
+  a6c62a:      	mov	rax, qword ptr [rdi + 0x30]
+  a6c62e:      	shr	rax, 0x1b
+  a6c632:      	and	eax, 0x3
+  a6c635:      	add	eax, 0x7fc
+  a6c63a:      	ret
+  a6c63b:      	nop	dword ptr [rax + rax]
+  a6c640:      	cmp	esi, 0x15b
+  a6c646:      	je	0xa6df61 <cudbgMain+0x5c9a91>
+  a6c64c:      	cmp	esi, 0x167
+  a6c652:      	jne	0xa6c698 <cudbgMain+0x5c81c8>
+  a6c654:      	mov	rax, qword ptr [rdi + 0x30]
+  a6c658:      	shr	rax, 0x1e
+  a6c65c:      	and	eax, 0x7
+  a6c65f:      	add	eax, 0x7a4
+
+CANDIDATE 0xffbc63
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  ffbc45:      	or	byte ptr [rax], al
+  ffbc47:      	add	byte ptr [rbx + 4*rcx + 0x4f], cl
+  ffbc4b:      	or	byte ptr [rbp - 0x7b], cl
+  ffbc4e:      	leave
+  ffbc4f:      	je	0xffbdc0 <cudbgMain+0xb578f0>
+  ffbc55:      	xor	eax, eax
+  ffbc57:      	mov	ecx, 0xff
+  ffbc5c:      	mov	edx, 0x2080123c
+  ffbc61:      	mov	r8d, 0x7fc
+  ffbc67:      	lea	rdi, [rbp - 0x810]
+  ffbc6e:      	rep		stosq	qword ptr es:[rdi], rax
+  ffbc71:      	lea	rax, [rip + 0x4c28db0]  # 0x5c24a28 <cudbgInjectionPath+0x468e8>
+  ffbc78:      	lea	rcx, [rbp - 0x810]
+  ffbc7f:      	mov	rax, qword ptr [rax]
+  ffbc82:      	mov	dword ptr [rdi], 0x0
+  ffbc88:      	mov	esi, dword ptr [r9 + 0x8]
+  ffbc8c:      	mov	edi, dword ptr [r9]
+
+CANDIDATE 0xffc5d3
+
+libcuda.so.580.95.05:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004a44d0 <cudbgMain>:
+  ffc5b5:      	or	byte ptr [rax], al
+  ffc5b7:      	add	byte ptr [rbx + 4*rcx + 0x4f], cl
+  ffc5bb:      	or	byte ptr [rbp - 0x7b], cl
+  ffc5be:      	leave
+  ffc5bf:      	je	0xffc7f0 <cudbgMain+0xb58320>
+  ffc5c5:      	xor	eax, eax
+  ffc5c7:      	mov	ecx, 0xff
+  ffc5cc:      	mov	edx, 0x2080123d
+  ffc5d1:      	mov	r8d, 0x7fc
+  ffc5d7:      	lea	rdi, [rbp - 0x810]
+  ffc5de:      	rep		stosq	qword ptr es:[rdi], rax
+  ffc5e1:      	lea	rax, [rip + 0x4c28440]  # 0x5c24a28 <cudbgInjectionPath+0x468e8>
+  ffc5e8:      	lea	rcx, [rbp - 0x810]
+  ffc5ef:      	mov	rax, qword ptr [rax]
+  ffc5f2:      	mov	dword ptr [rdi], 0x0
+  ffc5f8:      	mov	esi, dword ptr [r9 + 0x8]
+  ffc5fc:      	mov	edi, dword ptr [r9]

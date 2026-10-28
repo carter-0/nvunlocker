@@ -1,0 +1,74 @@
+{
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x26b5",
+    "subsystem_vendor": "0x10de",
+    "subsystem_device": "0x169d"
+  },
+  "registers": {
+    "0x0": "0x192000a1",
+    "0x820040": "0x1",
+    "0x8203f0": "0x0",
+    "0x823804": "0xffffff8f",
+    "0x823818": "0x410080",
+    "0x82381c": "0x40803088",
+    "0x823820": "0x7"
+  }
+}
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+OSError: [Errno 5] Input/output error: '/dev/nvidia0'
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 72, in apport_excepthook
+    from apport.fileutils import likely_packaged, get_recent_crashes
+  File "/usr/lib/python3/dist-packages/apport/__init__.py", line 5, in <module>
+    from apport.report import Report
+  File "/usr/lib/python3/dist-packages/apport/report.py", line 12, in <module>
+    import subprocess, tempfile, os.path, re, pwd, grp, os, io
+  File "/usr/lib/python3.10/subprocess.py", line 223, in <module>
+    _PopenSelector = selectors.SelectSelector
+AttributeError: module 'selectors' has no attribute 'SelectSelector'
+
+Original exception was:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+OSError: [Errno 5] Input/output error: '/dev/nvidia0'
+bootstrap-trigger-exit=1
+{
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x26b5",
+    "subsystem_vendor": "0x10de",
+    "subsystem_device": "0x169d"
+  },
+  "registers": {
+    "0x0": "0x192000a1",
+    "0x820040": "0x1",
+    "0x8203f0": "0x0",
+    "0x823804": "0xffffffff",
+    "0x823818": "0x412089",
+    "0x82381c": "0x40903099",
+    "0x823820": "0x7"
+  }
+}
+Removed /run/systemd/system/nvidia-persistenced.service.
+GPU 0: NVIDIA L40 (UUID: GPU-fe2c01e2-ae03-5430-0d4e-f4a52254290b)
+{
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x26b5",
+    "subsystem_vendor": "0x10de",
+    "subsystem_device": "0x169d"
+  },
+  "registers": {
+    "0x0": "0x192000a1",
+    "0x820040": "0x1",
+    "0x8203f0": "0x0",
+    "0x823804": "0xffffffff",
+    "0x823818": "0x412089",
+    "0x82381c": "0x40903099",
+    "0x823820": "0x7"
+  }
+}

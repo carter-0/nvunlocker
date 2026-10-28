@@ -1,0 +1,1 @@
+#define NV_VM_FLAGS_SET_PRESENT

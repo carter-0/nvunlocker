@@ -1,0 +1,660 @@
+
+=== 0x1040c0 size=0x3df ===
+001040c0  push     rbp                                     
+001040c1  xor      eax, eax                                
+001040c3  mov      rbp, rsp                                
+001040c6  push     r15                                     
+001040c8  push     r14                                     
+001040ca  lea      r15, [rbp - 0x3c0]                      
+001040d1  push     r13                                     
+001040d3  push     r12                                     
+001040d5  push     rbx                                     
+001040d6  mov      rbx, rdi                                
+001040d9  mov      rdi, r15                                
+001040dc  sub      rsp, 0x3b8                              
+001040e3  mov      qword ptr [rbp - 0x3d8], rcx            
+001040ea  mov      ecx, 0x71                               
+001040ef  rep stosq qword ptr [rdi], rax                    
+001040f2  mov      rdi, qword ptr [rsi + 0x1a558]          
+001040f9  mov      qword ptr [rbp - 0x3e0], r8             
+00104100  mov      dword ptr [rbp - 0x3c8], 0              
+0010410a  mov      dword ptr [rbp - 0x3c4], 0              
+00104114  test     rdi, rdi                                
+00104117  je       0x1041f8                                
+0010411d  mov      rax, qword ptr [rdi + 0x170]            
+00104124  test     rax, rax                                
+00104127  je       0x1041f8                                
+0010412d  mov      rax, qword ptr [rax + 0x18]             
+00104131  test     rax, rax                                
+00104134  je       0x1041f8                                
+0010413a  mov      r13, rsi                                
+0010413d  mov      r14d, edx                               
+00104140  lea      rcx, [rbp - 0x3c8]                      
+00104147  lea      r8, [rbp - 0x3c4]                       
+0010414e  call     rax                                     
+00104150  mov      r12d, eax                               
+00104153  test     eax, eax                                
+00104155  jne      0x1041fe                                
+0010415b  mov      rdi, qword ptr [r13 + 0x1a558]          
+00104162  test     rdi, rdi                                
+00104165  je       0x104280                                
+0010416b  mov      rax, qword ptr [rdi + 0x50]             
+0010416f  test     rax, rax                                
+00104172  je       0x104280                                
+00104178  mov      rax, qword ptr [rax]                    
+0010417b  test     rax, rax                                
+0010417e  je       0x104280                                
+00104184  lea      rcx, [rbp - 0x3cc]                      
+0010418b  mov      edx, 0x2080                             
+00104190  mov      rsi, r13                                
+00104193  call     rax                                     
+00104195  mov      r12d, eax                               
+00104198  test     eax, eax                                
+0010419a  jne      0x104286                                
+001041a0  sub      rsp, 8                                  
+001041a4  mov      rdi, qword ptr [rbx + 0x10]             
+001041a8  mov      r8, r15                                 
+001041ab  mov      ecx, 0x20809029                         
+001041b0  lea      rax, [rip + 0x129f09]                   
+001041b7  mov      edx, dword ptr [rbp - 0x3cc]            
+001041bd  mov      r9d, 0x388                              
+001041c3  mov      esi, dword ptr [rax + 0x8c]             
+001041c9  push     0                                       
+001041cb  call     0x9ebc0                                 
+001041d0  mov      r12d, eax                               
+001041d3  pop      rax                                     
+001041d4  pop      rdx                                     
+001041d5  cmp      r12d, 0x66                              
+001041d9  ja       0x104310                                
+001041df  lea      rcx, [rip + 0xc61ae]                    
+001041e6  mov      edx, r12d                               
+001041e9  movsxd   rax, dword ptr [rcx + rdx*4]            
+001041ed  add      rax, rcx                                
+001041f0  jmp      rax                                     
+001041f2  nop      word ptr [rax + rax]                    
+001041f8  mov      r12d, 3                                 
+001041fe  lea      rax, [rip + 0xe7ead3]                   
+00104205  cmp      dword ptr [rax], 1                      
+00104208  jg       0x104220                                
+0010420a  lea      rsp, [rbp - 0x28]                       
+0010420e  mov      eax, r12d                               
+00104211  pop      rbx                                     
+00104212  pop      r12                                     
+00104214  pop      r13                                     
+00104216  pop      r14                                     
+00104218  pop      r15                                     
+0010421a  pop      rbp                                     
+0010421b  ret                                              
+0010421c  nop      dword ptr [rax]                         
+00104220  lea      rdi, [rip + 0xe7ea99]                   
+00104227  call     0x190110                                
+0010422c  mov      edi, 0xba                               
+00104231  xor      eax, eax                                
+00104233  movss    dword ptr [rbp - 0x3d8], xmm0           
+0010423b  call     0x1b690                                 
+00104240  movss    xmm0, dword ptr [rbp - 0x3d8]           
+00104248  mulss    xmm0, dword ptr [rip + 0x932f8]         
+00104250  mov      r8d, 0x15ba                             
+00104256  mov      rdx, rax                                
+00104259  lea      rcx, [rip + 0xc5570]                     ; 'dmal/common/common_clock.c'
+00104260  lea      rsi, [rip + 0xdff48]                     ; 'ERROR'
+00104267  mov      eax, 1                                  
+0010426c  lea      rdi, [rip + 0x9319d]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t\n'
+00104273  cvtss2sd xmm0, xmm0                              
+00104277  call     0x132b70                                
+0010427c  jmp      0x10420a                                
+0010427e  nop                                              
+00104280  mov      r12d, 3                                 
+00104286  lea      rax, [rip + 0xe7ea4b]                   
+0010428d  cmp      dword ptr [rax], 1                      
+00104290  jle      0x10420a                                
+00104296  lea      rdi, [rip + 0xe7ea23]                   
+0010429d  call     0x190110                                
+001042a2  mov      edi, 0xba                               
+001042a7  xor      eax, eax                                
+001042a9  movss    dword ptr [rbp - 0x3d8], xmm0           
+001042b1  call     0x1b690                                 
+001042b6  movss    xmm0, dword ptr [rbp - 0x3d8]           
+001042be  push     r12                                     
+001042c0  lea      rcx, [rip + 0xc5509]                     ; 'dmal/common/common_clock.c'
+001042c7  mulss    xmm0, dword ptr [rip + 0x93279]         
+001042cf  push     0x15bf                                  
+001042d4  mov      rdx, rax                                
+001042d7  lea      rsi, [rip + 0xdfed1]                     ; 'ERROR'
+001042de  lea      r9, [rip + 0xcb20b]                      ; 'cDeviceGetClkMinMaxVfOffset'
+001042e5  mov      r8d, 0x15bf                             
+001042eb  mov      eax, 1                                  
+001042f0  lea      rdi, [rip + 0x93499]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%s %d %d\n'
+001042f7  cvtss2sd xmm0, xmm0                              
+001042fb  call     0x132b70                                
+00104300  pop      rcx                                     
+00104301  pop      rsi                                     
+00104302  jmp      0x10420a                                
+00104307  nop      word ptr [rax + rax]                    
+00104310  mov      r12d, 0x3e7                             
+00104316  jmp      0x10420a                                
+0010431b  mov      r12d, 2                                 
+00104321  jmp      0x10420a                                
+00104326  mov      r12d, 0x13                              
+0010432c  jmp      0x10420a                                
+00104331  mov      r12d, 0xa                               
+00104337  jmp      0x10420a                                
+0010433c  mov      r12d, 0x17                              
+00104342  jmp      0x10420a                                
+00104347  mov      edi, dword ptr [rbp - 0x3bc]            
+0010434d  mov      r8d, dword ptr [rbp - 0x3c8]            
+00104354  mov      ecx, r12d                               
+00104357  mov      esi, 1                                  
+0010435c  lea      rax, [rbp - 0x3b4]                      
+00104363  mov      edx, esi                                
+00104365  shl      edx, cl                                 
+00104367  test     edx, edi                                
+00104369  je       0x104440                                
+0010436f  cmp      r8d, dword ptr [rax]                    
+00104372  jne      0x104440                                
+00104378  lea      rax, [rcx*8]                            
+00104380  sub      rax, rcx                                
+00104383  cmp      byte ptr [rbp + rax*4 - 0x3b8], 1       
+0010438b  lea      rsi, [rax*4]                            
+00104393  jne      0x10420a                                
+00104399  test     r14d, r14d                              
+0010439c  jne      0x104455                                
+001043a2  mov      edx, dword ptr [rbp - 0x3c4]            
+001043a8  mov      ecx, dword ptr [rbp + rsi - 0x3a4]      
+001043af  xor      r12d, r12d                              
+001043b2  mov      rbx, qword ptr [rbp - 0x3d8]            
+001043b9  imul     ecx, edx                                
+001043bc  imul     edx, dword ptr [rbp + rsi - 0x3a8]      
+001043c4  movsxd   rax, ecx                                
+001043c7  sar      ecx, 0x1f                               
+001043ca  imul     rax, rax, 0x14f8b589                    
+001043d1  sar      rax, 0x2d                               
+001043d5  sub      eax, ecx                                
+001043d7  mov      dword ptr [rbx], eax                    
+001043d9  movsxd   rax, edx                                
+001043dc  mov      rbx, qword ptr [rbp - 0x3e0]            
+001043e3  sar      edx, 0x1f                               
+001043e6  imul     rax, rax, 0x14f8b589                    
+001043ed  sar      rax, 0x2d                               
+001043f1  sub      eax, edx                                
+001043f3  mov      dword ptr [rbx], eax                    
+001043f5  jmp      0x10420a                                
+001043fa  mov      r12d, 0x11                              
+00104400  jmp      0x10420a                                
+00104405  mov      r12d, 4                                 
+0010440b  jmp      0x10420a                                
+00104410  mov      r12d, 0x1b                              
+00104416  jmp      0x10420a                                
+0010441b  mov      r12d, 0x14                              
+00104421  jmp      0x10420a                                
+00104426  mov      r12d, 3                                 
+0010442c  jmp      0x10420a                                
+00104431  mov      r12d, 0x10                              
+00104437  jmp      0x10420a                                
+0010443c  nop      dword ptr [rax]                         
+00104440  add      ecx, 1                                  
+00104443  add      rax, 0x1c                               
+00104447  cmp      ecx, 0x20                               
+0010444a  jne      0x104363                                
+00104450  jmp      0x10420a                                
+00104455  cmp      r14d, 2                                 
+00104459  jne      0x10420a                                
+0010445f  imul     rcx, rcx, 0x1c                          
+00104463  mov      esi, dword ptr [rbp - 0x3c4]            
+00104469  mov      edi, 0xc350                             
+0010446e  mov      rbx, qword ptr [rbp - 0x3d8]            
+00104475  mov      eax, dword ptr [rbp + rcx - 0x3a4]      
+0010447c  imul     eax, esi                                
+0010447f  cdq                                              
+00104480  idiv     edi                                     
+00104482  mov      dword ptr [rbx], eax                    
+00104484  mov      eax, dword ptr [rbp + rcx - 0x3a8]      
+0010448b  mov      rbx, qword ptr [rbp - 0x3e0]            
+00104492  imul     eax, esi                                
+00104495  cdq                                              
+00104496  idiv     edi                                     
+00104498  mov      dword ptr [rbx], eax                    
+0010449a  jmp      0x10420a                                
+
+=== 0x1044a0 size=0x2e9 ===
+001044a0  push     rbp                                     
+001044a1  xor      eax, eax                                
+001044a3  mov      ecx, 0xc1                               
+001044a8  mov      rbp, rsp                                
+001044ab  push     r15                                     
+001044ad  push     r14                                     
+001044af  lea      r15, [rbp - 0x640]                      
+001044b6  mov      r14, rdi                                
+001044b9  push     r13                                     
+001044bb  mov      rdi, r15                                
+001044be  mov      r13, rsi                                
+001044c1  push     r12                                     
+001044c3  push     rbx                                     
+001044c4  mov      ebx, edx                                
+001044c6  sub      rsp, 0x638                              
+001044cd  mov      dword ptr [rbp - 0x64c], 0              
+001044d7  rep stosq qword ptr [rdi], rax                    
+001044da  lea      rax, [rip + 0xe7e7f7]                   
+001044e1  mov      dword ptr [rbp - 0x648], 0              
+001044eb  mov      dword ptr [rbp - 0x644], 0              
+001044f5  cmp      dword ptr [rax], 4                      
+001044f8  jg       0x1046a0                                
+001044fe  mov      rdi, qword ptr [r13 + 0x1a558]          
+00104505  test     rdi, rdi                                
+00104508  je       0x104680                                
+0010450e  mov      rax, qword ptr [rdi + 0x170]            
+00104515  test     rax, rax                                
+00104518  je       0x104680                                
+0010451e  mov      rax, qword ptr [rax + 0x18]             
+00104522  test     rax, rax                                
+00104525  je       0x104680                                
+0010452b  lea      rcx, [rbp - 0x648]                      
+00104532  lea      r8, [rbp - 0x644]                       
+00104539  xor      edx, edx                                
+0010453b  mov      rsi, r13                                
+0010453e  call     rax                                     
+00104540  mov      r12d, eax                               
+00104543  test     eax, eax                                
+00104545  je       0x1045d0                                
+0010454b  lea      rax, [rip + 0xe7e786]                   
+00104552  cmp      dword ptr [rax], 1                      
+00104555  jg       0x104570                                
+00104557  lea      rsp, [rbp - 0x28]                       
+0010455b  mov      eax, r12d                               
+0010455e  pop      rbx                                     
+0010455f  pop      r12                                     
+00104561  pop      r13                                     
+00104563  pop      r14                                     
+00104565  pop      r15                                     
+00104567  pop      rbp                                     
+00104568  ret                                              
+00104569  nop      dword ptr [rax]                         
+00104570  lea      rdi, [rip + 0xe7e749]                   
+00104577  call     0x190110                                
+0010457c  mov      edi, 0xba                               
+00104581  xor      eax, eax                                
+00104583  movss    dword ptr [rbp - 0x654], xmm0           
+0010458b  call     0x1b690                                 
+00104590  movss    xmm0, dword ptr [rbp - 0x654]           
+00104598  mulss    xmm0, dword ptr [rip + 0x92fa8]         
+001045a0  mov      r8d, 0x1597                             
+001045a6  mov      rdx, rax                                
+001045a9  lea      rcx, [rip + 0xc5220]                     ; 'dmal/common/common_clock.c'
+001045b0  lea      rsi, [rip + 0xdfbf8]                     ; 'ERROR'
+001045b7  mov      eax, 1                                  
+001045bc  lea      rdi, [rip + 0x92e4d]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t\n'
+001045c3  cvtss2sd xmm0, xmm0                              
+001045c7  call     0x132b70                                
+001045cc  jmp      0x104557                                
+001045ce  nop                                              
+001045d0  lea      rcx, [rbp - 0x64c]                      
+001045d7  mov      r9, r15                                 
+001045da  xor      r8d, r8d                                
+001045dd  mov      rsi, r13                                
+001045e0  lea      rdx, [rbp - 0x650]                      
+001045e7  mov      rdi, r14                                
+001045ea  call     0x103390                                
+001045ef  mov      r12d, eax                               
+001045f2  test     eax, eax                                
+001045f4  je       0x104708                                
+001045fa  lea      rax, [rip + 0xe7e6d7]                   
+00104601  cmp      dword ptr [rax], 1                      
+00104604  jle      0x104557                                
+0010460a  lea      rdi, [rip + 0xe7e6af]                   
+00104611  call     0x190110                                
+00104616  mov      edi, 0xba                               
+0010461b  xor      eax, eax                                
+0010461d  movss    dword ptr [rbp - 0x654], xmm0           
+00104625  call     0x1b690                                 
+0010462a  movss    xmm0, dword ptr [rbp - 0x654]           
+00104632  push     r12                                     
+00104634  lea      rsi, [rip + 0xdfb74]                     ; 'ERROR'
+0010463b  mulss    xmm0, dword ptr [rip + 0x92f05]         
+00104643  push     0x159c                                  
+00104648  mov      rdx, rax                                
+0010464b  lea      rdi, [rip + 0x9313e]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%s %d %d\n'
+00104652  lea      r9, [rip + 0xcae77]                      ; 'cDeviceSetGpcClkVfOffset'
+00104659  mov      r8d, 0x159c                             
+0010465f  mov      eax, 1                                  
+00104664  lea      rcx, [rip + 0xc5165]                     ; 'dmal/common/common_clock.c'
+0010466b  cvtss2sd xmm0, xmm0                              
+0010466f  call     0x132b70                                
+00104674  pop      rsi                                     
+00104675  pop      rdi                                     
+00104676  jmp      0x104557                                
+0010467b  nop      dword ptr [rax + rax]                   
+00104680  lea      rax, [rip + 0xe7e651]                   
+00104687  mov      r12d, 3                                 
+0010468d  cmp      dword ptr [rax], 1                      
+00104690  jle      0x104557                                
+00104696  jmp      0x104570                                
+0010469b  nop      dword ptr [rax + rax]                   
+001046a0  lea      rdi, [rip + 0xe7e619]                   
+001046a7  call     0x190110                                
+001046ac  mov      edi, 0xba                               
+001046b1  xor      eax, eax                                
+001046b3  movss    dword ptr [rbp - 0x654], xmm0           
+001046bb  call     0x1b690                                 
+001046c0  movss    xmm0, dword ptr [rbp - 0x654]           
+001046c8  mov      r9d, ebx                                
+001046cb  mov      r8d, 0x1591                             
+001046d1  mulss    xmm0, dword ptr [rip + 0x92e6f]         
+001046d9  mov      rdx, rax                                
+001046dc  lea      rcx, [rip + 0xc50ed]                     ; 'dmal/common/common_clock.c'
+001046e3  mov      eax, 1                                  
+001046e8  lea      rsi, [rip + 0x92ca2]                     ; 'DEBUG'
+001046ef  lea      rdi, [rip + 0x92d6a]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%d\n'
+001046f6  cvtss2sd xmm0, xmm0                              
+001046fa  call     0x132b70                                
+001046ff  jmp      0x1044fe                                
+00104704  nop      dword ptr [rax]                         
+00104708  mov      eax, dword ptr [rbp - 0x64c]            
+0010470e  sub      rsp, 8                                  
+00104712  mov      rdi, qword ptr [r14 + 0x10]             
+00104716  mov      r8, r15                                 
+00104719  mov      r9d, 0x608                              
+0010471f  mov      r12d, 0x3e7                             
+00104725  lea      rcx, [rax + rax*2]                      
+00104729  imul     eax, ebx, 0x64                          
+0010472c  shl      rcx, 4                                  
+00104730  mov      byte ptr [rbp + rcx - 0x634], 0         
+00104738  cdq                                              
+00104739  idiv     dword ptr [rbp - 0x644]                 
+0010473f  mov      edx, dword ptr [rbp - 0x650]            
+00104745  imul     eax, eax, 0x3e8                         
+0010474b  mov      dword ptr [rbp + rcx - 0x630], eax      
+00104752  lea      rax, [rip + 0x129967]                   
+00104759  mov      ecx, 0x2080d031                         
+0010475e  mov      esi, dword ptr [rax + 0x8c]             
+00104764  push     0                                       
+00104766  call     0x9ebc0                                 
+0010476b  pop      rdx                                     
+0010476c  pop      rcx                                     
+0010476d  cmp      eax, 0x66                               
+00104770  ja       0x104557                                
+00104776  mov      eax, eax                                
+00104778  lea      rdx, [rip + 0xca3a1]                    
+0010477f  movzx    r12d, word ptr [rdx + rax*2]            
+00104784  jmp      0x104557                                
+
+=== 0x1123b0 size=0x4d4 ===
+001123b0  push     rbp                                     
+001123b1  mov      rbp, rsp                                
+001123b4  push     r15                                     
+001123b6  push     r14                                     
+001123b8  mov      r14, rdi                                
+001123bb  push     r13                                     
+001123bd  push     r12                                     
+001123bf  mov      r12, rsi                                
+001123c2  push     rbx                                     
+001123c3  sub      rsp, 0x28                               
+001123c7  mov      dword ptr [rbp - 0x38], 0               
+001123ce  mov      dword ptr [rbp - 0x34], 0               
+001123d5  test     rsi, rsi                                
+001123d8  je       0x1123e2                                
+001123da  cmp      byte ptr [rsi], 1                       
+001123dd  je       0x1123e2                                
+001123df  mov      eax, dword ptr [rsi + 0x14]             
+001123e2  cmp      dword ptr [rdx], 0x1000018              
+001123e8  mov      r13d, 0x19                              
+001123ee  je       0x112408                                
+001123f0  lea      rsp, [rbp - 0x28]                       
+001123f4  mov      eax, r13d                               
+001123f7  pop      rbx                                     
+001123f8  pop      r12                                     
+001123fa  pop      r13                                     
+001123fc  pop      r14                                     
+001123fe  pop      r15                                     
+00112400  pop      rbp                                     
+00112401  ret                                              
+00112402  nop      word ptr [rax + rax]                    
+00112408  mov      eax, dword ptr [rdx + 0xc]              
+0011240b  sub      rsp, 8                                  
+0011240f  mov      r15d, dword ptr [rdx + 8]               
+00112413  lea      r9, [rbp - 0x38]                        
+00112417  mov      ebx, dword ptr [rdx + 4]                
+0011241a  push     0                                       
+0011241c  xor      r8d, r8d                                
+0011241f  mov      rsi, r12                                
+00112422  mov      dword ptr [rbp - 0x44], eax             
+00112425  lea      rax, [rbp - 0x34]                       
+00112429  mov      ecx, r15d                               
+0011242c  mov      rdi, r14                                
+0011242f  push     0                                       
+00112431  mov      edx, ebx                                
+00112433  push     rax                                     
+00112434  call     0x111e20                                
+00112439  add      rsp, 0x20                               
+0011243d  mov      r13d, eax                               
+00112440  test     eax, eax                                
+00112442  jne      0x1125d8                                
+00112448  mov      r9d, dword ptr [rbp - 0x38]             
+0011244c  mov      edx, dword ptr [rbp - 0x34]             
+0011244f  mov      r13d, 3                                 
+00112455  mov      eax, r9d                                
+00112458  or       eax, edx                                
+0011245a  je       0x1123f0                                
+0011245c  mov      eax, dword ptr [rbp - 0x44]             
+0011245f  cmp      r9d, eax                                
+00112462  jg       0x112550                                
+00112468  cmp      edx, eax                                
+0011246a  jl       0x112550                                
+00112470  mov      rdi, qword ptr [r12 + 0x1a558]          
+00112478  test     rdi, rdi                                
+0011247b  je       0x112658                                
+00112481  mov      rax, qword ptr [rdi + 0x150]            
+00112488  test     rax, rax                                
+0011248b  je       0x112658                                
+00112491  mov      rax, qword ptr [rax + 0x38]             
+00112495  test     rax, rax                                
+00112498  je       0x112658                                
+0011249e  lea      rdx, [rbp - 0x3c]                       
+001124a2  mov      rsi, r12                                
+001124a5  call     rax                                     
+001124a7  mov      r13d, eax                               
+001124aa  test     eax, eax                                
+001124ac  jne      0x112658                                
+001124b2  mov      r9d, dword ptr [rbp - 0x3c]             
+001124b6  cmp      r9d, 0x20                               
+001124ba  je       0x1126d0                                
+001124c0  cmp      r9d, 0x2f                               
+001124c4  jbe      0x11280b                                
+001124ca  test     ebx, ebx                                
+001124cc  je       0x1127f0                                
+001124d2  cmp      ebx, 2                                  
+001124d5  je       0x112778                                
+001124db  lea      rax, [rip + 0xe707f6]                   
+001124e2  cmp      dword ptr [rax], 1                      
+001124e5  jle      0x1125ca                                
+001124eb  lea      rdi, [rip + 0xe707ce]                   
+001124f2  mov      r13d, 2                                 
+001124f8  call     0x190110                                
+001124fd  mov      edi, 0xba                               
+00112502  xor      eax, eax                                
+00112504  movss    dword ptr [rbp - 0x44], xmm0            
+00112509  call     0x1b690                                 
+0011250e  movss    xmm0, dword ptr [rbp - 0x44]            
+00112513  mov      r9d, ebx                                
+00112516  mov      r8d, 0xd89                              
+0011251c  mulss    xmm0, dword ptr [rip + 0x85024]         
+00112524  mov      rdx, rax                                
+00112527  lea      rcx, [rip + 0xb72a2]                     ; 'dmal/common/common_clock.c'
+0011252e  mov      eax, 1                                  
+00112533  lea      rsi, [rip + 0xd1c75]                     ; 'ERROR'
+0011253a  lea      rdi, [rip + 0x84f1f]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%d\n'
+00112541  cvtss2sd xmm0, xmm0                              
+00112545  call     0x132b70                                
+0011254a  jmp      0x1123f0                                
+0011254f  nop                                              
+00112550  lea      rax, [rip + 0xe70781]                   
+00112557  cmp      dword ptr [rax], 1                      
+0011255a  jle      0x1125ca                                
+0011255c  lea      rdi, [rip + 0xe7075d]                   
+00112563  mov      dword ptr [rbp - 0x50], edx             
+00112566  mov      dword ptr [rbp - 0x4c], r9d             
+0011256a  call     0x190110                                
+0011256f  mov      edi, 0xba                               
+00112574  xor      eax, eax                                
+00112576  movss    dword ptr [rbp - 0x48], xmm0            
+0011257b  call     0x1b690                                 
+00112580  mov      edx, dword ptr [rbp - 0x50]             
+00112583  mov      r9d, dword ptr [rbp - 0x4c]             
+00112587  lea      rcx, [rip + 0xb7242]                     ; 'dmal/common/common_clock.c'
+0011258e  mov      r10, rax                                
+00112591  movss    xmm0, dword ptr [rbp - 0x48]            
+00112596  mov      eax, dword ptr [rbp - 0x44]             
+00112599  lea      rsi, [rip + 0xd1c0f]                     ; 'ERROR'
+001125a0  mulss    xmm0, dword ptr [rip + 0x84fa0]         
+001125a8  mov      r8d, 0xd6c                              
+001125ae  lea      rdi, [rip + 0x8bf73]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%d %d %d\n'
+001125b5  push     rax                                     
+001125b6  mov      eax, 1                                  
+001125bb  push     rdx                                     
+001125bc  mov      rdx, r10                                
+001125bf  cvtss2sd xmm0, xmm0                              
+001125c3  call     0x132b70                                
+001125c8  pop      rcx                                     
+001125c9  pop      rsi                                     
+001125ca  mov      r13d, 2                                 
+001125d0  jmp      0x1123f0                                
+001125d5  nop      dword ptr [rax]                         
+001125d8  lea      rax, [rip + 0xe706f9]                   
+001125df  cmp      dword ptr [rax], 1                      
+001125e2  jle      0x1123f0                                
+001125e8  lea      rdi, [rip + 0xe706d1]                   
+001125ef  call     0x190110                                
+001125f4  mov      edi, 0xba                               
+001125f9  xor      eax, eax                                
+001125fb  movss    dword ptr [rbp - 0x44], xmm0            
+00112600  call     0x1b690                                 
+00112605  movss    xmm0, dword ptr [rbp - 0x44]            
+0011260a  push     r13                                     
+0011260c  lea      r9, [rip + 0xbc72d]                      ; 'cDeviceSetClockOffsets'
+00112613  mulss    xmm0, dword ptr [rip + 0x84f2d]         
+0011261b  push     0xd63                                   
+00112620  mov      rdx, rax                                
+00112623  mov      r8d, 0xd63                              
+00112629  cvtss2sd xmm0, xmm0                              
+0011262d  lea      rcx, [rip + 0xb719c]                     ; 'dmal/common/common_clock.c'
+00112634  lea      rsi, [rip + 0xd1b74]                     ; 'ERROR'
+0011263b  mov      eax, 1                                  
+00112640  lea      rdi, [rip + 0x85149]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%s %d %d\n'
+00112647  call     0x132b70                                
+0011264c  pop      rax                                     
+0011264d  pop      rdx                                     
+0011264e  jmp      0x1123f0                                
+00112653  nop      dword ptr [rax + rax]                   
+00112658  lea      rax, [rip + 0xe70679]                   
+0011265f  cmp      dword ptr [rax], 1                      
+00112662  jle      0x1123f0                                
+00112668  lea      rdi, [rip + 0xe70651]                   
+0011266f  call     0x190110                                
+00112674  mov      edi, 0xba                               
+00112679  xor      eax, eax                                
+0011267b  movss    dword ptr [rbp - 0x44], xmm0            
+00112680  call     0x1b690                                 
+00112685  movss    xmm0, dword ptr [rbp - 0x44]            
+0011268a  mov      r9d, r13d                               
+0011268d  mov      r8d, 0xd75                              
+00112693  mulss    xmm0, dword ptr [rip + 0x84ead]         
+0011269b  mov      rdx, rax                                
+0011269e  lea      rcx, [rip + 0xb712b]                     ; 'dmal/common/common_clock.c'
+001126a5  mov      eax, 1                                  
+001126aa  lea      rsi, [rip + 0xd1afe]                     ; 'ERROR'
+001126b1  lea      rdi, [rip + 0x84da8]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%d\n'
+001126b8  cvtss2sd xmm0, xmm0                              
+001126bc  call     0x132b70                                
+001126c1  jmp      0x1123f0                                
+001126c6  nop      word ptr cs:[rax + rax]                 
+001126d0  mov      rdi, qword ptr [r12 + 0x1a558]          
+001126d8  test     rdi, rdi                                
+001126db  je       0x112800                                
+001126e1  mov      rax, qword ptr [rdi + 0x150]            
+001126e8  test     rax, rax                                
+001126eb  je       0x112800                                
+001126f1  mov      rax, qword ptr [rax + 0x10]             
+001126f5  test     rax, rax                                
+001126f8  je       0x112800                                
+001126fe  imul     r8d, dword ptr [rbp - 0x44], 0x3e8      
+00112706  mov      ecx, r15d                               
+00112709  mov      edx, ebx                                
+0011270b  mov      rsi, r12                                
+0011270e  call     rax                                     
+00112710  test     eax, eax                                
+00112712  je       0x1123f0                                
+00112718  mov      r13d, eax                               
+0011271b  lea      rax, [rip + 0xe705b6]                   
+00112722  cmp      dword ptr [rax], 1                      
+00112725  jle      0x1123f0                                
+0011272b  lea      rdi, [rip + 0xe7058e]                   
+00112732  call     0x190110                                
+00112737  mov      edi, 0xba                               
+0011273c  xor      eax, eax                                
+0011273e  movss    dword ptr [rbp - 0x44], xmm0            
+00112743  call     0x1b690                                 
+00112748  movss    xmm0, dword ptr [rbp - 0x44]            
+0011274d  push     r13                                     
+0011274f  lea      r9, [rip + 0xbc5ea]                      ; 'cDeviceSetClockOffsets'
+00112756  mulss    xmm0, dword ptr [rip + 0x84dea]         
+0011275e  push     0xd7c                                   
+00112763  mov      rdx, rax                                
+00112766  mov      r8d, 0xd7c                              
+0011276c  cvtss2sd xmm0, xmm0                              
+00112770  jmp      0x11262d                                
+00112775  nop      dword ptr [rax]                         
+00112778  mov      edx, dword ptr [rbp - 0x44]             
+0011277b  mov      rsi, r12                                
+0011277e  mov      rdi, r14                                
+00112781  call     0x103dc0                                
+00112786  test     eax, eax                                
+00112788  je       0x1123f0                                
+0011278e  mov      r13d, eax                               
+00112791  lea      rax, [rip + 0xe70540]                   
+00112798  cmp      dword ptr [rax], 1                      
+0011279b  jle      0x1123f0                                
+001127a1  lea      rdi, [rip + 0xe70518]                   
+001127a8  call     0x190110                                
+001127ad  mov      edi, 0xba                               
+001127b2  xor      eax, eax                                
+001127b4  movss    dword ptr [rbp - 0x44], xmm0            
+001127b9  call     0x1b690                                 
+001127be  movss    xmm0, dword ptr [rbp - 0x44]            
+001127c3  push     r13                                     
+001127c5  lea      r9, [rip + 0xbc574]                      ; 'cDeviceSetClockOffsets'
+001127cc  mulss    xmm0, dword ptr [rip + 0x84d74]         
+001127d4  push     0xd8c                                   
+001127d9  mov      rdx, rax                                
+001127dc  mov      r8d, 0xd8c                              
+001127e2  cvtss2sd xmm0, xmm0                              
+001127e6  jmp      0x11262d                                
+001127eb  nop      dword ptr [rax + rax]                   
+001127f0  mov      edx, dword ptr [rbp - 0x44]             
+001127f3  mov      rsi, r12                                
+001127f6  mov      rdi, r14                                
+001127f9  call     0x1044a0                                
+001127fe  jmp      0x112786                                
+00112800  mov      r13d, 3                                 
+00112806  jmp      0x11271b                                
+0011280b  lea      rax, [rip + 0xe704c6]                   
+00112812  mov      dword ptr [rbp - 0x44], r9d             
+00112816  mov      r13d, 0x3e7                             
+0011281c  cmp      dword ptr [rax], 1                      
+0011281f  jle      0x1123f0                                
+00112825  lea      rdi, [rip + 0xe70494]                   
+0011282c  call     0x190110                                
+00112831  mov      edi, 0xba                               
+00112836  xor      eax, eax                                
+00112838  movss    dword ptr [rbp - 0x48], xmm0            
+0011283d  call     0x1b690                                 
+00112842  movss    xmm0, dword ptr [rbp - 0x48]            
+00112847  mov      r9d, dword ptr [rbp - 0x44]             
+0011284b  mov      r8d, 0xd90                              
+00112851  mulss    xmm0, dword ptr [rip + 0x84cef]         
+00112859  mov      rdx, rax                                
+0011285c  lea      rcx, [rip + 0xb6f6d]                     ; 'dmal/common/common_clock.c'
+00112863  mov      eax, 1                                  
+00112868  lea      rsi, [rip + 0xd1940]                     ; 'ERROR'
+0011286f  lea      rdi, [rip + 0x84d52]                     ; '%s:\t[tid %llu]\t[%.06fs - %s:%d]\t%x\n'
+00112876  cvtss2sd xmm0, xmm0                              
+0011287a  call     0x132b70                                
+0011287f  jmp      0x1123f0                                

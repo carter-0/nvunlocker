@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/ss1_api.py",
+      "sha256": "8ca8d0304fb248cf73cf0f8d1b0b459c39a5f6ffec23157ab9cfd1a07fb6e2ab"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/ss1_restore_guard.py",
+      "sha256": "847df5db4edfd5256ca7ae3232218a4c571504b01b95fe5eadc4bea3700c2466"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/ss1_direct_trial.py",
+      "sha256": "b87a505d1db78d02f46aabf98349036dec4ff7da46a726149e44293450eedf83"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/run_ss1_direct_trial.sh",
+      "sha256": "dcb72c8eab427fe91783cc8b4c9613c3b6f2a7c53aa2d6d9838e5b2733f8a5db"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/SS1_TRIAL_PLAN.md",
+      "sha256": "6db53ebe7acb62d003e6aad8b438dc1a7568e14e61415ff087dd60ba77008156"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/read_gsp_regops.py",
+      "sha256": "d25864062008c2ad0dc4fe3154b5722c60014c9dd96ce3f03baee6e9a9d779db"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/query_rates_v2_throttle.py",
+      "sha256": "e233cfaf0b84d1e28fe1e3c86fab9cd81454d114b137ca6c0c236f9b196aafa7"
+    }
+  ],
+  "independent_wire_check": {
+    "test": "01000000000000000000000020388200000000000800000000000000ffffffff",
+    "stock": "01000000000000000000000020388200000000000750000000000000ffffffff"
+  },
+  "source_only": true,
+  "hardware_execution": false
+}

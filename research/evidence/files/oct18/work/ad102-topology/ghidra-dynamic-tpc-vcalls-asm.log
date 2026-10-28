@@ -1,0 +1,143 @@
+openjdk version "21.0.12" 2026-07-21
+OpenJDK Runtime Environment Homebrew (build 21.0.12)
+OpenJDK 64-Bit Server VM Homebrew (build 21.0.12, mixed mode)
+INFO  Using log config file: jar:file:/opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (831 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1607 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/Base/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/8051/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/BSim/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/BytePatterns/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /SOURCE/oct18/work/positive-gains-research/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Features/PDB/ghidra_scripts
+    /opt/homebrew/Cellar/ghidra/12.1.2/libexec/Ghidra/Processors/PIC/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /SOURCE/oct18/work/positive-gains-research/ghidra_projects/ad102_static_20261018b (HeadlessAnalyzer)  
+INFO  Opening project: /SOURCE/oct18/work/positive-gains-research/ghidra_projects/ad102_static_20261018b (HeadlessProject)  
+INFO  REPORT: Processing project file: /gsp_rm_inner_ad102_580.159.03.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: InspectFunctionOffsets.java '0x14f4c30'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /SOURCE/oct18/work/positive-gains-research/ghidra_scripts/InspectFunctionOffsets.java (HeadlessAnalyzer)  
+INFO  InspectFunctionOffsets.java> FUNCTION FUN_ram_014f4c30@ram:014f4c30..ram:014f6f25 (GhidraScript)  
+INFO  InspectFunctionOffsets.java> 
+HIT ram:014f5d14 ld s1,-0x2a0(a5) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5cf2 addi a3,a3,0x542 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5cf6 c.ld a5,0x0(a3) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5cf8 sd a5,-0x78(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5cfc c.li a5,0x0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5cfe c.mv s1,a0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d00 sd a0,-0x108(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d04 c.mv s2,ra (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d06 c.mv s4,a1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d08 auipc ra,0xfff42 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d0c jalr ra,ra,0x56c (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d10 c.lui a5,0x2 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d12 c.add a5,s1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java> > ram:014f5d14 ld s1,-0x2a0(a5) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d18 sd a0,-0x138(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d1c lw s9,0x49c(s1) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d20 beq s9,zero,0x014f5f80 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d24 c.lui a5,0x1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d26 c.add a5,s1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d28 lw a4,0x1d0(a5) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d2c bltu a4,s9,0x014f631a (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d30 lbu a5,0x50(s1) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d34 auipc s5,0x2ca6 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d38 addi s5,s5,-0x7ec (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d3c ld a0,0x0(s5) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d40 bne a5,zero,0x014f6336 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d44 c.li a4,0x0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d46 addi a3,s0,-0xe8 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d4a c.mv a2,s9 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d4c auipc a1,0x949 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f5d50 addi a1,a1,-0x4 (GhidraScript)  
+INFO  InspectFunctionOffsets.java> 
+HIT ram:014f6a4a ld a5,0x298(a1) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a20 addi s5,s0,-0xb8 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a24 bltu a5,s2,0x014f6d52 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a28 li a2,0x40 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a2c c.li a1,0x0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a2e c.mv a0,s5 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a30 auipc ra,0x6f1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a34 jalr ra,ra,-0x6a0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a38 ld a0,-0xd8(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a3c c.lui a7,0x2 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a3e addi a2,s0,-0xd0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a42 add s4,a0,a7 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a46 ld a1,-0x3d8(s4) (GhidraScript)  
+INFO  InspectFunctionOffsets.java> > ram:014f6a4a ld a5,0x298(a1) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a4e c.jalr a5 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a50 sext.w a5,a0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a54 sd a5,-0xe0(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a58 bne a5,zero,0x014f6d86 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a5c lw s11,-0xd0(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a60 beq s11,zero,0x014f6b54 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a64 lui s8,0x55555 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a68 lui s1,0x33333 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a6c lui s7,0xf0f1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a70 c.li s3,0x0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a72 c.li s9,0x0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a74 addi s8,s8,0x555 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a78 addi s1,s1,0x333 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a7c addi s7,s7,-0xf1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a80 c.j 0x014f6ad2 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a82 lw a5,-0xcc(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6a86 slli a3,s9,0x20 (GhidraScript)  
+INFO  InspectFunctionOffsets.java> 
+HIT ram:014f6ae4 ld a5,0x2a0(a1) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6aba addi a4,a4,-0x70 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6abe c.add a4,s0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ac0 srliw a5,a5,0x18 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ac4 sw a5,-0x48(a4) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ac8 srliw s11,s11,0x1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6acc c.addiw s3,0x1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ace beq s11,zero,0x014f6b50 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ad2 andi a5,s11,0x1 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ad6 c.beqz a5,0x014f6ac8 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ad8 ld a1,-0x3d8(s4) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6adc ld a0,-0xd8(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ae0 sw zero,-0xcc(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java> > ram:014f6ae4 ld a5,0x2a0(a1) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6ae8 addi a3,s0,-0xcc (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6aec c.mv a2,s3 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6aee c.jalr a5 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6af0 sext.w a5,a0 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6af4 c.beqz a5,0x014f6a82 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6af6 slli a4,a5,0x20 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6afa c.srli a4,0x20 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6afc sd a4,-0xc8(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b00 auipc a4,0x1edac (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b04 addi a4,a4,0x7e8 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b08 addi a1,s0,-0xc8 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b0c c.li a0,0x2 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b0e sd a4,-0xc0(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b12 sd a5,-0xe0(s0) (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b16 auipc ra,0x5a2 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b1a jalr ra,ra,0x2c8 (GhidraScript)  
+INFO  InspectFunctionOffsets.java>   ram:014f6b1e ld a4,-0x78(s0) (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /gsp_rm_inner_ad102_580.159.03.elf (HeadlessAnalyzer)  

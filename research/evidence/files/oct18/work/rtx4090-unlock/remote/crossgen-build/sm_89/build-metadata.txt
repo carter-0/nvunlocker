@@ -1,0 +1,7 @@
+architecture=sm_89
+cuda_root=/usr/local/cuda-12.8
+build_utc=2026-10-18T15:22:45Z
+hostname=ubuntu
+kernel=Linux 6.8.0-59-generic x86_64 GNU/Linux
+precision_command=/usr/local/cuda-12.8/bin/nvcc -std=c++17 -O3 -lineinfo -arch=sm_89 -Xptxas=-v precision_cycles_probe.cu -o precision_cycles_probe
+correctness_command=/usr/local/cuda-12.8/bin/nvcc -std=c++17 -O3 -lineinfo -arch=sm_89 -Xptxas=-v correctness_sustained.cu -lcublas -o correctness_sustained

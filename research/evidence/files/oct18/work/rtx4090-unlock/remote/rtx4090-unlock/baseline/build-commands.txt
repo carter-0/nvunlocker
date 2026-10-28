@@ -1,0 +1,2 @@
+/usr/local/cuda-12.8/bin/nvcc -std=c++17 -O3 -arch=sm_89 tensor_probe_sm89.cu -lcublas -o tensor_probe_sm89
+/usr/local/cuda-12.8/bin/nvcc -std=c++17 -O3 -arch=sm_89 precision_cycles_probe.cu -o precision_cycles_probe_sm89

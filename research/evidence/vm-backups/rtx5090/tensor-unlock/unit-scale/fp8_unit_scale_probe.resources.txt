@@ -1,0 +1,54 @@
+
+Fatbin elf code:
+================
+arch = sm_120a
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = fp8_unit_scale_probe.cu 
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = fp8_unit_scale_probe.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_120a
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = fp8_unit_scale_probe.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _Z10throughputIL4Mode6EEvPfP6Timingi:
+  REG:78 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10throughputIL4Mode5EEvPfP6Timingi:
+  REG:77 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10throughputIL4Mode4EEvPfP6Timingi:
+  REG:75 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:916 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z18precision_sentinelIL4Mode0EEvPf:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:904 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z18precision_sentinelIL4Mode1EEvPf:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:904 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120a
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = fp8_unit_scale_probe.cu
+ptxasOptions = -v  --generate-line-info 

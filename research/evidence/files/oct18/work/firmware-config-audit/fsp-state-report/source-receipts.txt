@@ -1,0 +1,488 @@
+FILE work/arch-source-audit/gpu-admin-tools/gpu/mnoc.py
+SHA256 7ef15ba834c17092753e343ddda720467fb45d63e37f40fef330622491b7ac38
+
+   30 class GpuMnoc:
+   31     def __init__(self, device, name, base, port):
+   32         self.device = device
+   33         self.name = name
+   34         self.base = base
+   35         self.port = port
+   36 
+   37     def __str__(self):
+   38         return f"{self.device} {self.name} port {self.port}"
+   39 
+   40     @property
+   41     def offset_rx_fifo_data(self):
+   42         return self.base + self.port * 8
+   43 
+   44     @property
+   45     def offset_info_send_mbox(self):
+   46         return self.base + 0x104 + self.port * 12
+   47 
+   48     @property
+   49     def offset_rdata_send_mbox(self):
+   50         return self.offset_info_send_mbox + 4
+   51 
+   52     @property
+   53     def offset_info_receive_mbox(self):
+   54         return self.base + 0x184 + self.port * 12
+   55 
+   56     @property
+   57     def offset_wdata_receive_mbox(self):
+   58         return self.offset_info_receive_mbox + 4
+   59 
+   60     def is_message_ready(self):
+   61         return self.device.read(self.offset_info_send_mbox) & (0x1<<24) != 0
+   62 
+   63     def poll_for_message_ready(self, timeout=1):
+   64         self.device.poll_register(f"{self} message ready", self.offset_info_send_mbox, value=0x1<<24, timeout=timeout, mask=0x1<<24, sleep_interval=0.001)
+   65 
+   66     def poll_for_receive_ready(self, timeout=5):
+   67         self.device.poll_register(f"{self} receive ready", self.offset_info_receive_mbox, value=0x1<<24, timeout=timeout, mask=0x1<<24, sleep_interval=0.001)
+   68 
+   69     def poll_for_receive_credits(self):
+   70         self.device.poll_register(f"{self} credits", self.offset_info_receive_mbox, value=0x1<<26, timeout=1, mask=0x1<<26, sleep_interval=0.001)
+   71 
+   72     def send_data(self, data, receive_ready_timeout=5):
+   73         size = len(data) * 4
+   74 
+   75         # Before sending data, we just need to check for receive ready. Any
+   76         # errors would be about previous messages and we can ignore them. If we
+   77         # can trigger a new message it will clear the error.
+   78         self.poll_for_receive_ready(timeout=receive_ready_timeout)
+   79 
+   80         msg_metadata = size
+   81         msg_metadata |= 0x1 << 20
+   82         self.device.write(self.offset_info_receive_mbox, msg_metadata)
+   83 
+   84         sent_bytes = 0
+   85         for d in data:
+   86             if sent_bytes % 64 == 0:
+   87                 self.poll_for_receive_credits()
+   88             self.device.write(self.offset_wdata_receive_mbox, d)
+   89             sent_bytes += 4
+   90 
+   91         self.check_receive_mbox_errors()
+   92 
+   93     def check_receive_mbox_errors(self):
+   94         info_mbox = self.device.read(self.offset_info_receive_mbox)
+   95         if info_mbox & (1<<25) != 0:
+   96             raise GpuError(f"{self} receive error {info_mbox:#x}")
+   97 
+   98     def check_send_mbox_errors(self):
+   99         info_mbox = self.device.read(self.offset_info_send_mbox)
+  100         if info_mbox & (1<<25) != 0:
+  101             raise GpuError(f"{self} send mbox error {self.offset_info_send_mbox:#x} = {info_mbox:#x}")
+  102 
+  103     def receive_data(self, timeout=1):
+  104         try:
+  105             self.poll_for_message_ready(timeout=timeout)
+  106         except GpuPollTimeout as err:
+  107             # Errors are cleared as part of sending a response so only check for
+  108             # errors if waiting for the response timed out.
+  109             self.check_send_mbox_errors()
+  110 
+  111             # Re-raise if no errors
+  112             raise GpuRpcTimeout() from err
+  113 
+  114         msg_size = self.device.read(self.offset_info_send_mbox) & 0xfffff
+  115 
+  116         data = []
+  117         received = 0
+  118         while received < msg_size:
+  119             value = self.device.read_bad_ok(self.offset_rdata_send_mbox)
+  120             data.append(value)
+  121             received += 4
+  122 
+  123         self.check_send_mbox_errors()
+  124 
+  125         return data
+
+FILE work/arch-source-audit/gpu-admin-tools/gpu/fsp_mnoc_rpc.py
+SHA256 17c3d82967f4a6e7bce3486e1065393716f3c5918b7e473eed6f6f72898557e1
+
+   26 class FspMnocRpc(GpuMnoc):
+   27     def __init__(self, device, port):
+   28 
+   29         super().__init__(device, "FSP-MNOC", 0x8f1e00, port)
+   30 
+   31         if port == 0:
+   32           self.max_packet_size_bytes = 4160
+   33         elif port == 1:
+   34           self.max_packet_size_bytes = 1024
+   35         else:
+   36             raise ValueError(f"Invalid port {port}")
+
+FILE work/arch-source-audit/gpu-admin-tools/gpu/fsp_mctp.py
+SHA256 28f6cdb6a862bf879ba2206b755bc58a1f54e43189b8bfed183a8a3b0d24a4a2
+
+   36 class MctpHeader(NiceStruct):
+   37     _fields_ = [
+   38             ("version", "I", 4),
+   39             ("rsvd0", "I", 4),
+   40             ("deid", "I", 8),
+   41             ("seid", "I", 8),
+   42             ("tag", "I", 3),
+   43             ("to", "I", 1),
+   44             ("seq", "I", 2),
+   45             ("eom", "I", 1),
+   46             ("som", "I", 1),
+   47         ]
+   48 
+   49     def __init__(self):
+   50         super().__init__()
+   51 
+   52         self.som = 1
+   53         self.eom = 1
+   54 
+   55 class MctpMessageHeader(NiceStruct):
+   56     _fields_ = [
+   57             ("type", "I", 7),
+   58             ("ic", "I", 1),
+   59             ("vendor_id", "I", 16),
+   60             ("nvdm_type", "I", 8),
+   61     ]
+   62 
+   63     def __init__(self):
+   64         super().__init__()
+   65 
+   66         self.type = 0x7e
+   67         self.vendor_id = 0x10de
+
+FILE work/arch-source-audit/gpu-admin-tools/nvidia_gpu_tools.py
+SHA256 b50943880a841e6b8880d683ee090c2661c62f5c4d484eb259ebe774ebb73868
+
+ 1192     def _init_fsp_rpc(self):
+ 1193         if self.fsp_rpc != None:
+ 1194             return
+ 1195 
+ 1196         # Wait for boot to be done such that FSP is available
+ 1197         try:
+ 1198             self.wait_for_boot(silent_on_failure=True)
+ 1199         except GpuPollTimeout as err:
+ 1200             warning(f"{self} has not booted successfully within a timeout, but FSP RPC might still be available. Continuing")
+ 1201             pass
+ 1202 
+ 1203         self.init_falcons()
+ 1204 
+ 1205         if self.is_gpu() and self.is_blackwell_plus:
+ 1206             self.fsp_rpc = FspRpc(self.fsp, "mnoc", channel_num=0)
+ 1207         else:
+ 1208             self.fsp_rpc = FspRpc(self.fsp, "emem", channel_num=2)
+
+ 2780     def send_cmd(self, nvdm_type, data, timeout=5, sync=True, seid=0, receive_ready_timeout=5):
+ 2781         mctp_header = MctpHeader()
+ 2782         mctp_header.seid = seid
+ 2783         mctp_msg_header = MctpMessageHeader()
+ 2784         max_packet_size = self.transport.max_packet_size_bytes // 4
+ 2785 
+ 2786         mctp_msg_header.nvdm_type = nvdm_type
+ 2787 
+ 2788         total_size = len(data) + mctp_header.size // 4 + mctp_msg_header.size // 4
+ 2789         if total_size > max_packet_size:
+ 2790             mctp_header.eom = 0
+ 2791 
+ 2792         pdata = [mctp_header.to_int(), mctp_msg_header.to_int()] + data
+ 2793         remaining_data = pdata[max_packet_size: ]
+ 2794         pdata = pdata[:max_packet_size]
+ 2795 
+ 2796         debug(f"{self} sending first packet. Total size {total_size * 4} bytes. First packet {len(pdata) * 4} bytes")
+ 2797         self.transport.send_data(pdata, receive_ready_timeout=receive_ready_timeout)
+ 2798 
+ 2799         while len(remaining_data) != 0:
+ 2800             mctp_header.som = 0
+ 2801             mctp_header.seq = (mctp_header.seq + 1) % 4
+ 2802             if len(remaining_data) + mctp_header.size // 4 <= max_packet_size:
+ 2803                 mctp_header.eom = 1
+ 2804             pdata = [mctp_header.to_int()] + remaining_data
+ 2805             remaining_data = pdata[max_packet_size:]
+ 2806             pdata = pdata[:max_packet_size]
+ 2807 
+ 2808             debug(f"Sending extra packet {len(pdata) * 4} bytes remaining data {len(remaining_data) * 4} bytes")
+ 2809             self.transport.send_data(pdata, receive_ready_timeout=receive_ready_timeout)
+ 2810 
+ 2811         if not sync:
+ 2812             return
+ 2813 
+ 2814         mdata = self.transport.receive_data(timeout)
+ 2815         msize = len(mdata) * 4
+ 2816         debug(f"{self} response {[hex(d) for d in mdata]}")
+ 2817 
+ 2818         if msize < 5 * 4:
+ 2819             raise GpuError(f"{self} response size {msize} is smaller than expected. Data {[hex(d) for d in mdata]}")
+ 2820         mctp_msg_header.from_int(mdata[1])
+ 2821         if mctp_msg_header.nvdm_type != 0x15:
+ 2822             raise GpuError(f"{self} message wrong nvdm_type. Data {[hex(d) for d in mdata]}")
+ 2823         if mdata[3] != nvdm_type:
+ 2824             raise GpuError(f"{self} message request type 0x{mdata[3]:x} not matching the command 0x{nvdm_type:x}. Data {[hex(d) for d in mdata]}")
+ 2825         if mdata[4] != 0x0:
+ 2826             raise FspRpcError(self, mdata[4], mdata)
+ 2827 
+ 2828         return mdata[5:]
+
+ 3004     def rom_read_nvdm(self, offset, size, receive_ready_timeout=5):
+ 3005         if size <= 0 or (size % 4) != 0:
+ 3006             raise GpuError(f"{self} ROM Read size {size} must be positive and multiple of 4")
+ 3007         send_message = [offset, size, 0]
+ 3008         return self.send_cmd(0x1A, send_message, timeout=10, seid=1, receive_ready_timeout=receive_ready_timeout)
+
+FILE work/arch-source-audit/open-gpu-580.95.05/src/common/inc/swref/published/blackwell/gb100/dev_mnoc_pri_zb.h
+SHA256 a1f4e6f220eec62bd1785b30e07b41af6bbdebbe55fb0f28bf0d063180e77224
+
+   27 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX(i)                             (0x00000104 + (i)*0xC)                        /* RW-4A */
+   28 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX__SIZE_1                        4              /*       */
+   29 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX__PRIV_LEVEL_MASK               NV_MNOC_ZB_PRI_SENDMBOX_PRIV_LEVEL_MASK          /*       */
+   30 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_MESSAGE_SIZE                   19:0                                          /* R-IVF */
+   31 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_MESSAGE_SIZE_INIT              0x00000000                                    /* R-I-V */
+   32 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_MESSAGE_READY                  24:24                                         /* R-IVF */
+   33 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_MESSAGE_READY_FALSE            0x00000000                                    /* R-I-V */
+   34 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_MESSAGE_READY_TRUE             0x00000001                                    /* R---V */
+   35 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_ERR                            25:25                                         /* R-IVF */
+   36 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_ERR_FALSE                      0x00000000                                    /* R-I-V */
+   37 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_ERR_TRUE                       0x00000001                                    /* R---V */
+   38 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_ENABLE                    30:30                                         /* RWIVF */
+   39 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_ENABLE_DISABLED           0x00000000                                    /* RWI-V */
+   40 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_ENABLE_ENABLED            0x00000001                                    /* RW--V */
+   41 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_STATUS                    31:31                                         /* RWIVF */
+   42 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_STATUS__ONWRITE           "oneToClear"                                  /*       */
+   43 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_STATUS_CLEARED            0x00000000                                    /* R-I-V */
+   44 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_STATUS_SET                0x00000001                                    /* R---V */
+   45 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX_INTR_STATUS_W1CLR              0x00000001                                    /* -W--V */
+   46 #define NV_MNOC_ZB_PRI_RDATA_0_SENDMBOX(i)                                    (0x00000108 + (i)*0xC)                        /* R--4A */
+   47 #define NV_MNOC_ZB_PRI_RDATA_0_SENDMBOX__SIZE_1                               4              /*       */
+   48 #define NV_MNOC_ZB_PRI_RDATA_0_SENDMBOX__PRIV_LEVEL_MASK                      NV_MNOC_ZB_PRI_SENDMBOX_PRIV_LEVEL_MASK          /*       */
+   49 #define NV_MNOC_ZB_PRI_RDATA_0_SENDMBOX_RDATA                                 31:0                                          /* R-IVF */
+   50 #define NV_MNOC_ZB_PRI_RDATA_0_SENDMBOX_RDATA_INIT                            0x00000000                                    /* R-I-V */
+   51 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX(i)                            (0x00000184 + (i)*0xC)                           /* RW-4A */
+   52 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX__SIZE_1                       4              /*       */
+   53 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX__PRIV_LEVEL_MASK              NV_MNOC_ZB_PRI_RECEIVEMBOX_PRIV_LEVEL_MASK          /*       */
+   54 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_MESSAGE_SIZE                  19:0                                             /* RWIVF */
+   55 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_MESSAGE_SIZE_INIT             0x00000000                                       /* RWI-V */
+   56 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_MESSAGE_TRIGGER               20:20                                            /* -WXVF */
+   57 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_MESSAGE_TRIGGER_SET           0x1                                              /* -W--V */
+   58 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_RECEIVE_READY                 24:24                                            /* R-IVF */
+   59 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_RECEIVE_READY_FALSE           0x00000000                                       /* R-I-V */
+   60 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_RECEIVE_READY_TRUE            0x00000001                                       /* R---V */
+   61 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_ERR                           25:25                                            /* R-IVF */
+   62 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_ERR_FALSE                     0x00000000                                       /* R-I-V */
+   63 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_ERR_TRUE                      0x00000001                                       /* R---V */
+   64 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_CREDIT_AVAILABLE              26:26                                            /* R-IVF */
+   65 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_CREDIT_AVAILABLE_FALSE        0x00000000                                       /* R-I-V */
+   66 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_CREDIT_AVAILABLE_TRUE         0x00000001                                       /* R---V */
+   67 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_ENABLE                   30:30                                            /* RWIVF */
+   68 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_ENABLE_DISABLED          0x00000000                                       /* RWI-V */
+   69 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_ENABLE_ENABLED           0x00000001                                       /* RW--V */
+   70 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_STATUS                   31:31                                            /* RWIVF */
+   71 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_STATUS__ONWRITE          "oneToClear"                                     /*       */
+   72 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_STATUS_CLEARED           0x00000000                                       /* R-I-V */
+   73 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_STATUS_SET               0x00000001                                       /* R---V */
+   74 #define NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX_INTR_STATUS_W1CLR             0x00000001                                       /* -W--V */
+   75 #define NV_MNOC_ZB_PRI_WDATA_0_RECEIVEMBOX(i)                                   (0x00000188 + (i)*0xC)                           /* -W-4A */
+   76 #define NV_MNOC_ZB_PRI_WDATA_0_RECEIVEMBOX__SIZE_1                              4              /*       */
+   77 #define NV_MNOC_ZB_PRI_WDATA_0_RECEIVEMBOX__PRIV_LEVEL_MASK                     NV_MNOC_ZB_PRI_RECEIVEMBOX_PRIV_LEVEL_MASK          /*       */
+   78 #define NV_MNOC_ZB_PRI_WDATA_0_RECEIVEMBOX_WDATA                                31:0                                             /* -WXVF */
+
+FILE work/arch-source-audit/open-gpu-580.95.05/src/nvidia/src/kernel/gpu/arch/blackwell/kern_gpu_gb100.c
+SHA256 3bddbe919ccbf9688d078b5b0ee576be355b9b64b7ab9b9d6b1ee3c077c23506
+
+ 1183 /*!
+ 1184  * @brief Send MNOC mailbox message
+ 1185  *        This function is used to send MNOC mailbox message
+ 1186  *
+ 1187  * Send API follows below steps to transmit message-
+ 1188  * 1. Polling for the mailbox send port to become ready
+ 1189  * 2. Configuring mailbox message size into to mailbox send port INFO register
+ 1190  * 3. Transmitting the message, (up to) 4 bytes at a time
+ 1191  *    a. Check for mailbox send port buffer overflow
+ 1192  * 4. Check for transmit error
+ 1193  *
+ 1194  * @param[in] pGpu     GPU object pointer
+ 1195  * @param[in] pMboxAperture Aperture for accessing mailbox registers
+ 1196  * @param[in] port     The mailbox port number [0..3]
+ 1197  * @param[in] pMsgBuf  Pointer to the message buffer
+ 1198  * @param[in] msgSize  Message size in bytes
+ 1199  *
+ 1200  * @returns NV_OK upon sending MNOC mailbox message successfully
+ 1201  */
+ 1202 NV_STATUS
+ 1203 gpuMnocMboxSend_GB100
+ 1204 (
+ 1205     OBJGPU    *pGpu,
+ 1206     IoAperture *pMboxAperture,
+ 1207     NvU32      port,
+ 1208     RMTIMEOUT *pTimeout,
+ 1209     void      *pMsgBuf,
+ 1210     NvU32      msgSize
+ 1211 )
+ 1212 {
+ 1213     NvU32 copyDataSize;
+ 1214     NvU32 data;
+ 1215     NvU32 regVal;
+ 1216     NvU32 offset;
+ 1217 
+ 1218     // Sanity check for message and size
+ 1219     if ((pMsgBuf == NULL)                         ||
+ 1220         (msgSize < gpuMnocMboxMinMessageSize_HAL(pGpu)) ||
+ 1221         (msgSize > gpuMnocMboxMaxMessageSize_HAL(pGpu)))
+ 1222     {
+ 1223         return NV_ERR_INVALID_ARGUMENT;
+ 1224     }
+ 1225 
+ 1226     // Timeout waiting (polling) for mailbox send port to become ready
+ 1227     if (_gpuMnocMboxSendReceiverReady_GB100(pGpu, pMboxAperture, port, pTimeout) != NV_OK)
+ 1228     {
+ 1229         return NV_ERR_NOT_READY;
+ 1230     }
+ 1231 
+ 1232     // Configuring mailbox message size into the mailbox send port INFO register
+ 1233     regVal = REG_RD32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX(port));
+ 1234     regVal = FLD_SET_DRF_NUM(_MNOC_ZB_PRI, _MESSAGE_INFO_0_RECEIVEMBOX, _MESSAGE_SIZE,
+ 1235                              msgSize, regVal);
+ 1236     regVal = FLD_SET_DRF(_MNOC_ZB_PRI, _MESSAGE_INFO_0_RECEIVEMBOX, _MESSAGE_TRIGGER,
+ 1237                          _SET, regVal);
+ 1238     REG_WR32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_RECEIVEMBOX(port), regVal);
+ 1239 
+ 1240     // Transmitting the message, (up to) 4 bytes at a time
+ 1241     offset = 0;
+ 1242     while (msgSize > 0)
+ 1243     {
+ 1244         // Check available credit after every 64 bytes (i.e. 16 dword) transfer
+ 1245         if ((offset == NV_ALIGN_UP(offset, 64)) &&
+ 1246             _gpuMnocMboxSendCreditCheck_GB100(pGpu, pMboxAperture, port, pTimeout) != NV_OK)
+ 1247         {
+ 1248             return NV_ERR_TIMEOUT;
+ 1249         }
+ 1250 
+ 1251         // Transmitting message
+ 1252         data = 0x0;
+ 1253         copyDataSize = NV_MIN(sizeof(NvU32), msgSize);
+ 1254         portMemCopy(&data, copyDataSize, (NvU8*)((NvU8*)pMsgBuf + offset), copyDataSize);
+ 1255         REG_WR32(pMboxAperture, NV_MNOC_ZB_PRI_WDATA_0_RECEIVEMBOX(port), data);
+ 1256 
+ 1257         offset  += copyDataSize;
+ 1258         msgSize -= copyDataSize;
+ 1259     }
+ 1260 
+ 1261     // Check for transmit error
+ 1262     return _gpuMnocMboxSendErrorCheck_GB100(pGpu, pMboxAperture, port);
+ 1263 }
+ 1264 
+ 1265 /*!
+ 1266  * @brief Receive MNOC mbox message
+ 1267  *        This function is used to receive MNOC mailbox message
+ 1268  *
+ 1269  * Receive MNOC mailbox API follows below steps
+ 1270  * 1. Reading received mailbox message size and sanity check for message size
+ 1271  * 2. Receive the whole message, (up to) 4 bytes at a time and copy into the receive buffer
+ 1272  *
+ 1273  * @param[in]     pGpu     GPU object pointer
+ 1274  * @param[in]     pMboxAperture Aperture for accessing mailbox registers
+ 1275  * @param[in]     port     The mailbox port number [0..3]
+ 1276  * @param[out]    pMsgBuf  Pointer to the message buffer
+ 1277  * @param[in/out] pMsgSize Message size in bytes
+ 1278  *
+ 1279  * @returns NV_OK upon successfully MNOC mbox message received
+ 1280  */
+ 1281 NV_STATUS
+ 1282 gpuMnocMboxRecv_GB100
+ 1283 (
+ 1284     OBJGPU *pGpu,
+ 1285     IoAperture *pMboxAperture,
+ 1286     NvU32   port,
+ 1287     void   *pMsgBuf,
+ 1288     NvU32  *pMsgSize
+ 1289 )
+ 1290 {
+ 1291     NvU32 regVal;
+ 1292     NvU32 offset;
+ 1293     NvU32 recvMsgSize;
+ 1294     NvU32 copyDataSize;
+ 1295 
+ 1296     // Sanity check for message buffer
+ 1297     if (pMsgBuf == NULL)
+ 1298     {
+ 1299         return NV_ERR_INVALID_ARGUMENT;
+ 1300     }
+ 1301 
+ 1302     // Sanity check for whether a message is actually available to be received
+ 1303     if (!gpuMnocMboxIsMsgAvailable_HAL(pGpu, pMboxAperture, port))
+ 1304     {
+ 1305         return NV_ERR_NOT_READY;
+ 1306     }
+ 1307 
+ 1308     // Reading mailbox message size
+ 1309     regVal = REG_RD32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX(port));
+ 1310     recvMsgSize = DRF_VAL(_MNOC_ZB_PRI, _MESSAGE_INFO_0_SENDMBOX, _MESSAGE_SIZE, regVal);
+ 1311 
+ 1312     // Sanity check for received size
+ 1313     NV_ASSERT_OR_RETURN(recvMsgSize >= gpuMnocMboxMinMessageSize_HAL(pGpu), NV_ERR_INVALID_STATE);
+ 1314     NV_ASSERT_OR_RETURN(recvMsgSize <= gpuMnocMboxMaxMessageSize_HAL(pGpu), NV_ERR_INVALID_STATE);
+ 1315 
+ 1316     // Sanity check for input size
+ 1317     if (*pMsgSize < recvMsgSize)
+ 1318     {
+ 1319         return NV_ERR_INSUFFICIENT_RESOURCES;
+ 1320     }
+ 1321 
+ 1322     // Receive the whole message, (up to) 4 bytes at a time
+ 1323     offset = 0;
+ 1324     while (recvMsgSize > 0)
+ 1325     {
+ 1326         // Reading received message from the mailbox receive port
+ 1327         regVal = REG_RD32(pMboxAperture, NV_MNOC_ZB_PRI_RDATA_0_SENDMBOX(port));
+ 1328         copyDataSize = NV_MIN(sizeof(NvU32), recvMsgSize);
+ 1329 
+ 1330         // Copying mailbox message into receive buffer
+ 1331         portMemCopy(((NvU8*)pMsgBuf + offset), copyDataSize,
+ 1332                     (NvU8*)&regVal, copyDataSize);
+ 1333         offset += copyDataSize;
+ 1334         recvMsgSize -= copyDataSize;
+ 1335     }
+ 1336 
+ 1337     // Updating how many bytes received
+ 1338     *pMsgSize = offset;
+ 1339 
+ 1340     regVal = REG_RD32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX(port));
+ 1341     // Check if there was any error while receiving mailbox message
+ 1342     if (FLD_TEST_DRF(_MNOC_ZB_PRI, _MESSAGE_INFO_0_SENDMBOX, _ERR, _TRUE, regVal))
+ 1343     {
+ 1344         return NV_ERR_GENERIC;
+ 1345     }
+ 1346     else if (offset < DRF_VAL(_MNOC_ZB_PRI, _MESSAGE_INFO_0_SENDMBOX, _MESSAGE_SIZE, regVal))
+ 1347     {
+ 1348         return NV_ERR_OUT_OF_RANGE;
+ 1349     }
+ 1350 
+ 1351     return NV_OK;
+ 1352 }
+
+ 1420 NvBool
+ 1421 gpuMnocMboxInterruptRaised_GB100
+ 1422 (
+ 1423     OBJGPU     *pGpu,
+ 1424     IoAperture *pMboxAperture,
+ 1425     NvU32       port
+ 1426 )
+ 1427 {
+ 1428     NvU32 regVal;
+ 1429 
+ 1430     regVal = REG_RD32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX(port));
+ 1431     return FLD_TEST_DRF(_MNOC_ZB_PRI, _MESSAGE_INFO_0_SENDMBOX, _INTR_STATUS, _SET, regVal);
+ 1432 }
+ 1433 
+ 1434 /*!
+ 1435  * @brief clear mailbox interrupt
+ 1436  */
+ 1437 void
+ 1438 gpuMnocMboxInterruptClear_GB100
+ 1439 (
+ 1440     OBJGPU     *pGpu,
+ 1441     IoAperture *pMboxAperture,
+ 1442     NvU32       port
+ 1443 )
+ 1444 {
+ 1445     NvU32 regVal;
+ 1446 
+ 1447     regVal = REG_RD32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX(port));
+ 1448     regVal = FLD_SET_DRF(_MNOC_ZB_PRI, _MESSAGE_INFO_0_SENDMBOX, _INTR_STATUS, _W1CLR, regVal);
+ 1449     REG_WR32(pMboxAperture, NV_MNOC_ZB_PRI_MESSAGE_INFO_0_SENDMBOX(port), regVal);

@@ -1,0 +1,117 @@
+[ 1771.563823] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 1771.629802] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 1771.678163] NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.159.03  Release Build  (root@ubuntu)  Sun Oct 18 15:32:45 UTC 2026
+[ 1772.291023] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x3b47c000
+[ 1772.291038] NVRM: kgspExecuteBooterLoad_TU102: failed to execute Booter Load: 0xffff
+[ 1772.291045] NVRM: kgspAd102ApplyComputeOverrides: AD102: V67 attempt=0 status=0xffff PLM=0xffffffff
+[ 1772.291081] NVRM: kgspAd102ApplyComputeOverrides: AD102: FEAT_OVR_PLM opened (0xffffffff); selectors untouched
+[ 1772.291104] NVRM: _kgspBootGspRm: unexpected WPR2 already up, cannot proceed with booting GSP
+[ 1772.291107] NVRM: _kgspBootGspRm: (the GPU is likely in a bad state and may need to be reset)
+[ 1772.291149] NVRM: RmInitAdapter: Cannot initialize GSP firmware RM
+[ 1772.292177] NVRM: GPU 0000:00:07.0: RmInitAdapter failed! (0x62:0x40:2028)
+[ 1772.295624] NVRM: GPU 0000:00:07.0: rm_init_adapter failed, device minor number 0
+[ 1772.457919] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 1774.660953] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 1774.728179] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 1774.779063] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 1774.828318] nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025
+[ 1774.869230] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 1774.960253] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[ 1776.294614] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[ 1776.294623] nvidia 0000:00:07.0: vgaarb: deactivate vga console
+[ 1776.295707] nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes
+[ 2314.265453] systemd[1]: systemd 249.11-0ubuntu3.15 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[ 2314.265583] systemd[1]: Detected virtualization kvm.
+[ 2314.265591] systemd[1]: Detected architecture x86-64.
+[ 2314.349350] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[ 2314.370575] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[ 2488.119382] systemd[1]: systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[ 2488.119517] systemd[1]: Detected virtualization kvm.
+[ 2488.119525] systemd[1]: Detected architecture x86-64.
+[ 2488.207880] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[ 2488.228692] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[ 2488.598368] systemd-journald[262]: Received SIGTERM from PID 1 (systemd).
+[ 2488.598620] systemd[1]: Stopping Journal Service...
+[ 2488.613652] systemd[1]: systemd-journald.service: Deactivated successfully.
+[ 2488.614584] systemd[1]: Stopped Journal Service.
+[ 2488.629509] systemd[1]: Starting Journal Service...
+[ 2488.662859] systemd[1]: Started Journal Service.
+[ 2876.655729] kauditd_printk_skb: 6 callbacks suppressed
+[ 2876.655739] audit: type=1400 audit(1792338968.974:58): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="ubuntu_pro_apt_news" pid=92784 comm="apparmor_parser"
+[ 2877.223364] audit: type=1400 audit(1792338969.542:59): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="ubuntu_pro_esm_cache" pid=92787 comm="apparmor_parser"
+[ 2877.229857] audit: type=1400 audit(1792338969.549:60): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="ubuntu_pro_esm_cache//apt_methods" pid=92787 comm="apparmor_parser"
+[ 2877.230994] audit: type=1400 audit(1792338969.550:61): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="ubuntu_pro_esm_cache//apt_methods_gpgv" pid=92787 comm="apparmor_parser"
+[ 2877.232406] audit: type=1400 audit(1792338969.551:62): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="ubuntu_pro_esm_cache//cloud_id" pid=92787 comm="apparmor_parser"
+[ 2877.232976] audit: type=1400 audit(1792338969.552:63): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="ubuntu_pro_esm_cache//dpkg" pid=92787 comm="apparmor_parser"
+[ 2877.233961] audit: type=1400 audit(1792338969.553:64): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="ubuntu_pro_esm_cache//ps" pid=92787 comm="apparmor_parser"
+[ 2877.234528] audit: type=1400 audit(1792338969.553:65): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="ubuntu_pro_esm_cache//ubuntu_distro_info" pid=92787 comm="apparmor_parser"
+[ 2877.235128] audit: type=1400 audit(1792338969.554:66): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="ubuntu_pro_esm_cache_systemctl" pid=92787 comm="apparmor_parser"
+[ 2877.235760] audit: type=1400 audit(1792338969.555:67): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="ubuntu_pro_esm_cache_systemd_detect_virt" pid=92787 comm="apparmor_parser"
+[ 2990.843852] [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+[ 2991.117937] nvidia-modeset: Unloading
+[ 2991.313706] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 2993.550625] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 2993.616696] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 2993.663654] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 2993.712262] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 2997.604934] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 2999.737951] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 2999.805694] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 2999.858688] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 2999.917297] nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025
+[ 2999.959524] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 3000.046345] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[ 3001.462656] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[ 3001.462666] nvidia 0000:00:07.0: vgaarb: deactivate vga console
+[ 3001.463741] nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes
+[ 3003.455724] [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+[ 3003.737751] nvidia-modeset: Unloading
+[ 3005.092562] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 3072.682148] nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025
+[ 3072.700919] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[ 3074.052632] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[ 3074.052645] nvidia 0000:00:07.0: vgaarb: deactivate vga console
+[ 3074.053842] nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes
+[ 3087.519120] [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+[ 3087.783713] nvidia-modeset: Unloading
+[ 3087.996486] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 3090.227435] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 3090.293746] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 3090.341427] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 3090.368819] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 3094.340855] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 3096.424022] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 3096.490788] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 3096.533265] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 3096.574835] nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025
+[ 3096.616284] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 3096.695277] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[ 3098.060985] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[ 3098.060999] nvidia 0000:00:07.0: vgaarb: deactivate vga console
+[ 3098.062154] nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes
+[ 3130.087152] virtio_blk virtio3: [vdb] new size: 732 512-byte logical blocks (375 kB/366 KiB)
+[ 3130.841398] [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+[ 3131.109549] nvidia-modeset: Unloading
+[ 3131.298228] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 3133.536388] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 3133.602544] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 3133.650162] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 3133.698353] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 3137.734264] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 3139.866498] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 3139.932972] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 3139.977957] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 3140.028596] nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025
+[ 3140.073275] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 3140.163902] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[ 3141.533390] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[ 3141.533401] nvidia 0000:00:07.0: vgaarb: deactivate vga console
+[ 3141.534474] nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes

@@ -1,0 +1,161 @@
+Independent audit of preserved RTX 3090 benchmark and validation
+18 October 2026
+
+Scope: read-only audit of outputs/rtx3090-tensor-unlock/tensor_probe.cu and
+validate.cu. No preserved file was edited. No remote VM was accessed.
+
+BOTTOM-LINE ASSESSMENT
+
+The current direct-MMA operation count is correct: m16n8k16 performs
+16*8*16 products plus their additions, or 4096 dense FLOPs per warp
+instruction. There are four live independent chains, four warps per block,
+and the grid size is explicit. CUDA event timing excludes CPU reference
+work and transfers. Distinct inputs for the four chains address the most
+obvious dead-chain elimination issue. The paired unchanged FP16 control,
+reversible stock/unlocked performance, matching outputs, and independent
+matrix reference together are strong evidence for the reported 3090 result.
+
+The following additions are needed for a more defensible Ada/Blackwell
+experiment; none requires weakening the objective or changing GPU settings.
+
+1. Verify the native instruction stream, not only the PTX text.
+
+   tensor_probe.cu:28 and :33 explicitly request different accumulator types.
+   Save cuobjdump --dump-sass and --dump-resource-usage output from the
+   actual executable. Expect native HMMA instructions with the relevant
+   F32/F16 types (and BF16/TF32 if tested). Check all four independent
+   chains and the loop trip count remain. Count operations from the PTX
+   shape once, not once per machine subinstruction or participating lane.
+   The reset at :39 makes completed earlier segments dead at the C++
+   level; although inline asm is volatile and this is not demonstrated
+   to have been eliminated, SASS must confirm it. The supplemental probe
+   consumes every segment before resetting, eliminating this ambiguity.
+
+   Build a native binary for each architecture (sm_89 for 4090, sm_120
+   for 5090); keep the exact same executable SHA256 through every mode
+   transition on that GPU. Do not compare a PTX-JIT baseline against a
+   newly compiled native unlocked run. Record nvcc/ptxas/driver versions.
+
+2. Add a precision sentinel that cannot pass with half accumulation.
+
+   All direct-MMA inputs and intermediate values in the preserved kernel
+   were deliberately chosen to be exactly representable in FP16. Its
+   output comparison therefore cannot distinguish FP32 accumulation from
+   an accidental FP16 substitution. The new precision_cycles_probe.cu
+   initializes each FP32 accumulator to 1024, then adds 257 matrix
+   products whose per-instruction contribution is exactly 1/256.
+   Expected FP32 result: 1025.00390625 in every output lane. The FP16
+   control remains near 1024, so it provides a clear precision separator.
+
+   This does not invalidate the old cuBLAS validation: its pseudorandom
+   signed products are exact multiples of 1/256, but sums generally need
+   more than 11 significant bits. The independent FP64-reference checks
+   can detect a genuinely half-accumulating replacement there.
+
+3. Separate clocks, scheduling, and issue rate.
+
+   Old code tests FP16 then FP32 as separate runs and has no in-kernel
+   clock counter. A driver-reported clock lock is insufficient if actual
+   clocks are not held. New probe interleaves an ABBA sequence and reports
+   both CUDA-event TFLOPS and per-SM clock64-span FLOPs/cycle. It also
+   records the SM IDs and block distribution plus static register/shared
+   resource usage. The cycle metric includes barriers, loop/checksum
+   overhead, scheduling, and time slicing: it is a diagnostic for paired
+   runs, not a claim of exact raw architectural peak. The same kernel,
+   launch dimensions, occupancy, and absence of other workloads must be
+   kept. Sweep 4/8/12 blocks per SM if an occupancy issue is suspected.
+
+   Genuine issue-rate improvement: substantially more FLOPs per SM cycle
+   in the FP32-accumulating path while the FP16 control remains stable,
+   correct results, unchanged native code, and reversible A/B/A state.
+   Only CUDA-event time improves while cycles remain unchanged: likely
+   clocks, not an issue-rate unlock. A changed kernel/library algorithm
+   is a software optimization until independently separated.
+
+4. The cuBLAS calls are a useful end-to-end check, not kernel selection proof.
+
+   CUBLAS_GEMM_DEFAULT_TENSOR_OP is deprecated. On sm_80+ the algorithm
+   enumerant does not force a particular Tensor Core implementation.
+   CUBLAS_COMPUTE_32F with half inputs is the important precision contract;
+   retain CUBLAS_MATH_DISALLOW_REDUCED_PRECISION_REDUCTION for consistency.
+   CUBLAS_GEMM_DEFAULT is preferable for new copies. Do not use
+   CUBLAS_COMPUTE_32F_FAST_16F / FAST_TF32 and call the result equivalent.
+   Use Nsight Systems/Compute kernel names and SASS when interpreting a
+   cuBLAS speedup. Preserve the same library build and environment.
+
+5. Port the validator's baseline identity, not the 3090-specific hash.
+
+   validate.cu:55 embeds 0x49def64b57a40161. It is appropriate for the
+   original fixed test case but should not be treated as an NVIDIA-wide
+   invariant. Generate and preserve each GPU's stock reference output
+   after independent reference validation, then compare unlocked output
+   to that. Reproducibility is only guaranteed by NVIDIA within a fixed
+   toolkit version, architecture, and SM count, subject to stream rules.
+
+   The 40 small matrix cases compare 2,404,488 output elements to an
+   independent reference. This is real full-output checking for those
+   cases, including four transpose combinations. It does not mean every
+   element of the 8192-square benchmark was independently checked.
+
+   Sustained test checks one complete output after each batch of 1000
+   GEMMs; preceding 999 outputs have already been overwritten. Describe
+   it as 102,000 GEMMs executed with 102 complete output checks, rather
+   than 102,000 independently checked GEMMs. All calls are error-checked
+   and synchronized, so persistent hardware/API failures remain covered.
+   Every-GEMM coverage would require a GPU validation reduction after
+   each GEMM or individually preserving outputs; this changes load/timing.
+
+6. Do not conflate GeForce Blackwell with datacenter Blackwell.
+
+   NVIDIA's PTX feature table and CUTLASS source explicitly exclude
+   sm_120/sm_121 from tcgen05/TMEM. Consumer Blackwell uses warp-level
+   mma.sync; attempting to add a missing tcgen05/TMEM path is not the
+   expected route to a 5090 throughput unlock. A 5090 native sm_120
+   mma.sync benchmark is appropriate. sm_120a/f targets are needed for
+   certain FP4/FP6/block-scaling features, not this FP16/BF16/TF32 probe.
+   These facts do not establish whether physical throughput is fused,
+   firmware gated, or modifiable; that requires the other investigations.
+
+SUPPLEMENTAL SOURCE AND RUN INSTRUCTIONS
+
+precision_cycles_probe.cu is self-contained CUDA C++17 and adds no driver
+or GPU-state writes. It was source-reviewed here, but this audit worker
+has no local nvcc; compilation and runtime validation must happen on the
+GPU workers before its outputs are evidence.
+
+  nvcc -std=c++17 -O3 -lineinfo -arch=sm_89 precision_cycles_probe.cu -o precision_cycles_probe
+  # Use -arch=sm_120 on the 5090, with a CUDA compiler that supports it.
+  sha256sum precision_cycles_probe
+  cuobjdump --dump-sass precision_cycles_probe > precision_cycles_probe.sass
+  cuobjdump --dump-resource-usage precision_cycles_probe > precision_cycles_probe.resources
+  ./precision_cycles_probe 8 8191 5 > stock-precision-cycles.jsonl
+  # Reuse this exact binary after the authorized mode transition.
+  ./precision_cycles_probe 8 8191 5 > unlocked-precision-cycles.jsonl
+  # Repeat after restoring stock, then after reapplying if possible.
+
+It prints every timed sample. Discard the first pair as warmup, then use
+the median per mode of CUDA-event TFLOPS and clock-normalized throughput.
+For BF16/TF32, discard the first sample of each mode. It allocates and
+reads outputs between runs, so this is a diagnostic of issue rate rather
+than a long-duration thermal saturation test. Retain the existing cuBLAS
+and sustained-load tests as separate evidence. An absence of a speedup
+in this bounded loop alone cannot prove no alternate instruction path
+could expose more hardware throughput.
+
+PRIMARY SOURCES
+
+PTX mma forms and target support; tcgen05 target table:
+https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#warp-level-matrix-instructions-mma
+https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#architecture-and-family-specific-features
+
+NVIDIA CUTLASS source explicitly redirecting consumer Blackwell away from
+tcgen05/TMEM to warp-level mma.sync:
+https://github.com/NVIDIA/cutlass/blob/main/python/CuTeDSL/cutlass/cute/nvgpu/tcgen05/mma.py
+
+cuBLAS precision modes, algorithm-enum limits, reproducibility contract:
+https://docs.nvidia.com/cuda/cublas/index.html#cublasmatht
+https://docs.nvidia.com/cuda/cublas/index.html#cublascomputetype-t
+https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility
+
+NVIDIA clock64 counter semantics (cycles include time slicing):
+https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/cpp-language-support.html#clock-and-clock64

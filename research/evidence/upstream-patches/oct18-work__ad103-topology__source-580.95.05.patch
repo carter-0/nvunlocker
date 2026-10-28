@@ -1,0 +1,108 @@
+diff --git a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+index e262e8f..3f9e916 100644
+--- a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
++++ b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+@@ -4060,8 +4060,32 @@ kgspUnloadRm_IMPL
+ {
+     NV_STATUS rpcStatus = NV_OK;
+     NV_STATUS status;
+-    NvBool bInPmTransition = (unloadMode != KGSP_UNLOAD_MODE_NORMAL);
+-    NvBool bGc6Entering = (unloadMode == KGSP_UNLOAD_MODE_GC6_ENTER);
++    NvBool bInPmTransition;
++    NvBool bGc6Entering;
++    NvBool bAd103SrProbe =
++        (((pGpu->idInfo.PCIDeviceID >> 16) == 0x2705U) &&
++         (pGpu->idInfo.PCISubDeviceID == 0x571219DAU) &&
++         (unloadMode == KGSP_UNLOAD_MODE_NORMAL));
++
++    if (bAd103SrProbe)
++    {
++        status = kgspPrepareSuspendResumeData_HAL(pGpu, pKernelGsp);
++        if (status == NV_OK)
++        {
++            unloadMode = KGSP_UNLOAD_MODE_SR_SUSPEND;
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_SR_PROBE prepared suspend snapshot buffer\n");
++        }
++        else
++        {
++            bAd103SrProbe = NV_FALSE;
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_SR_PROBE prepare failed status=%x\n", status);
++        }
++    }
++
++    bInPmTransition = (unloadMode != KGSP_UNLOAD_MODE_NORMAL);
++    bGc6Entering = (unloadMode == KGSP_UNLOAD_MODE_GC6_ENTER);
+ 
+     NV_PRINTF(LEVEL_INFO, "unloading GSP-RM\n");
+     NV_RM_RPC_UNLOADING_GUEST_DRIVER(pGpu, rpcStatus, bInPmTransition, bGc6Entering, newPmLevel);
+@@ -4085,6 +4109,68 @@ kgspUnloadRm_IMPL
+     // Teardown remaining GSP state
+     status = kgspTeardown_HAL(pGpu, pKernelGsp, unloadMode);
+ 
++    if (bAd103SrProbe && (status == NV_OK) &&
++        (pKernelGsp->pSRRadix3Descriptor != NULL))
++    {
++        const NvU64 pageSize = LIBOS_MEMORY_REGION_RADIX_PAGE_SIZE;
++        const NvU64 entriesLog2 = LIBOS_MEMORY_REGION_RADIX_PAGE_LOG2 - 3;
++        const NvU64 srSize =
++            (pKernelGsp->pWprMeta->frtsOffset +
++             pKernelGsp->pWprMeta->frtsSize) -
++            pKernelGsp->pWprMeta->gspFwWprStart;
++        NvU64 radixPages[4];
++        NvU64 pageTablePages = 0;
++        NvU64 dataOffset;
++        NvU64 imageOffset;
++        NvU64 mapOffset;
++        NvP64 pVa = NvP64_NULL;
++        NvP64 pPriv = NvP64_NULL;
++        NvU32 *pWords;
++        NvU32 i;
++
++        portMemSet(radixPages, 0, sizeof(radixPages));
++        radixPages[3] = (srSize + pageSize - 1) >>
++                        LIBOS_MEMORY_REGION_RADIX_PAGE_LOG2;
++        for (i = 3; i > 0; i--)
++            radixPages[i - 1] = ((radixPages[i] - 1) >> entriesLog2) + 1;
++        for (i = 0; i < 3; i++)
++            pageTablePages += radixPages[i];
++
++        dataOffset = pageTablePages << LIBOS_MEMORY_REGION_RADIX_PAGE_LOG2;
++        imageOffset = pKernelGsp->pWprMeta->gspFwOffset -
++                      pKernelGsp->pWprMeta->gspFwWprStart;
++        mapOffset = dataOffset + imageOffset;
++
++        status = memdescMap(pKernelGsp->pSRRadix3Descriptor,
++                            mapOffset,
++                            64,
++                            NV_TRUE,
++                            NV_PROTECT_WRITEABLE,
++                            &pVa,
++                            &pPriv);
++        if ((status == NV_OK) && (pVa != NvP64_NULL))
++        {
++            pWords = KERNEL_POINTER_FROM_NvP64(NvU32 *, pVa);
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_SR_PROBE size=%llx dataOff=%llx imageOff=%llx mapOff=%llx words=%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x\n",
++                srSize, dataOffset, imageOffset, mapOffset,
++                pWords[0], pWords[1], pWords[2], pWords[3],
++                pWords[4], pWords[5], pWords[6], pWords[7]);
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_SR_PROBE2 words=%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x\n",
++                pWords[8], pWords[9], pWords[10], pWords[11],
++                pWords[12], pWords[13], pWords[14], pWords[15]);
++            memdescUnmap(pKernelGsp->pSRRadix3Descriptor,
++                         NV_TRUE, pVa, pPriv);
++        }
++        else
++        {
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_SR_PROBE map failed status=%x offset=%llx\n",
++                status, mapOffset);
++        }
++    }
++
+     //
+     // To fix boot issue after GPU reset on ESXi config:
+     // We still do not have root cause but looks like some sanity is failing during boot after reset is done.

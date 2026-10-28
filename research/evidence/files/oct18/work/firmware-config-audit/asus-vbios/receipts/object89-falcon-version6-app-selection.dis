@@ -1,0 +1,33 @@
+0118f8e4 9307f004   addi       a5, zero, 0x4f
+0118f8e8 e3e93739   bltu       a5, s3, 0xb92
+0118f8ec e3900c36   bnez       s9, 0xb60
+0118f8f0 832784ce   lw         a5, -0x318(s0)
+0118f8f4 13f70704   andi       a4, a5, 0x40
+0118f8f8 63030774   beqz       a4, 0x746
+0118f8fc 033704c9   ld         a4, -0x370(s0)
+0118f900 15cf       c.beqz     a4, 0x3c
+0118f902 13f70708   andi       a4, a5, 0x80
+0118f906 1deb       c.bnez     a4, 0x36
+0118f908 13079004   addi       a4, zero, 0x49
+0118f90c 6361f774   bltu       a4, a5, 0x742
+0118f910 13079004   addi       a4, zero, 0x49
+0118f914 6364f702   bltu       a4, a5, 0x28
+0118f918 1737aa00   auipc      a4, 0xaa3
+0118f91c 1307c70d   addi       a4, a4, 0xdc
+0118f920 8a07       c.slli     a5, 2
+0118f922 ba97       c.add      a5, a4
+0118f924 9c43       c.lw       a5, 0(a5)
+0118f926 ba97       c.add      a5, a4
+0118f928 8287       c.jr       a5
+0118f92a 13079008   addi       a4, zero, 0x89
+0118f92e 6397e700   bne        a5, a4, 0xe
+0118f932 83472a26   lbu        a5, 0x262(s4)
+0118f936 99c3       c.beqz     a5, 6
+0118f938 6fe04ff1   j          -0x18ec
+0118f93c 033784c8   ld         a4, -0x378(s0)
+0118f940 832744d4   lw         a5, -0x2bc(s0)
+0118f944 0527       c.addiw    a4, 1
+0118f946 2334e4c8   sd         a4, -0x378(s0)
+0118f94a e373f746   bgeu       a4, a5, 0xc66
+0118f94e 832704d4   lw         a5, -0x2c0(s0)
+0118f952 6fe02fe8   j          -0x197e

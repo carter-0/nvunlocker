@@ -1,0 +1,70 @@
+
+/opt/l40-unlock/bootstrap-nvidia.ko:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000249090 <_kgspAd102FillOpenPlmPayload>:
+  249090:	48 83 fe 03          	cmp    $0x3,%rsi
+  249094:	76 2e                	jbe    2490c4 <_kgspAd102FillOpenPlmPayload+0x34>
+  249096:	0f b7 0d 00 00 00 00 	movzwl 0x0(%rip),%ecx        # 24909d <_kgspAd102FillOpenPlmPayload+0xd>
+  24909d:	31 c0                	xor    %eax,%eax
+  24909f:	90                   	nop
+  2490a0:	89 c2                	mov    %eax,%edx
+  2490a2:	c6 04 17 9c          	movb   $0x9c,(%rdi,%rdx,1)
+  2490a6:	8d 50 01             	lea    0x1(%rax),%edx
+  2490a9:	66 89 0c 17          	mov    %cx,(%rdi,%rdx,1)
+  2490ad:	8d 50 03             	lea    0x3(%rax),%edx
+  2490b0:	c6 04 17 00          	movb   $0x0,(%rdi,%rdx,1)
+  2490b4:	48 89 c2             	mov    %rax,%rdx
+  2490b7:	48 83 c0 04          	add    $0x4,%rax
+  2490bb:	48 83 c2 08          	add    $0x8,%rdx
+  2490bf:	48 39 d6             	cmp    %rdx,%rsi
+  2490c2:	73 dc                	jae    2490a0 <_kgspAd102FillOpenPlmPayload+0x10>
+  2490c4:	48 b8 6f 25 00 00 02 	movabs $0x7a020000256f,%rax
+  2490cb:	7a 00 00 
+  2490ce:	c7 87 00 11 00 00 07 	movl   $0x7,0x1100(%rdi)
+  2490d5:	00 00 00 
+  2490d8:	48 89 87 7c f9 00 00 	mov    %rax,0xf97c(%rdi)
+  2490df:	48 b8 c0 21 00 00 1e 	movabs $0x771e000021c0,%rax
+  2490e6:	77 00 00 
+  2490e9:	c7 87 48 f9 00 00 ff 	movl   $0xffffffff,0xf948(%rdi)
+  2490f0:	ff ff ff 
+  2490f3:	c7 87 50 f9 00 00 b2 	movl   $0x21b2,0xf950(%rdi)
+  2490fa:	21 00 00 
+  2490fd:	c7 87 60 f9 00 00 04 	movl   $0x823804,0xf960(%rdi)
+  249104:	38 82 00 
+  249107:	c7 87 68 f9 00 00 fc 	movl   $0x33fc,0xf968(%rdi)
+  24910e:	33 00 00 
+  249111:	c7 87 74 f9 00 00 00 	movl   $0x0,0xf974(%rdi)
+  249118:	00 00 00 
+  24911b:	c7 87 84 f9 00 00 00 	movl   $0x0,0xf984(%rdi)
+  249122:	00 00 00 
+  249125:	48 c7 87 8c f9 00 00 	movq   $0x7a02,0xf98c(%rdi)
+  24912c:	02 7a 00 00 
+  249130:	c7 87 98 f9 00 00 fc 	movl   $0x33fc,0xf998(%rdi)
+  249137:	33 00 00 
+  24913a:	c7 87 a4 f9 00 00 00 	movl   $0x0,0xf9a4(%rdi)
+  249141:	00 00 00 
+  249144:	c7 87 ac f9 00 00 2f 	movl   $0x302f,0xf9ac(%rdi)
+  24914b:	30 00 00 
+  24914e:	c7 87 bc f9 00 00 b2 	movl   $0x21b2,0xf9bc(%rdi)
+  249155:	21 00 00 
+  249158:	c7 87 cc f9 00 00 03 	movl   $0x3,0xf9cc(%rdi)
+  24915f:	00 00 00 
+  249162:	c7 87 d4 f9 00 00 fc 	movl   $0x33fc,0xf9d4(%rdi)
+  249169:	33 00 00 
+  24916c:	48 89 87 e8 f9 00 00 	mov    %rax,0xf9e8(%rdi)
+  249173:	c3                   	ret    
+
+Disassembly of section .exit.text:
+
+Disassembly of section .text.unlikely:
+
+Disassembly of section .init.text:
+
+Disassembly of section .altinstr_replacement:
+
+Disassembly of section .altinstr_aux:
+
+Disassembly of section .static_call.text:

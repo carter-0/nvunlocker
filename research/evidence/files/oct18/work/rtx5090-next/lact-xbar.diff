@@ -1,0 +1,1465 @@
+diff --git a/docs/CONFIG.md b/docs/CONFIG.md
+index 52d253cbd..969b7f560 100644
+--- a/docs/CONFIG.md
++++ b/docs/CONFIG.md
+@@ -213,6 +213,18 @@ gpus:
+     mem_clock_offsets:
+       0: 200
+ 
++    # Clockspeed offset values in MHz for the clock domains Nvidia does not expose
++    # through its normal interface, keyed by domain id: 1 is XBAR, 2 is SYS and
++    # 20 is NVD. Only the domains the card reports as adjustable are accepted.
++    clock_domain_offsets:
++      1: 500
++    # Voltage offset values in mV for those same domains, keyed by domain id.
++    # Each one shifts how much voltage its domain asks for at a given clockspeed,
++    # and the domains share the MSVDD rail, so a positive offset lowers that
++    # domain's clocks and a negative one raises them. Limited to +-50.
++    clock_domain_voltage_offsets:
++      1: -10
++
+ # Settings profiles
+ profiles:
+   # Name of the profile
+diff --git a/lact-daemon/src/server/gpu_controller/nvidia.rs b/lact-daemon/src/server/gpu_controller/nvidia.rs
+index 8b2d99680..b2ae3a041 100644
+--- a/lact-daemon/src/server/gpu_controller/nvidia.rs
++++ b/lact-daemon/src/server/gpu_controller/nvidia.rs
+@@ -18,15 +18,16 @@ use amdgpu_sysfs::{
+     hw_mon::Temperature,
+ };
+ use anyhow::{Context, anyhow, bail, ensure};
+-use driver::DriverHandle;
++use driver::{ClockDomainOffset, DriverHandle};
+ use futures::{FutureExt, future::LocalBoxFuture};
+ use indexmap::IndexMap;
+ use lact_schema::{
+     ActivePowerStates, CacheInfo, ClocksInfo, ClocksTable, ClockspeedStats, DeviceApiInfo,
+     DeviceFlag, DeviceInfo, DeviceStats, DeviceType, DrmInfo, DrmMemoryInfo, FanControlMode,
+-    FanStats, IntelDrmInfo, LinkInfo, NvidiaClockOffset, NvidiaClocksTable, NvidiaThermalInfo,
+-    NvidiaVfPoint, NvidiaVoltageBoost, PmfwInfo, PowerState, PowerStates, PowerStats, ProcessInfo,
+-    ProcessList, ProcessType, ProcessUtilizationType, TemperatureEntry, VoltageStats, VramStats,
++    FanStats, IntelDrmInfo, LinkInfo, NvidiaClockDomainOffset, NvidiaClockOffset,
++    NvidiaClocksTable, NvidiaThermalInfo, NvidiaVfPoint, NvidiaVoltageBoost, PmfwInfo, PowerState,
++    PowerStates, PowerStats, ProcessInfo, ProcessList, ProcessType, ProcessUtilizationType,
++    TemperatureEntry, VoltageStats, VramStats,
+     config::{FanControlSettings, FanCurve, GpuConfig, NvidiaCurvePoint},
+ };
+ use nvapi::NvApi;
+@@ -58,6 +59,18 @@ const SUPPORTED_UTIL_TYPES: &[ProcessUtilizationType] = &[
+ 
+ const VOLTAGE_BOOST_RANGE: RangeInclusive<i32> = 0..=100;
+ 
++/// The driver reports no range for per-domain rail offsets anywhere in the domain
++/// info, and reading the control block back only echoes whatever was written, so
++/// there is nothing to derive a limit from.
++///
++/// This is a guard rail, not a safe range: the only envelope anyone has actually
++/// tested end to end on Blackwell is +-50mV, and offsets well inside it are enough
++/// to make a card fail. It is deliberately not widened past what has been
++/// exercised, because an offset that the board does not honour cannot be observed
++/// through any readback, and one it honours badly corrupts memory traffic rather
++/// than failing cleanly.
++const MAX_MSVDD_OFFSET_MV: i32 = 50;
++
+ pub struct NvidiaGpuController {
+     nvml: Rc<Nvml>,
+     common: CommonControllerInfo,
+@@ -76,6 +89,7 @@ pub struct NvidiaGpuController {
+     // Check if reset is needed to avoid unnecessarily going to nvapi
+     vf_curve_written: Cell<bool>,
+     voltage_boost_written: Cell<bool>,
++    clock_domain_offsets_written: Cell<bool>,
+ }
+ 
+ impl NvidiaGpuController {
+@@ -122,7 +136,7 @@ impl NvidiaGpuController {
+ 
+         let minor_number = device.minor_number()?;
+ 
+-        let driver_handle = match DriverHandle::open(minor_number) {
++        let driver_handle = match DriverHandle::open(minor_number, &common.get_slot_info()?) {
+             Ok(handle) => {
+                 debug!("opened Nvidia driver handle");
+                 Some(handle)
+@@ -151,6 +165,7 @@ impl NvidiaGpuController {
+             last_applied_vram_locked_clocks: RefCell::new(None),
+             vf_curve_written: Cell::new(false),
+             voltage_boost_written: Cell::new(false),
++            clock_domain_offsets_written: Cell::new(false),
+         })
+     }
+ 
+@@ -519,6 +534,120 @@ impl NvidiaGpuController {
+         Ok(())
+     }
+ 
++    /// Reports the offsets of clock domains that NVML does not expose, such as XBAR.
++    fn get_clock_domain_offsets(&self) -> Vec<NvidiaClockDomainOffset> {
++        let Some(handle) = &self.driver_handle else {
++            return Vec::new();
++        };
++
++        let domains = match handle.get_clock_domains() {
++            Ok(domains) => domains,
++            Err(err) => {
++                debug!("could not read clock domain offsets: {err:#}");
++                return Vec::new();
++            }
++        };
++
++        domains
++            .into_iter()
++            .filter_map(|state| {
++                let domain = NvGpuClockDomainId::from_id(state.domain)?;
++
++                Some(NvidiaClockDomainOffset {
++                    domain: state.domain,
++                    name: domain.to_string(),
++                    freq: NvidiaClockOffset {
++                        current: state.freq_offset_khz / 1000,
++                        min: state.min_offset_mhz,
++                        max: state.max_offset_mhz,
++                    },
++                    voltage: Some(NvidiaClockOffset {
++                        current: state.msvdd_offset_uv / 1000,
++                        min: -MAX_MSVDD_OFFSET_MV,
++                        max: MAX_MSVDD_OFFSET_MV,
++                    }),
++                })
++            })
++            .collect()
++    }
++
++    fn apply_clock_domain_offsets(
++        &self,
++        freq_offsets: &IndexMap<u32, i32>,
++        voltage_offsets: &IndexMap<u32, i32>,
++    ) -> anyhow::Result<()> {
++        if freq_offsets.is_empty() && voltage_offsets.is_empty() {
++            return Ok(());
++        }
++
++        let handle = self
++            .driver_handle
++            .as_ref()
++            .context("Nvidia driver interface not available")?;
++
++        let domains = freq_offsets.keys().chain(voltage_offsets.keys());
++
++        let mut offsets = Vec::new();
++        for domain in domains {
++            if offsets
++                .iter()
++                .any(|offset: &ClockDomainOffset| offset.domain == *domain)
++            {
++                continue;
++            }
++
++            ensure!(
++                NvGpuClockDomainId::from_id(*domain).is_some(),
++                "Clock domain {domain} is not adjustable"
++            );
++
++            let voltage_offset_mv = voltage_offsets.get(domain).copied().unwrap_or(0);
++            ensure!(
++                (-MAX_MSVDD_OFFSET_MV..=MAX_MSVDD_OFFSET_MV).contains(&voltage_offset_mv),
++                "MSVDD offset {voltage_offset_mv}mV of domain {domain} is out of range"
++            );
++
++            offsets.push(ClockDomainOffset {
++                domain: *domain,
++                freq_offset_khz: freq_offsets.get(domain).copied().unwrap_or(0) * 1000,
++                msvdd_offset_uv: voltage_offset_mv * 1000,
++            });
++        }
++
++        if offsets.is_empty() {
++            return Ok(());
++        }
++
++        debug!("applying clock domain offsets: {offsets:?}");
++        handle.set_clock_domain_offsets(&offsets)?;
++        self.clock_domain_offsets_written.set(true);
++
++        Ok(())
++    }
++
++    fn reset_clock_domain_offsets(&self) -> anyhow::Result<()> {
++        let handle = self
++            .driver_handle
++            .as_ref()
++            .context("Nvidia driver interface not available")?;
++
++        let offsets = handle
++            .get_clock_domains()?
++            .into_iter()
++            .filter(|state| NvGpuClockDomainId::from_id(state.domain).is_some())
++            .map(|state| ClockDomainOffset {
++                domain: state.domain,
++                freq_offset_khz: 0,
++                msvdd_offset_uv: 0,
++            })
++            .collect::<Vec<_>>();
++
++        handle.set_clock_domain_offsets(&offsets)?;
++        self.clock_domain_offsets_written.set(false);
++
++        Ok(())
++    }
++
+     fn reset_target_temp(&self) -> anyhow::Result<()> {
+         if let Some(initial) = self.initial_target_temp {
+             let device = self.device();
+@@ -1180,6 +1309,7 @@ impl GpuController for NvidiaGpuController {
+             vram_clock_range,
+             gpu_vf_curve,
+             voltage_boost,
++            clock_domain_offsets: self.get_clock_domain_offsets(),
+         };
+ 
+         Ok(ClocksInfo {
+@@ -1283,6 +1413,12 @@ impl GpuController for NvidiaGpuController {
+                     .context("Could not apply VF curve")?;
+             }
+ 
++            self.apply_clock_domain_offsets(
++                &clocks.clock_domain_offsets,
++                &clocks.clock_domain_voltage_offsets,
++            )
++            .context("Could not apply clock domain offsets")?;
++
+             if let Some(percent) = clocks.voltage_boost
+                 && let Err(err) = self.apply_voltage_boost(percent)
+             {
+@@ -1414,6 +1550,11 @@ impl GpuController for NvidiaGpuController {
+             self.reset_vf_curve().context("Could not reset VF curve")?;
+         }
+ 
++        if self.clock_domain_offsets_written.get() {
++            self.reset_clock_domain_offsets()
++                .context("Could not reset clock domain offsets")?;
++        }
++
+         if self.voltage_boost_written.get() {
+             self.reset_voltage_boost()
+                 .context("Could not reset voltage boost")?;
+diff --git a/lact-daemon/src/server/gpu_controller/nvidia/driver.rs b/lact-daemon/src/server/gpu_controller/nvidia/driver.rs
+index 60236b12e..30c28af0e 100644
+--- a/lact-daemon/src/server/gpu_controller/nvidia/driver.rs
++++ b/lact-daemon/src/server/gpu_controller/nvidia/driver.rs
+@@ -1,3 +1,5 @@
++mod device_id;
++
+ use std::{
+     fs::File,
+     mem,
+@@ -39,7 +41,8 @@ use crate::bindings::nvidia::{
+ use crate::bindings::nvidia::{
+     NV04_DISPLAY_COMMON, NV0073_CTRL_CMD_DP_GET_LINK_CONFIG, NV0073_CTRL_DP_GET_LINK_CONFIG_PARAMS,
+ };
+-use anyhow::{Context, bail};
++use crate::server::gpu_controller::PciSlotInfo;
++use anyhow::{Context, bail, ensure};
+ use lact_schema::RopInfo;
+ use nix::ioctl_readwrite;
+ 
+@@ -57,7 +60,7 @@ pub struct DriverHandle {
+ }
+ 
+ impl DriverHandle {
+-    pub fn open(minor_number: u32) -> anyhow::Result<Self> {
++    pub fn open(minor_number: u32, pci_slot: &PciSlotInfo) -> anyhow::Result<Self> {
+         let nvidiactl_fd: OwnedFd = File::options()
+             .read(true)
+             .write(true)
+@@ -68,9 +71,37 @@ impl DriverHandle {
+         let client_handle: NvHandle = unsafe {
+             let mut client_request: NVOS21_PARAMETERS = mem::zeroed();
+             rm_alloc_nvos21(nvidiactl_fd.as_raw_fd(), &raw mut client_request)?;
++            ensure!(
++                client_request.status == 0,
++                "Could not allocate Nvidia RM client"
++            );
+             client_request.hObjectNew
+         };
+ 
++        // /dev/nvidiaN minors and RM device instances can have different orders.
++        // Resolve the RM object by PCI identity before opening its device class.
++        let (device_instance, subdevice_instance) =
++            device_id::resolve_gpu_instance(pci_slot, |cmd, params| {
++                let mut request = NVOS54_PARAMETERS {
++                    hClient: client_handle,
++                    hObject: client_handle,
++                    cmd,
++                    flags: 0,
++                    params: params.as_mut_ptr().cast(),
++                    paramsSize: params.len().try_into()?,
++                    status: 0,
++                };
++                unsafe {
++                    rm_control_nvos54(nvidiactl_fd.as_raw_fd(), &raw mut request)?;
++                }
++                ensure!(
++                    request.status == 0,
++                    "Nvidia root request {cmd:#x} failed: {:#x}",
++                    request.status
++                );
++                Ok(())
++            })?;
++
+         let device_fd: OwnedFd = File::options()
+             .read(true)
+             .write(true)
+@@ -82,7 +113,7 @@ impl DriverHandle {
+             register_fd(device_fd.as_raw_fd(), &mut nvidiactl_fd.as_raw_fd())?;
+ 
+             let mut alloc_params: NV0080_ALLOC_PARAMETERS = mem::zeroed();
+-            alloc_params.deviceId = minor_number;
++            alloc_params.deviceId = device_instance;
+ 
+             alloc_object(
+                 client_handle,
+@@ -95,6 +126,7 @@ impl DriverHandle {
+ 
+         let subdevice_handle: NvHandle = unsafe {
+             let mut alloc_params: NV2080_ALLOC_PARAMETERS = mem::zeroed();
++            alloc_params.subDeviceId = subdevice_instance;
+ 
+             alloc_object(
+                 client_handle,
+@@ -244,6 +276,105 @@ impl DriverHandle {
+         Ok(params)
+     }
+ 
++    /// Reads the offset state of every clock domain that can be adjusted.
++    ///
++    /// Domains that report a zero offset range are skipped, as they are read-only.
++    pub fn get_clock_domains(&self) -> anyhow::Result<Vec<ClockDomainState>> {
++        let mut info: ClkDomainsInfoParams = unsafe { mem::zeroed() };
++        unsafe {
++            self.query_rm_control(NV2080_CTRL_CMD_CLK_CLK_DOMAINS_GET_INFO, &mut info)?;
++        }
++
++        let control = self.get_clock_domains_control(info.domain_mask)?;
++
++        let mut domains = Vec::new();
++        for index in 0..CLK_DOMAIN_COUNT {
++            if info.domain_mask & (1 << index) == 0 {
++                continue;
++            }
++
++            let entry = &info.domains[index];
++            // A single set bit identifies the domain; anything else is not a domain
++            // we know how to name.
++            if !entry.domain_bit.is_power_of_two() {
++                continue;
++            }
++            let Some((min_offset_mhz, max_offset_mhz)) = entry.offset_range_mhz() else {
++                continue;
++            };
++
++            domains.push(ClockDomainState {
++                domain: entry.domain_bit.trailing_zeros(),
++                freq_offset_khz: control.domains[index].freq_offset_khz,
++                msvdd_offset_uv: control.domains[index].voltage_offsets_uv[MSVDD_RAIL_INDEX],
++                min_offset_mhz,
++                max_offset_mhz,
++            });
++        }
++
++        Ok(domains)
++    }
++
++    /// Applies frequency and MSVDD offsets to the given clock domains.
++    ///
++    /// The RM control writes the whole domain group in one transaction, so the
++    /// current block is read back first and domains that were not requested keep
++    /// their existing values.
++    pub fn set_clock_domain_offsets(&self, offsets: &[ClockDomainOffset]) -> anyhow::Result<()> {
++        let mut info: ClkDomainsInfoParams = unsafe { mem::zeroed() };
++        unsafe {
++            self.query_rm_control(NV2080_CTRL_CMD_CLK_CLK_DOMAINS_GET_INFO, &mut info)?;
++        }
++
++        let mut control = self.get_clock_domains_control(info.domain_mask)?;
++
++        for offset in offsets {
++            let index = (0..CLK_DOMAIN_COUNT)
++                .filter(|index| info.domain_mask & (1 << index) != 0)
++                .find(|index| info.domains[*index].domain_bit == 1 << offset.domain)
++                .with_context(|| format!("GPU has no clock domain {}", offset.domain))?;
++
++            let (min_mhz, max_mhz) = info.domains[index]
++                .offset_range_mhz()
++                .with_context(|| format!("Clock domain {} is not adjustable", offset.domain))?;
++
++            let requested_mhz = offset.freq_offset_khz / 1000;
++            if requested_mhz < min_mhz || requested_mhz > max_mhz {
++                bail!(
++                    "Clock offset {requested_mhz}MHz is outside of the range \
++                     {min_mhz}..{max_mhz} of domain {}",
++                    offset.domain,
++                );
++            }
++
++            let entry = &mut control.domains[index];
++            entry.freq_offset_mode = FREQ_OFFSET_MODE_KHZ;
++            entry.freq_offset_khz = offset.freq_offset_khz;
++            entry.voltage_offsets_uv[MSVDD_RAIL_INDEX] = offset.msvdd_offset_uv;
++        }
++
++        unsafe {
++            self.query_rm_control(NV2080_CTRL_CMD_CLK_CLK_DOMAINS_SET_CONTROL, &mut control)
++                .context("Could not apply clock domain offsets")?;
++        }
++
++        Ok(())
++    }
++
++    fn get_clock_domains_control(
++        &self,
++        domain_mask: u32,
++    ) -> anyhow::Result<ClkDomainsControlParams> {
++        let mut control: ClkDomainsControlParams = unsafe { mem::zeroed() };
++        // The driver rejects a mask with bits set for domains that do not exist,
++        // so this has to be the mask reported by GET_INFO.
++        control.domain_mask = domain_mask;
++        unsafe {
++            self.query_rm_control(NV2080_CTRL_CMD_CLK_CLK_DOMAINS_GET_CONTROL, &mut control)?;
++        }
++        Ok(control)
++    }
++
+     fn get_fb_info(&self, stat_index: u32) -> anyhow::Result<u32> {
+         let mut info_list = vec![NV2080_CTRL_FB_INFO {
+             index: stat_index,
+@@ -292,6 +423,132 @@ impl DriverHandle {
+     }
+ }
+ 
++/// Undocumented RM controls for the clock domain board object group.
++///
++/// These are the same commands that `libnvidia-api.so.1` issues internally for its
++/// `ClockClientClkDomains*` entry points. They are not part of the public headers,
++/// so the parameter layouts below were recovered from the driver's own translation
++/// code and verified against an RTX 5090 on driver 610.57.04. Treat them as
++/// branch-specific: every field is validated against `GET_INFO` before use, and a
++/// layout change should surface as a failed control rather than a bad write.
++const NV2080_CTRL_CMD_CLK_CLK_DOMAINS_GET_INFO: u32 = 0x2080_9019;
++const NV2080_CTRL_CMD_CLK_CLK_DOMAINS_GET_CONTROL: u32 = 0x2080_901b;
++const NV2080_CTRL_CMD_CLK_CLK_DOMAINS_SET_CONTROL: u32 = 0x2080_d01c;
++
++const CLK_DOMAIN_COUNT: usize = 32;
++
++/// Index of the MSVDD rail within a domain's per-rail voltage offsets.
++const MSVDD_RAIL_INDEX: usize = 1;
++
++/// The only offset mode the driver accepts; the offset is a plain signed kHz value.
++const FREQ_OFFSET_MODE_KHZ: u8 = 0;
++
++/// Offsets currently applied to one adjustable clock domain.
++#[derive(Debug, Clone, Copy)]
++pub struct ClockDomainState {
++    /// NvAPI clock domain id, matching [`NvGpuClockDomainId`](super::nvapi::NvGpuClockDomainId).
++    pub domain: u32,
++    pub freq_offset_khz: i32,
++    pub msvdd_offset_uv: i32,
++    pub min_offset_mhz: i32,
++    pub max_offset_mhz: i32,
++}
++
++/// Offsets to apply to one clock domain.
++#[derive(Debug, Clone, Copy)]
++pub struct ClockDomainOffset {
++    pub domain: u32,
++    pub freq_offset_khz: i32,
++    pub msvdd_offset_uv: i32,
++}
++
++#[repr(C)]
++#[derive(Clone, Copy)]
++struct ClkDomainsInfoParams {
++    obj_mask: u32,
++    /// Bit `i` is set when entry `i` of `domains` is populated.
++    domain_mask: u32,
++    _reserved: [u8; 0x28],
++    domains: [ClkDomainInfo; CLK_DOMAIN_COUNT],
++}
++
++/// Board object type of a clock domain, at the start of every info entry.
++///
++/// The layout of the rest of the entry depends on it, and two of them are known:
++/// Blackwell reports `0x10`, while the generations before it report `0x0b` with
++/// everything after the parent object shifted four bytes back. An entry of any
++/// other type is left alone rather than read at a guessed offset.
++///
++/// The older layout was measured on an RTX 2000 Ada: with the core clock pinned
++/// at 2430MHz by a memory copy, a +300MHz offset on XBAR took it from 2130 to
++/// 2430MHz and -300MHz took it to 1830MHz, returning to 2130MHz when cleared.
++const CLK_DOMAIN_TYPE_35: u8 = 0x10;
++const CLK_DOMAIN_TYPE_3X: u8 = 0x0b;
++
++/// Offset of the frequency offset range within an info entry, per object type.
++const RANGE_OFFSET_35: usize = 0x26;
++const RANGE_OFFSET_3X: usize = 0x22;
++
++#[repr(C)]
++#[derive(Clone, Copy)]
++struct ClkDomainInfo {
++    obj_type: u8,
++    _obj_reserved: [u8; 3],
++    /// `1 << domain id`, where the id matches the NvAPI clock domain enum.
++    domain_bit: u32,
++    /// Read positionally, because the field layout moves with `obj_type`.
++    tail: [u8; 0x178],
++}
++
++impl ClkDomainInfo {
++    /// The allowed frequency offset range in MHz, if the domain accepts offsets.
++    ///
++    /// Returns `None` for domains that report a zero range, and for object types
++    /// whose layout is not known.
++    fn offset_range_mhz(&self) -> Option<(i32, i32)> {
++        let range_offset = match self.obj_type {
++            CLK_DOMAIN_TYPE_35 => RANGE_OFFSET_35,
++            CLK_DOMAIN_TYPE_3X => RANGE_OFFSET_3X,
++            _ => return None,
++        };
++
++        let at = range_offset - mem::offset_of!(Self, tail);
++        let min = i16::from_le_bytes(self.tail[at..at + 2].try_into().unwrap());
++        let max = i32::from_le_bytes(self.tail[at + 2..at + 6].try_into().unwrap());
++
++        (max > 0).then_some((i32::from(min), max))
++    }
++}
++
++#[repr(C)]
++#[derive(Clone, Copy)]
++struct ClkDomainsControlParams {
++    obj_mask: u32,
++    domain_mask: u32,
++    _reserved: [u8; 0x34],
++    domains: [ClkDomainControl; CLK_DOMAIN_COUNT],
++}
++
++#[repr(C)]
++#[derive(Clone, Copy)]
++struct ClkDomainControl {
++    obj_type: u32,
++    _reserved_1: u32,
++    freq_offset_mode: u8,
++    _reserved_2: [u8; 3],
++    freq_offset_khz: i32,
++    /// Per-rail voltage offsets in microvolts. Index [`MSVDD_RAIL_INDEX`] is MSVDD.
++    voltage_offsets_uv: [i32; 4],
++    _reserved_3: [u8; 0x20],
++}
++
++// The RM validates the parameter size, so a layout mistake would corrupt the
++// request rather than fail cleanly.
++const _: () = assert!(mem::size_of::<ClkDomainInfo>() == 0x180);
++const _: () = assert!(mem::size_of::<ClkDomainsInfoParams>() == 0x3030);
++const _: () = assert!(mem::size_of::<ClkDomainControl>() == 0x40);
++const _: () = assert!(mem::size_of::<ClkDomainsControlParams>() == 0x83c);
++
+ #[cfg(feature = "display-info")]
+ pub fn connector_id_to_display_id(connector_id: u32, drm_device: RawFd) -> anyhow::Result<u32> {
+     let mut params = drm_nvidia_get_dpy_id_for_connector_id_params {
+diff --git a/lact-daemon/src/server/gpu_controller/nvidia/driver/device_id.rs b/lact-daemon/src/server/gpu_controller/nvidia/driver/device_id.rs
+new file mode 100644
+index 000000000..3e937399e
+--- /dev/null
++++ b/lact-daemon/src/server/gpu_controller/nvidia/driver/device_id.rs
+@@ -0,0 +1,122 @@
++use crate::server::gpu_controller::PciSlotInfo;
++use anyhow::{bail, ensure};
++
++// Public NV01_ROOT queries from NVIDIA's ctrl0000gpu.h. These queries resolve
++// PCI identity to the RM device/subdevice instance numbers used by NV0080 and
++// NV2080 allocations; neither number is a Linux device minor.
++const GET_ATTACHED_IDS: u32 = 0x201;
++const GET_ID_INFO_V2: u32 = 0x205;
++const GET_PCI_INFO: u32 = 0x21b;
++const MAX_GPUS: usize = 32;
++const INVALID_GPU_ID: u32 = u32::MAX;
++
++pub(super) fn resolve_gpu_instance(
++    pci: &PciSlotInfo,
++    mut query: impl FnMut(u32, &mut [u8]) -> anyhow::Result<()>,
++) -> anyhow::Result<(u32, u32)> {
++    // This RM query exposes domain/bus/slot, but no PCI function. Do not match
++    // another function of a multifunction device by silently dropping it.
++    ensure!(pci.func == 0, "RM GPU lookup requires PCI function zero");
++    let mut attached = [0xff; MAX_GPUS * 4];
++    query(GET_ATTACHED_IDS, &mut attached)?;
++
++    for id in attached.as_chunks::<4>().0 {
++        let gpu_id = u32::from_ne_bytes(*id);
++        if gpu_id == INVALID_GPU_ID {
++            continue;
++        }
++
++        // NV0000_CTRL_GPU_GET_PCI_INFO_PARAMS: u32 gpuId/domain, u16 bus/slot.
++        let mut location = [0; 12];
++        location[..4].copy_from_slice(id);
++        query(GET_PCI_INFO, &mut location)?;
++        let domain = u32::from_ne_bytes(location[4..8].try_into()?);
++        let bus = u16::from_ne_bytes(location[8..10].try_into()?);
++        let slot = u16::from_ne_bytes(location[10..12].try_into()?);
++        if (domain, bus, slot) != (u32::from(pci.domain), pci.bus, pci.dev) {
++            continue;
++        }
++
++        // NV0000_CTRL_GPU_GET_ID_INFO_V2_PARAMS: eight u32 fields, with
++        // deviceInstance/subDeviceInstance at +8/+12.
++        let mut info = [0; 32];
++        info[..4].copy_from_slice(id);
++        query(GET_ID_INFO_V2, &mut info)?;
++        let device = u32::from_ne_bytes(info[8..12].try_into()?);
++        let subdevice = u32::from_ne_bytes(info[12..16].try_into()?);
++        return Ok((device, subdevice));
++    }
++
++    bail!("No Nvidia RM GPU matches PCI location {pci:?}")
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn resolves_pci_identity_when_minor_and_rm_orders_differ() {
++        // This host has Ada at minor 5/RM 4 and the 5090 at minor 4/RM 5.
++        // IDs are opaque and enumeration order must not select the device.
++        let pci = PciSlotInfo {
++            domain: 0,
++            bus: 0x0d,
++            dev: 0,
++            func: 0,
++        };
++        let instances = resolve_gpu_instance(&pci, |cmd, data| {
++            match cmd {
++                GET_ATTACHED_IDS => {
++                    data[..4].copy_from_slice(&0x2e00_u32.to_ne_bytes());
++                    data[4..8].copy_from_slice(&0x0d00_u32.to_ne_bytes());
++                }
++                GET_PCI_INFO => {
++                    let id = u32::from_ne_bytes(data[..4].try_into()?);
++                    data[8..10].copy_from_slice(
++                        &(if id == 0x2e00 { 0x2e_u16 } else { 0x0d }).to_ne_bytes(),
++                    );
++                }
++                GET_ID_INFO_V2 => {
++                    assert_eq!(u32::from_ne_bytes(data[..4].try_into()?), 0x0d00);
++                    data[8..12].copy_from_slice(&5_u32.to_ne_bytes());
++                    data[12..16].copy_from_slice(&2_u32.to_ne_bytes());
++                }
++                _ => panic!("unexpected command {cmd:#x}"),
++            }
++            Ok(())
++        })
++        .unwrap();
++        assert_eq!(instances, (5, 2));
++    }
++
++    #[test]
++    fn does_not_fall_back_to_another_gpu_when_pci_is_missing() {
++        let pci = PciSlotInfo {
++            domain: 1,
++            bus: 0x0d,
++            dev: 0,
++            func: 0,
++        };
++        let result = resolve_gpu_instance(&pci, |cmd, data| {
++            match cmd {
++                GET_ATTACHED_IDS => data[..4].copy_from_slice(&0x0d00_u32.to_ne_bytes()),
++                GET_PCI_INFO => data[8..10].copy_from_slice(&0x0d_u16.to_ne_bytes()),
++                _ => panic!("must not allocate a GPU from another PCI domain"),
++            }
++            Ok(())
++        });
++        assert!(result.is_err());
++    }
++
++    #[test]
++    fn propagates_rm_query_failure() {
++        let pci = PciSlotInfo {
++            domain: 0,
++            bus: 0x0d,
++            dev: 0,
++            func: 0,
++        };
++        let error = resolve_gpu_instance(&pci, |_, _| bail!("RM unavailable")).unwrap_err();
++        assert!(error.to_string().contains("RM unavailable"));
++    }
++}
+diff --git a/lact-daemon/src/server/gpu_controller/nvidia/nvapi.rs b/lact-daemon/src/server/gpu_controller/nvidia/nvapi.rs
+index 2715e9e9c..1b706a660 100644
+--- a/lact-daemon/src/server/gpu_controller/nvidia/nvapi.rs
++++ b/lact-daemon/src/server/gpu_controller/nvidia/nvapi.rs
+@@ -831,6 +831,14 @@ impl NvGpuClockDomainId {
+         Self::Disp1,
+     ];
+ 
++    /// Resolves a raw domain id, but only for the domains in [`Self::EXTRA`].
++    ///
++    /// Domains that NVML already exposes deliberately do not resolve, so callers
++    /// cannot end up driving the same clock through two different interfaces.
++    pub fn from_id(id: u32) -> Option<Self> {
++        Self::EXTRA.into_iter().find(|domain| *domain as u32 == id)
++    }
++
+     pub fn into_str(self) -> &'static str {
+         match self {
+             // Self::Gpc => "GPC",
+diff --git a/lact-daemon/src/snapshots/lact_daemon__config__tests__parse_doc.snap b/lact-daemon/src/snapshots/lact_daemon__config__tests__parse_doc.snap
+index 852f0c3d9..59f264dda 100644
+--- a/lact-daemon/src/snapshots/lact_daemon__config__tests__parse_doc.snap
++++ b/lact-daemon/src/snapshots/lact_daemon__config__tests__parse_doc.snap
+@@ -64,6 +64,10 @@ gpus:
+       22:
+         clockspeed_offset: 90
+         voltage: 750
++    clock_domain_offsets:
++      1: 500
++    clock_domain_voltage_offsets:
++      1: -10
+     voltage_offset: 0
+     voltage_boost: 0
+     power_profile_mode_index: 0
+diff --git a/lact-gui/i18n/en/lact_gui.ftl b/lact-gui/i18n/en/lact_gui.ftl
+index d37440768..dff0621c1 100644
+--- a/lact-gui/i18n/en/lact_gui.ftl
++++ b/lact-gui/i18n/en/lact_gui.ftl
+@@ -208,6 +208,14 @@ gpu-voltage-boost-tooltip = Controls how much of the additional voltage headroom
+ pstate-clock-offset = P-State {$pstate} Clock Offset
+ pstate-clock = P-State {$pstate} Clock
+ pstate-clock-voltage = P-State {$pstate} Voltage
++clock-domain-offset = {$domain} Clock Offset
++clock-domain-voltage-offset = {$domain} MSVDD Offset
++msvdd-offset = MSVDD Offset
++msvdd-offset-mixed = MSVDD Offset — Mixed
++msvdd-offset-tooltip = Writes the same offset into each of the clock domains below. The driver has no single control for the MSVDD rail, so this is a convenience that sets all of them at once, not a rail voltage setting of its own; changing an individual domain afterwards overrides it for that domain.
++    Each offset shifts how much voltage its own domain asks for at a given clockspeed, and the domains share one rail. A positive offset therefore lowers that domain's clocks, while a negative one raises them slightly at the cost of the margin that keeps memory traffic correct.
++advanced-section = Advanced
++advanced-section-description = Clock domains the driver does not expose through its normal interface. Independent of the locked clock options above, so both can be used together.
+ 
+ pstates = Power States
+ gpu-pstates = GPU Power States
+diff --git a/lact-gui/src/app.rs b/lact-gui/src/app.rs
+index 6f962fd42..3d00ab22d 100644
+--- a/lact-gui/src/app.rs
++++ b/lact-gui/src/app.rs
+@@ -1154,7 +1154,7 @@ impl AppModel {
+             }
+         };
+         self.oc_page.emit(OcPageMsg::ClocksTable {
+-            table: maybe_clocks_table,
++            table: maybe_clocks_table.map(Box::new),
+             vf_curve_is_configured: gpu_config
+                 .as_ref()
+                 .is_some_and(|config| !config.clocks_configuration.nvidia_gpu_vf_curve.is_empty()),
+diff --git a/lact-gui/src/app/components/adjustment_row.rs b/lact-gui/src/app/components/adjustment_row.rs
+index 453b93ca5..a48c688d2 100644
+--- a/lact-gui/src/app/components/adjustment_row.rs
++++ b/lact-gui/src/app/components/adjustment_row.rs
+@@ -284,6 +284,12 @@ impl<Key: 'static> FactoryComponent for AdjustmentRow<Key> {
+ }
+ 
+ impl<Key> AdjustmentRow<Key> {
++    /// The adjustment behind the row, for callers that need to observe edits as
++    /// they happen rather than when the settings are applied.
++    pub fn adjustment(&self) -> AdjustmentValue {
++        self.adjustment.clone()
++    }
++
+     pub fn get_value(&self) -> f64 {
+         self.adjustment.value() / self.value_ratio
+     }
+diff --git a/lact-gui/src/app/pages/oc_page.rs b/lact-gui/src/app/pages/oc_page.rs
+index 6e6f750bb..1da406da6 100644
+--- a/lact-gui/src/app/pages/oc_page.rs
++++ b/lact-gui/src/app/pages/oc_page.rs
+@@ -40,6 +40,7 @@ pub struct OcPage {
+     power_states_frame: relm4::Controller<PowerStatesFrame>,
+     gpu_clocks_frame: relm4::Controller<ClocksFrame>,
+     vram_clocks_frame: relm4::Controller<ClocksFrame>,
++    advanced_clocks_frame: relm4::Controller<ClocksFrame>,
+ 
+     vf_curve_editor: relm4::Controller<VfCurveEditor>,
+ }
+@@ -51,7 +52,7 @@ pub enum OcPageMsg {
+         initial: bool,
+     },
+     ClocksTable {
+-        table: Option<ClocksTable>,
++        table: Option<Box<ClocksTable>>,
+         vf_curve_is_configured: bool,
+     },
+     ProfileModesTable(Option<PowerProfileModesTable>),
+@@ -88,6 +89,7 @@ impl relm4::Component for OcPage {
+                     ColumnBias::Right,   // VRAM
+                     ColumnBias::Left,    // Power
+                     ColumnBias::Right,   // Power States
++                    ColumnBias::Left,    // Advanced
+ 
+                 ])),
+                 set_valign: gtk::Align::Start,
+@@ -107,6 +109,10 @@ impl relm4::Component for OcPage {
+                 model.power_states_frame.widget() {
+                     add_css_class: "oc-page-section",
+                 },
++
++                model.advanced_clocks_frame.widget() {
++                    add_css_class: "oc-page-section",
++                },
+             },
+         },
+     }
+@@ -145,6 +151,13 @@ impl relm4::Component for OcPage {
+             show_all_pstates: BoolBinding::new(false),
+         })
+         .forward(sender.input_sender(), |msg| msg);
++
++        let advanced_clocks_frame = ClocksFrame::launch(ClocksFrameInit {
++            domain: ClockDomain::Advanced,
++            vf_curve_editing: BoolBinding::new(false),
++            show_all_pstates: BoolBinding::new(false),
++        })
++        .forward(sender.input_sender(), |msg| msg);
+         let power_states_frame =
+             PowerStatesFrame::launch_default().forward(sender.input_sender(), |msg| msg);
+         let power_frame = PowerFrame::launch_default().forward(sender.input_sender(), |msg| msg);
+@@ -161,6 +174,7 @@ impl relm4::Component for OcPage {
+             power_states_frame,
+             gpu_clocks_frame,
+             vram_clocks_frame,
++            advanced_clocks_frame,
+             vf_curve_editor,
+         };
+ 
+@@ -218,7 +232,7 @@ impl relm4::Component for OcPage {
+                 table,
+                 vf_curve_is_configured,
+             } => {
+-                let table = table.map(Arc::new);
++                let table = table.map(Arc::<ClocksTable>::from);
+ 
+                 self.gpu_clocks_frame.emit(ClocksFrameMsg::Clocks {
+                     table: table.clone(),
+@@ -228,6 +242,10 @@ impl relm4::Component for OcPage {
+                     table: table.clone(),
+                     vf_curve_is_configured,
+                 });
++                self.advanced_clocks_frame.emit(ClocksFrameMsg::Clocks {
++                    table: table.clone(),
++                    vf_curve_is_configured,
++                });
+                 self.vf_curve_editor
+                     .emit(VfCurveEditorMsg::Clocks(table.clone()));
+             }
+@@ -315,6 +333,7 @@ impl OcPage {
+     pub fn apply_clocks_config(&self, config: &mut config::ClocksConfiguration) {
+         let mut commands = self.gpu_clocks_frame.model().get_commands();
+         commands.extend(self.vram_clocks_frame.model().get_commands());
++        commands.extend(self.advanced_clocks_frame.model().get_commands());
+ 
+         debug!("applying clocks commands {commands:#?}");
+ 
+diff --git a/lact-gui/src/app/pages/oc_page/clocks_frame/mod.rs b/lact-gui/src/app/pages/oc_page/clocks_frame/mod.rs
+index d87812374..a6de39924 100644
+--- a/lact-gui/src/app/pages/oc_page/clocks_frame/mod.rs
++++ b/lact-gui/src/app/pages/oc_page/clocks_frame/mod.rs
+@@ -18,16 +18,27 @@ use lact_schema::{
+     request::{ClockspeedType, SetClocksCommand},
+ };
+ use relm4::{
+-    ComponentParts, ComponentSender, RelmObjectExt, WidgetTemplate, binding::BoolBinding, css,
+-    factory::FactoryHashMap,
++    ComponentParts, ComponentSender, RelmObjectExt, RelmWidgetExt, WidgetTemplate,
++    binding::BoolBinding, css, factory::FactoryHashMap,
+ };
+ use std::{collections::HashSet, sync::Arc};
+ 
+ const DEFAULT_VOLTAGE_OFFSET_RANGE: i32 = 250;
+ 
++/// Identifies a row in the frame.
++///
++/// Most rows map one to one onto a clockspeed the daemon can set. The MSVDD
++/// master is the exception: it only exists in the GUI, where it drives the
++/// per-domain offset rows, so it has no clockspeed type of its own.
++#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
++pub enum RowId {
++    Clock(ClockspeedType),
++    MsvddMaster,
++}
++
+ pub struct ClocksFrame {
+-    adjustments: FactoryHashMap<ClockspeedType, AdjustmentRow<ClockspeedType>>,
+-    secondary_p_state_clocks: HashSet<ClockspeedType>,
++    adjustments: FactoryHashMap<RowId, AdjustmentRow<RowId>>,
++    secondary_p_state_clocks: HashSet<RowId>,
+     domain: ClockDomain,
+     vram_clock_ratio: f64,
+     show_nvidia_options: bool,
+@@ -67,9 +78,18 @@ pub struct ClocksFrameInit {
+ pub enum ClockDomain {
+     Gpu,
+     Vram,
++    /// Clock domains the driver does not expose through its normal interface.
++    Advanced,
+ }
+ 
+ impl ClockDomain {
++    fn matches_row(self, id: RowId) -> bool {
++        match id {
++            RowId::Clock(clock_type) => self.matches(clock_type),
++            RowId::MsvddMaster => self == Self::Advanced,
++        }
++    }
++
+     fn matches(self, clock_type: ClockspeedType) -> bool {
+         let domain = match clock_type {
+             ClockspeedType::MaxCoreClock
+@@ -86,6 +106,9 @@ impl ClockDomain {
+             | ClockspeedType::MemClockOffset(_)
+             | ClockspeedType::MemVfCurveClock(_)
+             | ClockspeedType::MemVfCurveVoltage(_) => Self::Vram,
++            ClockspeedType::ClockDomainOffset(_) | ClockspeedType::ClockDomainVoltageOffset(_) => {
++                Self::Advanced
++            }
+             ClockspeedType::Reset => unreachable!(),
+         };
+         self == domain
+@@ -101,6 +124,8 @@ pub enum ClocksFrameMsg {
+     VramRatio(f64),
+     TogglePStatesVisibility,
+     ResetGpuClockOffsets,
++    /// The user moved the MSVDD master row, which drives the per-domain rows.
++    MsvddOffset,
+ }
+ 
+ #[relm4::component(pub)]
+@@ -117,6 +142,7 @@ impl relm4::Component for ClocksFrame {
+             set_name: match model.domain {
+                 ClockDomain::Gpu => fl!(I18N, "core-section"),
+                 ClockDomain::Vram => fl!(I18N, "vram-section"),
++                ClockDomain::Advanced => fl!(I18N, "advanced-section"),
+             },
+             #[watch]
+             set_visible: model.domain == ClockDomain::Gpu || model.has_any_clocks(),
+@@ -126,6 +152,24 @@ impl relm4::Component for ClocksFrame {
+                 set_hexpand: true,
+                 set_halign: gtk::Align::End,
+ 
++                append = &gtk::MenuButton {
++                    set_icon_name: "dialog-information-symbolic",
++                    set_always_show_arrow: false,
++                    add_css_class: "flat",
++                    set_valign: gtk::Align::Center,
++                    set_visible: model.domain == ClockDomain::Advanced,
++
++                    #[wrap(Some)]
++                    set_popover = &gtk::Popover {
++                        gtk::Label {
++                            set_margin_all: 5,
++                            set_label: &fl!(I18N, "advanced-section-description"),
++                            set_wrap: true,
++                            set_max_width_chars: 55,
++                        }
++                    },
++                },
++
+                 append = &gtk::Button {
+                     set_label: &fl!(I18N, "vf-curve-editor"),
+ 
+@@ -323,6 +367,8 @@ impl relm4::Component for ClocksFrame {
+                     }
+                 }
+ 
++                self.connect_msvdd_master(&sender);
++
+                 let label_size_group = gtk::SizeGroup::new(gtk::SizeGroupMode::Horizontal);
+                 let input_size_group = gtk::SizeGroup::new(gtk::SizeGroupMode::Horizontal);
+                 let lower_label_group = gtk::SizeGroup::new(gtk::SizeGroupMode::Horizontal);
+@@ -351,40 +397,40 @@ impl relm4::Component for ClocksFrame {
+                 sender.input(ClocksFrameMsg::TogglePStatesVisibility);
+             }
+             ClocksFrameMsg::ResetGpuClockOffsets => {
+-                for clock_type in self.adjustments.keys() {
+-                    if matches!(clock_type, ClockspeedType::GpuClockOffset(_)) {
+-                        self.adjustments
+-                            .send(clock_type, AdjustmentRowMsg::SetValue(0.0));
++                for id in self.adjustments.keys() {
++                    if matches!(id, RowId::Clock(ClockspeedType::GpuClockOffset(_))) {
++                        self.adjustments.send(id, AdjustmentRowMsg::SetValue(0.0));
+                     }
+                 }
+             }
++            ClocksFrameMsg::MsvddOffset => {
++                self.set_domain_voltage_offsets();
++            }
+             ClocksFrameMsg::VramRatio(vram_ratio) => {
+                 self.vram_clock_ratio = vram_ratio;
+                 self.update_vram_clock_ratio();
+             }
+             ClocksFrameMsg::TogglePStatesVisibility => {
+-                for clock_type in self.adjustments.keys() {
+-                    let visible = match clock_type {
+-                        ClockspeedType::MaxCoreClock
+-                        | ClockspeedType::MinCoreClock
+-                        | ClockspeedType::MaxMemoryClock
+-                        | ClockspeedType::MinMemoryClock
+-                            if self.show_nvidia_options =>
+-                        {
+-                            self.enable_locked_clocks.value()
+-                        }
+-                        ClockspeedType::GpuClockOffset(_)
++                for id in self.adjustments.keys() {
++                    let visible = match id {
++                        RowId::Clock(
++                            ClockspeedType::MaxCoreClock
++                            | ClockspeedType::MinCoreClock
++                            | ClockspeedType::MaxMemoryClock
++                            | ClockspeedType::MinMemoryClock,
++                        ) if self.show_nvidia_options => self.enable_locked_clocks.value(),
++                        RowId::Clock(ClockspeedType::GpuClockOffset(_))
+                             if self.show_nvidia_options && self.vf_curve_editing.value() =>
+                         {
+                             false
+                         }
+                         _ => {
+-                            !self.secondary_p_state_clocks.contains(clock_type)
++                            !self.secondary_p_state_clocks.contains(id)
+                                 || self.show_all_pstates.value()
+                         }
+                     };
+                     self.adjustments
+-                        .send(clock_type, AdjustmentRowMsg::SetVisible(visible));
++                        .send(id, AdjustmentRowMsg::SetVisible(visible));
+                 }
+             }
+         }
+@@ -395,34 +441,75 @@ impl relm4::Component for ClocksFrame {
+ 
+ impl ClocksFrame {
+     fn set_clock(&mut self, clock_type: ClockspeedType, data: ClocksData) {
+-        if !self.domain.matches(clock_type) {
++        self.set_row(RowId::Clock(clock_type), data);
++    }
++
++    fn set_row(&mut self, id: RowId, data: ClocksData) {
++        if !self.domain.matches_row(id) {
+             return;
+         }
+ 
+         self.adjustments.insert(
+-            clock_type,
++            id,
+             AdjustmentRowInit {
+-                title: data.custom_title.unwrap_or_else(|| clock_title(clock_type)),
+-                unit: clock_unit(clock_type),
+-                info_text: if clock_type == ClockspeedType::VoltageBoost {
+-                    fl!(I18N, "gpu-voltage-boost-tooltip")
+-                } else {
+-                    String::new()
+-                },
++                title: data.custom_title.unwrap_or_else(|| row_title(id)),
++                unit: row_unit(id),
++                info_text: row_info_text(id),
+                 value: f64::from(data.current),
+                 lower: f64::from(data.min),
+                 upper: f64::from(data.max),
+-                step_increment: get_row_step(clock_type),
++                step_increment: get_row_step(id),
+                 ..Default::default()
+             },
+         );
+         if data.is_secondary_p_state {
+-            self.secondary_p_state_clocks.insert(clock_type);
++            self.secondary_p_state_clocks.insert(id);
+         } else {
+-            self.secondary_p_state_clocks.remove(&clock_type);
++            self.secondary_p_state_clocks.remove(&id);
+         }
+     }
+ 
++    /// Pushes one offset into every per-domain MSVDD row.
++    ///
++    /// MSVDD is a single rail shared by all of these domains, so the master row
++    /// sets them together; editing one afterwards overrides it for that domain.
++    fn set_domain_voltage_offsets(&self) {
++        let offset = self
++            .adjustments
++            .get(&RowId::MsvddMaster)
++            .map_or(0.0, AdjustmentRow::get_value);
++
++        for id in self.adjustments.keys() {
++            if matches!(
++                id,
++                RowId::Clock(ClockspeedType::ClockDomainVoltageOffset(_))
++            ) {
++                self.adjustments
++                    .send(id, AdjustmentRowMsg::SetValue(offset));
++            }
++        }
++    }
++
++    /// Forwards user changes of the MSVDD master row to this component.
++    ///
++    /// The rows are rebuilt whenever the clocks table changes, so this runs again
++    /// for each new row. The handler is attached after the row was initialized
++    /// with its current value, so loading a table does not fire it.
++    fn connect_msvdd_master(&self, sender: &ComponentSender<Self>) {
++        let Some(adjustment) = self
++            .adjustments
++            .get(&RowId::MsvddMaster)
++            .map(AdjustmentRow::adjustment)
++        else {
++            return;
++        };
++
++        let sender = sender.clone();
++        adjustment.connect_value_changed(move |_| {
++            sender.input(ClocksFrameMsg::MsvddOffset);
++        });
++    }
++
+     fn has_any_clocks(&self) -> bool {
+         !self.adjustments.is_empty()
+     }
+@@ -432,17 +519,17 @@ impl ClocksFrame {
+     }
+ 
+     fn update_vram_clock_ratio(&self) {
+-        for clock_type in self.adjustments.keys() {
++        for id in self.adjustments.keys() {
+             if matches!(
+-                clock_type,
+-                ClockspeedType::MaxMemoryClock
+-                    | ClockspeedType::MinMemoryClock
+-                    | ClockspeedType::MemClockOffset(_)
++                id,
++                RowId::Clock(
++                    ClockspeedType::MaxMemoryClock
++                        | ClockspeedType::MinMemoryClock
++                        | ClockspeedType::MemClockOffset(_)
++                )
+             ) {
+-                self.adjustments.send(
+-                    clock_type,
+-                    AdjustmentRowMsg::ValueRatio(self.vram_clock_ratio),
+-                );
++                self.adjustments
++                    .send(id, AdjustmentRowMsg::ValueRatio(self.vram_clock_ratio));
+             }
+         }
+     }
+@@ -631,22 +718,26 @@ impl ClocksFrame {
+         self.show_nvidia_options = true;
+         self.vf_curve_available = !table.gpu_vf_curve.is_empty();
+ 
+-        let (clock_range, locked_clocks, min_type, max_type) = match self.domain {
+-            ClockDomain::Gpu => (
++        let locked = match self.domain {
++            ClockDomain::Gpu => Some((
+                 table.gpu_clock_range,
+                 table.gpu_locked_clocks,
+                 ClockspeedType::MinCoreClock,
+                 ClockspeedType::MaxCoreClock,
+-            ),
+-            ClockDomain::Vram => (
++            )),
++            ClockDomain::Vram => Some((
+                 table.vram_clock_range,
+                 table.vram_locked_clocks,
+                 ClockspeedType::MinMemoryClock,
+                 ClockspeedType::MaxMemoryClock,
+-            ),
++            )),
++            // None of these is a core or VRAM clock, so there is no range to lock
++            ClockDomain::Advanced => None,
+         };
+ 
+-        if let Some((gpu_min, gpu_max)) = clock_range {
++        if let Some((clock_range, locked_clocks, min_type, max_type)) = locked
++            && let Some((gpu_min, gpu_max)) = clock_range
++        {
+             let (current_min, current_max) = match locked_clocks {
+                 Some(locked_range) => {
+                     self.enable_locked_clocks.set_value(true);
+@@ -678,6 +769,77 @@ impl ClocksFrame {
+             );
+         }
+ 
++        // Every one of these domains is fed by the same MSVDD rail, so offsetting
++        // all of them together is the common case. The master row covers that,
++        // and the per-domain rows below it stay editable as overrides.
++        let voltages: Vec<_> = table
++            .clock_domain_offsets
++            .iter()
++            .filter_map(|domain_offset| domain_offset.voltage.as_ref())
++            .collect();
++
++        if voltages.len() > 1 {
++            let highest = voltages
++                .iter()
++                .map(|voltage| voltage.current)
++                .max()
++                .unwrap();
++            // The domains carry independent offsets, so there is no single value to
++            // show unless they happen to agree. When they do not, the master says so
++            // rather than inventing one, and sits at the largest of them so that
++            // moving it starts from the offset currently doing the most.
++            let agreed = voltages
++                .iter()
++                .all(|voltage| voltage.current == highest)
++                .then_some(highest);
++
++            self.set_row(
++                RowId::MsvddMaster,
++                ClocksData {
++                    current: agreed.unwrap_or(highest),
++                    // Only values every domain accepts, as the master sets them all.
++                    min: voltages.iter().map(|voltage| voltage.min).max().unwrap(),
++                    max: voltages.iter().map(|voltage| voltage.max).min().unwrap(),
++                    custom_title: agreed.is_none().then(|| fl!(I18N, "msvdd-offset-mixed")),
++                    ..Default::default()
++                },
++            );
++        }
++
++        for domain_offset in &table.clock_domain_offsets {
++            self.set_clock(
++                ClockspeedType::ClockDomainOffset(domain_offset.domain),
++                ClocksData {
++                    current: domain_offset.freq.current,
++                    min: domain_offset.freq.min,
++                    max: domain_offset.freq.max,
++                    custom_title: Some(fl!(
++                        I18N,
++                        "clock-domain-offset",
++                        domain = domain_offset.name.clone()
++                    )),
++                    ..Default::default()
++                },
++            );
++
++            if let Some(voltage) = &domain_offset.voltage {
++                self.set_clock(
++                    ClockspeedType::ClockDomainVoltageOffset(domain_offset.domain),
++                    ClocksData {
++                        current: voltage.current,
++                        min: voltage.min,
++                        max: voltage.max,
++                        custom_title: Some(fl!(
++                            I18N,
++                            "clock-domain-voltage-offset",
++                            domain = domain_offset.name.clone()
++                        )),
++                        ..Default::default()
++                    },
++                );
++            }
++        }
++
+         if let Some(voltage_boost) = table.voltage_boost {
+             self.set_clock(
+                 ClockspeedType::VoltageBoost,
+@@ -711,7 +873,13 @@ impl ClocksFrame {
+     pub fn get_commands(&self) -> Vec<SetClocksCommand> {
+         self.adjustments
+             .iter()
+-            .filter_map(|(clock_type, row)| {
++            .filter_map(|(id, row)| {
++                // Rows that only exist in the GUI are skipped; they act through
++                // the rows they drive rather than being applied themselves.
++                let RowId::Clock(clock_type) = id else {
++                    return None;
++                };
++
+                 let configured_value = row.get_changed_value().map(|value| value as i32);
+                 // If nvidia options are enabled, we always set locked clocks to None or Some
+                 let value = if self.show_nvidia_options {
+@@ -751,6 +919,21 @@ fn nvidia_clock_offset_to_data(
+     }
+ }
+ 
++fn row_title(id: RowId) -> String {
++    match id {
++        RowId::Clock(clock_type) => clock_title(clock_type),
++        RowId::MsvddMaster => fl!(I18N, "msvdd-offset"),
++    }
++}
++
++fn row_info_text(id: RowId) -> String {
++    match id {
++        RowId::Clock(ClockspeedType::VoltageBoost) => fl!(I18N, "gpu-voltage-boost-tooltip"),
++        RowId::MsvddMaster => fl!(I18N, "msvdd-offset-tooltip"),
++        _ => String::new(),
++    }
++}
++
+ fn clock_title(clock_type: ClockspeedType) -> String {
+     match clock_type {
+         ClockspeedType::MaxCoreClock | ClockspeedType::MaxMemoryClock => fl!(I18N, "max-clock"),
+@@ -768,6 +951,13 @@ fn clock_title(clock_type: ClockspeedType) -> String {
+         ClockspeedType::GpuVfCurveVoltage(pstate) | ClockspeedType::MemVfCurveVoltage(pstate) => {
+             fl!(I18N, "pstate-clock-voltage", pstate = pstate)
+         }
++        // These always carry a custom title with the domain name
++        ClockspeedType::ClockDomainOffset(domain) => {
++            fl!(I18N, "clock-domain-offset", domain = domain)
++        }
++        ClockspeedType::ClockDomainVoltageOffset(domain) => {
++            fl!(I18N, "clock-domain-voltage-offset", domain = domain)
++        }
+         ClockspeedType::Reset => unreachable!(),
+     }
+ }
+@@ -781,18 +971,32 @@ fn clock_unit(clock_type: ClockspeedType) -> String {
+         | ClockspeedType::MinMemoryClock
+         | ClockspeedType::MemClockOffset(_)
+         | ClockspeedType::GpuVfCurveClock(_)
+-        | ClockspeedType::MemVfCurveClock(_) => fl!(I18N, "mhz"),
++        | ClockspeedType::MemVfCurveClock(_)
++        | ClockspeedType::ClockDomainOffset(_) => fl!(I18N, "mhz"),
+         ClockspeedType::MinVoltage
+         | ClockspeedType::MaxVoltage
+         | ClockspeedType::VoltageOffset
+         | ClockspeedType::GpuVfCurveVoltage(_)
+-        | ClockspeedType::MemVfCurveVoltage(_) => fl!(I18N, "mv"),
++        | ClockspeedType::MemVfCurveVoltage(_)
++        | ClockspeedType::ClockDomainVoltageOffset(_) => fl!(I18N, "mv"),
+         ClockspeedType::VoltageBoost => "%".into(),
+         ClockspeedType::Reset => unreachable!(),
+     }
+ }
+ 
+-fn get_row_step(clock_type: ClockspeedType) -> f64 {
++fn row_unit(id: RowId) -> String {
++    match id {
++        RowId::Clock(clock_type) => clock_unit(clock_type),
++        RowId::MsvddMaster => fl!(I18N, "mv"),
++    }
++}
++
++fn get_row_step(id: RowId) -> f64 {
++    let RowId::Clock(clock_type) = id else {
++        // The master is an MSVDD offset like the rows it drives
++        return 1.0;
++    };
++
+     match clock_type {
+         ClockspeedType::MaxCoreClock
+         | ClockspeedType::MinCoreClock
+@@ -801,13 +1005,15 @@ fn get_row_step(clock_type: ClockspeedType) -> f64 {
+         | ClockspeedType::MinMemoryClock
+         | ClockspeedType::MemClockOffset(_)
+         | ClockspeedType::GpuVfCurveClock(_)
+-        | ClockspeedType::MemVfCurveClock(_) => 5.0,
++        | ClockspeedType::MemVfCurveClock(_)
++        | ClockspeedType::ClockDomainOffset(_) => 5.0,
+         ClockspeedType::MinVoltage
+         | ClockspeedType::MaxVoltage
+         | ClockspeedType::VoltageOffset
+         | ClockspeedType::VoltageBoost
+         | ClockspeedType::GpuVfCurveVoltage(_)
+-        | ClockspeedType::MemVfCurveVoltage(_) => 1.0,
++        | ClockspeedType::MemVfCurveVoltage(_)
++        | ClockspeedType::ClockDomainVoltageOffset(_) => 1.0,
+         ClockspeedType::Reset => unreachable!(),
+     }
+ }
+diff --git a/lact-schema/src/config.rs b/lact-schema/src/config.rs
+index 8c3859aec..df2360b75 100644
+--- a/lact-schema/src/config.rs
++++ b/lact-schema/src/config.rs
+@@ -94,6 +94,18 @@ pub struct ClocksConfiguration {
+         deserialize_with = "int_map::deserialize"
+     )]
+     pub nvidia_gpu_vf_curve: IndexMap<u8, NvidiaCurvePoint>,
++    #[serde(
++        default,
++        skip_serializing_if = "IndexMap::is_empty",
++        deserialize_with = "int_map::deserialize"
++    )]
++    pub clock_domain_offsets: IndexMap<u32, i32>,
++    #[serde(
++        default,
++        skip_serializing_if = "IndexMap::is_empty",
++        deserialize_with = "int_map::deserialize"
++    )]
++    pub clock_domain_voltage_offsets: IndexMap<u32, i32>,
+     pub voltage_offset: Option<i32>,
+     pub voltage_boost: Option<i32>,
+ }
+@@ -138,6 +150,22 @@ impl ClocksConfiguration {
+             ClockspeedType::MemVfCurveVoltage(point) => {
+                 self.mem_vf_curve.entry(point).or_default().voltage = value;
+             }
++            ClockspeedType::ClockDomainOffset(domain) => match value {
++                Some(value) => {
++                    self.clock_domain_offsets.insert(domain, value);
++                }
++                None => {
++                    self.clock_domain_offsets.shift_remove(&domain);
++                }
++            },
++            ClockspeedType::ClockDomainVoltageOffset(domain) => match value {
++                Some(value) => {
++                    self.clock_domain_voltage_offsets.insert(domain, value);
++                }
++                None => {
++                    self.clock_domain_voltage_offsets.shift_remove(&domain);
++                }
++            },
+             ClockspeedType::Reset => {
+                 *self = ClocksConfiguration::default();
+             }
+diff --git a/lact-schema/src/lib.rs b/lact-schema/src/lib.rs
+index 89b834795..4136cd39f 100644
+--- a/lact-schema/src/lib.rs
++++ b/lact-schema/src/lib.rs
+@@ -507,6 +507,23 @@ pub struct NvidiaClocksTable {
+     pub gpu_vf_curve: Vec<NvidiaVfPoint>,
+     #[serde(default)]
+     pub voltage_boost: Option<NvidiaVoltageBoost>,
++    /// Offsets for clock domains that are not exposed through NVML, such as XBAR
++    #[serde(default, skip_serializing_if = "Vec::is_empty")]
++    pub clock_domain_offsets: Vec<NvidiaClockDomainOffset>,
++}
++
++/// Adjustable offsets of a single Nvidia clock domain
++#[skip_serializing_none]
++#[derive(Serialize, Deserialize, Default, Debug, Clone)]
++pub struct NvidiaClockDomainOffset {
++    /// Nvidia clock domain id, used as the key when setting offsets
++    pub domain: u32,
++    /// Human readable domain name, e.g. `XBAR`
++    pub name: String,
++    /// Frequency offset, in MHz
++    pub freq: NvidiaClockOffset,
++    /// Offset of the domain's MSVDD rail, in mV
++    pub voltage: Option<NvidiaClockOffset>,
+ }
+ 
+ /// Nvidia core voltage boost, in percent
+diff --git a/lact-schema/src/request.rs b/lact-schema/src/request.rs
+index 0ded08f3d..c46608a49 100644
+--- a/lact-schema/src/request.rs
++++ b/lact-schema/src/request.rs
+@@ -175,6 +175,11 @@ pub enum ClockspeedType {
+     MemVfCurveClock(u8),
+     MemVfCurveVoltage(u8),
+ 
++    /// Frequency offset of an extra clock domain (such as XBAR), keyed by domain id
++    ClockDomainOffset(u32),
++    /// MSVDD offset of an extra clock domain, keyed by domain id
++    ClockDomainVoltageOffset(u32),
++
+     Reset,
+ }
+ 

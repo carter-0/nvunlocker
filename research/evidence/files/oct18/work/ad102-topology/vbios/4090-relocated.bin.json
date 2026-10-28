@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "operation": "normalize",
+  "representation": "ada-relocated-v2",
+  "source": "../../../ad102-topology/vbios/asus-4090-95.02.3C.40.FB.rom",
+  "source_sha256": "bf6543cafc1f42845d48e54c99583449fed59a6b360624c331e43afe45532b96",
+  "source_size": 2048000,
+  "output_sha256": "03dcb37484c8d26dbd78f99a92e623cc59760fe04d9102e982251913917f0c0b",
+  "output_size": 556544,
+  "archival_identity_checked": false,
+  "note": "Experimental, not hardware validated. Verified only while exporting from the source ROM; inspect and verify do not recognize this payload, so re-run normalize on the source to re-verify. Transport export only. Deployment must bind and verify the original archival board identity.",
+  "output": "../../../ad102-topology/vbios/4090-relocated.bin"
+}

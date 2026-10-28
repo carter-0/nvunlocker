@@ -1,0 +1,36 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages will be REMOVED:
+  cuda-cccl-12-2* cuda-crt-12-2* cuda-cudart-12-2* cuda-cudart-dev-12-2*
+  cuda-driver-dev-12-2* cuda-nvcc-12-2* cuda-nvvm-12-2*
+  cuda-toolkit-12-2-config-common* cuda-toolkit-12-config-common*
+  cuda-toolkit-config-common* libcublas-12-2* libcublas-dev-12-2*
+0 upgraded, 0 newly installed, 12 to remove and 274 not upgraded.
+After this operation, 1788 MB disk space will be freed.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 106640 files and directories currently installed.)
+Removing cuda-nvcc-12-2 (12.2.140-1) ...
+Removing cuda-crt-12-2 (12.2.140-1) ...
+Removing cuda-cudart-dev-12-2 (12.2.140-1) ...
+Removing cuda-cccl-12-2 (12.2.140-1) ...
+Removing cuda-cudart-12-2 (12.2.140-1) ...
+Removing cuda-driver-dev-12-2 (12.2.140-1) ...
+Removing cuda-nvvm-12-2 (12.2.140-1) ...
+Removing libcublas-dev-12-2 (gpu-host-015.invalid-1) ...
+Removing libcublas-12-2 (gpu-host-015.invalid-1) ...
+dpkg: warning: while removing libcublas-12-2, directory '/usr/local' not empty so not removed
+Removing cuda-toolkit-12-2-config-common (12.2.140-1) ...
+Removing alternatives
+update-alternatives: warning: alternative /usr/local/cuda-12.2 (part of link group cuda) doesn't exist; removing from list of alternatives
+update-alternatives: warning: /etc/alternatives/cuda is dangling; it will be updated with best choice
+update-alternatives: warning: alternative /usr/local/cuda-12.2 (part of link group cuda-12) doesn't exist; removing from list of alternatives
+update-alternatives: warning: /etc/alternatives/cuda-12 is dangling; it will be updated with best choice
+Removing cuda-toolkit-12-config-common (12.9.79-1) ...
+Removing cuda-toolkit-config-common (13.4.92-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.11) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 104839 files and directories currently installed.)
+Purging configuration files for cuda-toolkit-config-common (13.4.92-1) ...
+Purging configuration files for cuda-toolkit-12-2-config-common (12.2.140-1) ...
+Removing alternatives
+Purging configuration files for cuda-toolkit-12-config-common (12.9.79-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.11) ...

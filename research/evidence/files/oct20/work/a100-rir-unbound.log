@@ -1,0 +1,8 @@
+Tue Oct 20 04:30:09 UTC 2026
+Traceback (most recent call last):
+  File "/home/Ubuntu/a100_rir_readsafe.py", line 37, in <module>
+    raise RuntimeError("RIR read gate did not latch")
+RuntimeError: RIR read gate did not latch
+A100_RIR_UNBOUND: restoring stock driver (probe exit 1)
+NVIDIA A100-SXM4-80GB, 81920 MiB, 0, 0
+A100_RIR_UNBOUND: restore attempt finished

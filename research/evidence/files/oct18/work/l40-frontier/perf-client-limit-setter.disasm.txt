@@ -1,0 +1,532 @@
+
+=== _nv015002rm @0x86d780 size=0x93c ===
+0086d780  endbr64                                            
+0086d784  push     r15                                       
+0086d786  mov      r15, rsi                                  
+0086d789  push     r14                                       
+0086d78b  mov      r14, rdi                                  
+0086d78e  push     r13                                       
+0086d790  mov      r13, rdx                                  
+0086d793  push     r12                                       
+0086d795  push     rbx                                       
+0086d796  sub      rbp, 0xe0                                 
+0086d79d  mov      rdi, qword ptr [rsi + 0x1b58]             
+0086d7a4  mov      rbx, r8                                   
+0086d7a7  movzx    esi, cx                                   
+0086d7aa  mov      rax, qword ptr [rdi + 0x38]               
+0086d7ae  call     0x86d7b3                                   ; __x86_indirect_thunk_rax-0x4
+0086d7b3  mov      esi, 2                                    
+0086d7b8  mov      rdi, rax                                  
+0086d7bb  call     0x86d7c0                                   ; _nv018090rm-0x4
+0086d7c0  mov      r12, rax                                  
+0086d7c3  test     r13, r13                                  
+0086d7c6  je       0x86dda8                                  
+0086d7cc  test     rax, rax                                  
+0086d7cf  je       0x86ddd0                                  
+0086d7d5  movzx    ecx, byte ptr [rax + 0x60]                
+0086d7d9  lea      rdx, [rbp + 0xe0]                         
+0086d7e0  lea      rax, [rbp + 0x30]                         
+0086d7e4  shr      cl, 4                                     
+0086d7e7  and      ecx, 3                                    
+0086d7ea  cmp      cl, 1                                     
+0086d7ed  jne      0x86de00                                  
+0086d7f3  nop      dword ptr [rax + rax]                     
+0086d7f8  mov      byte ptr [rax], 0                         
+0086d7fb  add      rax, 1                                    
+0086d7ff  cmp      rax, rdx                                  
+0086d802  jne      0x86d7f8                                  
+0086d804  mov      eax, dword ptr [rbx + 0xf0]               
+0086d80a  mov      dword ptr [rbp + 0x30], 0                 
+0086d811  mov      edx, eax                                  
+0086d813  shr      edx, 8                                    
+0086d816  and      edx, 0xf                                  
+0086d819  je       0x86d8a0                                  
+0086d81f  cmp      edx, 4                                    
+0086d822  je       0x86de30                                  
+0086d828  ja       0x86d950                                  
+0086d82e  cmp      edx, 1                                    
+0086d831  je       0x86d9b0                                  
+0086d837  cmp      edx, 2                                    
+0086d83a  jne      0x86d961                                  
+0086d840  shr      eax, 4                                    
+0086d843  mov      r8d, dword ptr [rbx]                      
+0086d846  mov      edx, eax                                  
+0086d848  and      edx, 0xf                                  
+0086d84b  cmp      edx, 5                                    
+0086d84e  je       0x86d86b                                  
+0086d850  cmp      edx, 9                                    
+0086d853  jne      0x86de44                                  
+0086d859  mov      edx, r8d                                  
+0086d85c  mov      rsi, r15                                  
+0086d85f  mov      rdi, r14                                  
+0086d862  call     0x86d867                                   ; _nv050925rm-0x4
+0086d867  movzx    r8d, al                                   
+0086d86b  mov      rax, qword ptr [r15 + 0x1ff8]             
+0086d872  movzx    edx, word ptr [rax + 0x18]                
+0086d876  cmp      edx, r8d                                  
+0086d879  ja       0x86e058                                  
+0086d87f  mov      edx, r8d                                  
+0086d882  mov      esi, 0x7b21000                            
+0086d887  mov      edi, 0xe462f69                            
+0086d88c  xor      eax, eax                                  
+0086d88e  call     0x86d893                                   ; _nv047786rm-0x4
+0086d893  mov      r12d, 0x5b                                
+0086d899  jmp      0x86d978                                  
+0086d89e  nop                                                
+0086d8a0  mov      edx, eax                                  
+0086d8a2  and      edx, 0xf                                  
+0086d8a5  je       0x86d9b0                                  
+0086d8ab  cmp      edx, 4                                    
+0086d8ae  je       0x86d9a0                                  
+0086d8b4  mov      rsi, qword ptr [r14 + 0x2058]             
+0086d8bb  cmp      edx, 3                                    
+0086d8be  je       0x86df83                                  
+0086d8c4  jbe      0x86dd30                                  
+0086d8ca  cmp      edx, 4                                    
+0086d8cd  je       0x86e005                                  
+0086d8d3  cmp      edx, 5                                    
+0086d8d6  jne      0x86dfb0                                  
+0086d8dc  mov      edx, dword ptr [rbx + 0xec]               
+0086d8e2  mov      dword ptr [rbp + 0x2c], edx               
+0086d8e5  cmp      edx, 0xff                                 
+0086d8eb  je       0x86dd85                                  
+0086d8f1  mov      rdi, qword ptr [rsi + 0x14b8]             
+0086d8f8  movzx    esi, dl                                   
+0086d8fb  mov      rax, qword ptr [rdi + 0x38]               
+0086d8ff  call     0x86d904                                   ; __x86_indirect_thunk_rax-0x4
+0086d904  test     rax, rax                                  
+0086d907  je       0x86e050                                  
+0086d90d  mov      eax, dword ptr [rbp + 0x2c]               
+0086d910  mov      dword ptr [rbp + 0x30], 2                 
+0086d917  mov      byte ptr [rbp + 0x34], al                 
+0086d91a  mov      eax, dword ptr [rbx]                      
+0086d91c  mov      dword ptr [rbp + 0x38], eax               
+0086d91f  mov      rsi, r12                                  
+0086d922  lea      rdx, [rbp + 0x30]                         
+0086d926  mov      rdi, r13                                  
+0086d929  call     0x86d92e                                   ; .text+0x86d24c
+0086d92e  mov      r12d, eax                                 
+0086d931  test     eax, eax                                  
+0086d933  je       0x86d98c                                  
+0086d935  mov      edx, eax                                  
+0086d937  mov      esi, 0x3a01000                            
+0086d93c  mov      edi, 0xe462f69                            
+0086d941  xor      eax, eax                                  
+0086d943  call     0x86d948                                   ; _nv047786rm-0x4
+0086d948  jmp      0x86d98c                                  
+0086d94a  nop      word ptr [rax + rax]                      
+0086d950  cmp      edx, 6                                    
+0086d953  je       0x86dab0                                  
+0086d959  lea      ecx, [rdx - 7]                            
+0086d95c  cmp      ecx, 2                                    
+0086d95f  jbe      0x86d9b0                                  
+0086d961  mov      esi, 0x69f1000                            
+0086d966  mov      edi, 0xe462f69                            
+0086d96b  xor      eax, eax                                  
+0086d96d  mov      r12d, 0x1f                                
+0086d973  call     0x86d978                                   ; _nv047786rm-0x4
+0086d978  mov      edx, r12d                                 
+0086d97b  mov      esi, 0x3961000                            
+0086d980  mov      edi, 0xe462f69                            
+0086d985  xor      eax, eax                                  
+0086d987  call     0x86d98c                                   ; _nv047786rm-0x4
+0086d98c  pop      rbx                                       
+0086d98d  mov      eax, r12d                                 
+0086d990  pop      r12                                       
+0086d992  pop      r13                                       
+0086d994  pop      r14                                       
+0086d996  pop      r15                                       
+0086d998  add      rbp, 0xe0                                 
+0086d99f  ret                                                
+0086d9a0  mov      edx, dword ptr [rbx + 0xec]               
+0086d9a6  test     edx, edx                                  
+0086d9a8  jne      0x86de60                                  
+0086d9ae  nop                                                
+0086d9b0  cmp      byte ptr [r12 + 0x59], 0                  
+0086d9b6  je       0x86e030                                  
+0086d9bc  mov      ecx, eax                                  
+0086d9be  shr      eax, 4                                    
+0086d9c1  movzx    esi, byte ptr [r12 + 0x60]                
+0086d9c7  shr      ecx, 0x10                                 
+0086d9ca  mov      edx, eax                                  
+0086d9cc  and      edx, 0xf                                  
+0086d9cf  and      ecx, 0xf                                  
+0086d9d2  mov      r8d, ecx                                  
+0086d9d5  jne      0x86d9f1                                  
+0086d9d7  mov      r8d, 1                                    
+0086d9dd  test     sil, 1                                    
+0086d9e1  je       0x86d9f1                                  
+0086d9e3  xor      r8d, r8d                                  
+0086d9e6  and      esi, 2                                    
+0086d9e9  setne    r8b                                       
+0086d9ed  add      r8d, 2                                    
+0086d9f1  cmp      edx, 1                                    
+0086d9f4  je       0x86dc1c                                  
+0086d9fa  cmp      edx, 2                                    
+0086d9fd  je       0x86dbe8                                  
+0086da03  test     edx, edx                                  
+0086da05  je       0x86dc18                                  
+0086da0b  mov      esi, 0x8a71000                            
+0086da10  mov      edi, 0xe462f69                            
+0086da15  xor      eax, eax                                  
+0086da17  call     0x86da1c                                   ; _nv047786rm-0x4
+0086da1c  mov      rsi, qword ptr [r15 + 0x380]              
+0086da23  mov      edx, 0xb                                  
+0086da28  test     rsi, rsi                                  
+0086da2b  je       0x86da3b                                  
+0086da2d  mov      eax, dword ptr [rsi + 0x190]              
+0086da33  cmp      eax, edx                                  
+0086da35  jb       0x86dfe9                                  
+0086da3b  mov      eax, dword ptr [rbx + 0xf0]               
+0086da41  shr      eax, 8                                    
+0086da44  mov      ecx, eax                                  
+0086da46  and      ecx, 0xf                                  
+0086da49  cmp      ecx, 8                                    
+0086da4c  je       0x86de3a                                  
+0086da52  ja       0x86dd20                                  
+0086da58  and      eax, 0xe                                  
+0086da5b  jne      0x86dcf0                                  
+0086da61  mov      ecx, dword ptr [rsi + 0x190]              
+0086da67  mov      dword ptr [rbp + 0x30], 1                 
+0086da6e  cmp      ecx, edx                                  
+0086da70  jb       0x86dc38                                  
+0086da76  cmp      edx, 9                                    
+0086da79  ja       0x86dc38                                  
+0086da7f  cmp      ecx, 0xb                                  
+0086da82  je       0x86dc38                                  
+0086da88  mov      ecx, edx                                  
+0086da8a  mov      dword ptr [rbp + 0x38], eax               
+0086da8d  movzx    ecx, byte ptr [rsi + rcx + 0x181]         
+0086da95  mov      dword ptr [rbp + 0x34], ecx               
+0086da98  cmp      ecx, 0xff                                 
+0086da9e  jne      0x86d91f                                  
+0086daa4  jmp      0x86dc42                                  
+0086daa9  nop      dword ptr [rax]                           
+0086dab0  mov      r10, qword ptr [r14 + 0x20e0]             
+0086dab7  movzx    esi, byte ptr [rbx]                       
+0086daba  mov      rdi, qword ptr [r10 + 0x158]              
+0086dac1  movzx    eax, word ptr [rdi + 0x1a]                
+0086dac5  cmp      ax, -1                                    
+0086dac9  je       0x86de8d                                  
+0086dacf  add      eax, 1                                    
+0086dad2  movzx    eax, ax                                   
+0086dad5  cmp      esi, eax                                  
+0086dad7  jge      0x86de8d                                  
+0086dadd  movzx    eax, byte ptr [rbx + 1]                   
+0086dae1  mov      qword ptr [rbp], r10                      
+0086dae5  mov      dword ptr [rbp + 0x30], 4                 
+0086daec  mov      byte ptr [rbp + 0x35], al                 
+0086daef  mov      eax, dword ptr [rbx + 8]                  
+0086daf2  mov      byte ptr [rbp + 0x34], sil                
+0086daf6  mov      dword ptr [rbp + 0x38], eax               
+0086daf9  mov      rax, qword ptr [rdi + 0x38]               
+0086dafd  call     0x86db02                                   ; __x86_indirect_thunk_rax-0x4
+0086db02  mov      r9, rax                                   
+0086db05  test     rax, rax                                  
+0086db08  je       0x86e0a0                                  
+0086db0e  xor      ecx, ecx                                  
+0086db10  cmp      byte ptr [rbx + 1], 0                     
+0086db14  mov      r10, qword ptr [rbp]                      
+0086db18  je       0x86d91f                                  
+0086db1e  nop                                                
+0086db20  movzx    edx, cl                                   
+0086db23  lea      rdi, [rbp + 0xe0]                         
+0086db2a  lea      rsi, [rdx*8]                              
+0086db32  lea      rax, [rdx + rdx*4]                        
+0086db36  sub      rsi, rdx                                  
+0086db39  shl      rax, 2                                    
+0086db3d  lea      rsi, [rbx + rsi*4]                        
+0086db41  lea      r8, [rdi + rax]                           
+0086db45  mov      edx, dword ptr [rsi + 0x20]               
+0086db48  mov      dword ptr [rbp + rax + 0x4c], edx         
+0086db4c  mov      edx, dword ptr [rsi + 0xc]                
+0086db4f  cmp      edx, 4                                    
+0086db52  je       0x86def4                                  
+0086db58  ja       0x86dc70                                  
+0086db5e  cmp      edx, 2                                    
+0086db61  je       0x86df30                                  
+0086db67  cmp      edx, 3                                    
+0086db6a  jne      0x86dcc8                                  
+0086db70  mov      dword ptr [r8 - 0xa0], 3                  
+0086db7b  movzx    edx, word ptr [rsi + 0x10]                
+0086db7f  mov      rsi, qword ptr [r15 + 0x380]              
+0086db86  mov      word ptr [r8 - 0x9c], dx                  
+0086db8e  movzx    edx, dl                                   
+0086db91  mov      edi, dword ptr [rsi + 0x190]              
+0086db97  cmp      edx, edi                                  
+0086db99  ja       0x86deb3                                  
+0086db9f  cmp      edx, 9                                    
+0086dba2  ja       0x86deb3                                  
+0086dba8  cmp      edi, 0xb                                  
+0086dbab  je       0x86deb3                                  
+0086dbb1  mov      eax, edx                                  
+0086dbb3  movzx    eax, byte ptr [rsi + rax + 0x181]         
+0086dbbb  mov      byte ptr [r8 - 0x9c], al                  
+0086dbc2  cmp      al, 0xff                                  
+0086dbc4  je       0x86deb8                                  
+0086dbca  nop      word ptr [rax + rax]                      
+0086dbd0  add      ecx, 1                                    
+0086dbd3  cmp      cl, byte ptr [rbx + 1]                    
+0086dbd6  jb       0x86db20                                  
+0086dbdc  jmp      0x86d91f                                  
+0086dbe1  nop      dword ptr [rax]                           
+0086dbe8  mov      edx, dword ptr [rbx]                      
+0086dbea  mov      ecx, r8d                                  
+0086dbed  mov      rsi, r15                                  
+0086dbf0  mov      rdi, r14                                  
+0086dbf3  call     0x86dbf8                                   ; _nv050343rm-0x4
+0086dbf8  mov      edx, eax                                  
+0086dbfa  mov      rsi, qword ptr [r15 + 0x380]              
+0086dc01  mov      eax, 0xb                                  
+0086dc06  test     rsi, rsi                                  
+0086dc09  jne      0x86da2d                                  
+0086dc0f  jmp      0x86da33                                  
+0086dc14  nop      dword ptr [rax]                           
+0086dc18  mov      edx, dword ptr [rbx]                      
+0086dc1a  jmp      0x86dbfa                                  
+0086dc1c  mov      ecx, dword ptr [rbx]                      
+0086dc1e  mov      rsi, r15                                  
+0086dc21  mov      rdi, r14                                  
+0086dc24  shl      edx, cl                                   
+0086dc26  mov      ecx, r8d                                  
+0086dc29  call     0x86dc2e                                   ; _nv050343rm-0x4
+0086dc2e  mov      edx, eax                                  
+0086dc30  jmp      0x86dbfa                                  
+0086dc32  nop      word ptr [rax + rax]                      
+0086dc38  mov      dword ptr [rbp + 0x34], 0xff              
+0086dc3f  mov      dword ptr [rbp + 0x38], eax               
+0086dc42  movzx    r8d, word ptr [r12 + 2]                   
+0086dc48  mov      ecx, 0xff                                 
+0086dc4d  mov      esi, 0x6fa1110                            
+0086dc52  xor      eax, eax                                  
+0086dc54  mov      edi, 0xe462f69                            
+0086dc59  mov      r12d, 0x1f                                
+0086dc5f  call     0x86dc64                                   ; _nv047786rm-0x4
+0086dc64  jmp      0x86d978                                  
+0086dc69  nop      dword ptr [rax]                           
+0086dc70  cmp      edx, 5                                    
+0086dc73  je       0x86df10                                  
+0086dc79  cmp      edx, 6                                    
+0086dc7c  jne      0x86ded8                                  
+0086dc82  mov      rax, qword ptr [r14 + 0x2120]             
+0086dc89  test     rax, rax                                  
+0086dc8c  je       0x86dc9b                                  
+0086dc8e  cmp      byte ptr [rax + 0x75d], 0                 
+0086dc95  jne      0x86dfcd                                  
+0086dc9b  mov      esi, 0x8360000                            
+0086dca0  mov      edi, 0xe462f69                            
+0086dca5  xor      eax, eax                                  
+0086dca7  mov      r12d, 0x40                                
+0086dcad  call     0x86dcb2                                   ; _nv047786rm-0x4
+0086dcb2  mov      edi, 0x836                                
+0086dcb7  call     0x86dcbc                                   ; _nv046671rm-0x4
+0086dcbc  jmp      0x86d978                                  
+0086dcc1  nop      dword ptr [rax]                           
+0086dcc8  cmp      edx, 1                                    
+0086dccb  jne      0x86ded8                                  
+0086dcd1  mov      dword ptr [r8 - 0xa0], 1                  
+0086dcdc  mov      eax, dword ptr [rsi + 0x10]               
+0086dcdf  mov      dword ptr [r8 - 0x9c], eax                
+0086dce6  jmp      0x86dbd0                                  
+0086dceb  nop      dword ptr [rax + rax]                     
+0086dcf0  mov      eax, 1                                    
+0086dcf5  cmp      ecx, 7                                    
+0086dcf8  je       0x86da61                                  
+0086dcfe  mov      esi, 0x6ec0000                            
+0086dd03  mov      edi, 0xe462f69                            
+0086dd08  xor      eax, eax                                  
+0086dd0a  mov      r12d, 0x1f                                
+0086dd10  call     0x86dd15                                   ; _nv047786rm-0x4
+0086dd15  jmp      0x86d978                                  
+0086dd1a  nop      word ptr [rax + rax]                      
+0086dd20  mov      eax, 3                                    
+0086dd25  cmp      ecx, 9                                    
+0086dd28  je       0x86da61                                  
+0086dd2e  jmp      0x86dcfe                                  
+0086dd30  cmp      edx, 2                                    
+0086dd33  jne      0x86dfb0                                  
+0086dd39  mov      edx, dword ptr [rbx + 0xec]               
+0086dd3f  lea      rcx, [rbp + 0x2c]                         
+0086dd43  mov      rdi, r14                                  
+0086dd46  mov      qword ptr [rbp], rsi                      
+0086dd4a  call     0x86dd4f                                   ; _nv019938rm-0x4
+0086dd4f  mov      edx, dword ptr [rbp + 0x2c]               
+0086dd52  mov      rsi, qword ptr [rbp]                      
+0086dd56  test     eax, eax                                  
+0086dd58  je       0x86d8e5                                  
+0086dd5e  mov      edx, dword ptr [rbx + 0xec]               
+0086dd64  mov      esi, 0x7291000                            
+0086dd69  mov      edi, 0xe462f69                            
+0086dd6e  xor      eax, eax                                  
+0086dd70  call     0x86dd75                                   ; _nv047786rm-0x4
+0086dd75  mov      dword ptr [rbp + 0x2c], 0xff              
+0086dd7c  nop      dword ptr [rax]                           
+0086dd80  mov      edx, 0xff                                 
+0086dd85  mov      esi, 0x76b1000                            
+0086dd8a  mov      edi, 0xe462f69                            
+0086dd8f  xor      eax, eax                                  
+0086dd91  mov      r12d, 0x1f                                
+0086dd97  call     0x86dd9c                                   ; _nv047786rm-0x4
+0086dd9c  jmp      0x86d978                                  
+0086dda1  nop      dword ptr [rax]                           
+0086dda8  mov      esi, 0x38c0000                            
+0086ddad  mov      edi, 0xe462f69                            
+0086ddb2  xor      eax, eax                                  
+0086ddb4  mov      r12d, 0x3d                                
+0086ddba  call     0x86ddbf                                   ; _nv047786rm-0x4
+0086ddbf  mov      edi, 0x38c                                
+0086ddc4  call     0x86ddc9                                   ; _nv046671rm-0x4
+0086ddc9  jmp      0x86d98c                                  
+0086ddce  nop                                                
+0086ddd0  mov      esi, 0x38e0000                            
+0086ddd5  mov      edi, 0xe462f69                            
+0086ddda  xor      eax, eax                                  
+0086dddc  mov      r12d, 0x4a                                
+0086dde2  call     0x86dde7                                   ; _nv047786rm-0x4
+0086dde7  mov      edi, 0x38e                                
+0086ddec  call     0x86ddf1                                   ; _nv046671rm-0x4
+0086ddf1  jmp      0x86d98c                                  
+0086ddf6  nop      word ptr cs:[rax + rax]                   
+0086de00  mov      esi, 0x38f0000                            
+0086de05  mov      edi, 0xe462f69                            
+0086de0a  xor      eax, eax                                  
+0086de0c  mov      r12d, 0x56                                
+0086de12  call     0x86de17                                   ; _nv047786rm-0x4
+0086de17  mov      edi, 0x38f                                
+0086de1c  call     0x86de21                                   ; _nv046671rm-0x4
+0086de21  jmp      0x86d98c                                  
+0086de26  nop      word ptr cs:[rax + rax]                   
+0086de30  and      eax, 0xf                                  
+0086de33  mov      edx, eax                                  
+0086de35  jmp      0x86d8b4                                  
+0086de3a  mov      eax, 2                                    
+0086de3f  jmp      0x86da61                                  
+0086de44  mov      esi, 0x7a61000                            
+0086de49  mov      edi, 0xe462f69                            
+0086de4e  xor      eax, eax                                  
+0086de50  mov      r12d, 0x1f                                
+0086de56  call     0x86de5b                                   ; _nv047786rm-0x4
+0086de5b  jmp      0x86d978                                  
+0086de60  mov      rsi, qword ptr [r14 + 0x2058]             
+0086de67  cmp      dword ptr [r15 + 0x1bb8], edx             
+0086de6e  jb       0x86e013                                  
+0086de74  mov      eax, edx                                  
+0086de76  imul     rax, rax, 0x168                           
+0086de7d  mov      edx, dword ptr [r15 + rax + 0x1bc8]       
+0086de85  mov      dword ptr [rbp + 0x2c], edx               
+0086de88  jmp      0x86d8e5                                  
+0086de8d  mov      esi, 0x7dd0000                            
+0086de92  mov      edi, 0xe462f69                            
+0086de97  xor      eax, eax                                  
+0086de99  mov      r12d, 0x2c                                
+0086de9f  call     0x86dea4                                   ; _nv047786rm-0x4
+0086dea4  mov      edi, 0x7dd                                
+0086dea9  call     0x86deae                                   ; _nv046671rm-0x4
+0086deae  jmp      0x86d978                                  
+0086deb3  mov      byte ptr [rbp + rax + 0x44], 0xff         
+0086deb8  mov      esi, 0x81b1000                            
+0086debd  mov      edi, 0xe462f69                            
+0086dec2  xor      eax, eax                                  
+0086dec4  mov      r12d, 0x1f                                
+0086deca  call     0x86decf                                   ; _nv047786rm-0x4
+0086decf  jmp      0x86d978                                  
+0086ded4  nop      dword ptr [rax]                           
+0086ded8  mov      esi, 0x8421000                            
+0086dedd  mov      edi, 0xe462f69                            
+0086dee2  xor      eax, eax                                  
+0086dee4  mov      r12d, 0x1f                                
+0086deea  call     0x86deef                                   ; _nv047786rm-0x4
+0086deef  jmp      0x86d978                                  
+0086def4  mov      edx, dword ptr [rsi + 0x10]               
+0086def7  mov      dword ptr [rbp + rax + 0x40], 4           
+0086deff  mov      dword ptr [rbp + rax + 0x44], edx         
+0086df03  jmp      0x86dbd0                                  
+0086df08  nop      dword ptr [rax + rax]                     
+0086df10  mov      dword ptr [r8 - 0xa0], 5                  
+0086df1b  mov      rax, qword ptr [rsi + 0x10]               
+0086df1f  mov      qword ptr [r8 - 0x9c], rax                
+0086df26  jmp      0x86dbd0                                  
+0086df2b  nop      dword ptr [rax + rax]                     
+0086df30  mov      eax, dword ptr [rsi + 0x10]               
+0086df33  mov      rdi, r14                                  
+0086df36  mov      rsi, r10                                  
+0086df39  mov      byte ptr [rbp + 0x1f], cl                 
+0086df3c  mov      dword ptr [r8 - 0xa0], 2                  
+0086df47  mov      dword ptr [r8 - 0x9c], eax                
+0086df4e  movzx    edx, byte ptr [r9 + 0x89]                 
+0086df56  mov      qword ptr [rbp + 0x10], r8                
+0086df5a  mov      qword ptr [rbp + 8], r9                   
+0086df5e  mov      qword ptr [rbp], r10                      
+0086df62  call     0x86df67                                   ; _nv060687rm-0x4
+0086df67  mov      r8, qword ptr [rbp + 0x10]                
+0086df6b  mov      r10, qword ptr [rbp]                      
+0086df6f  mov      r9, qword ptr [rbp + 8]                   
+0086df73  movzx    ecx, byte ptr [rbp + 0x1f]                
+0086df77  mov      byte ptr [r8 - 0x99], al                  
+0086df7e  jmp      0x86dbd0                                  
+0086df83  mov      edx, dword ptr [rbx + 0xec]               
+0086df89  lea      rcx, [rbp + 0x2c]                         
+0086df8d  mov      rdi, r14                                  
+0086df90  mov      qword ptr [rbp], rsi                      
+0086df94  call     0x86df99                                   ; _nv019937rm-0x4
+0086df99  test     eax, eax                                  
+0086df9b  jne      0x86e07d                                  
+0086dfa1  mov      edx, dword ptr [rbp + 0x2c]               
+0086dfa4  mov      rsi, qword ptr [rbp]                      
+0086dfa8  jmp      0x86d8e5                                  
+0086dfad  nop      dword ptr [rax]                           
+0086dfb0  mov      esi, 0x75e1000                            
+0086dfb5  mov      edi, 0xe462f69                            
+0086dfba  xor      eax, eax                                  
+0086dfbc  call     0x86dfc1                                   ; _nv047786rm-0x4
+0086dfc1  mov      dword ptr [rbp + 0x2c], 0xff              
+0086dfc8  jmp      0x86dd80                                  
+0086dfcd  mov      dword ptr [r8 - 0xa0], 6                  
+0086dfd8  movzx    eax, word ptr [rsi + 0x10]                
+0086dfdc  mov      word ptr [r8 - 0x9c], ax                  
+0086dfe4  jmp      0x86dbd0                                  
+0086dfe9  mov      esi, 0x6ca1000                            
+0086dfee  mov      edi, 0xe462f69                            
+0086dff3  xor      eax, eax                                  
+0086dff5  mov      r12d, 0x2c                                
+0086dffb  call     0x86e000                                   ; _nv047785rm-0x4
+0086e000  jmp      0x86d978                                  
+0086e005  mov      edx, dword ptr [rbx + 0xec]               
+0086e00b  test     edx, edx                                  
+0086e00d  jne      0x86de67                                  
+0086e013  mov      esi, 0x7441000                            
+0086e018  mov      edi, 0xe462f69                            
+0086e01d  xor      eax, eax                                  
+0086e01f  call     0x86e024                                   ; _nv047786rm-0x4
+0086e024  mov      dword ptr [rbp + 0x2c], 0xff              
+0086e02b  jmp      0x86dd80                                  
+0086e030  mov      esi, 0x86f0000                            
+0086e035  mov      edi, 0xe462f69                            
+0086e03a  xor      eax, eax                                  
+0086e03c  call     0x86e041                                   ; _nv047786rm-0x4
+0086e041  mov      edi, 0x86f                                
+0086e046  call     0x86e04b                                   ; _nv046671rm-0x4
+0086e04b  jmp      0x86da1c                                  
+0086e050  mov      edx, dword ptr [rbp + 0x2c]               
+0086e053  jmp      0x86dd85                                  
+0086e058  lfence                                             
+0086e05b  mov      rcx, qword ptr [rax + 8]                  
+0086e05f  mov      edx, r8d                                  
+0086e062  cmp      qword ptr [rcx + rdx*8], 0                
+0086e067  je       0x86d87f                                  
+0086e06d  mov      dword ptr [rbp + 0x30], 3                 
+0086e074  mov      dword ptr [rbp + 0x34], r8d               
+0086e078  jmp      0x86d91f                                  
+0086e07d  mov      edx, dword ptr [rbx + 0xec]               
+0086e083  mov      esi, 0x7361000                            
+0086e088  mov      edi, 0xe462f69                            
+0086e08d  xor      eax, eax                                  
+0086e08f  call     0x86e094                                   ; _nv047786rm-0x4
+0086e094  mov      dword ptr [rbp + 0x2c], 0xff              
+0086e09b  jmp      0x86dd80                                  
+0086e0a0  mov      esi, 0x7e90000                            
+0086e0a5  mov      edi, 0xe462f69                            
+0086e0aa  xor      eax, eax                                  
+0086e0ac  mov      r12d, 0x40                                
+0086e0b2  call     0x86e0b7                                   ; _nv047786rm-0x4
+0086e0b7  jmp      0x86d978                                  

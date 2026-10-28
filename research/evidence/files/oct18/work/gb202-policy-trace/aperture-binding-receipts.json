@@ -1,0 +1,36 @@
+[
+  {
+    "chip": 69,
+    "result": [
+      "return",
+      26872628,
+      0
+    ],
+    "method_stores": [
+      [
+        26873332,
+        4294967912,
+        20996248
+      ]
+    ],
+    "instruction_count": 280,
+    "note": "Start after constructor prologue and ancestry discovery with synthetic object/HAL ptrs, canary global/base and synthetic zero canary; handles assignments/branches only. Reaches constructor normal return, not firmware execution."
+  },
+  {
+    "chip": 52,
+    "result": [
+      "return",
+      26872628,
+      0
+    ],
+    "method_stores": [
+      [
+        26876068,
+        4294967912,
+        20991232
+      ]
+    ],
+    "instruction_count": 312,
+    "note": "Start after constructor prologue and ancestry discovery with synthetic object/HAL ptrs, canary global/base and synthetic zero canary; handles assignments/branches only. Reaches constructor normal return, not firmware execution."
+  }
+]

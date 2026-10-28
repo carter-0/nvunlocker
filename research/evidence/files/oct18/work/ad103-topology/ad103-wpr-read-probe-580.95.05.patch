@@ -1,0 +1,79 @@
+diff --git a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+index e262e8f..99b112e 100644
+--- a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
++++ b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+@@ -44,6 +44,7 @@
+ #include "kernel/gpu/disp/kern_disp.h"
+ #include "kernel/gpu/mig_mgr/kernel_mig_manager.h"
+ #include "kernel/gpu/device/device.h"
++#include "kernel/gpu/bus/kern_bus.h"
+ #include "gpu/external_device/external_device.h"
+ #include "kernel/platform/platform_request_handler.h"
+ #include "class/cl2080.h" // NV20_SUBDEVICE_0
+@@ -3655,6 +3656,16 @@ _kgspBootGspRm(OBJGPU *pGpu, KernelGsp *pKernelGsp, GSP_FIRMWARE *pGspFw, GPU_MA
+     // Populate WPR meta structure (requires knowing FB size on dGPU, which depends on GFW_BOOT)
+     NV_CHECK_OK_OR_RETURN(LEVEL_ERROR, kgspPopulateWprMeta_HAL(pGpu, pKernelGsp, pGspFw));
+ 
++    NV_PRINTF(LEVEL_ERROR,
++        "AD103_WPR_META fw=0x%016llx size=0x%016llx heap=0x%016llx+0x%016llx wpr=0x%016llx..0x%016llx fb=0x%016llx\n",
++        pKernelGsp->pWprMeta->gspFwOffset,
++        pKernelGsp->pWprMeta->sizeOfRadix3Elf,
++        pKernelGsp->pWprMeta->gspFwHeapOffset,
++        pKernelGsp->pWprMeta->gspFwHeapSize,
++        pKernelGsp->pWprMeta->gspFwWprStart,
++        pKernelGsp->pWprMeta->gspFwWprEnd,
++        pKernelGsp->pWprMeta->fbSize);
++
+     {
+         // If the new FB layout requires a scrubber ucode to scrub additional space, prepare it now
+         NV_CHECK_OK_OR_RETURN(LEVEL_ERROR, _kgspPrepareScrubberImageIfNeeded(pGpu, pKernelGsp));
+@@ -3703,6 +3714,49 @@ _kgspBootGspRm(OBJGPU *pGpu, KernelGsp *pKernelGsp, GSP_FIRMWARE *pGspFw, GPU_MA
+         NV_CHECK_OK_OR_RETURN(LEVEL_ERROR,
+                               _kgspBootReacquireLocks(pGpu, pKernelGsp, pGpusLockedMask));
+ 
++    // Read-only experiment: compare the authenticated WPR-resident GSP ELF
++    // with the original firmware bytes retained by the host driver.
++    if (status == NV_OK)
++    {
++        KernelBus *pKernelBus = GPU_GET_KERNEL_BUS(pGpu);
++        NvU32 sourceWords[16];
++        NvU32 wprWords[16];
++        NvU32 i;
++        NvU32 matches = 0;
++        NV_STATUS readStatus = NV_OK;
++
++        portMemSet(sourceWords, 0, sizeof(sourceWords));
++        portMemSet(wprWords, 0, sizeof(wprWords));
++        portMemCopy(sourceWords, sizeof(sourceWords), pGspFw->pImageData,
++                    sizeof(sourceWords));
++
++        for (i = 0; i < NV_ARRAY_ELEMENTS(wprWords); i++)
++        {
++            readStatus = kbusMemAccessBar0Window_HAL(
++                pGpu, pKernelBus,
++                pKernelGsp->pWprMeta->gspFwOffset + (i * sizeof(NvU32)),
++                &wprWords[i], sizeof(NvU32), NV_TRUE, ADDR_FBMEM);
++            if (readStatus != NV_OK)
++                break;
++            if (wprWords[i] == sourceWords[i])
++                matches++;
++        }
++
++        NV_PRINTF(LEVEL_ERROR,
++            "AD103_WPR_READ status=0x%x matches=%u/16 src=%08x,%08x,%08x,%08x wpr=%08x,%08x,%08x,%08x\n",
++            readStatus, matches,
++            sourceWords[0], sourceWords[1], sourceWords[2], sourceWords[3],
++            wprWords[0], wprWords[1], wprWords[2], wprWords[3]);
++        NV_PRINTF(LEVEL_ERROR,
++            "AD103_WPR_READ2 src=%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x wpr=%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x,%08x\n",
++            sourceWords[4], sourceWords[5], sourceWords[6], sourceWords[7],
++            sourceWords[8], sourceWords[9], sourceWords[10], sourceWords[11],
++            sourceWords[12], sourceWords[13], sourceWords[14], sourceWords[15],
++            wprWords[4], wprWords[5], wprWords[6], wprWords[7],
++            wprWords[8], wprWords[9], wprWords[10], wprWords[11],
++            wprWords[12], wprWords[13], wprWords[14], wprWords[15]);
++    }
++
+     return status;
+ }
+ 

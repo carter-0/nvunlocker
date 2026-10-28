@@ -1,0 +1,142 @@
+01434228 5971       c.addi16sp sp, -0x70
+0143422a a2f0       c.sdsp     s0, 0x60(sp)
+0143422c d2e4       c.sdsp     s4, 0x48(sp)
+0143422e d6e0       c.sdsp     s5, 0x40(sp)
+01434230 86f4       c.sdsp     ra, 0x68(sp)
+01434232 a6ec       c.sdsp     s1, 0x58(sp)
+01434234 cee8       c.sdsp     s3, 0x50(sp)
+01434236 8018       c.addi4spn s0, sp, 0x70
+01434238 83290400   lw         s3, 0(s0)
+0143423c 17dad202   auipc      s4, 0x2d2d
+01434240 130a4ada   addi       s4, s4, -0x25c # 0x4160fe0
+01434244 03330a00   ld         t1, 0(s4)
+01434248 233464fc   sd         t1, -0x38(s0)
+0143424c 0143       c.li       t1, 0
+0143424e 868a       c.mv       s5, ra
+01434250 638c090e   beqz       s3, 0xf8
+01434254 aa84       c.mv       s1, a0
+01434256 d1c9       c.beqz     a1, 0x94
+01434258 639b0712   bnez       a5, 0x136
+0143425c bc71       c.ld       a5, 0x60(a1)
+0143425e 29ce       c.beqz     a2, 0x5a
+01434260 630cf604   beq        a2, a5, 0x58
+01434264 0545       c.li       a0, 1
+01434266 930584fa   addi       a1, s0, -0x58
+0143426a 9737e51e   auipc      a5, 0x1ee53
+0143426e 9387e76f   addi       a5, a5, 0x6fe # 0x20287968
+01434272 2334f4fa   sd         a5, -0x58(s0)
+01434276 97206500   auipc      ra, 0x652
+0143427a e780c00f   jalr       ra, ra, 0xfc # 0x1a86372
+0143427e d685       c.mv       a1, s5
+01434280 0145       c.li       a0, 0
+01434282 97607000   auipc      ra, 0x706
+01434286 e780e0bd   jalr       ra, ra, -0x422 # 0x1b39e60
+0143428a 9777d602   auipc      a5, 0x2d67
+0143428e 83c7e70f   lbu        a5, 0xfe(a5)
+01434292 f9e3       c.bnez     a5, 0xc6
+01434294 0290       c.ebreak   
+01434296 7d45       c.li       a0, 0x1f
+01434298 033784fc   ld         a4, -0x38(s0)
+0143429c 83370a00   ld         a5, 0(s4)
+014342a0 b98f       c.xor      a5, a4
+014342a2 0147       c.li       a4, 0
+014342a4 639d0710   bnez       a5, 0x11a
+014342a8 a670       c.ldsp     ra, 0x68(sp)
+014342aa 0674       c.ldsp     s0, 0x60(sp)
+014342ac e664       c.ldsp     s1, 0x58(sp)
+014342ae c669       c.ldsp     s3, 0x50(sp)
+014342b0 266a       c.ldsp     s4, 0x48(sp)
+014342b2 866a       c.ldsp     s5, 0x40(sp)
+014342b4 6561       c.addi16sp sp, 0x70
+014342b6 8280       c.jr       ra
+014342b8 bcf0       c.sd       a5, 0x60(s1)
+014342ba b855       c.lw       a4, 0x68(a1)
+014342bc bb871901   addw       a5, s3, a7
+014342c0 b8d4       c.sw       a4, 0x68(s1)
+014342c2 f855       c.lw       a4, 0x6c(a1)
+014342c4 f8d4       c.sw       a4, 0x6c(s1)
+014342c6 b879       c.ld       a4, 0x70(a1)
+014342c8 b8f8       c.sd       a4, 0x70(s1)
+014342ca f45d       c.lw       a3, 0x7c(a1)
+014342cc f4dc       c.sw       a3, 0x7c(s1)
+014342ce b85d       c.lw       a4, 0x78(a1)
+014342d0 b8dc       c.sw       a4, 0x78(s1)
+014342d2 03a70508   lw         a4, 0x80(a1)
+014342d6 6366f702   bltu       a4, a5, 0x2c
+014342da bb881601   addw       a7, a3, a7
+014342de 23ae1407   sw         a7, 0x7c(s1)
+014342e2 23a03409   sw         s3, 0x80(s1)
+014342e6 0145       c.li       a0, 0
+014342e8 45bf       c.j        -0x50
+014342ea d5cb       c.beqz     a5, 0xb4
+014342ec 69c2       c.beqz     a2, 0xc2
+014342ee 8216       c.slli     a3, 0x20
+014342f0 0217       c.slli     a4, 0x20
+014342f2 8192       c.srli     a3, 0x20
+014342f4 d98e       c.or       a3, a4
+014342f6 30f1       c.sd       a2, 0x60(a0)
+014342f8 34f5       c.sd       a3, 0x68(a0)
+014342fa 3cf9       c.sd       a5, 0x70(a0)
+014342fc 232c0507   sw         a6, 0x78(a0)
+01434300 f9bf       c.j        -0x22
+01434302 93970802   slli       a5, a7, 0x20
+01434306 8193       c.srli     a5, 0x20
+01434308 0217       c.slli     a4, 0x20
+0143430a 93960902   slli       a3, s3, 0x20
+0143430e 0193       c.srli     a4, 0x20
+01434310 8192       c.srli     a3, 0x20
+01434312 2338f4fa   sd         a5, -0x50(s0)
+01434316 9737e51e   auipc      a5, 0x1ee53
+0143431a 9387a766   addi       a5, a5, 0x66a # 0x20287980
+0143431e 2330f4fc   sd         a5, -0x40(s0)
+01434322 930584fa   addi       a1, s0, -0x58
+01434326 1145       c.li       a0, 4
+01434328 2334d4fa   sd         a3, -0x58(s0)
+0143432c 233ce4fa   sd         a4, -0x48(s0)
+01434330 233c14f9   sd         a7, -0x68(s0)
+01434334 97206500   auipc      ra, 0x652
+01434338 e780e003   jalr       ra, ra, 0x3e # 0x1a86372
+0143433c fc5c       c.lw       a5, 0x7c(s1)
+0143433e 833884f9   ld         a7, -0x68(s0)
+01434342 bb881701   addw       a7, a5, a7
+01434346 61bf       c.j        -0x68
+01434348 0545       c.li       a0, 1
+0143434a 930584fa   addi       a1, s0, -0x58
+0143434e 9737e51e   auipc      a5, 0x1ee53
+01434352 9387a75e   addi       a5, a5, 0x5ea # 0x20287938
+01434356 31bf       c.j        -0xe4
+01434358 37171100   lui        a4, 0x111
+0143435c 97d7d202   auipc      a5, 0x2d2d
+01434360 83b7471d   ld         a5, 0x1d4(a5)
+01434364 9306c752   addi       a3, a4, 0x52c
+01434368 be96       c.add      a3, a5
+0143436a 8c42       c.lw       a1, 0(a3)
+0143436c 37054000   lui        a0, 0x400
+01434370 13060752   addi       a2, a4, 0x520
+01434374 c98d       c.or       a1, a0
+01434376 8cc2       c.sw       a1, 0(a3)
+01434378 1307073d   addi       a4, a4, 0x3d0
+0143437c b386c700   add        a3, a5, a2
+01434380 37064000   lui        a2, 0x400
+01434384 90c2       c.sw       a2, 0(a3)
+01434386 ba97       c.add      a5, a4
+01434388 23a00700   sw         zero, 0(a5)
+0143438c 21b7       c.j        -0xf8
+0143438e 0545       c.li       a0, 1
+01434390 930584fa   addi       a1, s0, -0x58
+01434394 9737e51e   auipc      a5, 0x1ee53
+01434398 9387c75b   addi       a5, a5, 0x5bc # 0x20287950
+0143439c d9bd       c.j        -0x12a
+0143439e 0545       c.li       a0, 1
+014343a0 930584fa   addi       a1, s0, -0x58
+014343a4 9737e51e   auipc      a5, 0x1ee53
+014343a8 9387475f   addi       a5, a5, 0x5f4 # 0x20287998
+014343ac d9b5       c.j        -0x13a
+014343ae 0545       c.li       a0, 1
+014343b0 930584fa   addi       a1, s0, -0x58
+014343b4 9737e51e   auipc      a5, 0x1ee53
+014343b8 9387c75f   addi       a5, a5, 0x5fc # 0x202879b0
+014343bc 5dbd       c.j        -0x14a
+014343be 97506500   auipc      ra, 0x655
+014343c2 e780404a   jalr       ra, ra, 0x4a4 # 0x1a89862
+014343c6 0100       c.nop      

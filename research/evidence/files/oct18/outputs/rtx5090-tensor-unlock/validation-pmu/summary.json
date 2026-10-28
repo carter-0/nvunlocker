@@ -1,0 +1,165 @@
+{
+  "unlocked": {
+    "sm_cycle_rates": {
+      "f16_f16": 961.558289,
+      "f16_f32": 905.725215,
+      "bf16_f32": 905.869824,
+      "tf32_f32": 452.906282
+    },
+    "checked_precision_elements": 22282240,
+    "precision_sentinel": {
+      "test": "precision_sentinel",
+      "elements": 512,
+      "f32_expected": 1025.00390625,
+      "f32_observed": 1025.00390625,
+      "f16_observed": 1024.0,
+      "f32_max_abs_error": 0,
+      "min_f16_separation": 1.00390625
+    },
+    "gemm": [
+      {
+        "test": "cublas_gemm",
+        "n": 2048,
+        "accum": "fp32",
+        "median_ms": 0.05776,
+        "tflops": 297.4354,
+        "max_abs_error_128_samples": 0,
+        "hash": "18052dc964ab6edc"
+      },
+      {
+        "test": "cublas_gemm",
+        "n": 4096,
+        "accum": "fp32",
+        "median_ms": 0.454528,
+        "tflops": 302.3773,
+        "max_abs_error_128_samples": 0,
+        "hash": "49def64b57a40161"
+      },
+      {
+        "test": "cublas_gemm",
+        "n": 8192,
+        "accum": "fp32",
+        "median_ms": 3.535776,
+        "tflops": 310.9676,
+        "max_abs_error_128_samples": 0,
+        "hash": "ea41171b48509eb3"
+      }
+    ]
+  },
+  "restored": {
+    "sm_cycle_rates": {
+      "f16_f16": 961.541235,
+      "f16_f32": 490.342272,
+      "bf16_f32": 490.327769,
+      "tf32_f32": 245.190061
+    },
+    "checked_precision_elements": 22282240,
+    "precision_sentinel": {
+      "test": "precision_sentinel",
+      "elements": 512,
+      "f32_expected": 1025.00390625,
+      "f32_observed": 1025.00390625,
+      "f16_observed": 1024.0,
+      "f32_max_abs_error": 0,
+      "min_f16_separation": 1.00390625
+    },
+    "gemm": [
+      {
+        "test": "cublas_gemm",
+        "n": 2048,
+        "accum": "fp32",
+        "median_ms": 0.1048,
+        "tflops": 163.93,
+        "max_abs_error_128_samples": 0,
+        "hash": "18052dc964ab6edc"
+      },
+      {
+        "test": "cublas_gemm",
+        "n": 4096,
+        "accum": "fp32",
+        "median_ms": 0.61616,
+        "tflops": 223.0573,
+        "max_abs_error_128_samples": 0,
+        "hash": "49def64b57a40161"
+      },
+      {
+        "test": "cublas_gemm",
+        "n": 8192,
+        "accum": "fp32",
+        "median_ms": 4.538144,
+        "tflops": 242.2822,
+        "max_abs_error_128_samples": 0,
+        "hash": "ea41171b48509eb3"
+      }
+    ]
+  },
+  "reapplied": {
+    "sm_cycle_rates": {
+      "f16_f16": 961.553365,
+      "f16_f32": 905.947341,
+      "bf16_f32": 905.933545,
+      "tf32_f32": 452.688738
+    },
+    "checked_precision_elements": 22282240,
+    "precision_sentinel": {
+      "test": "precision_sentinel",
+      "elements": 512,
+      "f32_expected": 1025.00390625,
+      "f32_observed": 1025.00390625,
+      "f16_observed": 1024.0,
+      "f32_max_abs_error": 0,
+      "min_f16_separation": 1.00390625
+    },
+    "gemm": [
+      {
+        "test": "cublas_gemm",
+        "n": 2048,
+        "accum": "fp32",
+        "median_ms": 0.059776,
+        "tflops": 287.4041,
+        "max_abs_error_128_samples": 0,
+        "hash": "18052dc964ab6edc"
+      },
+      {
+        "test": "cublas_gemm",
+        "n": 4096,
+        "accum": "fp32",
+        "median_ms": 0.466624,
+        "tflops": 294.539,
+        "max_abs_error_128_samples": 0,
+        "hash": "49def64b57a40161"
+      },
+      {
+        "test": "cublas_gemm",
+        "n": 8192,
+        "accum": "fp32",
+        "median_ms": 3.5376,
+        "tflops": 310.8072,
+        "max_abs_error_128_samples": 0,
+        "hash": "ea41171b48509eb3"
+      }
+    ]
+  },
+  "validation": [
+    {
+      "test": "full_matrix_summary",
+      "cases": 20,
+      "elements_checked": 1202244,
+      "errors": 0
+    },
+    {
+      "test": "sustained_fp32_accumulation",
+      "seconds": 120.369,
+      "gemms": 248000,
+      "full_output_checks": 248,
+      "errors": 0,
+      "hash": "49def64b57a40161"
+    },
+    {
+      "test": "full_matrix_summary",
+      "cases": 20,
+      "elements_checked": 1202244,
+      "errors": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Enabled Legacy persistence mode for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.299917s polls=35367 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.300 scratch=50905123
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/gpcmmu_timed_probe_next.py", line 18, in <module>
+    p = SmInitPmuAccess()
+  File "/root/tensor-unlock/pmu-unlock/sm_init_session_next.py", line 18, in __init__
+    assert expected in params and 'RegistryDwordsPerDevice: ""' in params
+AssertionError

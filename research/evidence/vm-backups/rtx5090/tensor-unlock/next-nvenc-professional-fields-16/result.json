@@ -1,0 +1,104 @@
+{
+  "requested": 16,
+  "peak_nvml_sessions": 0,
+  "peak_simultaneously_encoding": 8,
+  "successful_streams": 8,
+  "streams": [
+    {
+      "session": 0,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 1,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 2,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x5b0c49cfeb40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x5b0c49cfeb40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 3,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x625b968b4b40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x625b968b4b40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 4,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x5d7ffe3e1b40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x5d7ffe3e1b40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 5,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 6,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x56afa8741b40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x56afa8741b40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 7,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 8,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x601944aa4b40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x601944aa4b40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 9,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x5bb230bd4b40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x5bb230bd4b40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 10,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 11,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x567f95d03b40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x567f95d03b40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    },
+    {
+      "session": 12,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 13,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 14,
+      "exit": 0,
+      "encoded_frames": 60,
+      "decoded_frames": 60
+    },
+    {
+      "session": 15,
+      "exit": 1,
+      "encoded_frames": 0,
+      "error": "[h264_nvenc @ 0x5f01a126bb40] OpenEncodeSessionEx failed: incompatible client key (21): (no details)\n[h264_nvenc @ 0x5f01a126bb40] No capable devices found\nError initializing output stream 0:0 -- Error while opening encoder for output stream #0:0 - maybe incorrect parameters such as bit_rate, rate, width or height\n"
+    }
+  ]
+}

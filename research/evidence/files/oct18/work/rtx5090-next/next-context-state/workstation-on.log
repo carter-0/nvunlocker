@@ -1,0 +1,41 @@
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.326631s polls=35428 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.327 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 0 phys 0x7f4c1f200 message slot 1
+head-readback 1 tail 0
+after-heads [1, 1, 4, 4]
+reply-header 0413003f10001400e200d373c0dc080219000000000000000000000000000000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 3 phys 0x7f4c20a00 message slot 6
+head-readback 4 tail 3
+after-heads [4, 4, 7, 7]
+reply-header 0413003f10001400e600d671c0e0010019010000405b730000f36f0600000000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"mode": "enable", "feature_override": "0x900088", "feature_readout": "0x330"}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 6 phys 0x7f4c22200 message slot 9
+head-readback 7 tail 6
+after-heads [7, 7, 12, 12]
+reply-header 0413003f10001400ea002822802eeb0119000000030000007011010064000500
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+Requested selectors retained; original PMU variable restored by stock initialization.
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "feature_override": "0x900088", "feature_readout": "0x330", "temporary_helper_active": false, "tensor": "enabled"}

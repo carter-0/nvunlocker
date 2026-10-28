@@ -1,0 +1,79 @@
+{
+  "input_hashes": {
+    "trial-result.json": "140c6612adcb2d872ca6b5e6901cfa419dd9043ed13e2e35722fed0997c512ef",
+    "guard-result.json": "10d5cf75766f53b2e7b002886cdaf1a0ae5f471c63085a7e0d72da10010f6ffc",
+    "analysis-summary.json": "61bb584b7c3938cc77628a456d91dcc960353fa6eb77f781e2602ba7fc1cb63b",
+    "params-before.txt": "d0c9e317f4f64289c08a8aa257e6ebe0d586f9c0be602051d7ae71232e68644a",
+    "params-after.txt": "d0c9e317f4f64289c08a8aa257e6ebe0d586f9c0be602051d7ae71232e68644a",
+    "guard-final.txt": "648ab61bbf7bdc355a69b8f69fc703641f120cc97ebdead603ec39bb621190a9"
+  },
+  "raw_wire_operation_count": 6,
+  "raw_wire_write_count": 1,
+  "raw_wire_read_count": 5,
+  "decoded_events": [
+    {
+      "owner": "trial",
+      "label": "exact-stock-preimage",
+      "opcode": 0,
+      "address": "0x823820",
+      "value_lo": "0xa5a5a5a5",
+      "mask_lo": "0x0",
+      "response_value_lo": "0x5007"
+    },
+    {
+      "owner": "trial",
+      "label": "single-test-write",
+      "opcode": 1,
+      "address": "0x823820",
+      "value_lo": "0x8",
+      "mask_lo": "0xffffffff",
+      "response_value_lo": "0x8"
+    },
+    {
+      "owner": "trial",
+      "label": "single-test-readback",
+      "opcode": 0,
+      "address": "0x823820",
+      "value_lo": "0xa5a5a5a5",
+      "mask_lo": "0x0",
+      "response_value_lo": "0x5007"
+    },
+    {
+      "owner": "trial",
+      "label": "restore-preimage",
+      "opcode": 0,
+      "address": "0x823820",
+      "value_lo": "0xa5a5a5a5",
+      "mask_lo": "0x0",
+      "response_value_lo": "0x5007"
+    },
+    {
+      "owner": "guard",
+      "label": "guard-initial-preimage",
+      "opcode": 0,
+      "address": "0x823820",
+      "value_lo": "0xa5a5a5a5",
+      "mask_lo": "0x0",
+      "response_value_lo": "0x5007"
+    },
+    {
+      "owner": "guard",
+      "label": "restore-preimage",
+      "opcode": 0,
+      "address": "0x823820",
+      "value_lo": "0xa5a5a5a5",
+      "mask_lo": "0x0",
+      "response_value_lo": "0x5007"
+    }
+  ],
+  "identities_match": true,
+  "params_byte_identical": true,
+  "all_read_values": "0x5007",
+  "no_restore_write_in_either_report": true,
+  "guard_final": {
+    "Result": "success",
+    "ActiveState": "inactive",
+    "SubState": "dead"
+  },
+  "source_only_verification": true
+}

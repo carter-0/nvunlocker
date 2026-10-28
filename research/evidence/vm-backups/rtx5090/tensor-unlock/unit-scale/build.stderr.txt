@@ -1,0 +1,38 @@
+fp8_unit_scale_probe.cu(141): warning #177-D: function "sentinel" was declared but never referenced
+  static void sentinel() {
+              ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+fp8_unit_scale_probe.cu(141): warning #177-D: function "sentinel" was declared but never referenced
+  static void sentinel() {
+              ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z10throughputIL4Mode6EEvPfP6Timingi' for 'sm_120a'
+ptxas info    : Function properties for _Z10throughputIL4Mode6EEvPfP6Timingi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 1 barriers, 512 bytes smem
+ptxas info    : Compile time = 10.009 ms
+ptxas info    : Compiling entry function '_Z10throughputIL4Mode5EEvPfP6Timingi' for 'sm_120a'
+ptxas info    : Function properties for _Z10throughputIL4Mode5EEvPfP6Timingi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 77 registers, used 1 barriers, 512 bytes smem
+ptxas info    : Compile time = 9.254 ms
+ptxas info    : Compiling entry function '_Z10throughputIL4Mode4EEvPfP6Timingi' for 'sm_120a'
+ptxas info    : Function properties for _Z10throughputIL4Mode4EEvPfP6Timingi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 75 registers, used 1 barriers, 512 bytes smem
+ptxas info    : Compile time = 8.649 ms
+ptxas info    : Compiling entry function '_Z18precision_sentinelIL4Mode0EEvPf' for 'sm_120a'
+ptxas info    : Function properties for _Z18precision_sentinelIL4Mode0EEvPf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.983 ms
+ptxas info    : Compiling entry function '_Z18precision_sentinelIL4Mode1EEvPf' for 'sm_120a'
+ptxas info    : Function properties for _Z18precision_sentinelIL4Mode1EEvPf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.866 ms

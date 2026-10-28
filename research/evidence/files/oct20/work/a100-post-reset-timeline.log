@@ -1,0 +1,14 @@
+Tue Oct 20 04:41:45 UTC 2026
+{"phase": "before_reset", "values": ["0x000003ff", "0x00000840", "0x0000000a", "0xbadf2016"]}
+Traceback (most recent call last):
+  File "/home/Ubuntu/a100_post_reset_timeline.py", line 31, in <module>
+    os.write(reset_fd, b"1")
+KeyboardInterrupt
+A100_RESET_TIMELINE: restoring stock driver (probe exit 124)
+NVIDIA A100-SXM4-80GB, 81920 MiB, 0, 0
+A100_RESET_TIMELINE: restore attempt finished
+Tue Oct 20 04:43:54 UTC 2026
+A100_RESET_TIMELINE: reset start 04:43:55.088660064
+A100_RESET_TIMELINE: restoring stock driver (probe exit 124)
+NVIDIA A100-SXM4-80GB, 81920 MiB, 0, 0
+A100_RESET_TIMELINE: restore attempt finished

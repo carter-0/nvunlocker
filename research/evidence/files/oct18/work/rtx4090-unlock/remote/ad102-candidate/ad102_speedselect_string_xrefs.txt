@@ -1,0 +1,66 @@
+HIT target 0x1e5f4f8 auipc 0x147dfe4 addi 0x147dfe8 rd 11 hi 0x1e5efe4 lo 1300
+   0x147dfc4: c.sd       a5, 0x78(a5)                 bcff
+   0x147dfc6: jalr       ra, ra, 0x2ea                e780a02e
+   0x147dfca: c.addiw    a0, 0                        0125
+   0x147dfcc: c.bnez     a0, 0x14                     11e9
+   0x147dfce: lw         a4, -0x90(s0)                032704f7
+   0x147dfd2: c.li       a5, 1                        8547
+   0x147dfd4: bne        a4, a5, 0xc                  6316f700
+   0x147dfd8: c.lui      a5, 1                        8567
+   0x147dfda: c.add      a5, s2                       ca97
+   0x147dfdc: sb         zero, -0x236(a5)             238507dc
+   0x147dfe0: addi       a2, s0, -0x90                130604f7
+>> 0x147dfe4: auipc      a1, 0x9e1                    97159e00
+>> 0x147dfe8: addi       a1, a1, 0x514                93854551
+   0x147dfec: c.mv       a0, s1                       2685
+   0x147dfee: auipc      ra, 0xffbc5                  9750bcff
+   0x147dff2: jalr       ra, ra, 0x2be                e780e02b
+   0x147dff6: c.addiw    a0, 0                        0125
+   0x147dff8: c.bnez     a0, 0x14                     11e9
+   0x147dffa: lw         a4, -0x90(s0)                032704f7
+   0x147dffe: c.lui      a5, 1                        8567
+   0x147e000: c.add      a5, s2                       ca97
+   0x147e002: c.li       a3, 1                        8546
+   0x147e004: sb         a3, -0x201(a5)               a38fd7de
+   0x147e008: sw         a4, -0x1a0(a5)               23a0e7e6
+   0x147e00c: addi       a2, s0, -0x90                130604f7
+   0x147e010: auipc      a1, 0x9e1                    97159e00
+   0x147e014: addi       a1, a1, 0x500                93850550
+   0x147e018: c.mv       a0, s1                       2685
+   0x147e01a: auipc      ra, 0xffbc5                  9750bcff
+   0x147e01e: jalr       ra, ra, 0x292                e7802029
+   0x147e022: c.addiw    a0, 0                        0125
+   0x147e024: c.bnez     a0, 0x14                     11e9
+HIT target 0x1e5f510 auipc 0x147e010 addi 0x147e014 rd 11 hi 0x1e5f010 lo 1280
+   0x147dff0: c.sd       a5, 0x78(a5)                 bcff
+   0x147dff2: jalr       ra, ra, 0x2be                e780e02b
+   0x147dff6: c.addiw    a0, 0                        0125
+   0x147dff8: c.bnez     a0, 0x14                     11e9
+   0x147dffa: lw         a4, -0x90(s0)                032704f7
+   0x147dffe: c.lui      a5, 1                        8567
+   0x147e000: c.add      a5, s2                       ca97
+   0x147e002: c.li       a3, 1                        8546
+   0x147e004: sb         a3, -0x201(a5)               a38fd7de
+   0x147e008: sw         a4, -0x1a0(a5)               23a0e7e6
+   0x147e00c: addi       a2, s0, -0x90                130604f7
+>> 0x147e010: auipc      a1, 0x9e1                    97159e00
+>> 0x147e014: addi       a1, a1, 0x500                93850550
+   0x147e018: c.mv       a0, s1                       2685
+   0x147e01a: auipc      ra, 0xffbc5                  9750bcff
+   0x147e01e: jalr       ra, ra, 0x292                e7802029
+   0x147e022: c.addiw    a0, 0                        0125
+   0x147e024: c.bnez     a0, 0x14                     11e9
+   0x147e026: lw         a4, -0x90(s0)                032704f7
+   0x147e02a: c.lui      a5, 1                        8567
+   0x147e02c: c.add      a5, s2                       ca97
+   0x147e02e: c.li       a3, 1                        8546
+   0x147e030: sb         a3, -0x200(a5)               2380d7e0
+   0x147e034: sw         a4, -0x19c(a5)               23a2e7e6
+   0x147e038: addi       a2, s0, -0x90                130604f7
+   0x147e03c: auipc      a1, 0x9e1                    97159e00
+   0x147e040: addi       a1, a1, 0x4f4                9385454f
+   0x147e044: c.mv       a0, s1                       2685
+   0x147e046: auipc      ra, 0xffbc5                  9750bcff
+   0x147e04a: jalr       ra, ra, 0x266                e7806026
+   0x147e04e: c.addiw    a0, 0                        0125
+   0x147e050: c.bnez     a0, 0x18                     01ed

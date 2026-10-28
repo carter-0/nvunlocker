@@ -1,0 +1,1 @@
+#undef NV_DMA_MAP_OPS_HAS_MAP_PHYS

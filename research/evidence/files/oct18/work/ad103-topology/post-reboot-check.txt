@@ -1,0 +1,111 @@
+name=NVIDIA GeForce RTX 4070 Ti SUPER
+sm_count=66
+compute_capability=8.9
+FEAT_OVR_PLM 0xffffffff
+FUSE_OPT_GPC_DISABLE 0x00000008
+FUSE_STATUS_OPT_GPC 0x00000f88
+RING_ENUM_GPC 0x00000006
+previous probe dirs:
+gpc-write-probe-20261018T202049Z
+previous boot kernel tail:
+Oct 18 20:04:12 ubuntu kernel: nvidia: loading out-of-tree module taints kernel.
+Oct 18 20:04:12 ubuntu kernel: nvidia: module verification failed: signature and/or required key missing - tainting kernel
+Oct 18 20:04:12 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:04:12 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+Oct 18 20:04:12 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:55:41 UTC 2025
+Oct 18 20:04:12 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:04:12 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:04:12 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:04:13 ubuntu kernel: audit: type=1400 audit(1792353853.242:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe" pid=663 comm="apparmor_parser"
+Oct 18 20:04:13 ubuntu kernel: audit: type=1400 audit(1792353853.242:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe//kmod" pid=663 comm="apparmor_parser"
+Oct 18 20:13:41 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:13:41 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:13:41 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:13:42 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:13:42 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:13:42 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:55:41 UTC 2025
+Oct 18 20:13:42 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:13:42 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:13:42 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:14:47 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:14:47 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:14:47 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:14:48 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:14:49 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:14:49 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:55:41 UTC 2025
+Oct 18 20:14:49 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:14:49 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:14:49 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:17:42 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:17:42 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:17:43 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:17:43 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:17:43 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:17:43 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:55:41 UTC 2025
+Oct 18 20:17:44 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:17:44 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:17:44 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:18:15 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:18:15 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:18:15 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:18:15 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:18:15 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:18:16 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (root@ubuntu)  Sun Oct 18 20:16:36 UTC 2026
+Oct 18 20:18:16 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:18:16 ubuntu kernel: NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x13d45000
+Oct 18 20:18:16 ubuntu kernel: NVRM: kgspExecuteBooterLoad_TU102: failed to execute Booter Load: 0xffff
+Oct 18 20:18:16 ubuntu kernel: NVRM: kgspAd102ApplyComputeOverrides: AD103: V67 attempt=0 status=0xffff PLM=0xffffffff
+Oct 18 20:18:16 ubuntu kernel: NVRM: kgspAd102ApplyComputeOverrides: AD103: FEAT_OVR_PLM opened (0xffffffff); selectors untouched
+Oct 18 20:18:16 ubuntu kernel: NVRM: _kgspBootGspRm: unexpected WPR2 already up, cannot proceed with booting GSP
+Oct 18 20:18:16 ubuntu kernel: NVRM: _kgspBootGspRm: (the GPU is likely in a bad state and may need to be reset)
+Oct 18 20:18:16 ubuntu kernel: NVRM: RmInitAdapter: Cannot initialize GSP firmware RM
+Oct 18 20:18:16 ubuntu kernel: NVRM: GPU 0000:00:07.0: RmInitAdapter failed! (0x62:0x40:2015)
+Oct 18 20:18:16 ubuntu kernel: NVRM: GPU 0000:00:07.0: rm_init_adapter failed, device minor number 0
+Oct 18 20:18:16 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:18:16 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:18:16 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:18:17 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:18:17 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:18:17 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:18:17 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:18:17 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:55:41 UTC 2025
+Oct 18 20:18:17 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:18:18 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:18:18 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:18:52 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:18:52 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:18:52 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:18:52 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:18:53 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:18:53 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (root@ubuntu)  Sun Oct 18 20:16:36 UTC 2026
+Oct 18 20:18:53 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:18:53 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:18:53 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:18:53 ubuntu kernel: NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x20037000
+Oct 18 20:18:53 ubuntu kernel: NVRM: kgspExecuteBooterLoad_TU102: failed to execute Booter Load: 0xffff
+Oct 18 20:18:53 ubuntu kernel: NVRM: kgspAd102ApplyComputeOverrides: AD103: V67 attempt=0 status=0xffff PLM=0xffffffff
+Oct 18 20:18:53 ubuntu kernel: NVRM: kgspAd102ApplyComputeOverrides: AD103: FEAT_OVR_PLM opened (0xffffffff); selectors untouched
+Oct 18 20:18:53 ubuntu kernel: NVRM: _kgspBootGspRm: unexpected WPR2 already up, cannot proceed with booting GSP
+Oct 18 20:18:53 ubuntu kernel: NVRM: _kgspBootGspRm: (the GPU is likely in a bad state and may need to be reset)
+Oct 18 20:18:53 ubuntu kernel: NVRM: RmInitAdapter: Cannot initialize GSP firmware RM
+Oct 18 20:18:53 ubuntu kernel: NVRM: GPU 0000:00:07.0: RmInitAdapter failed! (0x62:0x40:2015)
+Oct 18 20:18:53 ubuntu kernel: NVRM: GPU 0000:00:07.0: rm_init_adapter failed, device minor number 0
+Oct 18 20:18:54 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:18:54 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:18:54 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:18:54 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:18:55 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:18:55 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:55:41 UTC 2025
+Oct 18 20:18:55 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:18:55 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+Oct 18 20:18:55 ubuntu kernel: [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+Oct 18 20:20:52 ubuntu kernel: [drm] [nvidia-drm] [GPU ID 0x00000007] Unloading driver
+Oct 18 20:20:52 ubuntu kernel: nvidia-modeset: Unloading
+Oct 18 20:20:53 ubuntu kernel: nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+Oct 18 20:20:53 ubuntu kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+Oct 18 20:20:53 ubuntu kernel: nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+Oct 18 20:20:53 ubuntu kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.95.05  Release Build  (root@ubuntu)  Sun Oct 18 20:19:47 UTC 2026
+Oct 18 20:20:53 ubuntu kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  580.95.05  Release Build  (dvs-builder@U22-I3-B17-02-5)  Tue Sep 23 09:42:01 UTC 2025
+Oct 18 20:20:54 ubuntu kernel: NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x6306000
+Oct 18 20:20:54 ubuntu kernel: NVRM: kgspExecuteBooterLoad_TU102: failed to execute Booter Load: 0xffff
+Oct 18 20:20:54 ubuntu kernel: NVRM: kgspAd102ApplyComputeOverrides: AD103: topology probe attempt=0 status=0xffff addr=0x00820350 before=0x00000008 want=0x00000000 readback=0x00000008

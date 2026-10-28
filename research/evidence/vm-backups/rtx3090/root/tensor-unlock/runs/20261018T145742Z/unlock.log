@@ -1,0 +1,30 @@
+2026-10-18T14:57:42+00:00
+Running timer as unit: tensor-unlock-recovery.timer
+Will run service as unit: tensor-unlock-recovery.service
+Created symlink /run/systemd/system/nvidia-persistenced.service → /dev/null.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+OSError: [Errno 5] Input/output error: '/dev/nvidia0'
+{"mode": "unlocked", "before": ["0x88888888", "0x8"], "after": ["0x88888888", "0x8"], "feature_readout_1": "0x0"}
+Removed /run/systemd/system/nvidia-persistenced.service.
+Sun Oct 18 14:58:48 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3090        Off |   00000000:00:07.0 Off |                  N/A |
+| 31%   44C    P0             75W /  370W |       0MiB /  24576MiB |     19%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Unlock confirmed; stock driver running. Evidence: /root/tensor-unlock/runs/20261018T145742Z

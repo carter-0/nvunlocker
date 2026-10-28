@@ -1,0 +1,9 @@
+2026-10-18T16:01:50+00:00
+Running timer as unit: tensor-5090-gpu-reset-guard.timer
+Will run service as unit: tensor-5090-gpu-reset-guard.service
+GPU 00000000:00:07.0 was successfully reset.
+All done.
+usage: query_rates_v2_throttle.py [-h] --bdf BDF --uuid UUID --driver DRIVER
+                                  --memory-mib MEMORY_MIB --expect
+                                  {locked,full} [--output OUTPUT]
+query_rates_v2_throttle.py: error: the following arguments are required: --bdf, --uuid, --driver, --memory-mib, --expect

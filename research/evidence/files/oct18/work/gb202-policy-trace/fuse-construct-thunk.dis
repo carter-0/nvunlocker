@@ -1,0 +1,9 @@
+019998a8 4111       c.addi     sp, -0x10
+019998aa 22e4       c.sdsp     s0, 8(sp)
+019998ac 0008       c.addi4spn s0, sp, 0x10
+019998ae 83b785ff   ld         a5, -8(a1)
+019998b2 2264       c.ldsp     s0, 8(sp)
+019998b4 e115       c.addi     a1, -8
+019998b6 dc7f       c.ld       a5, 0xb8(a5)
+019998b8 4101       c.addi     sp, 0x10
+019998ba 8287       c.jr       a5

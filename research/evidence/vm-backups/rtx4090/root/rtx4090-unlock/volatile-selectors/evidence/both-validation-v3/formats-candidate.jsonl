@@ -1,0 +1,9 @@
+{"test":"device","name":"NVIDIA GeForce RTX 4090","cc":"8.9"}
+{"test":"format_sentinel","case":"fp16_small_increments","elements":512,"expected":1025.00390625,"observed":1025.00390625,"errors":0}
+{"test":"format_sentinel","case":"fp16_mantissa","elements":512,"expected":192.312744141,"observed":192.312744141,"errors":0}
+{"test":"format_sentinel","case":"bf16_small_increments","elements":512,"expected":1025.00390625,"observed":1025.00390625,"errors":0}
+{"test":"format_sentinel","case":"bf16_mantissa","elements":512,"expected":1088.75195312,"observed":1088.75195312,"errors":0}
+{"test":"format_sentinel","case":"bf16_range","elements":512,"expected":112,"observed":112,"errors":0}
+{"test":"format_sentinel","case":"tf32_small_increments","elements":512,"expected":1024.50195312,"observed":1024.50195312,"errors":0}
+{"test":"format_sentinel","case":"tf32_mantissa","elements":512,"expected":160.15637207,"observed":160.15637207,"errors":0}
+{"test":"format_sentinel","case":"tf32_range","elements":512,"expected":56,"observed":56,"errors":0}

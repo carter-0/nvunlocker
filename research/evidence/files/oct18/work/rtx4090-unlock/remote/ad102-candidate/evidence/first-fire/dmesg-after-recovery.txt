@@ -1,0 +1,24 @@
+[ 1771.563823] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 1771.629802] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 1771.678163] NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.159.03  Release Build  (root@ubuntu)  Sun Oct 18 15:32:45 UTC 2026
+[ 1772.291023] NVRM: s_executeBooterUcode_TU102: Booter failed with non-zero error code: 0x3b47c000
+[ 1772.291038] NVRM: kgspExecuteBooterLoad_TU102: failed to execute Booter Load: 0xffff
+[ 1772.291045] NVRM: kgspAd102ApplyComputeOverrides: AD102: V67 attempt=0 status=0xffff PLM=0xffffffff
+[ 1772.291081] NVRM: kgspAd102ApplyComputeOverrides: AD102: FEAT_OVR_PLM opened (0xffffffff); selectors untouched
+[ 1772.291104] NVRM: _kgspBootGspRm: unexpected WPR2 already up, cannot proceed with booting GSP
+[ 1772.291107] NVRM: _kgspBootGspRm: (the GPU is likely in a bad state and may need to be reset)
+[ 1772.291149] NVRM: RmInitAdapter: Cannot initialize GSP firmware RM
+[ 1772.292177] NVRM: GPU 0000:00:07.0: RmInitAdapter failed! (0x62:0x40:2028)
+[ 1772.295624] NVRM: GPU 0000:00:07.0: rm_init_adapter failed, device minor number 0
+[ 1772.457919] nvidia-nvlink: Unregistered Nvlink Core, major device number 238
+[ 1774.660953] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[ 1774.728179] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=none,decodes=none:owns=io+mem
+[ 1774.779063] NVRM: loading NVIDIA UNIX x86_64 Kernel Module  575.51.03  Wed Apr 16 14:22:51 UTC 2025
+[ 1774.828318] nvidia-modeset: Loading NVIDIA Kernel Mode Setting Driver for UNIX platforms  575.51.03  Wed Apr 16 13:46:27 UTC 2025
+[ 1774.869230] nvidia_uvm: module uses symbols nvUvmInterfaceDisableAccessCntr from proprietary module nvidia, inheriting taint.
+[ 1774.960253] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[ 1776.294614] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[ 1776.294623] nvidia 0000:00:07.0: vgaarb: deactivate vga console
+[ 1776.295707] nvidia 0000:00:07.0: [drm] Cannot find any crtc or sizes

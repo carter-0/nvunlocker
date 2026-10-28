@@ -1,0 +1,19 @@
+{"mode": "stock-raw", "identity": {"vendor": "0x10de", "device": "0x26b5", "subsystem_vendor": "0x10de", "subsystem_device": "0x169d"}, "mask": "0xffffffff", "before": ["0x88988899", "0x8"], "after": ["0x67813188", "0x0"]}
+{"mode": "enabled-raw", "identity": {"vendor": "0x10de", "device": "0x26b5", "subsystem_vendor": "0x10de", "subsystem_device": "0x169d"}, "mask": "0xffffffff", "before": ["0x67913199", "0x0"], "after": ["0x88888888", "0x8"]}
+name, uuid, power.limit [W], clocks.max.sm [MHz]
+NVIDIA L40, GPU-66369e21-86fb-cef6-1d23-cf77247719ea, 300.00 W, 2490 MHz
+Model: 		 NVIDIA L40
+IRQ:   		 16
+GPU UUID: 	 GPU-66369e21-86fb-cef6-1d23-cf77247719ea
+Video BIOS: 	 ??.??.??.??.??
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+Bus Location: 	 0000:01:00.0
+Device Minor: 	 0
+GPU Excluded:	 No
+Removed /run/systemd/system/nvidia-persistenced.service.
+Persistence mode is already Enabled for GPU 00000000:01:00.0.
+All done.
+name, power.limit [W], clocks.max.sm [MHz]
+NVIDIA L40, 350.00 W, 2490 MHz

@@ -1,0 +1,23 @@
+011d85a6 addi      a1, s0, -0x40
+011d85aa c.li      a0, 3
+011d85ac sd        a5, -0x30(s0)
+011d85b0 auipc     ra, 0x8ae
+011d85b4 jalr      ra, ra, -0x23e
+011d85b8 j         -0x5202
+011d85bc addi      a5, zero, 0x213
+011d85c0 sd        a5, -0x40(s0)
+011d85c4 auipc     a5, 0xc0c
+011d85c8 addi      a5, a5, -0x5c
+011d85cc sd        a5, -0x38(s0)
+011d85d0 auipc     a5, 0x1f06e
+011d85d4 addi      a5, a5, 0x558
+011d85d8 addi      a1, s0, -0x40
+011d85dc c.li      a0, 3
+011d85de sd        a5, -0x30(s0)
+011d85e2 auipc     ra, 0x8ae
+011d85e6 jalr      ra, ra, -0x270
+011d85ea j         -0x5234
+011d85ee addi      a5, zero, 0x212
+011d85f2 sd        a5, -0x40(s0)
+011d85f6 auipc     a5, 0xc0c
+011d85fa addi      a5, a5, -0xc6

@@ -1,0 +1,76 @@
+{
+  "archive_sha256": "4eebae3dd6ba46b34e491acedd4175dfcc0fade960adfe182b21aada54387964",
+  "captures": [
+    {
+      "label": "raw-before-request",
+      "start_monotonic": 1407.890479363,
+      "independent_timeout_seconds": 4,
+      "kill_after_seconds": 1,
+      "end_monotonic": 1407.954487567
+    },
+    {
+      "label": "raw-immediately-after-request",
+      "start_monotonic": 1407.954982181,
+      "independent_timeout_seconds": 4,
+      "kill_after_seconds": 1,
+      "end_monotonic": 1408.019095593
+    },
+    {
+      "label": "raw-after-restore",
+      "start_monotonic": 1408.334874908,
+      "independent_timeout_seconds": 4,
+      "kill_after_seconds": 1,
+      "end_monotonic": 1408.399105977
+    }
+  ],
+  "rates_before": {
+    "f16_f16": 841.199128,
+    "f16_f32": 478.588385,
+    "bf16_f32": 481.906752,
+    "tf32_f32": 239.948351
+  },
+  "rates_after_request": {
+    "f16_f16": 839.516145,
+    "f16_f32": 478.620515,
+    "bf16_f32": 481.527472,
+    "tf32_f32": 239.919942
+  },
+  "rates_restored": {
+    "f16_f16": 839.360629,
+    "f16_f32": 478.620152,
+    "bf16_f32": 481.52637,
+    "tf32_f32": 239.920246
+  },
+  "rm_buffers": {
+    "raw-before-request": {
+      "sha256": "3bd276b682572b428746f61c714e6d0d772658be5e7499419b6d97debfbd31e3",
+      "records": 61,
+      "put": 213
+    },
+    "raw-immediately-after-request": {
+      "sha256": "3bd276b682572b428746f61c714e6d0d772658be5e7499419b6d97debfbd31e3",
+      "records": 61,
+      "put": 213
+    },
+    "raw-after-restore": {
+      "sha256": "3bd276b682572b428746f61c714e6d0d772658be5e7499419b6d97debfbd31e3",
+      "records": 61,
+      "put": 213
+    }
+  },
+  "same_initialization": true,
+  "all_status_success": true,
+  "rm_byte_identical": true,
+  "writes": [
+    "0x88888888",
+    "0x73776045"
+  ],
+  "params_unchanged": true,
+  "precision_exact": {
+    "before": true,
+    "after-request": true,
+    "restored": true
+  },
+  "new_xids": [],
+  "after_request_capture_delay_seconds": 5.80000005356851e-07
+}

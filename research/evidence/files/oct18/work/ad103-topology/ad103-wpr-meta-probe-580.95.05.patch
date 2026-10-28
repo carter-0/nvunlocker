@@ -1,0 +1,38 @@
+diff --git a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+index e262e8f..38d89d7 100644
+--- a/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
++++ b/src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c
+@@ -3655,6 +3655,16 @@ _kgspBootGspRm(OBJGPU *pGpu, KernelGsp *pKernelGsp, GSP_FIRMWARE *pGspFw, GPU_MA
+     // Populate WPR meta structure (requires knowing FB size on dGPU, which depends on GFW_BOOT)
+     NV_CHECK_OK_OR_RETURN(LEVEL_ERROR, kgspPopulateWprMeta_HAL(pGpu, pKernelGsp, pGspFw));
+ 
++    NV_PRINTF(LEVEL_ERROR,
++        "AD103_WPR_META fw=0x%016llx size=0x%016llx heap=0x%016llx+0x%016llx wpr=0x%016llx..0x%016llx fb=0x%016llx\n",
++        pKernelGsp->pWprMeta->gspFwOffset,
++        pKernelGsp->pWprMeta->sizeOfRadix3Elf,
++        pKernelGsp->pWprMeta->gspFwHeapOffset,
++        pKernelGsp->pWprMeta->gspFwHeapSize,
++        pKernelGsp->pWprMeta->gspFwWprStart,
++        pKernelGsp->pWprMeta->gspFwWprEnd,
++        pKernelGsp->pWprMeta->fbSize);
++
+     {
+         // If the new FB layout requires a scrubber ucode to scrub additional space, prepare it now
+         NV_CHECK_OK_OR_RETURN(LEVEL_ERROR, _kgspPrepareScrubberImageIfNeeded(pGpu, pKernelGsp));
+@@ -3703,6 +3713,16 @@ _kgspBootGspRm(OBJGPU *pGpu, KernelGsp *pKernelGsp, GSP_FIRMWARE *pGspFw, GPU_MA
+         NV_CHECK_OK_OR_RETURN(LEVEL_ERROR,
+                               _kgspBootReacquireLocks(pGpu, pKernelGsp, pGpusLockedMask));
+ 
++    NV_PRINTF(LEVEL_ERROR,
++        "AD103_WPR_REGS status=0x%x allowR=%08x allowW=%08x wpr1=%08x/%08x wpr2=%08x/%08x\n",
++        status,
++        GPU_REG_RD32(pGpu, 0x001fa814U),
++        GPU_REG_RD32(pGpu, 0x001fa818U),
++        GPU_REG_RD32(pGpu, 0x001fa81cU),
++        GPU_REG_RD32(pGpu, 0x001fa820U),
++        GPU_REG_RD32(pGpu, 0x001fa824U),
++        GPU_REG_RD32(pGpu, 0x001fa828U));
++
+     return status;
+ }
+ 

@@ -1,0 +1,3366 @@
+[
+  {
+    "file": "0003-50534731.bin",
+    "sha256": "981b4a2b83ba5f2a66f79fc1b22eb91f1e20e6f2926712e56e159efe35b18ec6",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "INIT",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 150,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003888",
+        "metadata_relative_va": "0x3888",
+        "timestamp": 1912465092558752,
+        "args": [
+          "0x0000000000600000",
+          "0x9400000169e90000"
+        ]
+      },
+      {
+        "start_counter": 4,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02030000000038b8",
+        "metadata_relative_va": "0x38b8",
+        "timestamp": 1912465092561024,
+        "args": [
+          "0x74000007e7363000"
+        ]
+      },
+      {
+        "start_counter": 7,
+        "total_words": 2,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0202000000003918",
+        "metadata_relative_va": "0x3918",
+        "timestamp": 1912465092582880,
+        "args": []
+      },
+      {
+        "start_counter": 9,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003930",
+        "metadata_relative_va": "0x3930",
+        "timestamp": 1912465092584896,
+        "args": [
+          "0x00000007f5f00000"
+        ]
+      },
+      {
+        "start_counter": 12,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003948",
+        "metadata_relative_va": "0x3948",
+        "timestamp": 1912465092584992,
+        "args": [
+          "0x00000007f5ee0000",
+          "0x0000000000020000"
+        ]
+      },
+      {
+        "start_counter": 16,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003960",
+        "metadata_relative_va": "0x3960",
+        "timestamp": 1912465092585056,
+        "args": [
+          "0x00000007f4300000",
+          "0x0000000001920000"
+        ]
+      },
+      {
+        "start_counter": 20,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003978",
+        "metadata_relative_va": "0x3978",
+        "timestamp": 1912465092585088,
+        "args": [
+          "0x00000007f4200000"
+        ]
+      },
+      {
+        "start_counter": 23,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003990",
+        "metadata_relative_va": "0x3990",
+        "timestamp": 1912465092585152,
+        "args": [
+          "0x00000007f4200000",
+          "0x0000000000100000"
+        ]
+      },
+      {
+        "start_counter": 27,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000039a8",
+        "metadata_relative_va": "0x39a8",
+        "timestamp": 1912465092585536,
+        "args": [
+          "0x00000007efa70000",
+          "0x0000000004754000"
+        ]
+      },
+      {
+        "start_counter": 31,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000039c0",
+        "metadata_relative_va": "0x39c0",
+        "timestamp": 1912465092585600,
+        "args": [
+          "0x00000007f41cb000",
+          "0x0000000000035000"
+        ]
+      },
+      {
+        "start_counter": 35,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000039d8",
+        "metadata_relative_va": "0x39d8",
+        "timestamp": 1912465092585664,
+        "args": [
+          "0x00000007e7364000",
+          "0x0000000008700000"
+        ]
+      },
+      {
+        "start_counter": 39,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02030000000039f0",
+        "metadata_relative_va": "0x39f0",
+        "timestamp": 1912465092585696,
+        "args": [
+          "0x00000007e7363000"
+        ]
+      },
+      {
+        "start_counter": 42,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003a08",
+        "metadata_relative_va": "0x3a08",
+        "timestamp": 1912465092585760,
+        "args": [
+          "0x00000007e7130000",
+          "0x0000000000230000"
+        ]
+      },
+      {
+        "start_counter": 46,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003a20",
+        "metadata_relative_va": "0x3a20",
+        "timestamp": 1912465092585824,
+        "args": [
+          "0x00000007e7130000"
+        ]
+      },
+      {
+        "start_counter": 49,
+        "total_words": 2,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0202000000003ac8",
+        "metadata_relative_va": "0x3ac8",
+        "timestamp": 1912465093495584,
+        "args": []
+      },
+      {
+        "start_counter": 51,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000032b8",
+        "metadata_relative_va": "0x32b8",
+        "timestamp": 1912465093515648,
+        "args": [
+          "0x0000000007a00000",
+          "0x2000000000000000"
+        ]
+      },
+      {
+        "start_counter": 55,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000032e8",
+        "metadata_relative_va": "0x32e8",
+        "timestamp": 1912465093531936,
+        "args": [
+          "0x000000000ba00000",
+          "0x9400000169fb0000"
+        ]
+      },
+      {
+        "start_counter": 59,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003318",
+        "metadata_relative_va": "0x3318",
+        "timestamp": 1912465093548160,
+        "args": [
+          "0x000000000bc00000",
+          "0x9400000169fa0000"
+        ]
+      },
+      {
+        "start_counter": 63,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003348",
+        "metadata_relative_va": "0x3348",
+        "timestamp": 1912465093567520,
+        "args": [
+          "0x000000000be00000",
+          "0x94000001642e9000"
+        ]
+      },
+      {
+        "start_counter": 67,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003378",
+        "metadata_relative_va": "0x3378",
+        "timestamp": 1912465093589952,
+        "args": [
+          "0x000000000c000000",
+          "0x74000007e7364000"
+        ]
+      },
+      {
+        "start_counter": 71,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000033a8",
+        "metadata_relative_va": "0x33a8",
+        "timestamp": 1912465093607872,
+        "args": [
+          "0x0000000013200000",
+          "0x74000007e7130000"
+        ]
+      },
+      {
+        "start_counter": 75,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000033d8",
+        "metadata_relative_va": "0x33d8",
+        "timestamp": 1912465093624768,
+        "args": [
+          "0x0000000013600000",
+          "0x74000007e7130000"
+        ]
+      },
+      {
+        "start_counter": 79,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003408",
+        "metadata_relative_va": "0x3408",
+        "timestamp": 1912465093644288,
+        "args": [
+          "0x0000000013a00000",
+          "0x74000007f4300000"
+        ]
+      },
+      {
+        "start_counter": 83,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003438",
+        "metadata_relative_va": "0x3438",
+        "timestamp": 1912465093661120,
+        "args": [
+          "0x0000000015400000",
+          "0x74000007f5ee0000"
+        ]
+      },
+      {
+        "start_counter": 87,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003498",
+        "metadata_relative_va": "0x3498",
+        "timestamp": 1912465093682208,
+        "args": [
+          "0x0000000015600bd0",
+          "0x0000000000188bd0"
+        ]
+      },
+      {
+        "start_counter": 91,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000034c8",
+        "metadata_relative_va": "0x34c8",
+        "timestamp": 1912465093701600,
+        "args": [
+          "0x0000000015800a70",
+          "0x0000000000188a70"
+        ]
+      },
+      {
+        "start_counter": 95,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02050000000034f8",
+        "metadata_relative_va": "0x34f8",
+        "timestamp": 1912465093718016,
+        "args": [
+          "0x0000000015a00000",
+          "0x0000000001500000",
+          "0x0000000000040000"
+        ]
+      },
+      {
+        "start_counter": 100,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0205000000003528",
+        "metadata_relative_va": "0x3528",
+        "timestamp": 1912465093734144,
+        "args": [
+          "0x0000000015c00000",
+          "0x0000000001580000",
+          "0x0000000000040000"
+        ]
+      },
+      {
+        "start_counter": 105,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0205000000003558",
+        "metadata_relative_va": "0x3558",
+        "timestamp": 1912465093754016,
+        "args": [
+          "0x0000000015e00020",
+          "0x0000000000188020",
+          "0x0000000000000110"
+        ]
+      },
+      {
+        "start_counter": 110,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003588",
+        "metadata_relative_va": "0x3588",
+        "timestamp": 1912465093770400,
+        "args": [
+          "0x0000000016000000",
+          "0x74000007f4200000"
+        ]
+      },
+      {
+        "start_counter": 114,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0205000000003600",
+        "metadata_relative_va": "0x3600",
+        "timestamp": 1912465093787200,
+        "args": [
+          "0x0000000016200000",
+          "0x0000000000192000",
+          "0x0000000000002000"
+        ]
+      },
+      {
+        "start_counter": 119,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003630",
+        "metadata_relative_va": "0x3630",
+        "timestamp": 1912465093805984,
+        "args": [
+          "0x0000000016400000",
+          "0x0000000001400000"
+        ]
+      },
+      {
+        "start_counter": 123,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003660",
+        "metadata_relative_va": "0x3660",
+        "timestamp": 1912465095193920,
+        "args": [
+          "0x0000000016c00000",
+          "0x7400000000000000"
+        ]
+      },
+      {
+        "start_counter": 127,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003690",
+        "metadata_relative_va": "0x3690",
+        "timestamp": 1912465096596512,
+        "args": [
+          "0x00000007fde00000",
+          "0x7400000000000000"
+        ]
+      },
+      {
+        "start_counter": 131,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000036c0",
+        "metadata_relative_va": "0x36c0",
+        "timestamp": 1912465096624352,
+        "args": [
+          "0x0000000fe5000000",
+          "0x74000007e7364000"
+        ]
+      },
+      {
+        "start_counter": 135,
+        "total_words": 2,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0202000000003af8",
+        "metadata_relative_va": "0x3af8",
+        "timestamp": 1912465096628928,
+        "args": []
+      },
+      {
+        "start_counter": 137,
+        "total_words": 10,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x020a000000003b58",
+        "metadata_relative_va": "0x3b58",
+        "timestamp": 1912465096644608,
+        "args": [
+          "0x0000000fec400000",
+          "0x0000000fec410000",
+          "0x0000000000194000",
+          "0x00000000001a4000",
+          "0x0000000000010000",
+          "0x0000000fec400000",
+          "0x0000000fec400000",
+          "0x0000000000000000"
+        ]
+      },
+      {
+        "start_counter": 147,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003ea0",
+        "metadata_relative_va": "0x3ea0",
+        "timestamp": 1912465590118016,
+        "args": [
+          "0x000000012a05f200"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "0004-50534732.bin",
+    "sha256": "981b4a2b83ba5f2a66f79fc1b22eb91f1e20e6f2926712e56e159efe35b18ec6",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "INIT",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 150,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003888",
+        "metadata_relative_va": "0x3888",
+        "timestamp": 1912465092558752,
+        "args": [
+          "0x0000000000600000",
+          "0x9400000169e90000"
+        ]
+      },
+      {
+        "start_counter": 4,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02030000000038b8",
+        "metadata_relative_va": "0x38b8",
+        "timestamp": 1912465092561024,
+        "args": [
+          "0x74000007e7363000"
+        ]
+      },
+      {
+        "start_counter": 7,
+        "total_words": 2,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0202000000003918",
+        "metadata_relative_va": "0x3918",
+        "timestamp": 1912465092582880,
+        "args": []
+      },
+      {
+        "start_counter": 9,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003930",
+        "metadata_relative_va": "0x3930",
+        "timestamp": 1912465092584896,
+        "args": [
+          "0x00000007f5f00000"
+        ]
+      },
+      {
+        "start_counter": 12,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003948",
+        "metadata_relative_va": "0x3948",
+        "timestamp": 1912465092584992,
+        "args": [
+          "0x00000007f5ee0000",
+          "0x0000000000020000"
+        ]
+      },
+      {
+        "start_counter": 16,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003960",
+        "metadata_relative_va": "0x3960",
+        "timestamp": 1912465092585056,
+        "args": [
+          "0x00000007f4300000",
+          "0x0000000001920000"
+        ]
+      },
+      {
+        "start_counter": 20,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003978",
+        "metadata_relative_va": "0x3978",
+        "timestamp": 1912465092585088,
+        "args": [
+          "0x00000007f4200000"
+        ]
+      },
+      {
+        "start_counter": 23,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003990",
+        "metadata_relative_va": "0x3990",
+        "timestamp": 1912465092585152,
+        "args": [
+          "0x00000007f4200000",
+          "0x0000000000100000"
+        ]
+      },
+      {
+        "start_counter": 27,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000039a8",
+        "metadata_relative_va": "0x39a8",
+        "timestamp": 1912465092585536,
+        "args": [
+          "0x00000007efa70000",
+          "0x0000000004754000"
+        ]
+      },
+      {
+        "start_counter": 31,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000039c0",
+        "metadata_relative_va": "0x39c0",
+        "timestamp": 1912465092585600,
+        "args": [
+          "0x00000007f41cb000",
+          "0x0000000000035000"
+        ]
+      },
+      {
+        "start_counter": 35,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000039d8",
+        "metadata_relative_va": "0x39d8",
+        "timestamp": 1912465092585664,
+        "args": [
+          "0x00000007e7364000",
+          "0x0000000008700000"
+        ]
+      },
+      {
+        "start_counter": 39,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02030000000039f0",
+        "metadata_relative_va": "0x39f0",
+        "timestamp": 1912465092585696,
+        "args": [
+          "0x00000007e7363000"
+        ]
+      },
+      {
+        "start_counter": 42,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003a08",
+        "metadata_relative_va": "0x3a08",
+        "timestamp": 1912465092585760,
+        "args": [
+          "0x00000007e7130000",
+          "0x0000000000230000"
+        ]
+      },
+      {
+        "start_counter": 46,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003a20",
+        "metadata_relative_va": "0x3a20",
+        "timestamp": 1912465092585824,
+        "args": [
+          "0x00000007e7130000"
+        ]
+      },
+      {
+        "start_counter": 49,
+        "total_words": 2,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0202000000003ac8",
+        "metadata_relative_va": "0x3ac8",
+        "timestamp": 1912465093495584,
+        "args": []
+      },
+      {
+        "start_counter": 51,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000032b8",
+        "metadata_relative_va": "0x32b8",
+        "timestamp": 1912465093515648,
+        "args": [
+          "0x0000000007a00000",
+          "0x2000000000000000"
+        ]
+      },
+      {
+        "start_counter": 55,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000032e8",
+        "metadata_relative_va": "0x32e8",
+        "timestamp": 1912465093531936,
+        "args": [
+          "0x000000000ba00000",
+          "0x9400000169fb0000"
+        ]
+      },
+      {
+        "start_counter": 59,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003318",
+        "metadata_relative_va": "0x3318",
+        "timestamp": 1912465093548160,
+        "args": [
+          "0x000000000bc00000",
+          "0x9400000169fa0000"
+        ]
+      },
+      {
+        "start_counter": 63,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003348",
+        "metadata_relative_va": "0x3348",
+        "timestamp": 1912465093567520,
+        "args": [
+          "0x000000000be00000",
+          "0x94000001642e9000"
+        ]
+      },
+      {
+        "start_counter": 67,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003378",
+        "metadata_relative_va": "0x3378",
+        "timestamp": 1912465093589952,
+        "args": [
+          "0x000000000c000000",
+          "0x74000007e7364000"
+        ]
+      },
+      {
+        "start_counter": 71,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000033a8",
+        "metadata_relative_va": "0x33a8",
+        "timestamp": 1912465093607872,
+        "args": [
+          "0x0000000013200000",
+          "0x74000007e7130000"
+        ]
+      },
+      {
+        "start_counter": 75,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000033d8",
+        "metadata_relative_va": "0x33d8",
+        "timestamp": 1912465093624768,
+        "args": [
+          "0x0000000013600000",
+          "0x74000007e7130000"
+        ]
+      },
+      {
+        "start_counter": 79,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003408",
+        "metadata_relative_va": "0x3408",
+        "timestamp": 1912465093644288,
+        "args": [
+          "0x0000000013a00000",
+          "0x74000007f4300000"
+        ]
+      },
+      {
+        "start_counter": 83,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003438",
+        "metadata_relative_va": "0x3438",
+        "timestamp": 1912465093661120,
+        "args": [
+          "0x0000000015400000",
+          "0x74000007f5ee0000"
+        ]
+      },
+      {
+        "start_counter": 87,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003498",
+        "metadata_relative_va": "0x3498",
+        "timestamp": 1912465093682208,
+        "args": [
+          "0x0000000015600bd0",
+          "0x0000000000188bd0"
+        ]
+      },
+      {
+        "start_counter": 91,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000034c8",
+        "metadata_relative_va": "0x34c8",
+        "timestamp": 1912465093701600,
+        "args": [
+          "0x0000000015800a70",
+          "0x0000000000188a70"
+        ]
+      },
+      {
+        "start_counter": 95,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02050000000034f8",
+        "metadata_relative_va": "0x34f8",
+        "timestamp": 1912465093718016,
+        "args": [
+          "0x0000000015a00000",
+          "0x0000000001500000",
+          "0x0000000000040000"
+        ]
+      },
+      {
+        "start_counter": 100,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0205000000003528",
+        "metadata_relative_va": "0x3528",
+        "timestamp": 1912465093734144,
+        "args": [
+          "0x0000000015c00000",
+          "0x0000000001580000",
+          "0x0000000000040000"
+        ]
+      },
+      {
+        "start_counter": 105,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0205000000003558",
+        "metadata_relative_va": "0x3558",
+        "timestamp": 1912465093754016,
+        "args": [
+          "0x0000000015e00020",
+          "0x0000000000188020",
+          "0x0000000000000110"
+        ]
+      },
+      {
+        "start_counter": 110,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003588",
+        "metadata_relative_va": "0x3588",
+        "timestamp": 1912465093770400,
+        "args": [
+          "0x0000000016000000",
+          "0x74000007f4200000"
+        ]
+      },
+      {
+        "start_counter": 114,
+        "total_words": 5,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0205000000003600",
+        "metadata_relative_va": "0x3600",
+        "timestamp": 1912465093787200,
+        "args": [
+          "0x0000000016200000",
+          "0x0000000000192000",
+          "0x0000000000002000"
+        ]
+      },
+      {
+        "start_counter": 119,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003630",
+        "metadata_relative_va": "0x3630",
+        "timestamp": 1912465093805984,
+        "args": [
+          "0x0000000016400000",
+          "0x0000000001400000"
+        ]
+      },
+      {
+        "start_counter": 123,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003660",
+        "metadata_relative_va": "0x3660",
+        "timestamp": 1912465095193920,
+        "args": [
+          "0x0000000016c00000",
+          "0x7400000000000000"
+        ]
+      },
+      {
+        "start_counter": 127,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0204000000003690",
+        "metadata_relative_va": "0x3690",
+        "timestamp": 1912465096596512,
+        "args": [
+          "0x00000007fde00000",
+          "0x7400000000000000"
+        ]
+      },
+      {
+        "start_counter": 131,
+        "total_words": 4,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x02040000000036c0",
+        "metadata_relative_va": "0x36c0",
+        "timestamp": 1912465096624352,
+        "args": [
+          "0x0000000fe5000000",
+          "0x74000007e7364000"
+        ]
+      },
+      {
+        "start_counter": 135,
+        "total_words": 2,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0202000000003af8",
+        "metadata_relative_va": "0x3af8",
+        "timestamp": 1912465096628928,
+        "args": []
+      },
+      {
+        "start_counter": 137,
+        "total_words": 10,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x020a000000003b58",
+        "metadata_relative_va": "0x3b58",
+        "timestamp": 1912465096644608,
+        "args": [
+          "0x0000000fec400000",
+          "0x0000000fec410000",
+          "0x0000000000194000",
+          "0x00000000001a4000",
+          "0x0000000000010000",
+          "0x0000000fec400000",
+          "0x0000000fec400000",
+          "0x0000000000000000"
+        ]
+      },
+      {
+        "start_counter": 147,
+        "total_words": 3,
+        "task_id": 2,
+        "task": "INIT",
+        "metadata_token": "0x0203000000003ea0",
+        "metadata_relative_va": "0x3ea0",
+        "timestamp": 1912465590118016,
+        "args": [
+          "0x000000012a05f200"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "0005-50534733.bin",
+    "sha256": "10b44c0409542eb29adf304001dcee1a34158a8039b64f66eb7bcf3112a65437",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "INTR",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 2,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 2,
+        "task_id": 4,
+        "task": "INTR",
+        "metadata_token": "0x0402000000332b98",
+        "metadata_relative_va": "0x332b98",
+        "timestamp": 1912465589261696,
+        "args": []
+      }
+    ]
+  },
+  {
+    "file": "0006-50534734.bin",
+    "sha256": "c7690f841a18b989c71ee5d1ae6b3f53246b18fac3575cd5949abad916d5a1ed",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "INTR",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 2,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 2,
+        "task_id": 4,
+        "task": "INTR",
+        "metadata_token": "0x0402000000332b98",
+        "metadata_relative_va": "0x332b98",
+        "timestamp": 1912465589261696,
+        "args": []
+      }
+    ]
+  },
+  {
+    "file": "0007-50534735.bin",
+    "sha256": "0536102295dbaedeb493ab2b439bbf8063f37126b5805cc26c5f52a136b99246",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "RM",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 207,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 10,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030a000000338778",
+        "metadata_relative_va": "0x338778",
+        "timestamp": 1912465102647680,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000000002",
+          "0x000000000000000c",
+          "0x0000000000000040",
+          "0x000000000000000d",
+          "0x0000000000000001",
+          "0x0000000000000000",
+          "0x0000000000000000"
+        ],
+        "metadata_va": "0x20338778"
+      },
+      {
+        "start_counter": 10,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000338790",
+        "metadata_relative_va": "0x338790",
+        "timestamp": 1912465102649696,
+        "args": [
+          "0x0000000000000000",
+          "0x00000007e7130000",
+          "0x00000007e7130000"
+        ],
+        "metadata_va": "0x20338790"
+      },
+      {
+        "start_counter": 15,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000003387a8",
+        "metadata_relative_va": "0x3387a8",
+        "timestamp": 1912465102649920,
+        "args": [
+          "0x2000000000000000",
+          "0x0000000004000000"
+        ],
+        "metadata_va": "0x203387a8"
+      },
+      {
+        "start_counter": 19,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000003387c0",
+        "metadata_relative_va": "0x3387c0",
+        "timestamp": 1912465102650272,
+        "args": [
+          "0x00000007e7364000",
+          "0x000000000709c000"
+        ],
+        "metadata_va": "0x203387c0"
+      },
+      {
+        "start_counter": 23,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000003387d8",
+        "metadata_relative_va": "0x3387d8",
+        "timestamp": 1912465102650336,
+        "args": [
+          "0x00000007e7130000",
+          "0x0000000000230000"
+        ],
+        "metadata_va": "0x203387d8"
+      },
+      {
+        "start_counter": 27,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000003387f0",
+        "metadata_relative_va": "0x3387f0",
+        "timestamp": 1912465102650368,
+        "args": [],
+        "metadata_va": "0x203387f0"
+      },
+      {
+        "start_counter": 29,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000338808",
+        "metadata_relative_va": "0x338808",
+        "timestamp": 1912465102650592,
+        "args": [
+          "0x00000007f5f00000"
+        ],
+        "metadata_va": "0x20338808"
+      },
+      {
+        "start_counter": 32,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000338820",
+        "metadata_relative_va": "0x338820",
+        "timestamp": 1912465102661568,
+        "args": [
+          "0x000000000709c000"
+        ],
+        "metadata_va": "0x20338820"
+      },
+      {
+        "start_counter": 35,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000333840",
+        "metadata_relative_va": "0x333840",
+        "timestamp": 1912465102662944,
+        "args": [],
+        "metadata_va": "0x20333840"
+      },
+      {
+        "start_counter": 37,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000335658",
+        "metadata_relative_va": "0x335658",
+        "timestamp": 1912465111703392,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000000000",
+          "0x0000000000000007"
+        ],
+        "metadata_va": "0x20335658"
+      },
+      {
+        "start_counter": 42,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030200000028bb68",
+        "metadata_relative_va": "0x28bb68",
+        "timestamp": 1912465123787232,
+        "args": [],
+        "metadata_va": "0x2028bb68"
+      },
+      {
+        "start_counter": 44,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000238bc8",
+        "metadata_relative_va": "0x238bc8",
+        "timestamp": 1912465159144000,
+        "args": [
+          "0x00000000000e0820",
+          "0x000000000006fe00",
+          "0x0000000001de1e08"
+        ],
+        "metadata_va": "0x20238bc8"
+      },
+      {
+        "start_counter": 49,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b0138",
+        "metadata_relative_va": "0x2b0138",
+        "timestamp": 1912465186368000,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b0138"
+      },
+      {
+        "start_counter": 52,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002196a0",
+        "metadata_relative_va": "0x2196a0",
+        "timestamp": 1912465193391136,
+        "args": [],
+        "metadata_va": "0x202196a0"
+      },
+      {
+        "start_counter": 54,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002196b8",
+        "metadata_relative_va": "0x2196b8",
+        "timestamp": 1912465193392800,
+        "args": [
+          "0x0000000001de0728",
+          "0x00000000badf4100",
+          "0x00000000001100f4",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x202196b8"
+      },
+      {
+        "start_counter": 60,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030200000030fcf0",
+        "metadata_relative_va": "0x30fcf0",
+        "timestamp": 1912465200325472,
+        "args": [],
+        "metadata_va": "0x2030fcf0"
+      },
+      {
+        "start_counter": 62,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030200000030b658",
+        "metadata_relative_va": "0x30b658",
+        "timestamp": 1912465214160800,
+        "args": [],
+        "metadata_va": "0x2030b658"
+      },
+      {
+        "start_counter": 64,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000212f80",
+        "metadata_relative_va": "0x212f80",
+        "timestamp": 1912465222386688,
+        "args": [],
+        "metadata_va": "0x20212f80"
+      },
+      {
+        "start_counter": 66,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000234080",
+        "metadata_relative_va": "0x234080",
+        "timestamp": 1912465225023232,
+        "args": [],
+        "metadata_va": "0x20234080"
+      },
+      {
+        "start_counter": 68,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b08e8",
+        "metadata_relative_va": "0x2b08e8",
+        "timestamp": 1912465234298880,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b08e8"
+      },
+      {
+        "start_counter": 71,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000242c30",
+        "metadata_relative_va": "0x242c30",
+        "timestamp": 1912465239889216,
+        "args": [
+          "0x00000000000000fa",
+          "0x0000000000000008",
+          "0x000000000000001a"
+        ],
+        "metadata_va": "0x20242c30"
+      },
+      {
+        "start_counter": 76,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000002b4aa0",
+        "metadata_relative_va": "0x2b4aa0",
+        "timestamp": 1912465282025600,
+        "args": [
+          "0x0000000fe5396bf0",
+          "0x000000000000001a"
+        ],
+        "metadata_va": "0x202b4aa0"
+      },
+      {
+        "start_counter": 80,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000243be8",
+        "metadata_relative_va": "0x243be8",
+        "timestamp": 1912465288486656,
+        "args": [
+          "0x00000000202439f8"
+        ],
+        "metadata_va": "0x20243be8"
+      },
+      {
+        "start_counter": 83,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002e8700",
+        "metadata_relative_va": "0x2e8700",
+        "timestamp": 1912465289161856,
+        "args": [],
+        "metadata_va": "0x202e8700"
+      },
+      {
+        "start_counter": 85,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002e8748",
+        "metadata_relative_va": "0x2e8748",
+        "timestamp": 1912465289164224,
+        "args": [
+          "0x0000000000000003"
+        ],
+        "metadata_va": "0x202e8748"
+      },
+      {
+        "start_counter": 88,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002e5e68",
+        "metadata_relative_va": "0x2e5e68",
+        "timestamp": 1912465289524576,
+        "args": [
+          "0x0000000000000000"
+        ],
+        "metadata_va": "0x202e5e68"
+      },
+      {
+        "start_counter": 91,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002e3300",
+        "metadata_relative_va": "0x2e3300",
+        "timestamp": 1912465289531360,
+        "args": [],
+        "metadata_va": "0x202e3300"
+      },
+      {
+        "start_counter": 93,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000311580",
+        "metadata_relative_va": "0x311580",
+        "timestamp": 1912465289723552,
+        "args": [],
+        "metadata_va": "0x20311580"
+      },
+      {
+        "start_counter": 95,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002c2d08",
+        "metadata_relative_va": "0x2c2d08",
+        "timestamp": 1912465289837920,
+        "args": [],
+        "metadata_va": "0x202c2d08"
+      },
+      {
+        "start_counter": 97,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002df550",
+        "metadata_relative_va": "0x2df550",
+        "timestamp": 1912465330480352,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202df550"
+      },
+      {
+        "start_counter": 100,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b0960",
+        "metadata_relative_va": "0x2b0960",
+        "timestamp": 1912465334661376,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b0960"
+      },
+      {
+        "start_counter": 103,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346232640,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 105,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346587232,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 107,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346650944,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 109,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346724128,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 111,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000215218",
+        "metadata_relative_va": "0x215218",
+        "timestamp": 1912465348582048,
+        "args": [],
+        "metadata_va": "0x20215218"
+      },
+      {
+        "start_counter": 113,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000284120",
+        "metadata_relative_va": "0x284120",
+        "timestamp": 1912465351117440,
+        "args": [],
+        "metadata_va": "0x20284120"
+      },
+      {
+        "start_counter": 115,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b26d0",
+        "metadata_relative_va": "0x2b26d0",
+        "timestamp": 1912465430231712,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b26d0"
+      },
+      {
+        "start_counter": 118,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b02e8",
+        "metadata_relative_va": "0x2b02e8",
+        "timestamp": 1912465431225920,
+        "args": [
+          "0x0000000000000056"
+        ],
+        "metadata_va": "0x202b02e8"
+      },
+      {
+        "start_counter": 121,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002b03a8",
+        "metadata_relative_va": "0x2b03a8",
+        "timestamp": 1912465432324640,
+        "args": [],
+        "metadata_va": "0x202b03a8"
+      },
+      {
+        "start_counter": 123,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b04e0",
+        "metadata_relative_va": "0x2b04e0",
+        "timestamp": 1912465436882560,
+        "args": [
+          "0x0000000000000056"
+        ],
+        "metadata_va": "0x202b04e0"
+      },
+      {
+        "start_counter": 126,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0304000000318cd8",
+        "metadata_relative_va": "0x318cd8",
+        "timestamp": 1912465466749376,
+        "args": [
+          "0x0006cb617f358240",
+          "0x0006cb6090ca5a20"
+        ],
+        "metadata_va": "0x20318cd8"
+      },
+      {
+        "start_counter": 130,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000318d38",
+        "metadata_relative_va": "0x318d38",
+        "timestamp": 1912465486756992,
+        "args": [
+          "0x0006cb6091fbba00"
+        ],
+        "metadata_va": "0x20318d38"
+      },
+      {
+        "start_counter": 133,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002b3048",
+        "metadata_relative_va": "0x2b3048",
+        "timestamp": 1912465531170528,
+        "args": [
+          "0x0000000000000001",
+          "0x00000000000f4240",
+          "0x000000000000000e",
+          "0x0000000000184560"
+        ],
+        "metadata_va": "0x202b3048"
+      },
+      {
+        "start_counter": 139,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465533614272,
+        "args": [
+          "0x0000000000000018",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 144,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465534774976,
+        "args": [
+          "0x0000000000000018",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 149,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002f09e0",
+        "metadata_relative_va": "0x2f09e0",
+        "timestamp": 1912465535230336,
+        "args": [],
+        "metadata_va": "0x202f09e0"
+      },
+      {
+        "start_counter": 151,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465535759168,
+        "args": [
+          "0x0000000000000013",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 156,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465538555200,
+        "args": [
+          "0x0000000000000014",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 161,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465539344960,
+        "args": [
+          "0x000000000000000d",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 166,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002f09e0",
+        "metadata_relative_va": "0x2f09e0",
+        "timestamp": 1912465542872224,
+        "args": [],
+        "metadata_va": "0x202f09e0"
+      },
+      {
+        "start_counter": 168,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b0750",
+        "metadata_relative_va": "0x2b0750",
+        "timestamp": 1912465568810624,
+        "args": [
+          "0x0000000000000056"
+        ],
+        "metadata_va": "0x202b0750"
+      },
+      {
+        "start_counter": 171,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000333930",
+        "metadata_relative_va": "0x333930",
+        "timestamp": 1912465590050560,
+        "args": [
+          "0x000000012a05f200"
+        ],
+        "metadata_va": "0x20333930"
+      },
+      {
+        "start_counter": 174,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b4770",
+        "metadata_relative_va": "0x2b4770",
+        "timestamp": 1912465590479040,
+        "args": [
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x202b4770"
+      },
+      {
+        "start_counter": 177,
+        "total_words": 7,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03070000002b4788",
+        "metadata_relative_va": "0x2b4788",
+        "timestamp": 1912465590522816,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000137200",
+          "0x0000000000000000",
+          "0x0000000013252215",
+          "0x00000000badf5128"
+        ],
+        "metadata_va": "0x202b4788"
+      },
+      {
+        "start_counter": 184,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002b47a0",
+        "metadata_relative_va": "0x2b47a0",
+        "timestamp": 1912465590530592,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000000013",
+          "0x0000000000000002",
+          "0x0000000000000015"
+        ],
+        "metadata_va": "0x202b47a0"
+      },
+      {
+        "start_counter": 190,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0304000000332a30",
+        "metadata_relative_va": "0x332a30",
+        "timestamp": 1912465593013344,
+        "args": [
+          "0x000000000000010a",
+          "0x00000000030ef434"
+        ],
+        "metadata_va": "0x20332a30"
+      },
+      {
+        "start_counter": 194,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465594471520,
+        "args": [
+          "0x000000000000001b",
+          "0x0000000000000002",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 199,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002196a0",
+        "metadata_relative_va": "0x2196a0",
+        "timestamp": 1912465613911104,
+        "args": [],
+        "metadata_va": "0x202196a0"
+      },
+      {
+        "start_counter": 201,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002196b8",
+        "metadata_relative_va": "0x2196b8",
+        "timestamp": 1912465613912032,
+        "args": [
+          "0x0000000001de0728",
+          "0x00000000badf5040",
+          "0x00000000000920bc",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x202196b8"
+      }
+    ]
+  },
+  {
+    "file": "0008-50534736.bin",
+    "sha256": "0536102295dbaedeb493ab2b439bbf8063f37126b5805cc26c5f52a136b99246",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "RM",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 207,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 10,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030a000000338778",
+        "metadata_relative_va": "0x338778",
+        "timestamp": 1912465102647680,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000000002",
+          "0x000000000000000c",
+          "0x0000000000000040",
+          "0x000000000000000d",
+          "0x0000000000000001",
+          "0x0000000000000000",
+          "0x0000000000000000"
+        ],
+        "metadata_va": "0x20338778"
+      },
+      {
+        "start_counter": 10,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000338790",
+        "metadata_relative_va": "0x338790",
+        "timestamp": 1912465102649696,
+        "args": [
+          "0x0000000000000000",
+          "0x00000007e7130000",
+          "0x00000007e7130000"
+        ],
+        "metadata_va": "0x20338790"
+      },
+      {
+        "start_counter": 15,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000003387a8",
+        "metadata_relative_va": "0x3387a8",
+        "timestamp": 1912465102649920,
+        "args": [
+          "0x2000000000000000",
+          "0x0000000004000000"
+        ],
+        "metadata_va": "0x203387a8"
+      },
+      {
+        "start_counter": 19,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000003387c0",
+        "metadata_relative_va": "0x3387c0",
+        "timestamp": 1912465102650272,
+        "args": [
+          "0x00000007e7364000",
+          "0x000000000709c000"
+        ],
+        "metadata_va": "0x203387c0"
+      },
+      {
+        "start_counter": 23,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000003387d8",
+        "metadata_relative_va": "0x3387d8",
+        "timestamp": 1912465102650336,
+        "args": [
+          "0x00000007e7130000",
+          "0x0000000000230000"
+        ],
+        "metadata_va": "0x203387d8"
+      },
+      {
+        "start_counter": 27,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000003387f0",
+        "metadata_relative_va": "0x3387f0",
+        "timestamp": 1912465102650368,
+        "args": [],
+        "metadata_va": "0x203387f0"
+      },
+      {
+        "start_counter": 29,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000338808",
+        "metadata_relative_va": "0x338808",
+        "timestamp": 1912465102650592,
+        "args": [
+          "0x00000007f5f00000"
+        ],
+        "metadata_va": "0x20338808"
+      },
+      {
+        "start_counter": 32,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000338820",
+        "metadata_relative_va": "0x338820",
+        "timestamp": 1912465102661568,
+        "args": [
+          "0x000000000709c000"
+        ],
+        "metadata_va": "0x20338820"
+      },
+      {
+        "start_counter": 35,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000333840",
+        "metadata_relative_va": "0x333840",
+        "timestamp": 1912465102662944,
+        "args": [],
+        "metadata_va": "0x20333840"
+      },
+      {
+        "start_counter": 37,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000335658",
+        "metadata_relative_va": "0x335658",
+        "timestamp": 1912465111703392,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000000000",
+          "0x0000000000000007"
+        ],
+        "metadata_va": "0x20335658"
+      },
+      {
+        "start_counter": 42,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030200000028bb68",
+        "metadata_relative_va": "0x28bb68",
+        "timestamp": 1912465123787232,
+        "args": [],
+        "metadata_va": "0x2028bb68"
+      },
+      {
+        "start_counter": 44,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000238bc8",
+        "metadata_relative_va": "0x238bc8",
+        "timestamp": 1912465159144000,
+        "args": [
+          "0x00000000000e0820",
+          "0x000000000006fe00",
+          "0x0000000001de1e08"
+        ],
+        "metadata_va": "0x20238bc8"
+      },
+      {
+        "start_counter": 49,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b0138",
+        "metadata_relative_va": "0x2b0138",
+        "timestamp": 1912465186368000,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b0138"
+      },
+      {
+        "start_counter": 52,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002196a0",
+        "metadata_relative_va": "0x2196a0",
+        "timestamp": 1912465193391136,
+        "args": [],
+        "metadata_va": "0x202196a0"
+      },
+      {
+        "start_counter": 54,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002196b8",
+        "metadata_relative_va": "0x2196b8",
+        "timestamp": 1912465193392800,
+        "args": [
+          "0x0000000001de0728",
+          "0x00000000badf4100",
+          "0x00000000001100f4",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x202196b8"
+      },
+      {
+        "start_counter": 60,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030200000030fcf0",
+        "metadata_relative_va": "0x30fcf0",
+        "timestamp": 1912465200325472,
+        "args": [],
+        "metadata_va": "0x2030fcf0"
+      },
+      {
+        "start_counter": 62,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030200000030b658",
+        "metadata_relative_va": "0x30b658",
+        "timestamp": 1912465214160800,
+        "args": [],
+        "metadata_va": "0x2030b658"
+      },
+      {
+        "start_counter": 64,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000212f80",
+        "metadata_relative_va": "0x212f80",
+        "timestamp": 1912465222386688,
+        "args": [],
+        "metadata_va": "0x20212f80"
+      },
+      {
+        "start_counter": 66,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000234080",
+        "metadata_relative_va": "0x234080",
+        "timestamp": 1912465225023232,
+        "args": [],
+        "metadata_va": "0x20234080"
+      },
+      {
+        "start_counter": 68,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b08e8",
+        "metadata_relative_va": "0x2b08e8",
+        "timestamp": 1912465234298880,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b08e8"
+      },
+      {
+        "start_counter": 71,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0305000000242c30",
+        "metadata_relative_va": "0x242c30",
+        "timestamp": 1912465239889216,
+        "args": [
+          "0x00000000000000fa",
+          "0x0000000000000008",
+          "0x000000000000001a"
+        ],
+        "metadata_va": "0x20242c30"
+      },
+      {
+        "start_counter": 76,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03040000002b4aa0",
+        "metadata_relative_va": "0x2b4aa0",
+        "timestamp": 1912465282025600,
+        "args": [
+          "0x0000000fe5396bf0",
+          "0x000000000000001a"
+        ],
+        "metadata_va": "0x202b4aa0"
+      },
+      {
+        "start_counter": 80,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000243be8",
+        "metadata_relative_va": "0x243be8",
+        "timestamp": 1912465288486656,
+        "args": [
+          "0x00000000202439f8"
+        ],
+        "metadata_va": "0x20243be8"
+      },
+      {
+        "start_counter": 83,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002e8700",
+        "metadata_relative_va": "0x2e8700",
+        "timestamp": 1912465289161856,
+        "args": [],
+        "metadata_va": "0x202e8700"
+      },
+      {
+        "start_counter": 85,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002e8748",
+        "metadata_relative_va": "0x2e8748",
+        "timestamp": 1912465289164224,
+        "args": [
+          "0x0000000000000003"
+        ],
+        "metadata_va": "0x202e8748"
+      },
+      {
+        "start_counter": 88,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002e5e68",
+        "metadata_relative_va": "0x2e5e68",
+        "timestamp": 1912465289524576,
+        "args": [
+          "0x0000000000000000"
+        ],
+        "metadata_va": "0x202e5e68"
+      },
+      {
+        "start_counter": 91,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002e3300",
+        "metadata_relative_va": "0x2e3300",
+        "timestamp": 1912465289531360,
+        "args": [],
+        "metadata_va": "0x202e3300"
+      },
+      {
+        "start_counter": 93,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000311580",
+        "metadata_relative_va": "0x311580",
+        "timestamp": 1912465289723552,
+        "args": [],
+        "metadata_va": "0x20311580"
+      },
+      {
+        "start_counter": 95,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002c2d08",
+        "metadata_relative_va": "0x2c2d08",
+        "timestamp": 1912465289837920,
+        "args": [],
+        "metadata_va": "0x202c2d08"
+      },
+      {
+        "start_counter": 97,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002df550",
+        "metadata_relative_va": "0x2df550",
+        "timestamp": 1912465330480352,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202df550"
+      },
+      {
+        "start_counter": 100,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b0960",
+        "metadata_relative_va": "0x2b0960",
+        "timestamp": 1912465334661376,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b0960"
+      },
+      {
+        "start_counter": 103,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346232640,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 105,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346587232,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 107,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346650944,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 109,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000285ec0",
+        "metadata_relative_va": "0x285ec0",
+        "timestamp": 1912465346724128,
+        "args": [],
+        "metadata_va": "0x20285ec0"
+      },
+      {
+        "start_counter": 111,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000215218",
+        "metadata_relative_va": "0x215218",
+        "timestamp": 1912465348582048,
+        "args": [],
+        "metadata_va": "0x20215218"
+      },
+      {
+        "start_counter": 113,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0302000000284120",
+        "metadata_relative_va": "0x284120",
+        "timestamp": 1912465351117440,
+        "args": [],
+        "metadata_va": "0x20284120"
+      },
+      {
+        "start_counter": 115,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b26d0",
+        "metadata_relative_va": "0x2b26d0",
+        "timestamp": 1912465430231712,
+        "args": [
+          "0x0000000000000057"
+        ],
+        "metadata_va": "0x202b26d0"
+      },
+      {
+        "start_counter": 118,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b02e8",
+        "metadata_relative_va": "0x2b02e8",
+        "timestamp": 1912465431225920,
+        "args": [
+          "0x0000000000000056"
+        ],
+        "metadata_va": "0x202b02e8"
+      },
+      {
+        "start_counter": 121,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002b03a8",
+        "metadata_relative_va": "0x2b03a8",
+        "timestamp": 1912465432324640,
+        "args": [],
+        "metadata_va": "0x202b03a8"
+      },
+      {
+        "start_counter": 123,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b04e0",
+        "metadata_relative_va": "0x2b04e0",
+        "timestamp": 1912465436882560,
+        "args": [
+          "0x0000000000000056"
+        ],
+        "metadata_va": "0x202b04e0"
+      },
+      {
+        "start_counter": 126,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0304000000318cd8",
+        "metadata_relative_va": "0x318cd8",
+        "timestamp": 1912465466749376,
+        "args": [
+          "0x0006cb617f358240",
+          "0x0006cb6090ca5a20"
+        ],
+        "metadata_va": "0x20318cd8"
+      },
+      {
+        "start_counter": 130,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000318d38",
+        "metadata_relative_va": "0x318d38",
+        "timestamp": 1912465486756992,
+        "args": [
+          "0x0006cb6091fbba00"
+        ],
+        "metadata_va": "0x20318d38"
+      },
+      {
+        "start_counter": 133,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002b3048",
+        "metadata_relative_va": "0x2b3048",
+        "timestamp": 1912465531170528,
+        "args": [
+          "0x0000000000000001",
+          "0x00000000000f4240",
+          "0x000000000000000e",
+          "0x0000000000184560"
+        ],
+        "metadata_va": "0x202b3048"
+      },
+      {
+        "start_counter": 139,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465533614272,
+        "args": [
+          "0x0000000000000018",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 144,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465534774976,
+        "args": [
+          "0x0000000000000018",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 149,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002f09e0",
+        "metadata_relative_va": "0x2f09e0",
+        "timestamp": 1912465535230336,
+        "args": [],
+        "metadata_va": "0x202f09e0"
+      },
+      {
+        "start_counter": 151,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465535759168,
+        "args": [
+          "0x0000000000000013",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 156,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465538555200,
+        "args": [
+          "0x0000000000000014",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 161,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465539344960,
+        "args": [
+          "0x000000000000000d",
+          "0x0000000000000000",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 166,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002f09e0",
+        "metadata_relative_va": "0x2f09e0",
+        "timestamp": 1912465542872224,
+        "args": [],
+        "metadata_va": "0x202f09e0"
+      },
+      {
+        "start_counter": 168,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b0750",
+        "metadata_relative_va": "0x2b0750",
+        "timestamp": 1912465568810624,
+        "args": [
+          "0x0000000000000056"
+        ],
+        "metadata_va": "0x202b0750"
+      },
+      {
+        "start_counter": 171,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0303000000333930",
+        "metadata_relative_va": "0x333930",
+        "timestamp": 1912465590050560,
+        "args": [
+          "0x000000012a05f200"
+        ],
+        "metadata_va": "0x20333930"
+      },
+      {
+        "start_counter": 174,
+        "total_words": 3,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03030000002b4770",
+        "metadata_relative_va": "0x2b4770",
+        "timestamp": 1912465590479040,
+        "args": [
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x202b4770"
+      },
+      {
+        "start_counter": 177,
+        "total_words": 7,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03070000002b4788",
+        "metadata_relative_va": "0x2b4788",
+        "timestamp": 1912465590522816,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000137200",
+          "0x0000000000000000",
+          "0x0000000013252215",
+          "0x00000000badf5128"
+        ],
+        "metadata_va": "0x202b4788"
+      },
+      {
+        "start_counter": 184,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002b47a0",
+        "metadata_relative_va": "0x2b47a0",
+        "timestamp": 1912465590530592,
+        "args": [
+          "0x0000000000000000",
+          "0x0000000000000013",
+          "0x0000000000000002",
+          "0x0000000000000015"
+        ],
+        "metadata_va": "0x202b47a0"
+      },
+      {
+        "start_counter": 190,
+        "total_words": 4,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x0304000000332a30",
+        "metadata_relative_va": "0x332a30",
+        "timestamp": 1912465593013344,
+        "args": [
+          "0x000000000000010a",
+          "0x00000000030ef434"
+        ],
+        "metadata_va": "0x20332a30"
+      },
+      {
+        "start_counter": 194,
+        "total_words": 5,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x030500000030cdb0",
+        "metadata_relative_va": "0x30cdb0",
+        "timestamp": 1912465594471520,
+        "args": [
+          "0x000000000000001b",
+          "0x0000000000000002",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x2030cdb0"
+      },
+      {
+        "start_counter": 199,
+        "total_words": 2,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03020000002196a0",
+        "metadata_relative_va": "0x2196a0",
+        "timestamp": 1912465613911104,
+        "args": [],
+        "metadata_va": "0x202196a0"
+      },
+      {
+        "start_counter": 201,
+        "total_words": 6,
+        "task_id": 3,
+        "task": "RM",
+        "metadata_token": "0x03060000002196b8",
+        "metadata_relative_va": "0x2196b8",
+        "timestamp": 1912465613912032,
+        "args": [
+          "0x0000000001de0728",
+          "0x00000000badf5040",
+          "0x00000000000920bc",
+          "0x0000000000000001"
+        ],
+        "metadata_va": "0x202196b8"
+      }
+    ]
+  },
+  {
+    "file": "0009-50534737.bin",
+    "sha256": "5e9db9e8436aca1dcb000e3abf95b6adc6ca7fcff949cda8041ff0a1645008af",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "MNOC",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 0,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": []
+  },
+  {
+    "file": "0010-50534738.bin",
+    "sha256": "224956422019296ea1e928bc765cfffc6114e0908bd8b1f8974ab479a494f90b",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "MNOC",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 0,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": []
+  },
+  {
+    "file": "0011-50534762.bin",
+    "sha256": "a00dc6c42e3680bad08091bc672a9b648b409fe600653cc5cc3052aa93bd35a5",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "ROOT",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 4,
+    "ring_words": 511,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 2,
+        "task_id": 8,
+        "task": "ROOT",
+        "metadata_token": "0x0802000000000cb8",
+        "metadata_relative_va": "0xcb8",
+        "timestamp": 1912465090306080,
+        "args": []
+      },
+      {
+        "start_counter": 2,
+        "total_words": 2,
+        "task_id": 8,
+        "task": "ROOT",
+        "metadata_token": "0x0802000000000d78",
+        "metadata_relative_va": "0xd78",
+        "timestamp": 1912465090320448,
+        "args": []
+      }
+    ]
+  },
+  {
+    "file": "0012-50534763.bin",
+    "sha256": "a00dc6c42e3680bad08091bc672a9b648b409fe600653cc5cc3052aa93bd35a5",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "ROOT",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 4,
+    "ring_words": 511,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 2,
+        "task_id": 8,
+        "task": "ROOT",
+        "metadata_token": "0x0802000000000cb8",
+        "metadata_relative_va": "0xcb8",
+        "timestamp": 1912465090306080,
+        "args": []
+      },
+      {
+        "start_counter": 2,
+        "total_words": 2,
+        "task_id": 8,
+        "task": "ROOT",
+        "metadata_token": "0x0802000000000d78",
+        "metadata_relative_va": "0xd78",
+        "timestamp": 1912465090320448,
+        "args": []
+      }
+    ]
+  },
+  {
+    "file": "0013-50534764.bin",
+    "sha256": "b9382db33db07c00299239effb0cf81b3a7256bf76123e881dbeed675b63d7fa",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "KRNL",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 80,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 5,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01050000000043c8",
+        "metadata_relative_va": "0x43c8",
+        "timestamp": 1912465091444992,
+        "args": [
+          "0x0000000000190000",
+          "0x0000000000002000",
+          "0x0000000000000200"
+        ]
+      },
+      {
+        "start_counter": 5,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043e0",
+        "metadata_relative_va": "0x43e0",
+        "timestamp": 1912465091509856,
+        "args": [
+          "0x74000007efadd000"
+        ]
+      },
+      {
+        "start_counter": 8,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517056,
+        "args": [
+          "0xffffffff00400030"
+        ]
+      },
+      {
+        "start_counter": 11,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517248,
+        "args": [
+          "0xffffffff004000d0"
+        ]
+      },
+      {
+        "start_counter": 14,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517696,
+        "args": [
+          "0xffffffff00400170"
+        ]
+      },
+      {
+        "start_counter": 17,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517888,
+        "args": [
+          "0xffffffff00400210"
+        ]
+      },
+      {
+        "start_counter": 20,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518080,
+        "args": [
+          "0xffffffff004002b0"
+        ]
+      },
+      {
+        "start_counter": 23,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518144,
+        "args": [
+          "0xffffffff00400350"
+        ]
+      },
+      {
+        "start_counter": 26,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518496,
+        "args": [
+          "0xffffffff004003f0"
+        ]
+      },
+      {
+        "start_counter": 29,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518688,
+        "args": [
+          "0xffffffff00400488"
+        ]
+      },
+      {
+        "start_counter": 32,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519040,
+        "args": [
+          "0xffffffff00400520"
+        ]
+      },
+      {
+        "start_counter": 35,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519264,
+        "args": [
+          "0xffffffff004005b0"
+        ]
+      },
+      {
+        "start_counter": 38,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519456,
+        "args": [
+          "0xffffffff00400648"
+        ]
+      },
+      {
+        "start_counter": 41,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519808,
+        "args": [
+          "0xffffffff004006e0"
+        ]
+      },
+      {
+        "start_counter": 44,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465091521312,
+        "args": [
+          "0xffffffff00400488",
+          "0x0000000001000000",
+          "0x80000007eec2d088",
+          "0x0000000000008000"
+        ]
+      },
+      {
+        "start_counter": 50,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465091531872,
+        "args": [
+          "0xffffffff00400488",
+          "0x0000000004000000",
+          "0x80000007eec2d088",
+          "0x0000000000004000"
+        ]
+      },
+      {
+        "start_counter": 56,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465091584608,
+        "args": []
+      },
+      {
+        "start_counter": 58,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465092345696,
+        "args": []
+      },
+      {
+        "start_counter": 60,
+        "total_words": 4,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01040000000049e0",
+        "metadata_relative_va": "0x49e0",
+        "timestamp": 1912465092357824,
+        "args": [
+          "0x0000000000000004",
+          "0x0000000000000003"
+        ]
+      },
+      {
+        "start_counter": 64,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465092643584,
+        "args": [
+          "0xffffffff00400520",
+          "0x0000000001000000",
+          "0x80000007eec2d0e0",
+          "0x0000000000e64000"
+        ]
+      },
+      {
+        "start_counter": 70,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465092653152,
+        "args": [
+          "0xffffffff00400520",
+          "0x0000000004000000",
+          "0x80000007eec2d0e0",
+          "0x000000000019c000"
+        ]
+      },
+      {
+        "start_counter": 76,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465102555040,
+        "args": []
+      },
+      {
+        "start_counter": 78,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465588934592,
+        "args": []
+      }
+    ]
+  },
+  {
+    "file": "0014-50534765.bin",
+    "sha256": "b9382db33db07c00299239effb0cf81b3a7256bf76123e881dbeed675b63d7fa",
+    "arch": 27,
+    "impl": 2,
+    "version": 2,
+    "flags": "0x1",
+    "task_prefix": "KRNL",
+    "build_id": "d0cd3a3482bc4cb4c7419f79bb0fdefa473b9037",
+    "put": 80,
+    "ring_words": 8191,
+    "oldest_counter": 0,
+    "stop": null,
+    "records": [
+      {
+        "start_counter": 0,
+        "total_words": 5,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01050000000043c8",
+        "metadata_relative_va": "0x43c8",
+        "timestamp": 1912465091444992,
+        "args": [
+          "0x0000000000190000",
+          "0x0000000000002000",
+          "0x0000000000000200"
+        ]
+      },
+      {
+        "start_counter": 5,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043e0",
+        "metadata_relative_va": "0x43e0",
+        "timestamp": 1912465091509856,
+        "args": [
+          "0x74000007efadd000"
+        ]
+      },
+      {
+        "start_counter": 8,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517056,
+        "args": [
+          "0xffffffff00400030"
+        ]
+      },
+      {
+        "start_counter": 11,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517248,
+        "args": [
+          "0xffffffff004000d0"
+        ]
+      },
+      {
+        "start_counter": 14,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517696,
+        "args": [
+          "0xffffffff00400170"
+        ]
+      },
+      {
+        "start_counter": 17,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091517888,
+        "args": [
+          "0xffffffff00400210"
+        ]
+      },
+      {
+        "start_counter": 20,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518080,
+        "args": [
+          "0xffffffff004002b0"
+        ]
+      },
+      {
+        "start_counter": 23,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518144,
+        "args": [
+          "0xffffffff00400350"
+        ]
+      },
+      {
+        "start_counter": 26,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518496,
+        "args": [
+          "0xffffffff004003f0"
+        ]
+      },
+      {
+        "start_counter": 29,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091518688,
+        "args": [
+          "0xffffffff00400488"
+        ]
+      },
+      {
+        "start_counter": 32,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519040,
+        "args": [
+          "0xffffffff00400520"
+        ]
+      },
+      {
+        "start_counter": 35,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519264,
+        "args": [
+          "0xffffffff004005b0"
+        ]
+      },
+      {
+        "start_counter": 38,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519456,
+        "args": [
+          "0xffffffff00400648"
+        ]
+      },
+      {
+        "start_counter": 41,
+        "total_words": 3,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01030000000043f8",
+        "metadata_relative_va": "0x43f8",
+        "timestamp": 1912465091519808,
+        "args": [
+          "0xffffffff004006e0"
+        ]
+      },
+      {
+        "start_counter": 44,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465091521312,
+        "args": [
+          "0xffffffff00400488",
+          "0x0000000001000000",
+          "0x80000007eec2d088",
+          "0x0000000000008000"
+        ]
+      },
+      {
+        "start_counter": 50,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465091531872,
+        "args": [
+          "0xffffffff00400488",
+          "0x0000000004000000",
+          "0x80000007eec2d088",
+          "0x0000000000004000"
+        ]
+      },
+      {
+        "start_counter": 56,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465091584608,
+        "args": []
+      },
+      {
+        "start_counter": 58,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465092345696,
+        "args": []
+      },
+      {
+        "start_counter": 60,
+        "total_words": 4,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01040000000049e0",
+        "metadata_relative_va": "0x49e0",
+        "timestamp": 1912465092357824,
+        "args": [
+          "0x0000000000000004",
+          "0x0000000000000003"
+        ]
+      },
+      {
+        "start_counter": 64,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465092643584,
+        "args": [
+          "0xffffffff00400520",
+          "0x0000000001000000",
+          "0x80000007eec2d0e0",
+          "0x0000000000e64000"
+        ]
+      },
+      {
+        "start_counter": 70,
+        "total_words": 6,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01060000000041a0",
+        "metadata_relative_va": "0x41a0",
+        "timestamp": 1912465092653152,
+        "args": [
+          "0xffffffff00400520",
+          "0x0000000004000000",
+          "0x80000007eec2d0e0",
+          "0x000000000019c000"
+        ]
+      },
+      {
+        "start_counter": 76,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465102555040,
+        "args": []
+      },
+      {
+        "start_counter": 78,
+        "total_words": 2,
+        "task_id": 1,
+        "task": "KRNL",
+        "metadata_token": "0x01020000000041d0",
+        "metadata_relative_va": "0x41d0",
+        "timestamp": 1912465588934592,
+        "args": []
+      }
+    ]
+  }
+]

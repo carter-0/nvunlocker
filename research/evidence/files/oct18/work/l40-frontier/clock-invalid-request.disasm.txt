@@ -1,0 +1,434 @@
+
+=== _nv012447rm @0x19c310 size=0xb0 ===
+0019c310  endbr64                                            
+0019c314  push     r15                                       
+0019c316  mov      r15, rdx                                  
+0019c319  push     r14                                       
+0019c31b  push     r13                                       
+0019c31d  mov      r13, rdi                                  
+0019c320  push     r12                                       
+0019c322  mov      r12, rsi                                  
+0019c325  push     rbx                                       
+0019c326  sub      rbp, 0x10                                 
+0019c32a  mov      ebx, ecx                                  
+0019c32c  mov      r14, qword ptr [rdi + 0x2058]             
+0019c333  xor      ecx, ecx                                  
+0019c335  movzx    edx, word ptr [rdx]                       
+0019c338  mov      rax, qword ptr [rsi + 0x1d8]              
+0019c33f  mov      dword ptr [rbp + 0xc], r8d                
+0019c343  call     0x19c348                                   ; __x86_indirect_thunk_rax-0x4
+0019c348  cmp      al, 0xff                                  
+0019c34a  je       0x19c3b8                                  
+0019c34c  mov      rdi, qword ptr [r14 + 0x14c0]             
+0019c353  movzx    esi, al                                   
+0019c356  mov      rax, qword ptr [rdi + 0x38]               
+0019c35a  call     0x19c35f                                   ; __x86_indirect_thunk_rax-0x4
+0019c35f  mov      rsi, r12                                  
+0019c362  movzx    r8d, byte ptr [rbp + 0xc]                 
+0019c367  movzx    ecx, bl                                   
+0019c36a  mov      rdx, rax                                  
+0019c36d  mov      r9, r15                                   
+0019c370  mov      rdi, r13                                  
+0019c373  mov      rax, qword ptr [r12 + 0x220]              
+0019c37b  call     0x19c380                                   ; __x86_indirect_thunk_rax-0x4
+0019c380  mov      r12d, eax                                 
+0019c383  test     eax, eax                                  
+0019c385  jne      0x19c3a0                                  
+0019c387  pop      rbx                                       
+0019c388  mov      eax, r12d                                 
+0019c38b  pop      r12                                       
+0019c38d  pop      r13                                       
+0019c38f  pop      r14                                       
+0019c391  pop      r15                                       
+0019c393  add      rbp, 0x10                                 
+0019c397  ret                                                
+0019c398  nop      dword ptr [rax + rax]                     
+0019c3a0  mov      edx, eax                                  
+0019c3a2  mov      esi, 0x1e31000                            
+0019c3a7  mov      edi, 0xe99ab6d                            
+0019c3ac  xor      eax, eax                                  
+0019c3ae  call     0x19c3b3                                   ; _nv047786rm-0x4
+0019c3b3  jmp      0x19c387                                  
+0019c3b5  nop      dword ptr [rax]                           
+0019c3b8  mov      r12d, 0x3f                                
+0019c3be  jmp      0x19c387                                  
+
+=== _nv012448rm @0x19dfb0 size=0x16e ===
+0019dfb0  endbr64                                            
+0019dfb4  push     r15                                       
+0019dfb6  push     r14                                       
+0019dfb8  mov      r14d, ecx                                 
+0019dfbb  push     r13                                       
+0019dfbd  mov      r13, rdi                                  
+0019dfc0  push     r12                                       
+0019dfc2  mov      r12, rsi                                  
+0019dfc5  push     rbx                                       
+0019dfc6  sub      rbp, 0x20                                 
+0019dfca  mov      r15, qword ptr [rdi + 0x2058]             
+0019dfd1  mov      rbx, rdx                                  
+0019dfd4  mov      dword ptr [rbp + 0x10], r8d               
+0019dfd8  movzx    esi, byte ptr [rsi + 0x1f0]               
+0019dfdf  mov      rdi, qword ptr [r15 + 0x14b8]             
+0019dfe6  mov      rax, qword ptr [rdi + 0x38]               
+0019dfea  call     0x19dfef                                   ; __x86_indirect_thunk_rax-0x4
+0019dfef  mov      esi, 2                                    
+0019dff4  mov      rdi, rax                                  
+0019dff7  call     0x19dffc                                   ; _nv018090rm-0x4
+0019dffc  movzx    edx, word ptr [r12 + 2]                   
+0019e002  movzx    ecx, word ptr [rbx]                       
+0019e005  mov      r8, qword ptr [rax + 0x230]               
+0019e00c  mov      rsi, rax                                  
+0019e00f  cmp      dx, 0xff                                  
+0019e014  ja       0x19e080                                  
+0019e016  mov      rdi, r13                                  
+0019e019  call     0x19e01e                                   ; __x86_indirect_thunk_r8-0x4
+0019e01e  cmp      al, 0xff                                  
+0019e020  je       0x19e100                                  
+0019e026  mov      rdi, qword ptr [r15 + 0x14c0]             
+0019e02d  movzx    esi, al                                   
+0019e030  mov      rax, qword ptr [rdi + 0x38]               
+0019e034  call     0x19e039                                   ; __x86_indirect_thunk_rax-0x4
+0019e039  sub      rsp, 8                                    
+0019e03d  mov      ecx, 1                                    
+0019e042  movzx    r8d, r14b                                 
+0019e046  push     rbx                                       
+0019e047  mov      rdx, rax                                  
+0019e04a  movzx    r9d, byte ptr [rbp + 0x10]                
+0019e04f  mov      rsi, r12                                  
+0019e052  mov      rax, qword ptr [r12 + 0x1f8]              
+0019e05a  mov      rdi, r13                                  
+0019e05d  call     0x19e062                                   ; __x86_indirect_thunk_rax-0x4
+0019e062  pop      rdx                                       
+0019e063  pop      rcx                                       
+0019e064  test     eax, eax                                  
+0019e066  jne      0x19e0d0                                  
+0019e068  pop      rbx                                       
+0019e069  pop      r12                                       
+0019e06b  pop      r13                                       
+0019e06d  pop      r14                                       
+0019e06f  pop      r15                                       
+0019e071  add      rbp, 0x20                                 
+0019e075  ret                                                
+0019e076  nop      word ptr cs:[rax + rax]                   
+0019e080  cmp      dx, -1                                    
+0019e084  jne      0x19e090                                  
+0019e086  mov      edx, 0xff                                 
+0019e08b  jmp      0x19e016                                  
+0019e08d  nop      dword ptr [rax]                           
+0019e090  mov      qword ptr [rbp + 0x18], rsi               
+0019e094  mov      dword ptr [rbp + 0x14], ecx               
+0019e097  mov      qword ptr [rbp + 8], r8                   
+0019e09b  call     0x19e0a0                                   ; _nv046680rm-0x4
+0019e0a0  mov      r8, qword ptr [rbp + 8]                   
+0019e0a4  mov      ecx, dword ptr [rbp + 0x14]               
+0019e0a7  test     al, al                                    
+0019e0a9  mov      rsi, qword ptr [rbp + 0x18]               
+0019e0ad  je       0x19e086                                  
+0019e0af  call     0x19e0b4                                   ; os_dbg_breakpoint-0x4
+0019e0b4  mov      rsi, qword ptr [rbp + 0x18]               
+0019e0b8  mov      ecx, dword ptr [rbp + 0x14]               
+0019e0bb  mov      edx, 0xff                                 
+0019e0c0  mov      r8, qword ptr [rbp + 8]                   
+0019e0c4  jmp      0x19e016                                  
+0019e0c9  nop      dword ptr [rax]                           
+0019e0d0  mov      edx, eax                                  
+0019e0d2  mov      esi, 0x23c1000                            
+0019e0d7  mov      edi, 0xecbaa7f                            
+0019e0dc  xor      eax, eax                                  
+0019e0de  call     0x19e0e3                                   ; _nv047786rm-0x4
+0019e0e3  pop      rbx                                       
+0019e0e4  mov      eax, 0x3f                                 
+0019e0e9  pop      r12                                       
+0019e0eb  pop      r13                                       
+0019e0ed  pop      r14                                       
+0019e0ef  pop      r15                                       
+0019e0f1  add      rbp, 0x20                                 
+0019e0f5  ret                                                
+0019e0f6  nop      word ptr cs:[rax + rax]                   
+0019e100  movzx    edx, word ptr [rbx]                       
+0019e103  mov      esi, 0x22d1000                            
+0019e108  mov      edi, 0xecbaa7f                            
+0019e10d  xor      eax, eax                                  
+0019e10f  call     0x19e114                                   ; _nv047786rm-0x4
+0019e114  mov      eax, 0x3f                                 
+0019e119  jmp      0x19e068                                  
+
+=== _nv012318rm @0x18e0f0 size=0x450 ===
+0018e0f0  endbr64                                            
+0018e0f4  push     r15                                       
+0018e0f6  push     r14                                       
+0018e0f8  push     r13                                       
+0018e0fa  mov      r13, rsi                                  
+0018e0fd  push     r12                                       
+0018e0ff  mov      r12, rdi                                  
+0018e102  push     rbx                                       
+0018e103  sub      rbp, 0x10                                 
+0018e107  mov      rbx, rdx                                  
+0018e10a  test     rsi, rsi                                  
+0018e10d  je       0x18e3c0                                  
+0018e113  mov      rax, qword ptr [rsi]                      
+0018e116  mov      r14, rsi                                  
+0018e119  mov      r9, qword ptr [r12 + 0x2058]              
+0018e121  movsx    rax, word ptr [rax]                       
+0018e125  sub      r14, rax                                  
+0018e128  cmp      byte ptr [rbx + 4], 0                     
+0018e12c  jne      0x18e3e0                                  
+0018e132  mov      r15d, dword ptr [rbx + 8]                 
+0018e136  mov      rsi, r9                                   
+0018e139  mov      rdx, r14                                  
+0018e13c  mov      rdi, r12                                  
+0018e13f  mov      qword ptr [rbp], r9                       
+0018e143  call     0x18e148                                   ; _nv019880rm-0x4
+0018e148  mov      r9, qword ptr [rbp]                       
+0018e14c  cmp      eax, r15d                                 
+0018e14f  jl       0x18e17d                                  
+0018e151  xor      r15d, r15d                                
+0018e154  cmp      byte ptr [rbx + 4], 0                     
+0018e158  jne      0x18e15e                                  
+0018e15a  mov      r15d, dword ptr [rbx + 8]                 
+0018e15e  mov      rsi, r9                                   
+0018e161  mov      rdx, r14                                  
+0018e164  mov      rdi, r12                                  
+0018e167  mov      qword ptr [rbp], r9                       
+0018e16b  call     0x18e170                                   ; _nv019881rm-0x4
+0018e170  mov      r9, qword ptr [rbp]                       
+0018e174  cmp      eax, r15d                                 
+0018e177  jle      0x18e210                                  
+0018e17d  cmp      byte ptr [rbx + 4], 0                     
+0018e181  je       0x18e200                                  
+0018e183  xor      ebx, ebx                                  
+0018e185  mov      rsi, r9                                   
+0018e188  mov      rdx, r14                                  
+0018e18b  mov      rdi, r12                                  
+0018e18e  mov      qword ptr [rbp], r9                       
+0018e192  call     0x18e197                                   ; _nv019880rm-0x4
+0018e197  mov      r9, qword ptr [rbp]                       
+0018e19b  mov      rdx, r14                                  
+0018e19e  mov      rdi, r12                                  
+0018e1a1  mov      r13d, eax                                 
+0018e1a4  xor      r15d, r15d                                
+0018e1a7  mov      rsi, r9                                   
+0018e1aa  call     0x18e1af                                   ; _nv019881rm-0x4
+0018e1af  mov      r8d, ebx                                  
+0018e1b2  mov      ecx, r13d                                 
+0018e1b5  mov      esi, 0x12c1110                            
+0018e1ba  mov      edx, eax                                  
+0018e1bc  mov      edi, 0xe598fd8                            
+0018e1c1  xor      eax, eax                                  
+0018e1c3  mov      r13d, 0x3f                                
+0018e1c9  call     0x18e1ce                                   ; _nv047786rm-0x4
+0018e1ce  xor      r8d, r8d                                  
+0018e1d1  mov      rdi, r15                                  
+0018e1d4  mov      qword ptr [rbp], r8                       
+0018e1d8  call     0x18e1dd                                   ; _nv052617rm-0x4
+0018e1dd  mov      r8, qword ptr [rbp]                       
+0018e1e1  mov      rdi, r8                                   
+0018e1e4  call     0x18e1e9                                   ; _nv052617rm-0x4
+0018e1e9  pop      rbx                                       
+0018e1ea  mov      eax, r13d                                 
+0018e1ed  pop      r12                                       
+0018e1ef  pop      r13                                       
+0018e1f1  pop      r14                                       
+0018e1f3  pop      r15                                       
+0018e1f5  add      rbp, 0x10                                 
+0018e1f9  ret                                                
+0018e1fa  nop      word ptr [rax + rax]                      
+0018e200  mov      ebx, dword ptr [rbx + 8]                  
+0018e203  jmp      0x18e185                                  
+0018e208  nop      dword ptr [rax + rax]                     
+0018e210  mov      rsi, r13                                  
+0018e213  mov      rdx, rbx                                  
+0018e216  mov      rdi, r12                                  
+0018e219  mov      qword ptr [rbp], r9                       
+0018e21d  call     0x18e222                                   ; _nv018066rm-0x4
+0018e222  mov      r9, qword ptr [rbp]                       
+0018e226  test     eax, eax                                  
+0018e228  mov      r13d, eax                                 
+0018e22b  jne      0x18e390                                  
+0018e231  mov      rax, qword ptr [rbx + 4]                  
+0018e235  mov      edi, 0x324                                
+0018e23a  mov      qword ptr [rbp], r9                       
+0018e23e  mov      qword ptr [r14 + 0x74], rax               
+0018e242  call     0x18e247                                   ; _nv052603rm-0x4
+0018e247  mov      r9, qword ptr [rbp]                       
+0018e24b  test     rax, rax                                  
+0018e24e  mov      r15, rax                                  
+0018e251  je       0x18e4a8                                  
+0018e257  mov      edi, 0x1014                               
+0018e25c  mov      qword ptr [rbp], r9                       
+0018e260  call     0x18e265                                   ; _nv052603rm-0x4
+0018e265  mov      r9, qword ptr [rbp]                       
+0018e269  test     rax, rax                                  
+0018e26c  mov      r8, rax                                   
+0018e26f  je       0x18e4d0                                  
+0018e275  mov      rax, qword ptr [r9 + 0x14d8]              
+0018e27c  lea      rdi, [rax + 0x8538]                       
+0018e283  mov      rax, qword ptr [rax + 0x8558]             
+0018e28a  test     rax, rax                                  
+0018e28d  je       0x18e450                                  
+0018e293  xor      esi, esi                                  
+0018e295  mov      qword ptr [rbp], r8                       
+0018e299  mov      rax, qword ptr [rax]                      
+0018e29c  call     0x18e2a1                                   ; __x86_indirect_thunk_rax-0x4
+0018e2a1  mov      r8, qword ptr [rbp]                       
+0018e2a5  test     rax, rax                                  
+0018e2a8  mov      rsi, rax                                  
+0018e2ab  je       0x18e462                                  
+0018e2b1  mov      qword ptr [rbp + 8], r8                   
+0018e2b5  mov      rax, qword ptr [rsi + 8]                  
+0018e2b9  mov      rdx, r15                                  
+0018e2bc  mov      rdi, r12                                  
+0018e2bf  mov      qword ptr [rbp], rsi                      
+0018e2c3  call     0x18e2c8                                   ; __x86_indirect_thunk_rax-0x4
+0018e2c8  mov      rsi, qword ptr [rbp]                      
+0018e2cc  mov      r8, qword ptr [rbp + 8]                   
+0018e2d0  test     eax, eax                                  
+0018e2d2  mov      r13d, eax                                 
+0018e2d5  jne      0x18e4f8                                  
+0018e2db  mov      rax, qword ptr [r15 + 4]                  
+0018e2df  mov      qword ptr [rbp + 8], r8                   
+0018e2e3  mov      rdx, r8                                   
+0018e2e6  mov      rdi, r12                                  
+0018e2e9  mov      qword ptr [rbp], rsi                      
+0018e2ed  mov      qword ptr [r8 + 4], rax                   
+0018e2f1  mov      rax, qword ptr [r15 + 0xc]                
+0018e2f5  mov      qword ptr [r8 + 0xc], rax                 
+0018e2f9  mov      rax, qword ptr [r15 + 0x14]               
+0018e2fd  mov      qword ptr [r8 + 0x14], rax                
+0018e301  mov      rax, qword ptr [r15 + 0x1c]               
+0018e305  mov      qword ptr [r8 + 0x1c], rax                
+0018e309  mov      rax, qword ptr [rsi + 0x18]               
+0018e30d  call     0x18e312                                   ; __x86_indirect_thunk_rax-0x4
+0018e312  mov      rsi, qword ptr [rbp]                      
+0018e316  mov      r8, qword ptr [rbp + 8]                   
+0018e31a  test     eax, eax                                  
+0018e31c  mov      r13d, eax                                 
+0018e31f  jne      0x18e520                                  
+0018e325  movzx    ecx, byte ptr [r14 + 0x70]                
+0018e32a  mov      rax, rcx                                  
+0018e32d  cmp      cl, byte ptr [r14 + 0x71]                 
+0018e331  ja       0x18e410                                  
+0018e337  lea      rdx, [rcx + rcx*2 + 0x25]                 
+0018e33c  shl      rax, 4                                    
+0018e340  add      rdx, r15                                  
+0018e343  lea      rdi, [r8 + rax + 0x28]                    
+0018e348  jmp      0x18e36d                                  
+0018e34a  nop      word ptr [rax + rax]                      
+0018e350  cmp      al, 1                                     
+0018e352  je       0x18e3b0                                  
+0018e354  movzx    eax, byte ptr [r14 + 0x71]                
+0018e359  add      ecx, 1                                    
+0018e35c  add      rdx, 3                                    
+0018e360  add      rdi, 0x10                                 
+0018e364  cmp      ax, cx                                    
+0018e367  jb       0x18e410                                  
+0018e36d  movzx    eax, byte ptr [rdx]                       
+0018e370  cmp      al, 6                                     
+0018e372  je       0x18e3b0                                  
+0018e374  cmp      al, 7                                     
+0018e376  jne      0x18e350                                  
+0018e378  mov      rax, qword ptr [rbx + 4]                  
+0018e37c  mov      qword ptr [rdi], rax                      
+0018e37f  movzx    eax, word ptr [rbx + 0x2c]                
+0018e383  mov      word ptr [rdi + 8], ax                    
+0018e387  jmp      0x18e354                                  
+0018e389  nop      dword ptr [rax]                           
+0018e390  mov      edx, eax                                  
+0018e392  mov      esi, 0x13a1000                            
+0018e397  mov      edi, 0xe598fd8                            
+0018e39c  xor      eax, eax                                  
+0018e39e  call     0x18e3a3                                   ; _nv047786rm-0x4
+0018e3a3  xor      r15d, r15d                                
+0018e3a6  xor      r8d, r8d                                  
+0018e3a9  jmp      0x18e1d1                                  
+0018e3ae  nop                                                
+0018e3b0  mov      rax, qword ptr [rbx + 4]                  
+0018e3b4  mov      qword ptr [rdi], rax                      
+0018e3b7  jmp      0x18e354                                  
+0018e3b9  nop      dword ptr [rax]                           
+0018e3c0  mov      edi, 0xc5                                 
+0018e3c5  xor      r14d, r14d                                
+0018e3c8  call     0x18e3cd                                   ; _nv046670rm-0x4
+0018e3cd  cmp      byte ptr [rbx + 4], 0                     
+0018e3d1  mov      r9, qword ptr [r12 + 0x2058]              
+0018e3d9  je       0x18e132                                  
+0018e3df  nop                                                
+0018e3e0  mov      esi, 0x1230000                            
+0018e3e5  mov      edi, 0xe598fd8                            
+0018e3ea  xor      eax, eax                                  
+0018e3ec  mov      r13d, 0x1f                                
+0018e3f2  call     0x18e3f7                                   ; _nv047786rm-0x4
+0018e3f7  mov      edi, 0x123                                
+0018e3fc  call     0x18e401                                   ; _nv046671rm-0x4
+0018e401  jmp      0x18e1e9                                  
+0018e406  nop      word ptr cs:[rax + rax]                   
+0018e410  mov      qword ptr [rbp], r8                       
+0018e414  mov      rdx, r8                                   
+0018e417  mov      rax, qword ptr [rsi + 0x28]               
+0018e41b  mov      rdi, r12                                  
+0018e41e  call     0x18e423                                   ; __x86_indirect_thunk_rax-0x4
+0018e423  mov      r8, qword ptr [rbp]                       
+0018e427  test     eax, eax                                  
+0018e429  mov      r13d, eax                                 
+0018e42c  je       0x18e1d1                                  
+0018e432  mov      edx, eax                                  
+0018e434  mov      esi, 0x1a01000                            
+0018e439  mov      edi, 0xe598fd8                            
+0018e43e  xor      eax, eax                                  
+0018e440  call     0x18e445                                   ; _nv047786rm-0x4
+0018e445  mov      r8, qword ptr [rbp]                       
+0018e449  jmp      0x18e1d1                                  
+0018e44e  nop                                                
+0018e450  mov      edi, 0x213                                
+0018e455  mov      qword ptr [rbp], r8                       
+0018e459  call     0x18e45e                                   ; _nv046670rm-0x4
+0018e45e  mov      r8, qword ptr [rbp]                       
+0018e462  mov      edi, 0x223                                
+0018e467  mov      qword ptr [rbp], r8                       
+0018e46b  mov      r13d, 0x40                                
+0018e471  call     0x18e476                                   ; _nv046670rm-0x4
+0018e476  mov      edx, 0x40                                 
+0018e47b  mov      esi, 0x15b1000                            
+0018e480  xor      eax, eax                                  
+0018e482  mov      edi, 0xe598fd8                            
+0018e487  call     0x18e48c                                   ; _nv047786rm-0x4
+0018e48c  mov      esi, 0x15b                                
+0018e491  mov      edi, 0x40                                 
+0018e496  call     0x18e49b                                   ; _nv046673rm-0x4
+0018e49b  mov      r8, qword ptr [rbp]                       
+0018e49f  jmp      0x18e1d1                                  
+0018e4a4  nop      dword ptr [rax]                           
+0018e4a8  mov      esi, 0x1480000                            
+0018e4ad  mov      edi, 0xe598fd8                            
+0018e4b2  xor      eax, eax                                  
+0018e4b4  mov      r13d, 0x51                                
+0018e4ba  call     0x18e4bf                                   ; _nv047786rm-0x4
+0018e4bf  xor      r8d, r8d                                  
+0018e4c2  jmp      0x18e1d1                                  
+0018e4c7  nop      word ptr [rax + rax]                      
+0018e4d0  mov      qword ptr [rbp], rax                      
+0018e4d4  mov      esi, 0x1530000                            
+0018e4d9  xor      eax, eax                                  
+0018e4db  mov      edi, 0xe598fd8                            
+0018e4e0  call     0x18e4e5                                   ; _nv047786rm-0x4
+0018e4e5  mov      r13d, 0x51                                
+0018e4eb  mov      r8, qword ptr [rbp]                       
+0018e4ef  jmp      0x18e1d1                                  
+0018e4f4  nop      dword ptr [rax]                           
+0018e4f8  mov      edx, eax                                  
+0018e4fa  mov      esi, 0x1651000                            
+0018e4ff  mov      edi, 0xe598fd8                            
+0018e504  xor      eax, eax                                  
+0018e506  mov      qword ptr [rbp], r8                       
+0018e50a  call     0x18e50f                                   ; _nv047786rm-0x4
+0018e50f  mov      r8, qword ptr [rbp]                       
+0018e513  jmp      0x18e1d1                                  
+0018e518  nop      dword ptr [rax + rax]                     
+0018e520  mov      edx, eax                                  
+0018e522  mov      esi, 0x1751000                            
+0018e527  mov      edi, 0xe598fd8                            
+0018e52c  xor      eax, eax                                  
+0018e52e  mov      qword ptr [rbp], r8                       
+0018e532  call     0x18e537                                   ; _nv047786rm-0x4
+0018e537  mov      r8, qword ptr [rbp]                       
+0018e53b  jmp      0x18e1d1                                  

@@ -1,0 +1,44 @@
+{
+  "time": 1792335694.2209575,
+  "bdf": "0000:00:07.0",
+  "vendor": "0x10de",
+  "device": "0x2204",
+  "registers": {
+    "FUSE_EN_SW_OVERRIDE": {
+      "offset": "0x00820040",
+      "value": "0x00000001"
+    },
+    "FUSE_FEAT_OVR_DIS": {
+      "offset": "0x008203f0",
+      "value": "0x00000000"
+    },
+    "FUSE_SS_FMLA16": {
+      "offset": "0x008207d4",
+      "value": "0x00000000"
+    },
+    "FUSE_SS_FMLA32": {
+      "offset": "0x008207d8",
+      "value": "0x00000001"
+    },
+    "FUSE_SS_IMLA4": {
+      "offset": "0x008207ec",
+      "value": "0x00000001"
+    },
+    "FEAT_OVR_PLM": {
+      "offset": "0x00823804",
+      "value": "0xffffffff"
+    },
+    "FEATURE_READOUT_1": {
+      "offset": "0x00823818",
+      "value": "0x00000000"
+    },
+    "SS0": {
+      "offset": "0x0082381c",
+      "value": "0x88888888"
+    },
+    "SS1": {
+      "offset": "0x00823820",
+      "value": "0x00000008"
+    }
+  }
+}

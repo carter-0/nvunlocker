@@ -1,0 +1,77 @@
+// Read-only, one child process. Constant offsets avoid computed-pointer issues in bpftrace 0.14.
+kprobe:nvUvmInterfaceRetainChannel
+/pid == cpid/
+{ @info[tid]=arg4; @client[tid]=arg1; @channel[tid]=arg2; }
+kretprobe:nvUvmInterfaceRetainChannel
+/@info[tid]/
+{
+    $p=@info[tid];
+    $n=*(uint32*)($p+1080);
+    printf("{\"retain_status\":%u,\"client\":%u,\"channel\":%u,\"count\":%u}\n",retval,@client[tid],@channel[tid],$n);
+    if(retval==0 && $n>0) {
+        printf("{\"resource\":0,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+48),*(uint64*)($p+88),*(uint64*)($p+96),
+            *(uint64*)($p+72),*(uint8*)($p+80),*(uint8*)($p+68),*(uint32*)($p+64));
+    }
+    if(retval==0 && $n>1) {
+        printf("{\"resource\":1,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+128),*(uint64*)($p+168),*(uint64*)($p+176),
+            *(uint64*)($p+152),*(uint8*)($p+160),*(uint8*)($p+148),*(uint32*)($p+144));
+    }
+    if(retval==0 && $n>2) {
+        printf("{\"resource\":2,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+208),*(uint64*)($p+248),*(uint64*)($p+256),
+            *(uint64*)($p+232),*(uint8*)($p+240),*(uint8*)($p+228),*(uint32*)($p+224));
+    }
+    if(retval==0 && $n>3) {
+        printf("{\"resource\":3,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+288),*(uint64*)($p+328),*(uint64*)($p+336),
+            *(uint64*)($p+312),*(uint8*)($p+320),*(uint8*)($p+308),*(uint32*)($p+304));
+    }
+    if(retval==0 && $n>4) {
+        printf("{\"resource\":4,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+368),*(uint64*)($p+408),*(uint64*)($p+416),
+            *(uint64*)($p+392),*(uint8*)($p+400),*(uint8*)($p+388),*(uint32*)($p+384));
+    }
+    if(retval==0 && $n>5) {
+        printf("{\"resource\":5,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+448),*(uint64*)($p+488),*(uint64*)($p+496),
+            *(uint64*)($p+472),*(uint8*)($p+480),*(uint8*)($p+468),*(uint32*)($p+464));
+    }
+    if(retval==0 && $n>6) {
+        printf("{\"resource\":6,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+528),*(uint64*)($p+568),*(uint64*)($p+576),
+            *(uint64*)($p+552),*(uint8*)($p+560),*(uint8*)($p+548),*(uint32*)($p+544));
+    }
+    if(retval==0 && $n>7) {
+        printf("{\"resource\":7,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+608),*(uint64*)($p+648),*(uint64*)($p+656),
+            *(uint64*)($p+632),*(uint8*)($p+640),*(uint8*)($p+628),*(uint32*)($p+624));
+    }
+    if(retval==0 && $n>8) {
+        printf("{\"resource\":8,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+688),*(uint64*)($p+728),*(uint64*)($p+736),
+            *(uint64*)($p+712),*(uint8*)($p+720),*(uint8*)($p+708),*(uint32*)($p+704));
+    }
+    if(retval==0 && $n>9) {
+        printf("{\"resource\":9,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+768),*(uint64*)($p+808),*(uint64*)($p+816),
+            *(uint64*)($p+792),*(uint8*)($p+800),*(uint8*)($p+788),*(uint32*)($p+784));
+    }
+    if(retval==0 && $n>10) {
+        printf("{\"resource\":10,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+848),*(uint64*)($p+888),*(uint64*)($p+896),
+            *(uint64*)($p+872),*(uint8*)($p+880),*(uint8*)($p+868),*(uint32*)($p+864));
+    }
+    if(retval==0 && $n>11) {
+        printf("{\"resource\":11,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+928),*(uint64*)($p+968),*(uint64*)($p+976),
+            *(uint64*)($p+952),*(uint8*)($p+960),*(uint8*)($p+948),*(uint32*)($p+944));
+    }
+    if(retval==0 && $n>12) {
+        printf("{\"resource\":12,\"type\":%u,\"physical\":%llu,\"size\":%llu,\"page_size\":%llu,\"contiguous\":%u,\"sysmem\":%u,\"pte_kind\":%u}\n",
+            *(uint32*)($p+1008),*(uint64*)($p+1048),*(uint64*)($p+1056),
+            *(uint64*)($p+1032),*(uint8*)($p+1040),*(uint8*)($p+1028),*(uint32*)($p+1024));
+    }
+    delete(@info[tid]);delete(@client[tid]);delete(@channel[tid]);
+}

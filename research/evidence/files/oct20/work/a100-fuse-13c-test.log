@@ -1,0 +1,20 @@
+Tue Oct 20 08:40:31 UTC 2026
+NVIDIA A100-SXM4-80GB, 81920 MiB
+[19878.186427] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] SEC2_RIR_RWL_READ status=0xffff value=e0040000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[19878.186436] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SEC2_RWL_RESULT data=ffffffff ctrl=e0040000 spins=0 gate=00000002
+[19878.233898] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[6] RIR_GATE_RESTORE status=0xffff value=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[19878.233904] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: RIR_SEC2_RWL_RESTORE ctrl=e0040000 addr=000001fb gate=00000000
+[19878.233909] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[19878.233929] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=f8465b000 size=1000
+[21476.551782] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: before WPR2=00000000:1ffffe00
+[21476.604706] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[0] WPR_CFG status=0xffff value=fffff0ff en=00000000 ctrl=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[21476.654275] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[1] FBPA status=0xffff value=ffffffff en=00000000 ctrl=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[21476.705694] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[2] WPR status=0xffff value=ffffffff en=00000000 ctrl=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[21476.759507] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[3] FEAT status=0xffff value=ffffffff en=00000000 ctrl=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[21476.808367] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[4] FUSE_13C_SET status=0xffff value=00000000 en=00000000 ctrl=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[21476.859098] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: WRITE[5] FUSE_13C_RESTORE status=0xffff value=00000000 en=00000000 ctrl=00000000 fbp_status=00000840 ring_fbp=0000000a WPR2=13febe00:13f5d000
+[21476.859102] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: restored WPR2=00000000:1ffffe00
+[21476.859152] NVRM: _kgspBootGspRm: A100_BOOT_PROBE: stock signature addr=12a9ca000 size=1000
+A100_BOOT_PROBE: restoring stock driver (probe exit 0)
+NVIDIA A100-SXM4-80GB, 81920 MiB, 0
+A100_BOOT_PROBE: restore attempt finished

@@ -1,0 +1,70 @@
+{
+  "sources": [
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/gb202-device-info-1/raw-table.json",
+      "sha256": "660702b1d94d9eb2b7bfe3964768fc260e16c19bd1b7d7656448262d4f0cd453"
+    },
+    {
+      "file": "/SOURCE/oct18/work/rtx5090-unlock/gb202-device-info-1/result.json",
+      "sha256": "b6ee46b8d450039671895c8ddde4a92962ae5d10caf1e536a32d2fdabc3dc8c7"
+    }
+  ],
+  "identity": {
+    "vendor": "0x10de",
+    "device": "0x2b85",
+    "subsystem_vendor": "0x1043",
+    "subsystem_device": "0x89e3",
+    "driver": "nvidia",
+    "bdf": "0000:00:07.0",
+    "uuid": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea",
+    "memory_mib": 32607
+  },
+  "config": "0x098303c2",
+  "all_entries_independently_match": true,
+  "entry_count": 50,
+  "successful_read32_operations": 158,
+  "hardware_writes_reported": 0,
+  "target_entries": [
+    {
+      "first_row": 102,
+      "rows": [
+        "0xa2000000",
+        "0x008200ff"
+      ],
+      "type_enum": 34,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00820000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    },
+    {
+      "first_row": 144,
+      "rows": [
+        "0xb3000000",
+        "0x000010ff"
+      ],
+      "type_enum": 51,
+      "instance_id": 0,
+      "group_id": 0,
+      "fault_id": 0,
+      "reset_id": 255,
+      "device_pri_base": "0x00001000",
+      "is_engine": 0,
+      "rl_eng_id": 0,
+      "runlist_pri_base": "0x00000000"
+    }
+  ],
+  "selected_type22_instance": 0,
+  "derived_readback": {
+    "0x40": "0x0",
+    "0x3f0": "0x0",
+    "0x3804": "0x80842bcf",
+    "0x381c": "0x73776045",
+    "0x3820": "0x5007"
+  },
+  "finding": "The captured type 0x22 instance 0 PRI base is 0x820000, matching the legacy base; this capture provides no support for aperture relocation."
+}

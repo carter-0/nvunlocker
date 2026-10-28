@@ -1,0 +1,124 @@
+01598024 1971       c.addi16sp sp, -0x80
+01598026 a2f8       c.sdsp     s0, 0x70(sp)
+01598028 caf0       c.sdsp     s2, 0x60(sp)
+0159802a ceec       c.sdsp     s3, 0x58(sp)
+0159802c d2e8       c.sdsp     s4, 0x50(sp)
+0159802e d6e4       c.sdsp     s5, 0x48(sp)
+01598030 dae0       c.sdsp     s6, 0x40(sp)
+01598032 86fc       c.sdsp     ra, 0x78(sp)
+01598034 a6f4       c.sdsp     s1, 0x68(sp)
+01598036 0001       c.addi4spn s0, sp, 0x80
+01598038 9799bc02   auipc      s3, 0x2bc9
+0159803c 938989fa   addi       s3, s3, -0x58 # 0x4160fe0
+01598040 83b70900   ld         a5, 0(s3)
+01598044 233cf4fa   sd         a5, -0x48(s0)
+01598048 8147       c.li       a5, 0
+0159804a 056b       c.lui      s6, 1
+0159804c 0146       c.li       a2, 0
+0159804e 33096501   add        s2, a0, s6
+01598052 2a8a       c.mv       s4, a0
+01598054 ae8a       c.mv       s5, a1
+01598056 232204f8   sw         zero, -0x7c(s0)
+0159805a 97000000   auipc      ra, 0
+0159805e e780e08e   jalr       ra, ra, -0x712 # 0x1597948
+01598062 833789ad   ld         a5, -0x528(s2)
+01598066 37071200   lui        a4, 0x120
+0159806a ba97       c.add      a5, a4
+0159806c bc4f       c.lw       a5, 0x58(a5)
+0159806e 13f70740   andi       a4, a5, 0x400
+01598072 1de3       c.bnez     a4, 0x26
+01598074 033784fb   ld         a4, -0x48(s0)
+01598078 83b70900   ld         a5, 0(s3)
+0159807c b98f       c.xor      a5, a4
+0159807e 0147       c.li       a4, 0
+01598080 639e0710   bnez       a5, 0x11c
+01598084 e670       c.ldsp     ra, 0x78(sp)
+01598086 4674       c.ldsp     s0, 0x70(sp)
+01598088 a674       c.ldsp     s1, 0x68(sp)
+0159808a 0679       c.ldsp     s2, 0x60(sp)
+0159808c e669       c.ldsp     s3, 0x58(sp)
+0159808e 466a       c.ldsp     s4, 0x50(sp)
+01598090 a66a       c.ldsp     s5, 0x48(sp)
+01598092 066b       c.ldsp     s6, 0x40(sp)
+01598094 0961       c.addi16sp sp, 0x80
+01598096 8280       c.jr       ra
+01598098 8127       c.addiw    a5, 0
+0159809a 9bd7a700   srliw      a5, a5, 0xa
+0159809e 93f41700   andi       s1, a5, 1
+015980a2 97c7d11e   auipc      a5, 0x1ed1c
+015980a6 93876777   addi       a5, a5, 0x776 # 0x202b4818
+015980aa 930584f8   addi       a1, s0, -0x78
+015980ae 0945       c.li       a0, 2
+015980b0 233494f8   sd         s1, -0x78(s0)
+015980b4 2338f4f8   sd         a5, -0x70(s0)
+015980b8 97e04e00   auipc      ra, 0x4ee
+015980bc e780a02b   jalr       ra, ra, 0x2ba # 0x1a86372
+015980c0 d5d8       c.beqz     s1, -0x4c
+015980c2 b7341200   lui        s1, 0x123
+015980c6 93850412   addi       a1, s1, 0x120
+015980ca 930644f8   addi       a3, s0, -0x7c
+015980ce 0146       c.li       a2, 0
+015980d0 5285       c.mv       a0, s4
+015980d2 97b05500   auipc      ra, 0x55b
+015980d6 e780a0fd   jalr       ra, ra, -0x26 # 0x1af30ac
+015980da 033789ad   ld         a4, -0x528(s2)
+015980de ba94       c.add      s1, a4
+015980e0 83a70412   lw         a5, 0x120(s1)
+015980e4 83a48412   lw         s1, 0x128(s1)
+015980e8 8127       c.addiw    a5, 0
+015980ea 1bd94401   srliw      s2, s1, 0x14
+015980ee 13793900   andi       s2, s2, 3
+015980f2 8124       c.addiw    s1, 0
+015980f4 63150900   bnez       s2, 0xa
+015980f8 83c68a1d   lbu        a3, 0x1d8(s5)
+015980fc a5ce       c.beqz     a3, 0x78
+015980fe 0147       c.li       a4, 0
+01598100 836644f8   lwu        a3, -0x7c(s0)
+01598104 8217       c.slli     a5, 0x20
+01598106 8193       c.srli     a5, 0x20
+01598108 13960402   slli       a2, s1, 0x20
+0159810c 0192       c.srli     a2, 0x20
+0159810e 2338f4f8   sd         a5, -0x70(s0)
+01598112 97c7d11e   auipc      a5, 0x1ed1c
+01598116 9387e771   addi       a5, a5, 0x71e # 0x202b4830
+0159811a 930584f8   addi       a1, s0, -0x78
+0159811e 2338f4fa   sd         a5, -0x50(s0)
+01598122 1945       c.li       a0, 6
+01598124 233404f8   sd         zero, -0x78(s0)
+01598128 233ce4f8   sd         a4, -0x68(s0)
+0159812c 2330c4fa   sd         a2, -0x60(s0)
+01598130 2334d4fa   sd         a3, -0x58(s0)
+01598134 97e04e00   auipc      ra, 0x4ee
+01598138 e780e023   jalr       ra, ra, 0x23e # 0x1a86372
+0159813c 9bd78401   srliw      a5, s1, 0x18
+01598140 93f7f703   andi       a5, a5, 0x3f
+01598144 93f4f403   andi       s1, s1, 0x3f
+01598148 2338f4f8   sd         a5, -0x70(s0)
+0159814c 97c7d11e   auipc      a5, 0x1ed1c
+01598150 9387c76f   addi       a5, a5, 0x6fc # 0x202b4848
+01598154 930584f8   addi       a1, s0, -0x78
+01598158 1545       c.li       a0, 5
+0159815a 233404f8   sd         zero, -0x78(s0)
+0159815e 233c24f9   sd         s2, -0x68(s0)
+01598162 233094fa   sd         s1, -0x60(s0)
+01598166 2334f4fa   sd         a5, -0x58(s0)
+0159816a 97e04e00   auipc      ra, 0x4ee
+0159816e e7808020   jalr       ra, ra, 0x208 # 0x1a86372
+01598172 09b7       c.j        -0xfe
+01598174 8966       c.lui      a3, 2
+01598176 d296       c.add      a3, s4
+01598178 03b606a4   ld         a2, -0x5c0(a3)
+0159817c 11ca       c.beqz     a2, 0x14
+0159817e 1862       c.ld       a4, 0(a2)
+01598180 b7361200   lui        a3, 0x123
+01598184 3697       c.add      a4, a3
+01598186 03274712   lw         a4, 0x124(a4)
+0159818a 0217       c.slli     a4, 0x20
+0159818c 0193       c.srli     a4, 0x20
+0159818e 8dbf       c.j        -0x8e
+01598190 130b8bad   addi       s6, s6, -0x528
+01598194 5a9a       c.add      s4, s6
+01598196 23b046a5   sd         s4, -0x5c0(a3)
+0159819a ddb7       c.j        -0x1a
+0159819c 97104f00   auipc      ra, 0x4f1
+015981a0 e780606c   jalr       ra, ra, 0x6c6 # 0x1a89862

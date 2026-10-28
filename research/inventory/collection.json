@@ -1,0 +1,92 @@
+{
+  "collected_on": "2026-10-28",
+  "roots": {
+    "oct18": "source-workspace:oct18",
+    "oct20": "source-workspace:oct20",
+    "cluster-survey": "source-workspace:cluster-survey",
+    "sku-survey": "source-workspace:sku-survey",
+    "rental-survey": "source-workspace:rental-survey"
+  },
+  "threads": 52,
+  "historical_subagents": 22,
+  "events": 19268,
+  "source_files": 5316,
+  "upstream_trees": 49,
+  "dispositions": {
+    "archive_indexed_separately": 57,
+    "included_text": 4144,
+    "binary_manifest_only": 389,
+    "included_snapshot": 682,
+    "firmware_manifest_only": 44
+  },
+  "redactions": {
+    "credential_pattern": 0,
+    "private_key": 0,
+    "ssh_password": 0,
+    "bearer": 0,
+    "public_ip": 6486
+  },
+  "user_prompts_included": false,
+  "private_reasoning_included": false,
+  "gpu_experiments_run_during_collection": false,
+  "record_roles": {
+    "execution_segment": 6,
+    "conversation": 24,
+    "historical_agent": 22
+  },
+  "experiment_index_entries": 35,
+  "absolute_source_links_repaired": 159,
+  "unbundled_source_links_labeled": 97,
+  "original_backups": [
+    {
+      "archive": "rtx3090",
+      "local_file": "local-only/original-vm-backups/rtx3090--rtx3090-final-record-20261018.tar.gz",
+      "bytes": 12462626,
+      "sha256": "63b9485fd0e93990670c95a5cb8b15f7ad8a41aefe7c70f81373f2d3f51554d3"
+    },
+    {
+      "archive": "rtx4090",
+      "local_file": "local-only/original-vm-backups/rtx4090--rtx4090-final-record-20261018.tar.gz",
+      "bytes": 2463435,
+      "sha256": "48cfe4dcbd9c3101247649e4a62d5ab82a11f695f18c84eeb85feabc8d9b7bfd"
+    },
+    {
+      "archive": "l40",
+      "local_file": "local-only/original-vm-backups/l40--vm-experiments.tgz",
+      "bytes": 1910409625,
+      "sha256": "f874f84ff6772990b83e99d4fcfae38310d4aa6b897a83a454cf151c2c040a45"
+    },
+    {
+      "archive": "rtx5090",
+      "local_file": "local-only/original-vm-backups/rtx5090--rtx5090-session-2026-10-19.tar.gz",
+      "bytes": 2727855991,
+      "sha256": "f8e14aa4b9a40b9322cbd2dd4d3b8f14078b657bb00b281013c5a65dcf0db31a"
+    }
+  ],
+  "bulk_artifacts": {
+    "source_records": 490,
+    "unique_hashes": 423,
+    "covered_unique_hashes": 257,
+    "additional_local_blobs": 166,
+    "additional_blob_bytes": 2625724788
+  },
+  "publication_privacy_audit": {
+    "date": "2026-10-28",
+    "redactions": {
+      "workstation_paths": 2,
+      "public_certificate_identifiers": 1168,
+      "unneeded_url_key_parameters": 2,
+      "private_domains": 0,
+      "other_personal_home_paths": 23
+    },
+    "source_workspace_locations_removed": true,
+    "images_reviewed": 24,
+    "image_exif_records": 0,
+    "gitleaks_version": "8.30.1",
+    "full_scan_candidates": 201,
+    "account_credentials_found": 0,
+    "post_cleanup_changed_evidence_findings": 0,
+    "catalog_private_links_replaced": true,
+    "generic_reproduction_paths_retained": true
+  }
+}

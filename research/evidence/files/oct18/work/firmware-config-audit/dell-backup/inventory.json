@@ -1,0 +1,122 @@
+{
+  "input": "work/root-analysis/gb202/dell-pro6000-98.02.8d/RTXPRO6000_98.02.8D.00.01_FW_upgrade.bin",
+  "size": 100223360,
+  "sha256": "6e1ccf97addee26c3c836cc4c87b4fdd0151cf78edb4df921b35338479e6ab61",
+  "options": [
+    {
+      "index": 0,
+      "record_va": "0x658dde0",
+      "name": "help",
+      "short_char": "?",
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": "Display help information"
+    },
+    {
+      "index": 1,
+      "record_va": "0x658de08",
+      "name": "licenseinfo",
+      "short_char": null,
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": "Display license information"
+    },
+    {
+      "index": 2,
+      "record_va": "0x658de30",
+      "name": "silence",
+      "short_char": "s",
+      "argument_count": 1,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    },
+    {
+      "index": 3,
+      "record_va": "0x658de58",
+      "name": "append",
+      "short_char": null,
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    },
+    {
+      "index": 4,
+      "record_va": "0x658de80",
+      "name": "log",
+      "short_char": "L",
+      "argument_count": 1,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    },
+    {
+      "index": 5,
+      "record_va": "0x658dea8",
+      "name": "backup",
+      "short_char": "b",
+      "argument_count": 1,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    },
+    {
+      "index": 6,
+      "record_va": "0x658ded0",
+      "name": "restore",
+      "short_char": "r",
+      "argument_count": 1,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    },
+    {
+      "index": 7,
+      "record_va": "0x658def8",
+      "name": "dump",
+      "short_char": null,
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": "Dump the embedded firmware information in the tool"
+    },
+    {
+      "index": 8,
+      "record_va": "0x658df20",
+      "name": "offswdriver",
+      "short_char": "S",
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    },
+    {
+      "index": 9,
+      "record_va": "0x658df48",
+      "name": "version",
+      "short_char": "v",
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": "Display firmware version information."
+    },
+    {
+      "index": 10,
+      "record_va": "0x658df70",
+      "name": "noconsolechk",
+      "short_char": null,
+      "argument_count": 0,
+      "parameter": "",
+      "flags": "0x0",
+      "description": ""
+    }
+  ],
+  "elf_magic_offsets": [
+    "0x0"
+  ],
+  "mz_count": 76,
+  "valid_pe_offsets": []
+}

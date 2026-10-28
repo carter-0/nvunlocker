@@ -1,0 +1,41 @@
+Observe hardware events on our allocation
+{"tools_enabled":true,"entry_size":72}
+{"phase":"initial","pid":4448,"prefetch":false,"free_bytes":33135067136}
+{"round":0,"ms":40.119808,"GBps":53.527,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":0,"counter_events":450,"own_allocation_events":450,"regions_2MiB":256,"min_offset":65536,"max_offset":535625728,"dropped":0}
+{"round":1,"ms":40.022465,"GBps":53.657,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":1,"counter_events":195,"own_allocation_events":195,"regions_2MiB":62,"min_offset":4456448,"max_offset":528220160,"dropped":0}
+{"round":2,"ms":40.017666,"GBps":53.663,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":2,"counter_events":193,"own_allocation_events":193,"regions_2MiB":63,"min_offset":4194304,"max_offset":527171584,"dropped":0}
+{"round":3,"ms":40.017185,"GBps":53.664,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":3,"counter_events":167,"own_allocation_events":167,"regions_2MiB":60,"min_offset":4194304,"max_offset":528416768,"dropped":0}
+{"round":4,"ms":40.019745,"GBps":53.661,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":4,"counter_events":176,"own_allocation_events":176,"regions_2MiB":63,"min_offset":4325376,"max_offset":528023552,"dropped":0}
+{"round":5,"ms":40.017567,"GBps":53.664,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":5,"counter_events":160,"own_allocation_events":160,"regions_2MiB":64,"min_offset":4915200,"max_offset":527958016,"dropped":0}
+{"round":6,"ms":40.023968,"GBps":53.655,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":6,"counter_events":175,"own_allocation_events":175,"regions_2MiB":62,"min_offset":4194304,"max_offset":527695872,"dropped":0}
+{"round":7,"ms":40.025761,"GBps":53.653,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":7,"counter_events":176,"own_allocation_events":176,"regions_2MiB":60,"min_offset":4194304,"max_offset":528416768,"dropped":0}
+Prefetch only regions reported by hardware events
+{"tools_enabled":true,"entry_size":72}
+{"phase":"initial","pid":4456,"prefetch":false,"free_bytes":33135067136}
+{"round":0,"ms":40.101536,"GBps":53.551,"free_bytes":33135067136,"checksum":1152921527423860736,"correct":true}
+{"round":0,"counter_events":450,"own_allocation_events":450,"regions_2MiB":256,"min_offset":65536,"max_offset":534839296,"dropped":0}
+{"round":0,"counter_guided_prefetch_bytes":536870912,"policy_ms":10.335754}
+{"round":1,"ms":2.066016,"GBps":1039.432,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":1,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+{"round":2,"ms":2.074240,"GBps":1035.311,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":2,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+{"round":3,"ms":2.071808,"GBps":1036.526,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":3,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+{"round":4,"ms":2.072896,"GBps":1035.982,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":4,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+{"round":5,"ms":2.072800,"GBps":1036.030,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":5,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+{"round":6,"ms":2.075552,"GBps":1034.657,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":6,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+{"round":7,"ms":2.073472,"GBps":1035.695,"free_bytes":32598196224,"checksum":1152921527423860736,"correct":true}
+{"round":7,"counter_events":0,"own_allocation_events":0,"regions_2MiB":0,"min_offset":0,"max_offset":0,"dropped":0}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"tensor": "enabled", "workstation_override": true, "smooth_line_unlock": true, "driver_workstation_capability": true, "temporary_helper_active": false, "feature_readout": "0x330", "registers": {"0x823808": "0x900088", "0x82381c": "0x88888088", "0x823820": "0x8"}}

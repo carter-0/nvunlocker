@@ -1,0 +1,472 @@
+{
+  "uuid": "GPU-b2be6ae3-e608-e1af-8db3-67c432c7b4da",
+  "bdf": "0000:01:00.0",
+  "driver": "580.126.09",
+  "fb_info": {
+    "fbpa_count": {
+      "index": "0x4",
+      "status": 0,
+      "value": 20
+    },
+    "ram_size_kib": {
+      "index": "0x7",
+      "status": 0,
+      "value": 83886080
+    },
+    "total_ram_kib": {
+      "index": "0x8",
+      "status": 0,
+      "value": 83886080
+    },
+    "heap_kib": {
+      "index": "0x9",
+      "status": 0,
+      "value": 83099392
+    },
+    "bus_width": {
+      "index": "0xb",
+      "status": 0,
+      "value": 5120
+    },
+    "ram_cfg": {
+      "index": "0xc",
+      "status": 0,
+      "value": 3
+    },
+    "ram_type": {
+      "index": "0xd",
+      "status": 0,
+      "value": 15
+    },
+    "bank_count": {
+      "index": "0xe",
+      "status": 0,
+      "value": 1
+    },
+    "fbpa_mask": {
+      "index": "0x14",
+      "status": 0,
+      "value": 16776435
+    },
+    "fbp_count": {
+      "index": "0x19",
+      "status": 0,
+      "value": 10
+    },
+    "fbp_mask": {
+      "index": "0x1a",
+      "status": 0,
+      "value": 4077
+    },
+    "l2_bytes": {
+      "index": "0x1b",
+      "status": 0,
+      "value": 41943040
+    },
+    "vendor_id": {
+      "index": "0x1c",
+      "status": 0,
+      "value": 6
+    },
+    "usable_ram_kib": {
+      "index": "0x20",
+      "status": 0,
+      "value": 83317312
+    },
+    "ltc_count": {
+      "index": "0x22",
+      "status": 0,
+      "value": 20
+    },
+    "lts_count": {
+      "index": "0x23",
+      "status": 0,
+      "value": 80
+    },
+    "pseudo_channel": {
+      "index": "0x25",
+      "status": 0,
+      "value": 2
+    },
+    "ltc_mask": {
+      "index": "0x2b",
+      "status": 0,
+      "value": 16776435
+    },
+    "fbpa_ecc": {
+      "index": "0x2d",
+      "status": 0,
+      "value": 1
+    },
+    "ecc_status_size": {
+      "index": "0x35",
+      "status": 0,
+      "value": 2
+    }
+  },
+  "registers": {
+    "0x0": "0x170000a1",
+    "0x22430": "0x8",
+    "0x22434": "0x8",
+    "0x22438": "0xc",
+    "0x2243c": "0x18",
+    "0x22450": "0x2",
+    "0x22454": "0x18",
+    "0x2245c": "0x4",
+    "0x100ce0": "0x28b",
+    "0x820c14": "0x30c",
+    "0x820d38": "0x12",
+    "0x82380c": "0x100",
+    "0x823814": "0xef8ff100",
+    "0x820d70": "0x0",
+    "0x820d74": "0x3",
+    "0x820d78": "0x0",
+    "0x820d7c": "0x0",
+    "0x820d80": "0x3",
+    "0x820d84": "0x0",
+    "0x820d88": "0x0",
+    "0x820d8c": "0x0",
+    "0x820d90": "0x0",
+    "0x820d94": "0x0",
+    "0x820d98": "0x0",
+    "0x820d9c": "0x0"
+  },
+  "partitions": [
+    {
+      "physical_fbp": 0,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      }
+    },
+    {
+      "physical_fbp": 1,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      }
+    },
+    {
+      "physical_fbp": 2,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 2
+      }
+    },
+    {
+      "physical_fbp": 3,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 1
+      }
+    },
+    {
+      "physical_fbp": 4,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 0
+      }
+    },
+    {
+      "physical_fbp": 5,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      }
+    },
+    {
+      "physical_fbp": 6,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 4
+      }
+    },
+    {
+      "physical_fbp": 7,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 7
+      }
+    },
+    {
+      "physical_fbp": 8,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 6
+      }
+    },
+    {
+      "physical_fbp": 9,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 9
+      }
+    },
+    {
+      "physical_fbp": 10,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 8
+      }
+    },
+    {
+      "physical_fbp": 11,
+      "ltc": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "lts": {
+        "status": 0,
+        "query_status": 0,
+        "value": 255
+      },
+      "fbpa": {
+        "status": 0,
+        "query_status": 0,
+        "value": 3
+      },
+      "fbpa_subp": {
+        "status": 0,
+        "query_status": 0,
+        "value": 15
+      },
+      "logical": {
+        "status": 0,
+        "query_status": 0,
+        "value": 5
+      }
+    }
+  ]
+}

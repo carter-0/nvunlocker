@@ -1,0 +1,67 @@
+{"api": "0x2080123c", "size_bytes": 2044, "entries": [{"index": 0, "data": 0}, {"index": 2, "data": 3}, {"index": 3, "data": 0}, {"index": 4, "data": 0}, {"index": 5, "data": 3}, {"index": 6, "data": 3}, {"index": 7, "data": 0}, {"index": 8, "data": 3}, {"index": 9, "data": 0}, {"index": 10, "data": 0}]}
+{
+  "effective_issue_rates": {
+    "dp": {
+      "rate": "full",
+      "value": 0
+    },
+    "ffma": {
+      "rate": "full",
+      "value": 0
+    },
+    "fmla16": {
+      "rate": "full",
+      "value": 0
+    },
+    "fmla32": {
+      "rate": "1/8",
+      "value": 3
+    },
+    "imla0": {
+      "rate": "full",
+      "value": 0
+    },
+    "imla1": {
+      "rate": "1/8",
+      "value": 3
+    },
+    "imla2": {
+      "rate": "1/8",
+      "value": 3
+    },
+    "imla3": {
+      "rate": "full",
+      "value": 0
+    },
+    "imla4": {
+      "rate": "1/8",
+      "value": 3
+    }
+  },
+  "expectation": "locked",
+  "hardware_writes": 0,
+  "identity": {
+    "bdf": "0000:00:07.0",
+    "device": "0x2b85",
+    "driver": "nvidia",
+    "memory_mib": 32607,
+    "subsystem_device": "0x89e3",
+    "subsystem_vendor": "0x1043",
+    "uuid": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea",
+    "vendor": "0x10de"
+  },
+  "result": "PASS",
+  "rm_lifecycle": {
+    "free_status": {
+      "device": "0x00000000",
+      "root": "0x00000000",
+      "subdevice": "0x00000000"
+    },
+    "handles": {
+      "device": 3404726272,
+      "root": 3251634322,
+      "subdevice": 3404726273
+    }
+  },
+  "timestamp_utc": "2026-10-18T15:19:24.799303+00:00"
+}

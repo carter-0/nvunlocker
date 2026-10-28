@@ -1,0 +1,37 @@
+{
+  "archive_sha256": "bd616fbb771dbaa528ed863d899014dea369230bd2b0009fd6c85753a2d098f4",
+  "test_write_count": 1,
+  "normal_api_request_success": true,
+  "readback_unchanged": "0x5007",
+  "guard_stock_verified": true,
+  "params_unchanged": true,
+  "cycles": {
+    "before": {
+      "f16_f16": 37974,
+      "f16_f32": 69592,
+      "bf16_f32": 69290,
+      "tf32_f32": 69446
+    },
+    "restored": {
+      "f16_f16": 38266,
+      "f16_f32": 69397,
+      "bf16_f32": 69283,
+      "tf32_f32": 69203
+    }
+  },
+  "new_xids": [],
+  "median_observed_sm_span_flops_per_cycle": {
+    "before": {
+      "f16_f16": 840.922373,
+      "f16_f32": 478.588223,
+      "bf16_f32": 481.906507,
+      "tf32_f32": 239.948959
+    },
+    "restored": {
+      "f16_f16": 836.701858,
+      "f16_f32": 478.620797,
+      "bf16_f32": 481.526329,
+      "tf32_f32": 239.920813
+    }
+  }
+}

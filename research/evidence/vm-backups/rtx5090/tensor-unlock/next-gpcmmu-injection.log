@@ -1,0 +1,74 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.337389s polls=35624 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.337 scratch=50905123
+{"expected_driver_parameter": "RegistryDwords: \"RMEnableSMECC=1\""}
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"live_vfe": 0, "status": 0, "heads": [4, 4, 10, 10]}
+{"live_vfe": 1, "status": 0, "heads": [5, 5, 11, 11]}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"stage": "warm_map_0", "results": [0], "fault": false}
+{"state": "warm_map_0", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"seed":103,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"stage": "warm_read_0", "results": [0], "fault": false}
+{"state": "warm_read_0", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"stage": "warm_map_1", "results": [0], "fault": false}
+{"state": "warm_map_1", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"seed":104,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"stage": "warm_read_1", "results": [0], "fault": false}
+{"state": "warm_read_1", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"stage": "prepare_fresh_mapping", "results": [0], "fault": false}
+{"state": "prepare_fresh_mapping", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"state": "before_injection", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x4041f4": "0x0", "0x500310": "0x0", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x5c007d", "0x500320": "0x100367f0", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [6, 6, 14, 14]}
+{"live_vfe": 1, "status": 0, "heads": [7, 7, 15, 15]}
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 134, in gpc0_injection_arm
+    self._descriptor_write(0x500310, 0x20)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 118, in _descriptor_write
+    self.submit(0, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 104, in submit
+    try: return self.request(action, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 88, in request
+    assert reply is not None, 'PMU reply missing; request was submitted, no retry'
+AssertionError: PMU reply missing; request was submitted, no retry
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/gpcmmu_inject_probe_next.py", line 62, in <module>
+    t.gpc0_injection_arm()
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 137, in gpc0_injection_arm
+    self._descriptor_write(0x4041f4, 0, pending_ok=True)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 118, in _descriptor_write
+    self.submit(0, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 104, in submit
+    try: return self.request(action, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 88, in request
+    assert reply is not None, 'PMU reply missing; request was submitted, no retry'
+AssertionError: PMU reply missing; request was submitted, no retry
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tensor-unlock/pmu-unlock/gpcmmu_inject_probe_next.py", line 74, in <module>
+    t.gpc0_injection_clear()
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 151, in gpc0_injection_clear
+    self._descriptor_write(0x4041f4, 0, pending_ok=True)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 118, in _descriptor_write
+    self.submit(0, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 104, in submit
+    try: return self.request(action, pending_ok)
+  File "/root/tensor-unlock/pmu-unlock/pmu_vfe_live_next.py", line 51, in request
+    raise QueueMovedBeforeWrite(f'queue unavailable before write: {heads}')
+pmu_vfe_live_next.QueueMovedBeforeWrite: queue unavailable before write: [9, 8, 15, 15]

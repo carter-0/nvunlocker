@@ -1,0 +1,30 @@
+{
+  "source": "/SOURCE/oct18/work/ada-volatile/restore_unless_committed.sh",
+  "source_sha256": "744e34292b21e47ab8da12b93ad429a4ba3dfed02af5385752fc6f739c7f8cb8",
+  "results": [
+    {
+      "service_result": "success",
+      "exit_code": "exited",
+      "exit_status": "0",
+      "returncode": 0,
+      "stdout": "COMMIT_PASS: validated session left enabled",
+      "stderr": ""
+    },
+    {
+      "service_result": "timeout",
+      "exit_code": "killed",
+      "exit_status": "15",
+      "returncode": 0,
+      "stdout": "COMMIT_PASS: validated session left enabled",
+      "stderr": ""
+    },
+    {
+      "service_result": "exit-code",
+      "exit_code": "exited",
+      "exit_status": "1",
+      "returncode": 0,
+      "stdout": "COMMIT_PASS: validated session left enabled",
+      "stderr": ""
+    }
+  ]
+}

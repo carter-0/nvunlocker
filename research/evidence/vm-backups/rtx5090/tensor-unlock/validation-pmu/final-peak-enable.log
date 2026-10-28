@@ -1,0 +1,64 @@
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+target 0x823820 before 0x5007 requested 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 7 phys 0x7f4c22a00 message slot 15
+head-readback 8 tail 7
+after-heads [8, 8, 2, 2]
+reply-header 0413003f100014007001f822202df501190000000004002000800020008c0020
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+SET-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 10 phys 0x7f4c24200 message slot 5
+head-readback 11 tail 10
+after-heads [11, 11, 6, 6]
+reply-header 0413003f100014007501c76c40e5010019010000103e1100804f1200f0ef1000
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+GET-status 0x0
+target-after 0x8
+variable0-status 07000000a02ff5e46dbadf18006f5e2023510000006f5e20235190502300000000000000000000000000000000000000
+selectors 0x73776045 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 13 phys 0x7f4c25a00 message slot 8
+head-readback 14 tail 13
+after-heads [14, 14, 12, 12]
+reply-header 0413003f10001400790199e0606f0b02190000002d000000804f1200f0ef1000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+restore-descriptor-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+target 0x82381c before 0x73776045 requested 0x88888888
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 2 phys 0x7f4c20200 message slot 0
+head-readback 3 tail 2
+after-heads [3, 3, 3, 3]
+reply-header 0413003f1000140081014035a01a1c02190000002f000000804f1200f0ef1000
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+SET-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 5 phys 0x7f4c21a00 message slot 6
+head-readback 6 tail 5
+after-heads [6, 6, 7, 7]
+reply-header 0413003f100014008601d66320ee0100190100000004002000800020008c0020
+PMU-status 0x0 length 20 body 19010000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+GET-status 0x0
+target-after 0x88888088
+variable0-status 07000000a076aafc6dbadf18006f5e2023510000006f5e20235190502300000000000000000000000000000000000000
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+submit (19, 0) slot 8 phys 0x7f4c23200 message slot 9
+head-readback 9 tail 8
+after-heads [9, 9, 13, 13]
+reply-header 0413003f100014008a0146f0a05f0d02190000003100000000800020008c0020
+PMU-status 0x0 length 20 body 19000000
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+restore-descriptor-status 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{'ss0': '0x88888088', 'ss1': '0x8', 'mask': '0x80842bcf'}
+VFE variable0 type: 7

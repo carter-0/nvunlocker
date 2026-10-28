@@ -1,0 +1,102 @@
+"""Bounded active-FBPA IEEE1500 control-register latch probe; no HBM opcode."""
+import argparse
+import ctypes as C
+import json
+import mmap
+import os
+import struct
+import time
+
+from a100_rm import BDF, Session
+from read_dmem import Op, Params
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--fbpa", type=int, default=14)
+parser.add_argument("--channel", type=int, default=0)
+args = parser.parse_args()
+assert args.fbpa in tuple(range(0, 12)) + tuple(range(14, 22))
+assert 0 <= args.channel <= 7
+
+session = Session()
+fd = os.open(f"/sys/bus/pci/devices/{BDF}/resource0", os.O_RDWR | os.O_SYNC)
+bar = mmap.mmap(fd, 0x1000000, flags=mmap.MAP_SHARED,
+                prot=mmap.PROT_READ | mmap.PROT_WRITE)
+base = 0x900000 + args.fbpa * 0x4000
+
+def read(address):
+    return struct.unpack_from("<I", bar, address)[0]
+
+def write(address, value):
+    struct.pack_into("<I", bar, address, value)
+
+def execute(items):
+    operations = (Op * len(items))()
+    for operation, (offset, value) in zip(operations, items):
+        assert offset in (0x3C9C, 0x3CB4, 0x3CB8, 0x3CBC, 0x3CC0, 0x3CC4, 0x3CC8)
+        operation.offset = base + offset
+        if value is not None:
+            assert offset in (0x3C9C, 0x3CB4, 0x3CB8)
+            operation.op = 1
+            operation.lo = value
+            operation.masklo = 0xFFFFFFFF
+    status = session.control(0x20800122,
+                             Params(count=len(operations), ops=C.addressof(operations)))
+    if status or any(operation.status for operation in operations):
+        raise RuntimeError((status, [operation.status for operation in operations]))
+    return [operation.lo for operation in operations]
+
+saved = {offset: read(base + offset) for offset in (0x3C9C, 0x3CB4, 0x3CB8)}
+assert saved[0x3CB4] == 0xF and saved[0x3CB8] == 8, saved
+assert read(0x820C14) & (1 << args.fbpa) == 0
+deadline = time.monotonic() + 2.0
+while read(base + 0x3CC8) != 0:
+    if time.monotonic() > deadline:
+        raise TimeoutError("HBM bridge status stayed nonzero before mutex")
+    time.sleep(0.005)
+
+token = None
+locked = False
+try:
+    token = read(0xDF00) & 0xFF
+    assert 0 < token < 255, token
+    deadline = time.monotonic() + 0.5
+    while True:
+        write(0xDF4C, token)
+        if read(0xDF4C) & 0xFF == token:
+            locked = True
+            break
+        if time.monotonic() > deadline:
+            raise TimeoutError("PMGR HBM mutex busy")
+
+    if read(base + 0x3CC8) != 0:
+        raise RuntimeError("HBM bridge became busy after mutex acquisition")
+
+    before = {hex(offset): hex(read(base + offset))
+              for offset in (0x3C9C, 0x3CB4, 0x3CB8, 0x3CBC, 0x3CC0, 0x3CC4, 0x3CC8)}
+    print(json.dumps({"pll_plm_before": hex(read(base + 0x3C7C)),
+                      "mem_plm_before": hex(read(0x9A0168)),
+                      "control_before": hex(read(base + 0x3C9C))}), flush=True)
+    write(base + 0x3C9C, 0x11)
+    print(json.dumps({"control_after_direct_write": hex(read(base + 0x3C9C))}), flush=True)
+    assert read(base + 0x3C9C) == 0x11
+    print(json.dumps({"fbpa": args.fbpa, "before": before,
+                      "control_after_0x11": hex(read(base + 0x3C9C)),
+                      "pll_plm": hex(read(base + 0x3C7C)),
+                      "mem_plm": hex(read(0x9A0168))},
+                     indent=2), flush=True)
+finally:
+    try:
+        if locked:
+            write(base + 0x3C9C, saved[0x3C9C])
+            write(base + 0x3CB4, saved[0x3CB4])
+            write(base + 0x3CB8, saved[0x3CB8])
+            assert all(read(base + offset) == value for offset, value in saved.items())
+    finally:
+        if locked:
+            assert read(0xDF4C) & 0xFF == token
+            write(0xDF4C, 0)
+        if token is not None and 0 < token < 255:
+            write(0xDF04, token)
+        bar.close()
+        os.close(fd)
+        session.close()

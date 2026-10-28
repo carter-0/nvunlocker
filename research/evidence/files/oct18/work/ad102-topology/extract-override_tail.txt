@@ -1,0 +1,181 @@
+          while (((long)(int)plVar31[1] != uVar39 || (lVar16 = *plVar31, lVar16 == 0))) {
+            plVar31 = plVar31 + 2;
+            if (plVar30 == plVar31) goto LAB_ram_01a973de;
+          }
+        }
+        if ((DAT_ram_041620d8 & 2) != 0) {
+          FUN_ram_0100f2ac();
+        }
+        if (*(uint *)(lVar16 + 0x954) < 0x20) {
+          lVar23 = *(long *)(*(long *)(DAT_ram_0419b380 + 0x198) +
+                            ((ulong)*(uint *)(lVar16 + 0x954) + 0x12e) * 8);
+          if (lVar23 != 0) {
+            *(long *)(lVar23 + 200) = lVar16;
+            goto LAB_ram_01a94c1a;
+          }
+        }
+        else {
+          pcStack_1378 = (char *)0x20207c98;
+          FUN_ram_01a86372(1,&pcStack_1378);
+          FUN_ram_01b39e60(0,unaff_retaddr);
+          pcVar8 = DAT_ram_04161530;
+          if (DAT_ram_0419b388 != '\0') {
+            *(uint *)(DAT_ram_04161530 + 0x11152c) =
+                 *(uint *)(DAT_ram_04161530 + 0x11152c) | 0x400000;
+            pcVar8[0x111520] = '\0';
+            pcVar8[0x111521] = '\0';
+            pcVar8[0x111522] = '@';
+            pcVar8[0x111523] = '\0';
+            pcVar8[0x1113d0] = '\0';
+            pcVar8[0x1113d1] = '\0';
+            pcVar8[0x1113d2] = '\0';
+            pcVar8[0x1113d3] = '\0';
+          }
+          ebreak();
+        }
+        pcStack_1378 = (char *)0x20331128;
+        FUN_ram_01a86372(1,&pcStack_1378);
+        FUN_ram_01b39e60(0,unaff_retaddr);
+        pcVar8 = DAT_ram_04161530;
+        if (DAT_ram_0419b388 == '\0') {
+          ebreak();
+        }
+        else {
+          *(uint *)(DAT_ram_04161530 + 0x11152c) = *(uint *)(DAT_ram_04161530 + 0x11152c) | 0x400000
+          ;
+          pcVar8[0x111520] = '\0';
+          pcVar8[0x111521] = '\0';
+          pcVar8[0x111522] = '@';
+          pcVar8[0x111523] = '\0';
+          pcVar8[0x1113d0] = '\0';
+          pcVar8[0x1113d1] = '\0';
+          pcVar8[0x1113d2] = '\0';
+          pcVar8[0x1113d3] = '\0';
+          ebreak();
+        }
+        goto LAB_ram_01a94c1a;
+      }
+      pcVar8 = (char *)(ulong)uVar11;
+      uStack_1370 = 0x20335a00;
+      pcStack_1378 = pcVar8;
+      FUN_ram_01a86372(2,&pcStack_1378);
+      FUN_ram_01b39e60(pcVar42,unaff_retaddr);
+      pcVar33 = DAT_ram_04161530;
+      if (DAT_ram_0419b388 == '\0') {
+        ebreak();
+      }
+      else {
+        *(uint *)(DAT_ram_04161530 + 0x11152c) = *(uint *)(DAT_ram_04161530 + 0x11152c) | 0x400000;
+        pcVar33[0x111520] = '\0';
+        pcVar33[0x111521] = '\0';
+        pcVar33[0x111522] = '@';
+        pcVar33[0x111523] = '\0';
+        pcVar33[0x1113d0] = '\0';
+        pcVar33[0x1113d1] = '\0';
+        pcVar33[0x1113d2] = '\0';
+        pcVar33[0x1113d3] = '\0';
+        ebreak();
+      }
+      goto LAB_ram_01a9546a;
+    }
+    pcStack_1348 = (char *)0x203356e8;
+    FUN_ram_01a86372(1,&pcStack_1348);
+    FUN_ram_01b39e60(0,unaff_retaddr);
+    pcVar42 = DAT_ram_04161530;
+    if (DAT_ram_0419b388 != '\0') {
+      *(uint *)(DAT_ram_04161530 + 0x11152c) = *(uint *)(DAT_ram_04161530 + 0x11152c) | 0x400000;
+      pcVar42[0x111520] = '\0';
+      pcVar42[0x111521] = '\0';
+      pcVar42[0x111522] = '@';
+      pcVar42[0x111523] = '\0';
+      pcVar42[0x1113d0] = '\0';
+      pcVar42[0x1113d1] = '\0';
+      pcVar42[0x1113d2] = '\0';
+      pcVar42[0x1113d3] = '\0';
+    }
+    ebreak();
+    FUN_ram_01bb6340(uVar43);
+    pcVar42 = (char *)0x25;
+  }
+  else {
+    pcVar42 = (char *)0x3f;
+LAB_ram_01a9520c:
+    *(int *)(lVar23 + 0x968) = *(int *)(lVar23 + 0x968) + -1;
+  }
+  uStack_1340 = 0x20335700;
+  pcStack_1348 = pcVar42;
+  FUN_ram_01a86372(2,&pcStack_1348);
+  goto LAB_ram_01a94c1a;
+LAB_ram_01a95678:
+  pcStack_1378 = (char *)0x20335730;
+  FUN_ram_01a86372(1,&pcStack_1378);
+  FUN_ram_01b39e60(0,unaff_retaddr);
+  pcVar42 = DAT_ram_04161530;
+  if (DAT_ram_0419b388 != '\0') {
+    *(uint *)(DAT_ram_04161530 + 0x11152c) = *(uint *)(DAT_ram_04161530 + 0x11152c) | 0x400000;
+    pcVar42[0x111520] = '\0';
+    pcVar42[0x111521] = '\0';
+    pcVar42[0x111522] = '@';
+    pcVar42[0x111523] = '\0';
+    pcVar42[0x1113d0] = '\0';
+    pcVar42[0x1113d1] = '\0';
+    pcVar42[0x1113d2] = '\0';
+    pcVar42[0x1113d3] = '\0';
+  }
+  ebreak();
+  pcVar8 = &DAT_ram_00000040;
+  FUN_ram_018dbdbc(*(undefined8 *)(piVar20 + 0x252));
+  iVar10 = *(int *)(lVar28 + 0x95c);
+  pcVar42 = &DAT_ram_00000040;
+joined_r0x01a96b26:
+  if (((long)iVar10 & uVar29) != 0) {
+    *(ulong *)(lVar28 + 0x958) =
+         (ulong)(*(int *)(lVar28 + 0x958) - 1) | (~uVar29 & (long)iVar10) << 0x20;
+  }
+  lVar23 = *(long *)(DAT_ram_0419b380 + 0x198);
+  lVar28 = *(long *)(lVar14 + 0xa18);
+  FUN_ram_018dbc9c(*(undefined8 *)(lVar23 + 0x948));
+  lVar16 = *(long *)(DAT_ram_0419b380 + 0x198);
+  pcVar33 = (char *)(lVar16 + 0x1de8);
+  uVar13 = 0;
+  while ((*pcVar33 == '\0' || (lVar28 != *(long *)(pcVar33 + 8)))) {
+    uVar13 = (ulong)((int)uVar13 + 1);
+    pcVar33 = pcVar33 + 0x1c98;
+    if (uVar13 == 0x20) goto LAB_ram_01a957c4;
+  }
+  lVar28 = (uVar13 & 0xffffffff) * 0x1c98;
+  pcVar33 = (char *)(lVar16 + 0x2190 + lVar28);
+  do {
+    if (pcVar33[-0x390] != '\0') {
+      pcVar34 = pcVar33 + -0x340;
+      do {
+        if (*pcVar34 != '\0') {
+          *pcVar34 = '\0';
+        }
+        pcVar34 = pcVar34 + 0x68;
+      } while (pcVar33 != pcVar34);
+      pcVar33[-0x390] = '\0';
+    }
+    pcVar33 = pcVar33 + 0x390;
+  } while (pcVar33 != (char *)(lVar16 + 0x3e10 + lVar28));
+  *(undefined1 *)(lVar16 + (uVar13 & 0xffffffff) * 0x1c98 + 0x1df8) = 0;
+LAB_ram_01a957c4:
+  FUN_ram_018dbdbc(*(undefined8 *)(lVar23 + 0x948));
+  goto LAB_ram_01a95460;
+}
+
+ (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> MATCH RMDisableFeatureDisablement target=ram:01e562d8 auipc=ram:01a95afc auipc a1,0x3c0 addi=ram:01a95b00 addi a1,a1,0x7dc function=FUN_ram_01a948a4@ram:01a948a4 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> MATCH RMDisableFeatureDisablement target=ram:01e562d8 auipc=ram:01a9780a auipc a5,0x3bf addi=ram:01a9780e addi a5,a5,-0x532 function=FUN_ram_01a948a4@ram:01a948a4 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RMROPL2FuseMaskForFModel 1 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RMNoECCFuseCheck 0 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RmGrRegInitOverride 1 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RMSetupBetaAsTpcPerPpcMax 1 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RMGpcTileMap 2 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RmVirtualTpcEnumerationType 1 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RMDebugSMCDynamicTpcFs 1 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RMDebugOverrideSMCHwGpcReorder 1 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RmVgpcSkyline 0 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RmVgpcSkyline1 0 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RmVgpcSingletonMask 0 (GhidraScript)  
+INFO  FindRegistryPcRelative58095.java> COUNT RmVgpcSkylineHalf 0 (GhidraScript)  

@@ -1,0 +1,247 @@
+[
+  {
+    "hardware": "3090",
+    "feature": "tensor-fp32",
+    "outcome": "measured",
+    "summary": "~1.93x native FP16/FP32; reversible workload/reference checks",
+    "notes": "notes/consumer-ampere-ada.md"
+  },
+  {
+    "hardware": "4090",
+    "feature": "tensor-fp32",
+    "outcome": "measured",
+    "summary": "~1.888x native per-clock on tested open-mask card",
+    "notes": "notes/consumer-ampere-ada.md"
+  },
+  {
+    "hardware": "L40",
+    "feature": "tensor-formats",
+    "outcome": "measured",
+    "summary": "Affected float/integer tensor formats ~1.86-1.93x",
+    "notes": "notes/l40.md"
+  },
+  {
+    "hardware": "L40 replacement",
+    "feature": "power-350w",
+    "outcome": "measured",
+    "summary": "~20% selected sustained GEMM gain; microkernels unchanged",
+    "notes": "notes/l40.md"
+  },
+  {
+    "hardware": "L40 replacement",
+    "feature": "boost-2520mhz",
+    "outcome": "measured",
+    "summary": "Counters and NVML agree; ~1% native gain",
+    "notes": "notes/l40.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "tensor-fp32",
+    "outcome": "measured",
+    "summary": "1.998x matched WMMA per-clock; actual GEMMs vary",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "fp8-unit-scale",
+    "outcome": "stock-software-path",
+    "summary": "Early instruction workaround; distinct from later selector unlock",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "ordinary-fp8",
+    "outcome": "measured",
+    "summary": "~2x instruction; 65.8% tested GEMM gain",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "sparse-bf16",
+    "outcome": "measured",
+    "summary": "~1.99x instruction; 32-34% tested GEMM gain",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "int8",
+    "outcome": "no-additional-gain",
+    "summary": "Already full tested rate in stock state",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "cuda-dmabuf",
+    "outcome": "measured-functional",
+    "summary": "Real allocation export passes after workstation override",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "gdrcopy",
+    "outcome": "measured-functional",
+    "summary": "Unmodified standard tests pass ordinary/VMM allocations",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "nic-rdma-and-gpu-peers",
+    "outcome": "untested",
+    "summary": "No NIC or second GPU available",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "smooth-lines",
+    "outcome": "measured",
+    "summary": "49-55x specialized same-image rendering",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "workstation-gl",
+    "outcome": "measured-functional",
+    "summary": "Deep textures, MSAA, multiview, interop and GLX copies",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "vulkan-present-barrier",
+    "outcome": "partial",
+    "summary": "Device feature enabled; synchronized presentation unverified",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "opencl-carveout",
+    "outcome": "measured-functional",
+    "summary": "Exposes tuning; selected synthetic mixed kernel ~16x",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "l2-retention",
+    "outcome": "measured",
+    "summary": "Retention policy expanded; no new physical cache",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "fetch-promotion",
+    "outcome": "stock-software-path",
+    "summary": "Ordinary CUDA hints/API matched the benefit",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "cacheable-host-memory",
+    "outcome": "stock-software-path",
+    "summary": "~4x small dependent reads; explicit cache ownership needed",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "access-counter-placement",
+    "outcome": "stock-software-path",
+    "summary": "2.83x changing-hot-region prototype including movement",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "clock-vf-tuning",
+    "outcome": "tuning",
+    "summary": "Several validated short profiles; later restored/excluded",
+    "notes": "notes/rtx5090.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "gpcmmu-parity",
+    "outcome": "unverified-protection",
+    "summary": "Initialization advanced; deliberate error injection unavailable",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "vram-ecc",
+    "outcome": "not-demonstrated",
+    "summary": "No working protection verified",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "physical-sm-l2-mig",
+    "outcome": "not-demonstrated",
+    "summary": "Protected writes/readbacks did not enable extra capacity",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "nvenc-nvfbc",
+    "outcome": "not-demonstrated",
+    "summary": "Separate product qualification remained",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "5090",
+    "feature": "shared-memory-tmem-multicast",
+    "outcome": "not-demonstrated",
+    "summary": "Some stock paths work; no demonstrated extra hardware tier",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "4090 AD102",
+    "feature": "expanded-topology",
+    "outcome": "not-demonstrated",
+    "summary": "Mask/source experiments hung initialization; no usable extra SM",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "4070 Ti SUPER AD103",
+    "feature": "expanded-topology",
+    "outcome": "not-demonstrated",
+    "summary": "Privilege primitive ported; expansion unvalidated",
+    "notes": "notes/other-attempts.md"
+  },
+  {
+    "hardware": "A100 first SXM4",
+    "feature": "sixth-hbm-site",
+    "outcome": "not-demonstrated",
+    "summary": "0x12 FBP mask; stayed 80 GiB",
+    "notes": "notes/a100.md"
+  },
+  {
+    "hardware": "A100 second SXM4",
+    "feature": "sec2-pl3",
+    "outcome": "measured-primitive",
+    "summary": "Known PLM writes succeed; does not itself enable site4",
+    "notes": "notes/a100.md"
+  },
+  {
+    "hardware": "A100 second SXM4",
+    "feature": "sixth-hbm-site",
+    "outcome": "not-demonstrated",
+    "summary": "0x840 FBP mask; stayed 81920 MiB",
+    "notes": "notes/a100.md"
+  },
+  {
+    "hardware": "H100 PCIe",
+    "feature": "pmu-pl2-fsp",
+    "outcome": "measured-primitive",
+    "summary": "Scratch/read-permission writes and identifiable FSP caps query",
+    "notes": "notes/h100.md"
+  },
+  {
+    "hardware": "H100 PCIe",
+    "feature": "sixth-hbm-site",
+    "outcome": "not-demonstrated",
+    "summary": "Protected routing still inaccessible; later baseline 81559 MiB",
+    "notes": "notes/h100.md"
+  },
+  {
+    "hardware": "Other GPUs / DGX Spark / clusters",
+    "feature": "portability-and-arbitrage",
+    "outcome": "research-only",
+    "summary": "Surveys, hypothetical economics and dated prices; no on-device result",
+    "notes": "notes/other-attempts.md"
+  }
+]

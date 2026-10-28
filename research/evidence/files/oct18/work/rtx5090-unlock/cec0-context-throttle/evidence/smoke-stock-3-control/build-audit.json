@@ -1,0 +1,266 @@
+{
+  "passed": true,
+  "hashes": {
+    "native_probe.cu": "2d1c3236c48fe4b1e8caabcdbbf434d6083e10fa206af12a70cb4bf20d544117",
+    "build.sh": "b12f776aab5e003a9d878c8ddbd995968749cc27f02466f71d60c044ad989de4",
+    "build/b32.cubin": "bb5dc584d19c0b412f72af3f341e9a2b46ecca9fb03ead4b691107614d6c79f4",
+    "build/ffma.cubin": "668b24f9cf0a71ecece948344eaba2b122964f17329aacc6798503e960759192",
+    "build/h16.cubin": "fb12f854fde5b8d9a00d86a8eb7c308f8e730db0a129ec50829d4fb1778c60e6",
+    "build/h32.cubin": "6eaca753ec053fbd9f48032de146ff701acc8ffe0d336cac11e364c101f2b5de",
+    "build/sentinel-b32.cubin": "5f74f9024081865703d32de162413c58469c02c3a6506ff8c7c1b08b2676e663",
+    "build/sentinel-h16.cubin": "d1cc8b0208ca01b20fd2a9d917f35e2a01d8a4963a9b3f53b8ef3c15fe2e09ee",
+    "build/sentinel-h32.cubin": "7c58f7a5751462049860c29d58d6d012e583ca7fdaa00766536520bf1817850f",
+    "build/t32.cubin": "78d75554658fbc8d3c6bf31d0c4ac1807ab754f493ed91c0a48ec1d1977a5de3"
+  },
+  "cubins": {
+    "b32": {
+      "entry": "bench",
+      "parameter_bank": [
+        [
+          13,
+          896,
+          12
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "ordinal": 1,
+          "offset": 8,
+          "size": 4
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 0,
+        "HMMA.16816.F32": 40,
+        "HMMA.16816.F32.BF16": 40,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function bench:\n  REG:44 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:908 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 1536,
+      "tinygrad_qmd_shared_bytes": 2560
+    },
+    "ffma": {
+      "entry": "bench",
+      "parameter_bank": [
+        [
+          13,
+          896,
+          12
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "ordinal": 1,
+          "offset": 8,
+          "size": 4
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 0,
+        "HMMA.16816.F32": 0,
+        "HMMA.16816.F32.BF16": 0,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 112,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function bench:\n  REG:40 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:908 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 1536,
+      "tinygrad_qmd_shared_bytes": 2560
+    },
+    "h16": {
+      "entry": "bench",
+      "parameter_bank": [
+        [
+          13,
+          896,
+          12
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "ordinal": 1,
+          "offset": 8,
+          "size": 4
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 40,
+        "HMMA.16816.F32": 0,
+        "HMMA.16816.F32.BF16": 0,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function bench:\n  REG:40 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:908 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 1536,
+      "tinygrad_qmd_shared_bytes": 2560
+    },
+    "h32": {
+      "entry": "bench",
+      "parameter_bank": [
+        [
+          13,
+          896,
+          12
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "ordinal": 1,
+          "offset": 8,
+          "size": 4
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 0,
+        "HMMA.16816.F32": 40,
+        "HMMA.16816.F32.BF16": 0,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function bench:\n  REG:44 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:908 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 1536,
+      "tinygrad_qmd_shared_bytes": 2560
+    },
+    "sentinel-b32": {
+      "entry": "sentinel",
+      "parameter_bank": [
+        [
+          11,
+          896,
+          8
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 0,
+        "HMMA.16816.F32": 1,
+        "HMMA.16816.F32.BF16": 1,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function sentinel:\n  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:904 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 0,
+      "tinygrad_qmd_shared_bytes": 1024
+    },
+    "sentinel-h16": {
+      "entry": "sentinel",
+      "parameter_bank": [
+        [
+          11,
+          896,
+          8
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 1,
+        "HMMA.16816.F32": 0,
+        "HMMA.16816.F32.BF16": 0,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function sentinel:\n  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:904 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 0,
+      "tinygrad_qmd_shared_bytes": 1024
+    },
+    "sentinel-h32": {
+      "entry": "sentinel",
+      "parameter_bank": [
+        [
+          11,
+          896,
+          8
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 0,
+        "HMMA.16816.F32": 1,
+        "HMMA.16816.F32.BF16": 0,
+        "HMMA.1688.F32.TF32": 0,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function sentinel:\n  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:904 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 0,
+      "tinygrad_qmd_shared_bytes": 1024
+    },
+    "t32": {
+      "entry": "bench",
+      "parameter_bank": [
+        [
+          13,
+          896,
+          12
+        ]
+      ],
+      "params": [
+        {
+          "ordinal": 0,
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "ordinal": 1,
+          "offset": 8,
+          "size": 4
+        }
+      ],
+      "counts": {
+        "HMMA.16816.F16": 0,
+        "HMMA.16816.F32": 0,
+        "HMMA.16816.F32.BF16": 0,
+        "HMMA.1688.F32.TF32": 40,
+        "FFMA": 0,
+        "UFFMA": 0
+      },
+      "resources": "Resource usage:\n Common:\n  GLOBAL:0\n Function bench:\n  REG:44 STACK:0 SHARED:1536 LOCAL:0 CONSTANT[0]:908 TEXTURE:0 SURFACE:0 SAMPLER:0",
+      "section_shared_bytes": 1536,
+      "tinygrad_qmd_shared_bytes": 2560
+    }
+  }
+}

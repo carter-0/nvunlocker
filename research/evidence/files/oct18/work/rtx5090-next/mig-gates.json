@@ -1,0 +1,19 @@
+{
+  "gpu_class": "0x7ef3cb",
+  "creator": "0x1bd2df4",
+  "binder": "0x19ad6e0",
+  "gb202_chip_index": 69,
+  "mig_validation_method": "0x1456c00",
+  "mig_disabled_fuse": {
+    "id": "0xff0000a4",
+    "register": "0x82029c",
+    "mask": 1,
+    "live_value": 1
+  },
+  "vbios_capability_offset": "0x16ba",
+  "vbios_owner_gpu_offset": "0x1c18",
+  "vbios_gate_bypass_fuse_register": "0x8203f4",
+  "vbios_gate_bypass_mask": 1,
+  "vbios_gate_bypass_live_value": 0,
+  "hardware_mig_unlock": false
+}

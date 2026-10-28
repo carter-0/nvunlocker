@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/root/tensor-unlock/cec0-context-throttle/run_context.py", line 128, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/tensor-unlock/cec0-context-throttle/run_context.py", line 102, in main
+    for item in resources: sample(item,'load',0)
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tensor-unlock/cec0-context-throttle/run_context.py", line 95, in sample
+    raw=bytes(buf.as_memoryview()); verified=validate(raw,mode,blocks,a.iters,sentinel)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tensor-unlock/cec0-context-throttle/run_context.py", line 38, in validate
+    if marker!=MARKER or start==0 or end<=start: raise ValueError(f'Invalid CTA timing {cta}: {start},{end},{sm},{marker:#x}')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Invalid CTA timing 0: 11936128518282651045,11936128518282651045,2779096485,0xa5a5a5a5

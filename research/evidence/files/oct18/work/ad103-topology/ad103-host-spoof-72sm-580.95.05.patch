@@ -1,0 +1,135 @@
+diff --git a/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c b/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c
+index f78f0f9..8092c81 100644
+--- a/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c
++++ b/src/nvidia/src/kernel/gpu/gr/kernel_graphics.c
+@@ -1223,9 +1223,57 @@ kgraphicsLoadStaticInfo_KERNEL
+                         sizeof(pParams->floorsweepingMasks)),
+         cleanup);
+ 
++    if (((pGpu->idInfo.PCIDeviceID >> 16) == 0x2705U) &&
++        (pGpu->idInfo.PCISubDeviceID == 0x571219DAU))
++    {
++        NV2080_CTRL_INTERNAL_STATIC_GR_FLOORSWEEPING_MASKS *pFs =
++            &pParams->floorsweepingMasks.floorsweepingMasks[grIdx];
++
++        pFs->tpcMask[0] = 0x3FU;
++        pFs->tpcMask[1] = 0x3FU;
++        pFs->tpcMask[2] = 0x3FU;
++        pFs->tpcCount[0] = 6U;
++        pFs->tpcCount[1] = 6U;
++        pFs->tpcCount[2] = 6U;
++        pFs->numGfxTpc = 36U;
++        NV_PRINTF(LEVEL_ERROR,
++            "AD103_SPOOF: expanded live-GPC host masks to 36 TPCs\n");
++    }
++
+     portMemCopy(&pPrivate->staticInfo.floorsweepingMasks, sizeof(pPrivate->staticInfo.floorsweepingMasks),
+                 &pParams->floorsweepingMasks.floorsweepingMasks[grIdx], sizeof(pParams->floorsweepingMasks.floorsweepingMasks[grIdx]));
+ 
++    if (((pGpu->idInfo.PCIDeviceID >> 16) == 0x2705U) &&
++        (pGpu->idInfo.PCISubDeviceID == 0x571219DAU))
++    {
++        NV2080_CTRL_INTERNAL_STATIC_GR_FLOORSWEEPING_MASKS *pFs =
++            &pParams->floorsweepingMasks.floorsweepingMasks[grIdx];
++        NvU32 probeGpc;
++
++        NV_PRINTF(LEVEL_ERROR,
++            "AD103_RECONFIG: gr=%u gpcMask=0x%08x physGpcMask=0x%08x physGfxGpcMask=0x%08x numGfxTpc=%u\n",
++            grIdx, pFs->gpcMask, pFs->physGpcMask, pFs->physGfxGpcMask,
++            pFs->numGfxTpc);
++        for (probeGpc = 0; probeGpc < 8; probeGpc++)
++        {
++            NV2080_CTRL_GR_GET_TPC_RECONFIG_MASK_PARAMS reconfigParams;
++            NV_STATUS reconfigStatus;
++
++            portMemSet(&reconfigParams, 0, sizeof(reconfigParams));
++            reconfigParams.gpc = probeGpc;
++            reconfigStatus = pRmApi->Control(pRmApi,
++                                             hClient,
++                                             hSubdevice,
++                                             NV2080_CTRL_CMD_GR_GET_TPC_RECONFIG_MASK,
++                                             &reconfigParams,
++                                             sizeof(reconfigParams));
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_RECONFIG: gpc=%u tpcMask=0x%08x tpcCount=%u reconfStatus=0x%x reconfMask=0x%08x\n",
++                probeGpc, pFs->tpcMask[probeGpc], pFs->tpcCount[probeGpc],
++                reconfigStatus, reconfigParams.tpcReconfigMask);
++        }
++    }
++
+     //
+     // Most of GR is stub'd in AMODEL. However, some tests still need the CAPS/INFO data,
+     // so we still need to generate CAPS/INFO data for AMODEL
+@@ -1255,9 +1303,72 @@ kgraphicsLoadStaticInfo_KERNEL
+                         sizeof(pParams->globalSmOrder)),
+         cleanup);
+ 
++    if (((pGpu->idInfo.PCIDeviceID >> 16) == 0x2705U) &&
++        (pGpu->idInfo.PCISubDeviceID == 0x571219DAU))
++    {
++        NV2080_CTRL_INTERNAL_STATIC_GR_GLOBAL_SM_ORDER *pOrder =
++            &pParams->globalSmOrder.globalSmOrder[grIdx];
++        NvU32 gpc;
++
++        if ((pOrder->numSm == 66U) && (pOrder->numTpc == 33U))
++        {
++            for (gpc = 0; gpc < 3; gpc++)
++            {
++                NvU32 localSm;
++                NvU32 globalTpc = 33U + gpc;
++                for (localSm = 0; localSm < 2; localSm++)
++                {
++                    NvU32 sm = 66U + gpc * 2U + localSm;
++                    pOrder->globalSmId[sm].gpcId = (NvU16)gpc;
++                    pOrder->globalSmId[sm].localTpcId = 5U;
++                    pOrder->globalSmId[sm].localSmId = (NvU16)localSm;
++                    pOrder->globalSmId[sm].globalTpcId = (NvU16)globalTpc;
++                    pOrder->globalSmId[sm].virtualGpcId = 0U;
++                    pOrder->globalSmId[sm].migratableTpcId = 0U;
++                    pOrder->globalSmId[sm].ugpuId = 0U;
++                    pOrder->globalSmId[sm].physicalCpcId = 0U;
++                    pOrder->globalSmId[sm].virtualTpcId = 5U;
++                }
++            }
++            pOrder->numSm = 72U;
++            pOrder->numTpc = 36U;
++            NV_PRINTF(LEVEL_ERROR,
++                "AD103_SPOOF: expanded host global SM order to 72 SMs\n");
++        }
++    }
++
+     portMemCopy(&pPrivate->staticInfo.globalSmOrder, sizeof(pPrivate->staticInfo.globalSmOrder),
+                 &pParams->globalSmOrder.globalSmOrder[grIdx], sizeof(pParams->globalSmOrder.globalSmOrder[grIdx]));
+ 
++    if (((pGpu->idInfo.PCIDeviceID >> 16) == 0x2705U) &&
++        (pGpu->idInfo.PCISubDeviceID == 0x571219DAU))
++    {
++        NV2080_CTRL_INTERNAL_STATIC_GR_GLOBAL_SM_ORDER *pOrder =
++            &pParams->globalSmOrder.globalSmOrder[grIdx];
++        NvU32 sm;
++
++        NV_PRINTF(LEVEL_ERROR,
++            "AD103_SM_ORDER: gr=%u numSm=%u numTpc=%u\n",
++            grIdx, pOrder->numSm, pOrder->numTpc);
++        for (sm = 0; sm < pOrder->numSm; sm++)
++        {
++            if (pOrder->globalSmId[sm].localSmId == 0)
++            {
++                NV_PRINTF(LEVEL_ERROR,
++                    "AD103_SM_ORDER: sm=%u gpc=%u localTpc=%u globalTpc=%u vgpc=%u migratable=%u ugpu=%u cpc=%u vtpc=%u\n",
++                    sm,
++                    pOrder->globalSmId[sm].gpcId,
++                    pOrder->globalSmId[sm].localTpcId,
++                    pOrder->globalSmId[sm].globalTpcId,
++                    pOrder->globalSmId[sm].virtualGpcId,
++                    pOrder->globalSmId[sm].migratableTpcId,
++                    pOrder->globalSmId[sm].ugpuId,
++                    pOrder->globalSmId[sm].physicalCpcId,
++                    pOrder->globalSmId[sm].virtualTpcId);
++            }
++        }
++    }
++
+     // PPC Mask
+     portMemSet(pParams, 0, sizeof(*pParams));
+     status = pRmApi->Control(pRmApi,

@@ -1,0 +1,16 @@
+native_probe.cu(14): warning #177-D: variable "THREADS" was declared but never referenced
+  constexpr int THREADS=128,CHAINS=4;
+                ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+native_probe.cu(14): warning #177-D: variable "CHAINS" was declared but never referenced
+  constexpr int THREADS=128,CHAINS=4;
+                            ^
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function 'sentinel' for 'sm_120'
+ptxas info    : Function properties for sentinel
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 1.513 ms

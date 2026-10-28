@@ -1,0 +1,215 @@
+{
+  "gemm": [
+    {
+      "method": "cublas_default",
+      "n": 256,
+      "output": "fp32",
+      "stock_tflops": 7.81964,
+      "unlocked_tflops": 7.76148,
+      "ratio": 0.992562317446839
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 256,
+      "output": "fp32",
+      "stock_tflops": 7.86993,
+      "unlocked_tflops": 7.79035,
+      "ratio": 0.9898880930325937
+    },
+    {
+      "method": "cublas_default",
+      "n": 256,
+      "output": "bf16",
+      "stock_tflops": 7.75574,
+      "unlocked_tflops": 7.639950000000001,
+      "ratio": 0.9850704123655513
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 256,
+      "output": "bf16",
+      "stock_tflops": 7.87283,
+      "unlocked_tflops": 7.790324999999999,
+      "ratio": 0.9895202868599982
+    },
+    {
+      "method": "cublas_default",
+      "n": 2048,
+      "output": "fp32",
+      "stock_tflops": 139.46873,
+      "unlocked_tflops": 246.197725,
+      "ratio": 1.7652539390012372
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 2048,
+      "output": "fp32",
+      "stock_tflops": 139.44528000000003,
+      "unlocked_tflops": 246.31062,
+      "ratio": 1.7663603959918899
+    },
+    {
+      "method": "cublas_default",
+      "n": 2048,
+      "output": "bf16",
+      "stock_tflops": 141.88485500000002,
+      "unlocked_tflops": 253.480205,
+      "ratio": 1.786520520460059
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 2048,
+      "output": "bf16",
+      "stock_tflops": 141.83798000000002,
+      "unlocked_tflops": 253.71387,
+      "ratio": 1.7887583424411428
+    },
+    {
+      "method": "cublas_default",
+      "n": 4096,
+      "output": "fp32",
+      "stock_tflops": 150.67708499999998,
+      "unlocked_tflops": 282.345665,
+      "ratio": 1.8738460795150107
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 4096,
+      "output": "fp32",
+      "stock_tflops": 171.34573999999998,
+      "unlocked_tflops": 303.82221,
+      "ratio": 1.7731529829688208
+    },
+    {
+      "method": "cublas_default",
+      "n": 4096,
+      "output": "bf16",
+      "stock_tflops": 151.30078500000002,
+      "unlocked_tflops": 284.83907,
+      "ratio": 1.882601402233306
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 4096,
+      "output": "bf16",
+      "stock_tflops": 173.1645,
+      "unlocked_tflops": 304.96125,
+      "ratio": 1.761107213083513
+    },
+    {
+      "method": "cublas_default",
+      "n": 8192,
+      "output": "fp32",
+      "stock_tflops": 197.053,
+      "unlocked_tflops": 372.742055,
+      "ratio": 1.8915827467737105
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 8192,
+      "output": "fp32",
+      "stock_tflops": 197.126485,
+      "unlocked_tflops": 370.676835,
+      "ratio": 1.8804009770680992
+    },
+    {
+      "method": "cublas_default",
+      "n": 8192,
+      "output": "bf16",
+      "stock_tflops": 197.88431,
+      "unlocked_tflops": 382.39884,
+      "ratio": 1.9324363816413743
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 8192,
+      "output": "bf16",
+      "stock_tflops": 197.875,
+      "unlocked_tflops": 378.412925,
+      "ratio": 1.9123837018319645
+    },
+    {
+      "method": "cublas_default",
+      "n": 16384,
+      "output": "fp32",
+      "stock_tflops": 204.17813999999998,
+      "unlocked_tflops": 375.60186999999996,
+      "ratio": 1.8395792517259684
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 16384,
+      "output": "fp32",
+      "stock_tflops": 204.47376,
+      "unlocked_tflops": 375.631175,
+      "ratio": 1.8370629805995644
+    },
+    {
+      "method": "cublas_default",
+      "n": 16384,
+      "output": "bf16",
+      "stock_tflops": 205.31642,
+      "unlocked_tflops": 375.08678499999996,
+      "ratio": 1.826871835189801
+    },
+    {
+      "method": "cublasLt_tuned",
+      "n": 16384,
+      "output": "bf16",
+      "stock_tflops": 204.92896000000002,
+      "unlocked_tflops": 376.483835,
+      "ratio": 1.837143149508981
+    }
+  ],
+  "peaks": {
+    "stock": {
+      "phase": "baseline",
+      "mode": "b32",
+      "tflops": 206.34596094534336,
+      "flops_per_sm_cycle": 508.9028781701347,
+      "all_outputs_ok": true,
+      "checked_elements_per_run": 1392640
+    },
+    "unlocked": {
+      "phase": "baseline",
+      "mode": "b32",
+      "tflops": 404.3857078540156,
+      "flops_per_sm_cycle": 1000.0636367074429,
+      "all_outputs_ok": true,
+      "checked_elements_per_run": 1392640
+    },
+    "stock2": {
+      "phase": "baseline",
+      "mode": "b32",
+      "tflops": 206.34409464201732,
+      "flops_per_sm_cycle": 508.8427300607492,
+      "all_outputs_ok": true,
+      "checked_elements_per_run": 1392640
+    },
+    "unlocked2": {
+      "phase": "baseline",
+      "mode": "b32",
+      "tflops": 404.2209156626506,
+      "flops_per_sm_cycle": 1000.1090274065059,
+      "all_outputs_ok": true,
+      "checked_elements_per_run": 1392640
+    }
+  },
+  "clock_samples": {
+    " 2392 MHz": 111,
+    " 2355 MHz": 5,
+    " 2332 MHz": 3,
+    " 2377 MHz": 2,
+    " 2280 MHz": 8,
+    " 2287 MHz": 5,
+    " 2265 MHz": 5,
+    " 2295 MHz": 8,
+    " 2362 MHz": 5,
+    " 2370 MHz": 2,
+    " 2385 MHz": 3,
+    " 2347 MHz": 2,
+    " 2272 MHz": 2,
+    " 2317 MHz": 2,
+    " 2340 MHz": 3
+  }
+}

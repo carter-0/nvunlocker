@@ -1,0 +1,196 @@
+openjdk version "25.0.1" 2025-10-21
+OpenJDK Runtime Environment (build 25.0.1+8-27)
+OpenJDK 64-Bit Server VM (build 25.0.1+8-27, mixed mode)
+Module manifest file error on line 2 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_NAME=GhidraMCP
+Module manifest file error on line 3 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_DESC=An HTTP server plugin for Ghidra
+Module manifest file error on line 2 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_NAME=GhidraMCP
+Module manifest file error on line 3 of file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/Extensions/GhidraMCP/Module.manifest
+	-> Invalid line encountered: GHIDRA_MODULE_DESC=An HTTP server plugin for Ghidra
+INFO  Using log config file: jar:file:/home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/researcher/Library/ghidra/ghidra_12.0_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: /home/researcher/Library/ghidra/ghidra_12.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (812 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/carter-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (1908 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /SOURCE/oct18/work/positive-gains-research/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/researcher/GhidraMacOS/ghidra_install/ghidra/ghidra_12.0_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /SOURCE/oct18/work/ad103-topology/ghidra-project/ad103_gsp_58095 (HeadlessAnalyzer)  
+INFO  Opening project: /SOURCE/oct18/work/ad103-topology/ghidra-project/ad103_gsp_58095 (HeadlessProject)  
+INFO  REPORT: Processing project file: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFunctionArgs.java '0x01bd222c'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /SOURCE/oct18/work/positive-gains-research/ghidra_scripts/DecompileFunctionArgs.java (HeadlessAnalyzer)  
+INFO  DecompileFunctionArgs.java> 
+===== FUN_ram_01bd222c@ram:01bd222c..ram:01bd2385 ===== (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd222c c.addi16sp sp,-0x40 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd222e c.sdsp s0,0x30(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2230 c.sdsp s1,0x28(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2232 c.sdsp s2,0x20(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2234 c.sdsp s3,0x18(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2236 c.sdsp ra,0x38(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2238 c.sdsp s4,0x10(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd223a c.sdsp s5,0x8(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd223c c.sdsp s6,0x0(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd223e c.addi4spn s0,sp,0x40 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2240 c.li a5,0x7 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2242 c.mv s3,a2 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2244 c.mv s1,a0 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2246 c.mv s2,a1 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2248 bgeu a5,a2,0x01bd22a8 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd224c lui a5,0x20 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2250 c.mv s4,a0 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2252 bltu a5,a2,0x01bd22ce (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2256 auipc a4,0x291 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd225a ld a4,0x42a(a4) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd225e andi a5,s1,0x3 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2262 mul a4,s2,a4 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2266 beq a5,zero,0x01bd2372 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd226a c.mv a3,s1 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd226c c.addi s1,0x1 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd226e andi a5,s1,0x3 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2272 sb s2,-0x1(s1) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2276 c.bnez a5,0x01bd226a (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2278 sub s4,s4,s1 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd227c andi a5,s1,0x4 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2280 c.add s3,s4 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2282 c.beqz a5,0x01bd228c (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2284 c.sw a4,0x0(s1) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2286 c.addi s3,-0x4 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2288 addi s1,a3,0x5 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd228c c.li a5,0x7 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd228e bgeu a5,s3,0x01bd22a8 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2292 addi a5,s3,-0x8 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2296 c.andi a5,-0x8 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd2298 c.addi a5,0x8 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd229a c.add a5,s1 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd229c c.sd a4,0x0(s1) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd229e c.addi s1,0x8 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22a0 bne a5,s1,0x01bd229c (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22a4 andi s3,s3,0x7 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22a8 beq s3,zero,0x01bd22ba (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22ac add a2,s1,s3 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22b0 c.addi s1,0x1 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22b2 sb s2,-0x1(s1) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22b6 bne s1,a2,0x01bd22b0 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22ba c.ldsp ra,0x38(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22bc c.ldsp s0,0x30(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22be c.ldsp s1,0x28(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22c0 c.ldsp s2,0x20(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22c2 c.ldsp s3,0x18(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22c4 c.ldsp s4,0x10(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22c6 c.ldsp s5,0x8(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22c8 c.ldsp s6,0x0(sp) (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22ca c.addi16sp sp,0x40 (GhidraScript)  
+INFO  DecompileFunctionArgs.java> ram:01bd22cc ret (GhidraScript)  
+WARN  Decompiling ram:01bd222c, pcode error at ram:01bd22fc: Unable to resolve constructor at ram:01bd22fc (DecompileCallback)  
+WARN  Decompiling ram:01bd222c, pcode error at ram:01bd2336: Unable to resolve constructor at ram:01bd2336 (DecompileCallback)  
+INFO  DecompileFunctionArgs.java> 
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_ram_01bd222c(long *param_1,long param_2,ulong param_3)
+
+{
+  long *plVar1;
+  long *plVar2;
+  undefined4 uVar3;
+  long lVar4;
+  
+  plVar1 = param_1;
+  if (7 < param_3) {
+    if ((((0x20000 < param_3) && (param_2 == 0)) && (DAT_ram_04161731 != '\0')) &&
+       (((param_3 | (ulong)param_1) & 7) == 0)) {
+      fence();
+      if (DAT_ram_0419b360 != '\0') {
+                    /* WARNING: Bad instruction - Truncating control flow here */
+        halt_baddata();
+      }
+                    /* WARNING: Bad instruction - Truncating control flow here */
+      halt_baddata();
+    }
+    lVar4 = param_2 * DAT_ram_01e63680;
+    uVar3 = (undefined4)lVar4;
+    if (((ulong)param_1 & 3) == 0) {
+      if (((ulong)param_1 & 4) != 0) {
+        *(undefined4 *)param_1 = uVar3;
+        param_3 = param_3 - 4;
+        param_1 = (long *)((long)param_1 + 4);
+        if (param_3 < 8) goto LAB_ram_01bd22ac;
+      }
+    }
+    else {
+      do {
+        plVar2 = plVar1;
+        plVar1 = (long *)((long)plVar2 + 1);
+        *(char *)plVar2 = (char)param_2;
+      } while (((ulong)plVar1 & 3) != 0);
+      param_3 = (long)param_1 + (param_3 - (long)plVar1);
+      if (((ulong)plVar1 & 4) != 0) {
+        *(undefined4 *)plVar1 = uVar3;
+        param_3 = param_3 - 4;
+        plVar1 = (long *)((long)plVar2 + 5);
+      }
+      param_1 = plVar1;
+      if (param_3 < 8) goto LAB_ram_01bd22a8;
+    }
+    plVar1 = param_1;
+    do {
+      *plVar1 = lVar4;
+      plVar1 = plVar1 + 1;
+    } while ((long *)((param_3 - 8 & 0xfffffffffffffff8) + 8 + (long)param_1) != plVar1);
+    param_3 = param_3 & 7;
+  }
+LAB_ram_01bd22a8:
+  param_1 = plVar1;
+  if (param_3 == 0) {
+    return;
+  }
+LAB_ram_01bd22ac:
+  plVar1 = param_1;
+  do {
+    plVar2 = (long *)((long)plVar1 + 1);
+    *(char *)plVar1 = (char)param_2;
+    plVar1 = plVar2;
+  } while (plVar2 != (long *)((long)param_1 + param_3));
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /gsp-rm-task-580.95.05-noshdr.elf (HeadlessAnalyzer)  

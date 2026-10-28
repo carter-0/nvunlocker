@@ -1,0 +1,27 @@
+Enabled persistence mode via daemon for GPU 00000000:00:07.0.
+All done.
+monitor ready; waiting for zeroed buffer then complete stock entry
+patched=1 after 3.321734s polls=36470 scratch=50905123
+finished cleared=1 matched=1 elapsed=3.322 scratch=50905123
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+scratch 0x50905123
+selectors 0x88888088 0x8
+heap 0x0 [41, 29696, 1464] pmu-error 0x0
+{"seed":17,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"seed":29,"input_bytes":67108864,"checked":21760,"loads":11119360,"errors":0,"sms":170}
+{"state": "before", "mode": "remap", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x0", "0x500318": "0x0", "0x50031c": "0x0", "0x500320": "0x1003b430", "0x500324": "0x0"}}
+{"live_vfe": 0, "status": 0, "heads": [5, 5, 14, 14]}
+{"live_vfe": 1, "status": 0, "heads": [6, 6, 1, 1]}
+remap: allocate
+remap: fill
+remap: selected new input, old input retained
+{"state": "after_hold", "mode": "remap", "registers": {"0x823810": "0x3a2aaa", "0x823814": "0x80000330", "0x500314": "0x2", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e550", "0x500324": "0x2"}}
+{"held_seconds": 0.035759196999975984, "fault": true, "runs": 0, "mode": "remap"}
+{"live_vfe": 0, "status": 0, "heads": [7, 7, 8, 6]}
+{"live_vfe": 1, "status": 0, "heads": [8, 8, 9, 9]}
+{"live_vfe": 0, "status": 0, "heads": [9, 9, 12, 11]}
+{"state": "restored", "mode": "remap", "registers": {"0x823810": "0x2a2aaa", "0x823814": "0x330", "0x500314": "0x2", "0x500318": "0x0", "0x50031c": "0x10001", "0x500320": "0x1004e550", "0x500324": "0x2"}}
+{"restoration_seconds": 0.1292475409999838, "fault": true}

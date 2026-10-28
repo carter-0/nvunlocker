@@ -1,0 +1,55 @@
+{
+  "objective": "Recover actual RTX 5090 VBIOS read-only for comparison to PRO6000, preserving GPU health",
+  "identity": {
+    "uuid": "GPU-66ef9c9e-c50e-844b-3c0b-70e9764329ea",
+    "pci": "10de:2b85",
+    "subsystem": "1043:89e3",
+    "vbios": "98.02.2E.40.E1",
+    "driver": "580.95.05"
+  },
+  "actual_vbios_dump_obtained": false,
+  "observations": [
+    {
+      "method": "PCI sysfs ROM",
+      "result": "EIO; temporary ROM decoding disabled in finally; GPU remained healthy"
+    },
+    {
+      "method": "nvidia-debugdump --dumpall",
+      "result": "No complete ROM contained in archive; used only as diagnostic observation"
+    },
+    {
+      "method": "aligned BAR0 PROM aperture read at0x300000",
+      "result": "No valid expansion ROM signature in bounded4096bytes; preserved header"
+    },
+    {
+      "method": "official Dell nvuflash5.877 --help",
+      "result": "Restricted wrapper help has no save command; independent static audit says do not invoke hidden backup"
+    },
+    {
+      "method": "official FSP MNOC port1 ROM read command0x1A,SEID1,offset0,size64",
+      "result": "Timed out; no retry; port0 untouched. Port1 FSP RECEIVE control retained ready/credit and programmed request size0x14. No host reply availability bit was present."
+    },
+    {
+      "method": "nvidia-smi --gpu-reset -i0",
+      "result": "API success; both FSP mailbox states unchanged; stock precision512-element sentinel exact and raw3 issue rates verified. Recovery timer inactive."
+    }
+  ],
+  "mailboxes_after_reset": {
+    "0x823804": "0x80842bcf",
+    "0x82381c": "0x73776045",
+    "0x823820": "0x5007",
+    "0x8f1f04": "0x80000000",
+    "0x8f1f10": "0x0",
+    "0x8f1f84": "0x8600000c",
+    "0x8f1f90": "0x85000014"
+  },
+  "readback_evidence_archive_sha256": "37b1fc9805f02e633c00964db527df3089917dfa2b99d8365119b7961b3a2a77",
+  "mailbox_interpretation_correction": "0x8f1f84/90 are host-to-FSP RECEIVE controls. Bit31 is latched interrupt status, not busy; these snapshots do not establish stalled mailboxes. 0x8600000c has receive ERR=1 and READY=0. 0x85000014 has READY=1, credit=1, ERR=0, retained request size20. Host reply availability is SEND control bit24 at0x8f1f04/10, clear in these snapshots. Normal reply-data reads consume words and are not passive peeks. See work/firmware-config-audit/fsp-state-report/REPORT.txt; immutable raw archive unchanged.",
+  "pro6000_parser": {
+    "source": "official Dell98.02.8D.00.01",
+    "data_object_count": 105,
+    "legacy_object_count": 35,
+    "known_integrity": "all object SHA384/directory hashes/additive image checks pass; cryptographic signatures not checked"
+  },
+  "next_dependency": "Offline same-vendor ASUS comparison is delegated; complete actual-card ROM read remains unavailable."
+}

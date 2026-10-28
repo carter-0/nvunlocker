@@ -1,0 +1,14 @@
+{"owned_gl_read": [{"address": "0x823814", "status": 0, "value": "0x330"}, {"address": "0x500800", "status": 0, "value": "0x7026863b"}]}
+{"setup_bit21_write": 0, "statuses": [0]}
+{"owned_gl_read": [{"address": "0x500800", "status": 0, "value": "0x7006863b"}]}
+{"setup_bit21_write": 1, "statuses": [0]}
+{"owned_gl_read": [{"address": "0x500800", "status": 0, "value": "0x7026863b"}]}
+{"setup_bit21_write": 0, "statuses": [0]}
+{"owned_gl_read": [{"address": "0x500800", "status": 0, "value": "0x7006863b"}]}
+{"setup_bit21_write": 1, "statuses": [0]}
+Traceback (most recent call last):
+  File "/root/tensor-unlock/external_gl_fixture.py", line 65, in <module>
+    if share_client is not None:share(1)
+  File "/root/tensor-unlock/external_gl_fixture.py", line 32, in share
+    assert p.status==0,hex(p.status)
+AssertionError: 0x33

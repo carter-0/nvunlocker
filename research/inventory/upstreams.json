@@ -1,0 +1,348 @@
+[
+  {
+    "source": "oct18:work/rtx5090-next/optix-dev",
+    "kind": "upstream_or_driver_source",
+    "commit": "fff65c2a7c592f1ea5f1661ad7d2381cf965f9bd",
+    "remote": "https://github.com/NVIDIA/optix-dev.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/arch-source-audit/gpu-admin-tools",
+    "kind": "upstream_or_driver_source",
+    "commit": "44f261a7ebff96559488230b420e4a3035b30d58",
+    "remote": "https://github.com/NVIDIA/gpu-admin-tools.git",
+    "status": "?? __pycache__/\n?? cli/__pycache__/\n?? cli/plugins/__pycache__/\n?? gpu/__pycache__/\n?? gpu/regs/__pycache__/\n?? pci/__pycache__/\n?? utils/__pycache__/"
+  },
+  {
+    "source": "oct18:work/arch-source-audit/open-gpu-main",
+    "kind": "upstream_or_driver_source",
+    "commit": "ca2d03e6fafd4d4b56b383497d931c25b283bfcf",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/arch-source-audit/open-gpu-580.95.05",
+    "kind": "upstream_or_driver_source",
+    "commit": "2b436058a616676ec888ef3814d1db6b2220f2eb",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "local_diff": "evidence/upstream-patches/oct18-work__arch-source-audit__open-gpu-580.95.05.patch",
+    "status": "M src/nvidia/src/kernel/gpu/fsp/arch/blackwell/kern_fsp_gb100.c"
+  },
+  {
+    "source": "oct18:work/rtx4090-unlock/vix-audit/nvidia-linux-vbios-vix-loader",
+    "kind": "upstream_or_driver_source",
+    "commit": "a181f1aa27834480036fca29aa52a311824e2b46",
+    "remote": "https://github.com/Panchovix/nvidia-linux-vbios-vix-loader.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/rtx4090-unlock/vix-audit/nvidia-vbios-vix-editor",
+    "kind": "upstream_or_driver_source",
+    "commit": "b06e28babe89640b5f574f0be307f64ba0b6b813",
+    "remote": "https://github.com/Panchovix/nvidia-vbios-vix-editor.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/rtx4090-unlock/source-580.159.03",
+    "kind": "upstream_or_driver_source",
+    "commit": null,
+    "remote": "",
+    "status": "?? .github/\n?? .gitignore\n?? CODE_OF_CONDUCT.md\n?? CONTRIBUTING.md\n?? COPYING\n?? Makefile\n?? README.md\n?? SECURITY.md\n?? kernel-open/\n?? nouveau/\n?? nv-compiler.sh\n?? src/\n?? utils.mk\n?? version.mk"
+  },
+  {
+    "source": "oct18:work/rtx4090-unlock/official-open-gpu-doc",
+    "kind": "upstream_or_driver_source",
+    "commit": "9fdf5c4062007929d9f4e6cbad9c9771fe61b880",
+    "remote": "https://github.com/NVIDIA/open-gpu-doc.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/rtx4090-unlock/official-580.159.03",
+    "kind": "upstream_or_driver_source",
+    "commit": "4dbb564094c7a73fe222b9b010d7782638643c65",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/tensor-research/cmp50hx-unlock",
+    "kind": "upstream_or_driver_source",
+    "commit": "df2fe11b370bb52cc314576d0f2f5ae47ce908f8",
+    "remote": "https://github.com/xrip/cmp50hx-unlock.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/tensor-research/ga102-unlock",
+    "kind": "upstream_or_driver_source",
+    "commit": "76940ae583281daa2b883518a2e89b56c11d3a46",
+    "remote": "https://github.com/WildFlash1st/cmp90hx-unlock.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/tensor-research/cmp90hx_pwner",
+    "kind": "upstream_or_driver_source",
+    "commit": "73bc5ea40aeaf910eaba8860f29fdbd72f216ecf",
+    "remote": "https://github.com/iatethelogs/cmp90hx_pwner.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/tensor-research/bendy2-cmp90hx",
+    "kind": "upstream_or_driver_source",
+    "commit": "ca62a90451b2166f87b1c833f19ec8da4703bed5",
+    "remote": "https://github.com/bendy2/cmp90hx.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/tensor-research/cmpunlocker",
+    "kind": "upstream_or_driver_source",
+    "commit": "9ed7d31c2f56ddc17078477ed282fce70883f5c0",
+    "remote": "https://github.com/d3dx9/cmpunlocker.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/nv-launch-route/tinygrad",
+    "kind": "upstream_or_driver_source",
+    "commit": "ae0d6439cd82fbfd7b6e67a915d134f6b0869b73",
+    "remote": "https://github.com/tinygrad/tinygrad.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/root-analysis/nvidia-linux-vbios-vix-loader",
+    "kind": "upstream_or_driver_source",
+    "commit": "a181f1aa27834480036fca29aa52a311824e2b46",
+    "remote": "https://github.com/Panchovix/nvidia-linux-vbios-vix-loader.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/root-analysis/cmp170hx",
+    "kind": "upstream_or_driver_source",
+    "commit": "d923a25fb2ecb6ee3d62654983f453194b66485f",
+    "remote": "https://github.com/Consensus-Protocol/cmp170hx.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/root-analysis/nvidia-vbios-vix-editor",
+    "kind": "upstream_or_driver_source",
+    "commit": "b06e28babe89640b5f574f0be307f64ba0b6b813",
+    "remote": "https://github.com/Panchovix/nvidia-vbios-vix-editor.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/root-analysis/envytools",
+    "kind": "upstream_or_driver_source",
+    "commit": "f102b82381f3f11cee113d16374c87091db039d9",
+    "remote": "https://github.com/envytools/envytools.git",
+    "local_diff": "evidence/upstream-patches/oct18-work__root-analysis__envytools.patch",
+    "status": "M nvbios/D.c\n?? build/"
+  },
+  {
+    "source": "oct18:work/h100-hbm/edk2-nvidia",
+    "kind": "upstream_or_driver_source",
+    "commit": "e1d1a17337c6331c71ba12aeb4928dbddaf0add6",
+    "remote": "https://github.com/NVIDIA/edk2-nvidia.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/h100-hbm/upstream-gpu-admin-tools",
+    "kind": "upstream_or_driver_source",
+    "commit": "44f261a7ebff96559488230b420e4a3035b30d58",
+    "remote": "https://github.com/NVIDIA/gpu-admin-tools.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/h100-hbm/open-gpu-kernel-modules",
+    "kind": "upstream_or_driver_source",
+    "commit": "455d4b8b75f56d7483489c255705d064fdedf3c6",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/h100-hbm/cmpunlocker",
+    "kind": "upstream_or_driver_source",
+    "commit": "2d10f891a58824f0591c3332c4eccf37ff36b086",
+    "remote": "https://github.com/amoghmunikote/cmpunlocker",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/h100-hbm/OpenSMA",
+    "kind": "upstream_or_driver_source",
+    "commit": "0c220c3a2d1de8cdc93804f1d86892814ef8a1ca",
+    "remote": "https://github.com/NVIDIA/OpenSMA.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/a100-hbm-sixth/third-party",
+    "kind": "upstream_or_driver_source"
+  },
+  {
+    "source": "oct18:work/5090-rollback-research/nsmd",
+    "kind": "upstream_or_driver_source",
+    "commit": "7e66f2dd002ab40fe8fad3b75c8d0eef2bcca27e",
+    "remote": "https://github.com/NVIDIA/nsmd.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/ad102-topology/source-580.159.03-bypass",
+    "kind": "upstream_or_driver_source",
+    "commit": null,
+    "remote": "",
+    "status": "?? .github/\n?? .gitignore\n?? CODE_OF_CONDUCT.md\n?? CONTRIBUTING.md\n?? COPYING\n?? Makefile\n?? README.md\n?? SECURITY.md\n?? kernel-open/\n?? nouveau/\n?? nv-compiler.sh\n?? src/\n?? utils.mk\n?? version.mk"
+  },
+  {
+    "source": "oct18:work/ad102-topology/envytools-clean",
+    "kind": "upstream_or_driver_source",
+    "commit": "f102b82381f3f11cee113d16374c87091db039d9",
+    "remote": "https://github.com/envytools/envytools.git",
+    "local_diff": "evidence/upstream-patches/oct18-work__ad102-topology__envytools-clean.patch",
+    "status": "M nvbios/D.c\n?? build/"
+  },
+  {
+    "source": "oct18:work/ad102-topology/driver-history",
+    "kind": "upstream_or_driver_source"
+  },
+  {
+    "source": "oct18:work/ad102-topology/Atmosphere",
+    "kind": "upstream_or_driver_source",
+    "commit": "6b0c077b4c608a3a2ee712b8dc35fee87ceb62e8",
+    "remote": "https://github.com/Atmosphere-NX/Atmosphere.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/ad102-topology/source-580.95.05-clean",
+    "kind": "upstream_or_driver_source",
+    "commit": "2b436058a616676ec888ef3814d1db6b2220f2eb",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "status": ""
+  },
+  {
+    "source": "oct18:work/ad102-topology/source-580.95.05",
+    "kind": "upstream_or_driver_source",
+    "commit": "2b436058a616676ec888ef3814d1db6b2220f2eb",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "local_diff": "evidence/upstream-patches/oct18-work__ad102-topology__source-580.95.05.patch",
+    "status": "M kernel-open/nvidia/nv.c\n M src/nvidia/arch/nvalloc/unix/src/osapi.c\n M src/nvidia/generated/g_kernel_gsp_nvoc.h\n M src/nvidia/src/kernel/gpu/gr/kernel_graphics.c\n M src/nvidia/src/kernel/gpu/gsp/arch/turing/kernel_gsp_tu102.c\n M src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c\n M src/nvidia/src/kernel/gpu/subdevice/subdevice_ctrl_gpu_regops.c"
+  },
+  {
+    "source": "oct18:work/ad102-topology/envytools",
+    "kind": "upstream_or_driver_source",
+    "commit": "f102b82381f3f11cee113d16374c87091db039d9",
+    "remote": "https://github.com/envytools/envytools.git",
+    "local_diff": "evidence/upstream-patches/oct18-work__ad102-topology__envytools.patch",
+    "status": "M nvbios/D.c\n?? build/"
+  },
+  {
+    "source": "oct18:work/ad103-topology/source-580.95.05",
+    "kind": "upstream_or_driver_source",
+    "commit": "2b436058a616676ec888ef3814d1db6b2220f2eb",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "local_diff": "evidence/upstream-patches/oct18-work__ad103-topology__source-580.95.05.patch",
+    "status": "M src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c"
+  },
+  {
+    "source": "oct20:work/envytools-reference",
+    "kind": "upstream_or_driver_source",
+    "commit": "f102b82381f3f11cee113d16374c87091db039d9",
+    "remote": "https://github.com/envytools/envytools.git",
+    "local_diff": "evidence/upstream-patches/oct20-work__envytools-reference.patch",
+    "status": "M nvbios/D.c"
+  },
+  {
+    "source": "oct20:work/170hx-rir-tool",
+    "kind": "upstream_or_driver_source",
+    "commit": "b79a8c956c1ad03ed504fded68313b2fec5c27ee",
+    "remote": "https://github.com/lixiangwuxian/170hx-rir-tool.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/cmpunlocker-latest-reference",
+    "kind": "upstream_or_driver_source",
+    "commit": "aa33ddc680010ae4e5e8bbce204c5db516f1824d",
+    "remote": "https://github.com/sekkit/cmpunlocker-latest.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/open-gpu-580.126.09",
+    "kind": "upstream_or_driver_source",
+    "commit": "455d4b8b75f56d7483489c255705d064fdedf3c6",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "status": "?? nouveau/__pycache__/"
+  },
+  {
+    "source": "oct20:work/d3dx9-cmpunlocker",
+    "kind": "upstream_or_driver_source",
+    "commit": "9ed7d31c2f56ddc17078477ed282fce70883f5c0",
+    "remote": "https://github.com/Aiaminm/d3dx9-cmpunlocker.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/envytools-registers",
+    "kind": "upstream_or_driver_source",
+    "commit": "f102b82381f3f11cee113d16374c87091db039d9",
+    "remote": "https://github.com/envytools/envytools.git",
+    "local_diff": "evidence/upstream-patches/oct20-work__envytools-registers.patch",
+    "status": "M nvbios/D.c"
+  },
+  {
+    "source": "oct20:work/cmpunlocker-current",
+    "kind": "upstream_or_driver_source",
+    "commit": "2d10f891a58824f0591c3332c4eccf37ff36b086",
+    "remote": "https://github.com/amoghmunikote/cmpunlocker.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/cmp170hx-wiki",
+    "kind": "upstream_or_driver_source",
+    "commit": "d923a25fb2ecb6ee3d62654983f453194b66485f",
+    "remote": "https://github.com/Consensus-Protocol/cmp170hx.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/cmp170hx-gsp-research",
+    "kind": "upstream_or_driver_source",
+    "commit": "2a201eb8d9ce2be60afc155692215ff1c01a5b52",
+    "remote": "https://github.com/HalfVulpes/CMP170HX-GPU.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/CMP170HX-GPU-followup",
+    "kind": "upstream_or_driver_source",
+    "commit": "2a201eb8d9ce2be60afc155692215ff1c01a5b52",
+    "remote": "https://github.com/HalfVulpes/CMP170HX-GPU.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/open-gpu-a100-port",
+    "kind": "upstream_or_driver_source",
+    "commit": "455d4b8b75f56d7483489c255705d064fdedf3c6",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "local_diff": "evidence/upstream-patches/oct20-work__open-gpu-a100-port.patch",
+    "status": "M src/nvidia/generated/g_kernel_gsp_nvoc.h\n M src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c\n?? nouveau/__pycache__/\n?? src/nvidia/generated/g_kernel_gsp_nvoc.h.orig\n?? src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c.orig"
+  },
+  {
+    "source": "oct20:work/clee-cmpunlocker",
+    "kind": "upstream_or_driver_source",
+    "commit": "8fd67c9467a0c18b40d14b56a9b458ea1d3475fd",
+    "remote": "https://tangled.org/clee.sh/cmpunlocker.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/cmpunlocker-upstream-current",
+    "kind": "upstream_or_driver_source",
+    "commit": "2d10f891a58824f0591c3332c4eccf37ff36b086",
+    "remote": "https://github.com/amoghmunikote/cmpunlocker.git",
+    "status": ""
+  },
+  {
+    "source": "oct20:work/open-gpu-a100-dmem",
+    "kind": "upstream_or_driver_source",
+    "commit": "455d4b8b75f56d7483489c255705d064fdedf3c6",
+    "remote": "https://github.com/NVIDIA/open-gpu-kernel-modules.git",
+    "local_diff": "evidence/upstream-patches/oct20-work__open-gpu-a100-dmem.patch",
+    "status": "M src/nvidia/src/kernel/gpu/gsp/kernel_gsp.c"
+  },
+  {
+    "source": "oct18:work/a100-hbm-sixth/third-party/ga100-fuse-re",
+    "kind": "nested_upstream",
+    "commit": "7a101722bfd8ebe0672026362162ff9e1c5ae2d3",
+    "remote": "https://github.com/ahnguyen17/ga100-fuse-re.git"
+  }
+]

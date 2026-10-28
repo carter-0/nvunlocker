@@ -1,0 +1,133 @@
+{
+  "archive_sha256": "aede418884520ad76b6f9281cac00f885a25196474b95d54b90bbe82201f4433",
+  "snapshots": {
+    "raw-before": {
+      "hashes_verified": 12,
+      "rm_records": 60,
+      "rm_put_words": 207,
+      "parse_reached_counter_zero": true,
+      "consumer_records": []
+    },
+    "raw-overrides-early": {
+      "hashes_verified": 12,
+      "rm_records": 62,
+      "rm_put_words": 213,
+      "parse_reached_counter_zero": true,
+      "consumer_records": [
+        {
+          "start_counter": 207,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x03030000002971f0",
+          "metadata_relative_va": "0x2971f0",
+          "timestamp": 1911787165911360,
+          "args": [
+            "0x0000000088888888"
+          ],
+          "metadata_va": "0x202971f0",
+          "known_site": "SM selector 0 consumer"
+        },
+        {
+          "start_counter": 210,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x0303000000297208",
+          "metadata_relative_va": "0x297208",
+          "timestamp": 1911787165922976,
+          "args": [
+            "0x0000000000000008"
+          ],
+          "metadata_va": "0x20297208",
+          "known_site": "SM selector 1 consumer"
+        }
+      ]
+    },
+    "raw-overrides-postcompute": {
+      "hashes_verified": 12,
+      "rm_records": 62,
+      "rm_put_words": 213,
+      "parse_reached_counter_zero": true,
+      "consumer_records": [
+        {
+          "start_counter": 207,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x03030000002971f0",
+          "metadata_relative_va": "0x2971f0",
+          "timestamp": 1911794774515232,
+          "args": [
+            "0x0000000088888888"
+          ],
+          "metadata_va": "0x202971f0",
+          "known_site": "SM selector 0 consumer"
+        },
+        {
+          "start_counter": 210,
+          "total_words": 3,
+          "task_id": 3,
+          "task": "RM",
+          "metadata_token": "0x0303000000297208",
+          "metadata_relative_va": "0x297208",
+          "timestamp": 1911794774526528,
+          "args": [
+            "0x0000000000000008"
+          ],
+          "metadata_va": "0x20297208",
+          "known_site": "SM selector 1 consumer"
+        }
+      ]
+    },
+    "raw-restored": {
+      "hashes_verified": 12,
+      "rm_records": 61,
+      "rm_put_words": 213,
+      "parse_reached_counter_zero": true,
+      "consumer_records": []
+    }
+  },
+  "precision": {
+    "overrides": {
+      "sentinel": {
+        "test": "precision_sentinel",
+        "elements": 512,
+        "f32_expected": 1025.00390625,
+        "f32_observed": 1025.00390625,
+        "f16_observed": 1024.0,
+        "f32_max_abs_error": 0,
+        "min_f16_separation": 1.00390625
+      },
+      "median_block_cycles": {
+        "f16_f16": 37962,
+        "f16_f32": 69588,
+        "bf16_f32": 69291,
+        "tf32_f32": 69446
+      }
+    },
+    "restored": {
+      "sentinel": {
+        "test": "precision_sentinel",
+        "elements": 512,
+        "f32_expected": 1025.00390625,
+        "f32_observed": 1025.00390625,
+        "f16_observed": 1024.0,
+        "f32_max_abs_error": 0,
+        "min_f16_separation": 1.00390625
+      },
+      "median_block_cycles": {
+        "f16_f16": 38075,
+        "f16_f32": 69588,
+        "bf16_f32": 69290,
+        "tf32_f32": 69446
+      }
+    }
+  },
+  "default_params_exactly_restored": true,
+  "guard_final": [
+    "ActiveState=inactive",
+    "SubState=dead"
+  ],
+  "new_xid_lines": []
+}
